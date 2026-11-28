@@ -401,3 +401,18 @@ Where the design uses a paired-setting treatment, both planets remain separate o
 - **Saturn–Neptune:** Luna's blue sapphire and black mother-of-pearl settings in Aries, House 11. Their reduced, adjacent placement within the planetary band demonstrates another application of the procedure.
 
 These examples document decisions for Luna's medallion only. Do not copy their dimensions, radial offsets, or layout into another person's jewelry without recalculating that person's natal geometry and physical setting requirements.
+
+
+## 15. Production Engine development record
+
+The protocol above preserves the current procedural standard. It must not be mistaken for a fully executable algorithm or implemented software engine.
+
+The next engineering deliverable is the **Natal Astrological Jewelry Production Engine**: a deterministic, testable, traceable system that converts independently validated natal-chart data into individually accurate jewelry construction.
+
+The architecture, staged pipeline, proposed data contracts, validation gates, implementation plan, Rick York independent test case, current limitations, and next executable step are preserved in the companion document:
+
+**[NATAL_ASTROLOGICAL_JEWELRY_PRODUCTION_ENGINE_BLUEPRINT_v0.1.md](NATAL_ASTROLOGICAL_JEWELRY_PRODUCTION_ENGINE_BLUEPRINT_v0.1.md)**
+
+The blueprint is a development specification, not a claim that the engine has already been implemented. The current protocol remains the governing procedural standard; the blueprint defines how that standard is to be translated into executable capability.
+
+The collaborative effort invested in the Luna project is estimated at approximately 160 human–AI hours (80 hours each; working estimate, not an audited time record). The objective is to preserve and compound that work through a repeatable production method.
