@@ -383,3 +383,31 @@ At the time this blueprint was recorded:
 These limitations are intentionally explicit. They prevent a documented intention from being mistaken for a completed capability.
 
 **Current next executable step:** audit and retrieve the exact Luna v2.4 geometric master and its approved editable construction, then define the machine-readable chart-data schema against that verified reference.
+
+
+## 14. Birth-data uncertainty and independent acceptance testing
+
+**Birth data are inputs, not proof of chart accuracy.** The engine must not infer certainty merely because a date, local time, and birthplace have been supplied.
+
+The Chart Engine must capture, preserve, and expose:
+
+- **Provenance:** source of each birth-data field and whether it is documented, recalled, rounded, estimated, or unknown.
+- **Time precision and uncertainty:** exact recorded precision and any known uncertainty interval; never silently treat an approximate time as exact.
+- **Historical civil-time resolution:** birthplace coordinates or location basis, historical time-zone identifier/rules, UTC offset applicable on the birth date, and daylight-saving or other civil-time adjustments.
+- **Chart conventions:** zodiac convention, house system, ephemeris/calculation source and version, coordinate conventions, and all relevant settings. Placidus remains the project default unless a different system is explicitly selected and recorded.
+- **Independent verification:** planetary longitudes, ASC, MC, and all twelve house cusps must be cross-checked against a reliable independent calculation or source.
+- **Impact analysis:** uncertainty must be propagated to affected outputs. Birth-time uncertainty can materially affect ASC, MC, house cusps, house assignments, and dependent jewelry geometry.
+
+### Required uncertainty behavior
+
+**NO UNVERIFIED INPUT MAY SILENTLY BECOME VERIFIED OUTPUT.**
+
+Every source value, assumption, conversion, calculation, and derived value must have provenance and a validation state. The engine must retain unresolved uncertainty, report its downstream impact, and block or qualify affected validation gates. It must not manufacture precision or hide uncertainty in a polished presentation.
+
+### Accuracy claims and acceptance
+
+**NO MEDALLION MAY BE CERTIFIED AS GEOMETRICALLY ACCURATE UNTIL ITS SOURCE DATA, CALCULATIONS, AND CONSTRUCTION HAVE PASSED THEIR RESPECTIVE VALIDATION GATES.**
+
+The project will not promise perfection until the Production Engine has passed independent test cases, including the Luna reference case and Rick's independent test case. Passing those cases is necessary evidence, not proof of infallibility; claims must remain bounded by the tested conventions, inputs, tolerances, and construction revision.
+
+The intended one-input user experience—verified birth data entering one repeatable process—must not conceal the verification work required to establish that the birth data and chart are reliable. Birth-data intake initiates verification; it does not certify the chart.
