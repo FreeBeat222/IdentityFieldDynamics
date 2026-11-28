@@ -336,3 +336,68 @@ Items that must be verified from source artifacts before claiming production rea
 Do not silently promote a remembered filename, assistant-generated preview, or unverified intermediate SVG to canonical status.
 
 **The objective is not to produce another beautiful approximation. It is to produce a beautiful, chart-faithful, technically inspectable piece of Natal Astrological Jewelry—and a repeatable method for producing many more.**
+
+
+## 14. General procedure — close-placement and conjunction accommodation
+
+**This is a reusable jewelry-engineering procedure, not a Luna-specific chart feature.**
+
+Mercury–Venus and Saturn–Neptune are conjunctions in the Luna Stone natal chart. Those particular planetary pairs, signs, houses, and angular separations belong only to that chart. The method used to accommodate closely positioned stones and settings is general and must be evaluated afresh for every natal chart.
+
+The procedure applies whenever two or more planetary settings, glyphs, bezels, or their associated aspect-line routes risk colliding or becoming visually ambiguous. It is not limited to astrologically defined conjunctions: any close angular spacing or physical-layout conflict can trigger it.
+
+### 14.1 Detect and diagnose
+1. Read exact planetary longitudes from the locked chart-data record.
+2. Calculate angular separations using the chart's actual zodiacal coordinates.
+3. Map the planetary centers onto the approved chart geometry.
+4. Compare proposed gemstone and bezel footprints, not just their center points.
+5. Identify collisions with neighboring settings, ring boundaries, glyphs, aspect lines, and other chart information.
+6. Record the conflict and the affected objects before changing the layout.
+
+### 14.2 Develop an accommodation
+Evaluate, in order, the least geometry-disruptive options:
+1. Reduce the affected gemstone and/or bezel dimensions while maintaining legibility and credible setting construction.
+2. Place the settings immediately adjacent where their footprints and required clearances permit.
+3. Apply a small, controlled radial stagger or other documented physical-layout adjustment where adjacency alone is insufficient.
+4. Rebalance the available aspectarian or ring dimensions only where the approved master permits, and only while preserving all chart-defining angular relationships and boundaries.
+5. If no safe, legible solution exists within the current architecture, stop and revise the jewelry architecture rather than falsifying the chart.
+
+A visual accommodation must never silently change the underlying natal longitude, sign, house, cusp, axis, or aspect.
+
+### 14.3 Preserve the distinction between chart coordinates and setting coordinates
+Maintain two explicitly distinguished data layers:
+- **Natal/chart coordinates:** immutable source values used to define the astronomical chart.
+- **Jewelry/layout coordinates:** physical center, footprint, bezel, and clearance values used to manufacture and render the settings.
+
+If a gemstone center is visually offset from its mathematically exact chart point to prevent a physical collision, retain the exact chart point in the geometric data and document the offset as a setting-layout accommodation. The chart point, leader/connector logic, and aspect routing must remain traceable to the correct planet. Never present the accommodated stone center as a changed natal position.
+
+Where the design uses a paired-setting treatment, both planets remain separate objects with their own stones, glyphs, identities, and data records. A conjunction does not merge two planets into one stone.
+
+### 14.4 Re-route and validate
+1. Recalculate affected aspect-line paths after any setting-layout change.
+2. Terminate each line at the correct gemstone/bezel boundary or at its designated chart-angle node.
+3. Ensure lines do not pass through gemstone faces, glyphs, or unrelated settings.
+4. Check that no bezel crosses a ring boundary unintentionally.
+5. Check physical clearance between all neighboring settings.
+6. Inspect at both full presentation scale and expected manufacturing scale.
+7. Compare chart coordinates against the untouched source data.
+8. Record all offsets, dimension changes, and affected connections in the revision log.
+
+### 14.5 General acceptance criteria
+- [ ] The close-placement conflict is identified from measured geometry, not visual guesswork.
+- [ ] Original natal coordinates remain unchanged and independently recoverable.
+- [ ] Every planet remains separately represented with its own correct gemstone and glyph.
+- [ ] No gemstone or bezel overlaps another setting.
+- [ ] No setting unintentionally crosses a ring boundary.
+- [ ] Aspect lines remain correct, legible, and connected to the proper object.
+- [ ] Any radial stagger or other layout accommodation is documented.
+- [ ] The final render is generated from the revised deterministic construction and inspected.
+- [ ] The chart and jewelry/layout coordinate layers are both retained.
+
+**General rule: astronomical geometry is immutable; jewelry architecture is adaptable.** The exact accommodation is case-dependent. The procedure is reusable; the solution is calculated for each chart.
+
+### 14.6 Luna Stone examples — case studies, not templates
+- **Mercury–Venus:** Luna's emerald and diamond settings in Scorpio, House 6. Their adjacent paired treatment demonstrates one possible response to a close planetary placement.
+- **Saturn–Neptune:** Luna's blue sapphire and black mother-of-pearl settings in Aries, House 11. Their reduced, adjacent placement within the planetary band demonstrates another application of the procedure.
+
+These examples document decisions for Luna's medallion only. Do not copy their dimensions, radial offsets, or layout into another person's jewelry without recalculating that person's natal geometry and physical setting requirements.
