@@ -416,3 +416,31 @@ The architecture, staged pipeline, proposed data contracts, validation gates, im
 The blueprint is a development specification, not a claim that the engine has already been implemented. The current protocol remains the governing procedural standard; the blueprint defines how that standard is to be translated into executable capability.
 
 The collaborative effort invested in the Luna project is estimated at approximately 160 human–AI hours (80 hours each; working estimate, not an audited time record). The objective is to preserve and compound that work through a repeatable production method.
+
+
+## 16. Input uncertainty, verification, and accuracy claims
+
+**Birth data are inputs, not proof of chart accuracy.**
+
+No production workflow may treat a supplied date, time, and birthplace as sufficient evidence that the resulting natal chart is correct. Before chart construction, the system must establish and preserve:
+
+1. **Birth-data provenance:** the source of the recorded date, time, and birthplace, including whether the time is documented, recalled, rounded, estimated, or otherwise uncertain.
+2. **Birth-time accuracy:** the stated precision and known uncertainty range. Do not silently convert an approximate or rounded time into an exact timestamp.
+3. **Historical time-zone verification:** the applicable historical time-zone rules and UTC offset at the birthplace and birth date, including daylight-saving observance or other civil-time changes.
+4. **Chart conventions:** the zodiac convention, house system, location/coordinate basis, ephemeris or calculation source, and relevant calculation settings. Placidus is the project default unless explicitly changed and recorded.
+5. **Independent chart verification:** planetary positions, ASC, MC, and all twelve house cusps must be checked against a reliable independent calculation or source before geometric construction is approved.
+6. **Uncertainty disclosure:** identify which chart values and jewelry features may be affected by uncertainty. In particular, time uncertainty may materially affect the Ascendant, Midheaven, house cusps, house assignments, and any geometry dependent on them.
+
+### Non-silent uncertainty rule
+
+**NO UNVERIFIED INPUT MAY SILENTLY BECOME VERIFIED OUTPUT.**
+
+Every input and derived value must carry an appropriate provenance and status. Where uncertainty cannot be resolved, preserve it, report it, and determine whether it blocks or limits the relevant validation gate. Do not conceal uncertainty through precision formatting, decorative presentation, or an unsupported claim of accuracy.
+
+### Accuracy and release claims
+
+**NO MEDALLION MAY BE CERTIFIED AS GEOMETRICALLY ACCURATE UNTIL ITS SOURCE DATA, CALCULATIONS, AND CONSTRUCTION HAVE PASSED THEIR RESPECTIVE VALIDATION GATES.**
+
+The project will not promise perfection before the Production Engine has passed independent test cases, including the Luna reference case and Rick's independent test case. Passing one test case does not establish universal correctness. Claims must be limited to the specific inputs, conventions, tolerances, tests, and construction revision actually verified.
+
+A birth-data intake is therefore the beginning of a traceable verification process—not a guarantee of a correct chart or finished object.
