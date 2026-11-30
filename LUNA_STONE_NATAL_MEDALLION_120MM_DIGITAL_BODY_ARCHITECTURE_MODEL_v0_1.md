@@ -55,3 +55,20 @@ This validates the prototype's basic solid geometry and envelope only. It does n
 
 ## Continuation
 Continue the 120 mm model by integrating the preserved Refinement 03 front geometry as a separate controlled layer, then build and validate each gemstone setting from actual stone-profile inputs. In parallel, continue the 80 mm structural/reverse-face design. Neither edition is deferred by this prototype.
+
+
+---
+
+## 2026-11-30 continuity correction — current source and depth semantics
+
+The current repository source file Luna_Stone_Natal_Medallion_120mm_Digital_Master_v0.1.scad was fetched from the default branch. Its current GitHub blob SHA is d1791e06a84d71880a8b11023bbccc7f878d3917. This supersedes the earlier source blob SHA recorded in the original v0.1 creation note.
+
+The model's 10.00 mm value is the **nominal core-body depth** produced by the explicit 2.00 + 6.00 + 2.00 mm stack. The 120 mm Digital Engineering Drawing v1.0 expressly excludes gemstones, decorative relief, and bail projection from that core-depth value. The core depth must not be confused with the maximum assembled front-to-back projection.
+
+The user's current direction is to retain:
+- 120 mm Digital Construction Master: 10.00 mm nominal core-body depth.
+- 80 mm Physical Jewelry Edition: 6.67 mm nominal core-body depth.
+
+The 80 mm component stack has not been dimensioned. A proportional 2:3 arithmetic derivative of the 120 mm 2/6/2 stack is not approval of 1.333/4.000/1.333 mm physical component gauges. Minimum metal sections, joints, seats, and retention must be established independently for the physical edition.
+
+No CAD geometry was changed by this continuity correction.
