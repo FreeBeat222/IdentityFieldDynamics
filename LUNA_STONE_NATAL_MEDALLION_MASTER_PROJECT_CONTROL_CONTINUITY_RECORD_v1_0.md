@@ -1335,3 +1335,19 @@ The schedule records specialist questions concerning process feasibility, substr
 No CAD geometry changed. No portrait placement was selected. All detailed insert parameters remain OPEN. Refinement 03 remains immutable and authoritative.
 
 **Current exact next action:** prepare a concise enamelist/jeweler consultation brief requesting process feasibility and constraints, not a predetermined construction. Preserve all design variables as OPEN pending specialist evidence and subsequent user approval.
+
+---
+
+## Section 39 — Tab 20 portrait-medium decision closure — 2026-11-30
+
+Rick clarified that, having established enamel as the chosen direction, the other previously considered portrait-medium options should be CLOSED.
+
+**Decision:** Enamel is the selected portrait medium for the Luna Stone Natal Medallion.
+
+**Closed alternatives:** glass/crystal, ceramic/porcelain, engraved precious metal, printed metal, resin, and carved stone are closed as competing portrait-medium paths. Do not continue comparative evaluation or reopen these alternatives unless Rick explicitly reverses this decision.
+
+**Still OPEN within the enamel path:** specific enamel process/type, substrate, precious-metal alloy, backing/support, manufactured contour and dimensions, thickness/stack-up, edge profile, firing and assembly sequence, seat, attachment, retention, repairability/service strategy, portrait placement A/B, and axial integration.
+
+This is a material-direction decision, not a fabrication specification. No CAD geometry changed; no portrait placement was selected; no manufacturing or fabrication approval is implied. Refinement 03 remains immutable and authoritative.
+
+**Current exact next action:** prepare the enamelist/jeweler consultation brief to establish feasible enamel processes, compatible substrates/alloys, process dimensions, thermal sequence, edge-support requirements, and repair/service constraints. Keep all other implementation variables open pending evidence and user approval.
