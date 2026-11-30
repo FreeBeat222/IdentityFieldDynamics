@@ -64,7 +64,7 @@ The five faceted stones use one consistent round brilliant architecture, scaled 
 - Crown angle target: approximately 33.7°.
 - Girdle axial thickness: 3% D, continuous and uniform.
 - Pavilion depth: 43% D.
-- Pavilion angle target: approximately 41.3°.
+- Pavilion angle target: approximately 41.0°.
 - Culet: 1% D, small polished culet rather than a sharp fragile point.
 - Total depth: 61% D.
 - Facet pattern: 57 facets (table + 8 star + 8 bezel + 16 upper-girdle on crown; 16 lower-girdle + 8 pavilion + culet on pavilion).
