@@ -1351,3 +1351,26 @@ Rick clarified that, having established enamel as the chosen direction, the othe
 This is a material-direction decision, not a fabrication specification. No CAD geometry changed; no portrait placement was selected; no manufacturing or fabrication approval is implied. Refinement 03 remains immutable and authoritative.
 
 **Current exact next action:** prepare the enamelist/jeweler consultation brief to establish feasible enamel processes, compatible substrates/alloys, process dimensions, thermal sequence, edge-support requirements, and repair/service constraints. Keep all other implementation variables open pending evidence and user approval.
+
+
+---
+
+## Section 40 — Tab 21 enamelist/jeweler consultation brief — 2026-11-30
+
+A specialist consultation brief was prepared to advance the approved enamel portrait direction without prematurely closing implementation choices.
+
+New artifact:
+- LUNA_STONE_NATAL_MEDALLION_ENAMELIST_JEWELER_CONSULTATION_BRIEF_v0_1.md
+- Creation commit: c878ca4ba20b861128583f5f070fd22261eef036
+
+The brief requests a feasibility assessment covering portrait reproduction detail, enamel process options, substrate/alloy compatibility, process dimensions, firing and assembly sequence, edge protection, mechanical support/retention, durability/service, and proof samples. It asks the specialist to distinguish process minima, recommended practice, workshop experience, and estimates.
+
+The brief preserves the governing controls:
+- Enamel is the selected portrait medium; all competing portrait-medium alternatives remain CLOSED.
+- Enamel process/type, substrate, alloy, manufactured contour/dimensions, thickness/stack-up, edge profile, firing sequence, seat, retention, service strategy, and placement A/B remain OPEN.
+- Refinement 03 remains immutable and authoritative.
+- The 35.56 mm / 53.34 mm portrait overlay scale remains a coordination assumption, not a manufactured insert dimension.
+- The 80 mm / 6.67 mm physical track and 120 mm / 10.00 mm digital track remain separate.
+- No CAD geometry changed; no fabrication, procurement, or expenditure is authorized.
+
+**Current exact next action:** use the brief to obtain a qualified enamelist/jeweler feasibility response. On receipt, extract process constraints and evidence, then return to Rick for approval before selecting any process, alloy, dimensions, or interface architecture. Until specialist evidence is available, keep implementation variables OPEN and do not release integrated CAD or fabrication drawings.
