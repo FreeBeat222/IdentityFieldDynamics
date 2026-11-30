@@ -2,8 +2,8 @@
 
 **Date:** 2026-11-30  
 **Status:** Updated interface basis adopting Refinement 04 and a shared Saturn–Neptune carrier. Preliminary only; not a fabrication release or structural certification.  
-**Geometry authority:** `Luna_Stone_Natal_Medallion_Conjunction_Refinement_03.svg`  
-**Source SHA-256:** `36b20bd322273598e15a68bfd2c2f20fcadc97eaaf8a69103f22f757666c50ad`  
+**Geometry authority:** `Luna_Stone_Natal_Medallion_Conjunction_Refinement_04.svg`  
+**Source SHA-256:** `79c353ffa7db5d82986b8b8ad03cbc353fb26f68c5a25da78dad05e1e0dfdc6d`  
 **Scale datum:** 1,147 SVG units = 80.00 mm physical body diameter; 1 SVG unit = 0.069747 mm.  
 **Controlling custom-stone specification:** `Luna_Stone_Natal_Medallion_Ten_Custom_Stone_Manufacturing_Specification_v0.1.md`, blob `6a971aff4cd262a615c985bbe18c25fce70e7557`.
 
@@ -11,11 +11,11 @@
 
 This document converts the ten existing concentric setting geometries and the resolved custom-stone profiles into a preliminary 3D interface schedule. The 80 mm physical edition is controlling. The 120 mm digital master is a 1.5× scaled representation only.
 
-The SVG geometry is immutable: do not move setting centers, change outer envelopes, alter the existing concentric circles, or modify aspect lines or planetary identities. The interface dimensions below are engineering proposals derived from the authorized face diameters and existing setting-ring geometry. They do not represent measured prototype performance.
+Refinement 04 is the current construction geometry. Preserve its authorized planetary coordinates, aspect routing, and local setting geometry. Physical seat, wall, retention, and carrier details may be developed as versioned engineering derivatives without altering the source SVG. The interface dimensions below are engineering proposals and do not represent measured prototype performance.
 
 ## 2. Source geometry recovered
 
-The source SVG setting groups contain these concentric radii (SVG units):
+The Refinement 04 source SVG setting groups retain these local concentric radii (SVG units); Saturn and Neptune have been relocated as specified in Refinement 04:
 
 | Group | Sun/Moon | Mercury/Venus | Mars/Jupiter | Saturn/Neptune | Uranus/Pluto |
 |---|---:|---:|---:|---:|---:|
@@ -65,7 +65,7 @@ The stated relief depths in Section 4 are minimum CAD cavity depths from the fro
 - Red coral: broad, smooth flat-back support and rounded retaining rim; avoid concentrated edge pressure.
 - Black mother-of-pearl: flat bed with 0.050 mm bedding layer and a continuous low-pressure perimeter capture lip. Do not use the four decorative edge-pad circles as physical keeper tabs; they are not retention features. Gold glyph remains flush and unobstructed.
 
-The SVG's four edge-pad circles are existing visual geometry. A fresh radial-extents check shows that some pad circles extend beyond their own first-circle outer envelope: Mercury by 0.2094 mm, Venus by 0.4318 mm, and Saturn/Neptune by 0.1214 mm at 80 mm scale. Sun/Moon, Mars/Jupiter, and Uranus/Pluto pads remain inside their circular envelopes. All pad circles were checked against every other setting's outer circle and against all other pad circles; no cross-setting overlaps were found. These pads remain decorative only and are not used as physical retainers. New retention features remain within the gold-ring boundary and may not be based on the first-circle envelope alone.
+Refinement 04's four edge-pad circles are existing visual geometry. A fresh radial-extents check shows that some pad circles extend beyond their own first-circle outer envelope: Mercury by 0.2094 mm, Venus by 0.4318 mm, and Saturn/Neptune by 0.1214 mm at 80 mm scale. Sun/Moon, Mars/Jupiter, and Uranus/Pluto pads remain inside their circular envelopes. All pad circles were checked against every other setting's outer circle and against all other pad circles; no cross-setting overlaps were found. These pads remain decorative only and are not used as physical retainers. New retention features remain within the gold-ring boundary and may not be based on the first-circle envelope alone.
 
 ## 4. Ten-setting dimensional interface schedule — 80 mm physical edition
 
