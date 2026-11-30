@@ -1,8 +1,9 @@
 # LUNA STONE NATAL MEDALLION™
-## Master Project Control & Continuity Record v0.5
+## Master Project Control & Continuity Record v0.6
 
-**Prepared:** 2026-11-29  
-**Status:** Updated control record; first-pass geometry audit v0.1 and Mercury–Venus provenance audit v0.1 completed. Not a fabrication drawing or authorization to manufacture.
+**Prepared:** 2026-11-30  
+**Revision:** v0.6 (the existing repository filename ending in `v1_0` is retained as the stable project-control path; the internal revision is advanced here).  
+**Status:** Current through the Tab 16 dimensional-envelope discussion and the 2026-11-30 production checkpoint. Both 80 mm and 120 mm tracks remain active. Not a fabrication drawing or authorization to manufacture.
 
 ## 1. Authority register
 
@@ -509,3 +510,95 @@ The session checkpoint was corrected and read back:
 - Blob SHA: `2e84d0fbce2e54118fd12c73f8c9f2e8b79cbe93`
 
 **Control rule:** Neither edition may be suspended, replaced, or deferred by assistant inference. Both remain active unless Rick explicitly changes the scope.
+
+
+---
+
+## 21. Tab 16 update — overall axial-envelope proposal and current construction position — 2026-11-30
+
+### 21.1 Current verified project position
+
+The 2026-11-30 session checkpoint records the following production work as completed and read back from GitHub:
+
+- 120 mm editable OpenSCAD body-architecture prototype v0.1 exists. Its current source defines a 120 × 120 × 10 mm nominal body envelope, including a 2 mm back plate, 6 mm perimeter-return depth, and 2 mm face carrier. OpenSCAD produced a watertight, consistently wound, single-component mesh with those bounds. This verifies the prototype mesh only; it does not establish structural adequacy or manufacturability.
+- The native portrait alpha profile was imported and tested for backing-plate subtraction. The test passed for the limited import/extrusion/subtraction operation. This does not establish final portrait insert fit or retention.
+- The portrait-retention architecture study documents candidate retention approaches and unresolved inputs. No retention geometry has been approved or added to the authoritative assembly CAD.
+- The 120 mm front astronomical geometry and all ten gemstone settings have not yet been integrated into the editable 3D body model.
+- The 80 mm physical-design track remains active in parallel. Its earlier 6.67 mm nominal core-depth figure is a mathematical scale derivative from the prior 10 mm architecture, not an approved physical construction dimension.
+
+The session checkpoint used as the source for this status is `LUNA_STONE_NATAL_MEDALLION_SESSION_CHECKPOINT_2026-11-30.md`, blob SHA `6548e398b2d6bf7c6b9582db6dc35f8ab9e48aeb` (retrieved in Tab 16). The production artifacts and validation claims above are carried from that checkpoint; they were not all re-executed during the present dimensional-envelope discussion.
+
+### 21.2 User's proposed overall axial envelope
+
+Rick clarified that the proposed **3.00 mm dimension is the total front-to-back depth of the complete jewelry piece**.
+
+It is not:
+- a 3 mm portrait insert thickness;
+- a 3 mm thickness for every metal component;
+- a 3 mm plate, wall, carrier, backing, or setting gauge.
+
+The proposed overall envelope is measured from the foremost surface to the rearmost surface and must account for every element that projects within that axial extent, including the structural body, portrait and its retention, gemstone settings and stones, decorative relief, and any retaining or attachment features that contribute to the total depth. Individual component thicknesses and profiles may differ, provided the assembled piece remains within the chosen overall envelope.
+
+**Disposition: PROPOSED — NOT YET APPROVED AS A FINAL DESIGN DIMENSION.** No CAD geometry has been changed to implement this proposal.
+
+### 21.3 Dimensional conflict requiring resolution
+
+The 3.00 mm proposal is substantially shallower than the currently recorded nominal body architectures:
+
+| Architecture reference | Nominal depth | Status |
+|---|---:|---|
+| 120 mm digital prototype | 10.00 mm | Existing prototype parameter; mesh-validated, not structurally approved |
+| 80 mm mathematical derivative | 6.67 mm | Scale-derived reference only; not an approved physical dimension |
+| User's proposed complete-piece envelope | 3.00 mm | New proposal; feasibility not established |
+
+These values describe different design states. The 3.00 mm proposal cannot be treated as a simple substitution for one layer thickness. It requires a coordinated reconsideration of the complete axial architecture, including front relief, stone depth and retention, portrait/insert retention, backing, perimeter construction, bail/attachment geometry, and the reverse-face presentation.
+
+The 3.00 mm envelope may be investigated as a low-profile architecture. Its feasibility cannot be established without actual gemstone dimensions and cuts, setting and retention methods, portrait insert specification, material and joining choices, and a coordinated section through the complete assembly.
+
+### 21.4 Alternative envelopes discussed — exploratory only
+
+During the discussion, 4–5 mm and 6 mm were mentioned as alternative overall envelopes worth investigating if 3 mm proves too restrictive. These are **exploratory comparison values only**. They are not verified minimums, engineering findings, user-approved dimensions, or declarations of adequacy.
+
+No final depth is selected. Do not represent 3 mm, 4–5 mm, or 6 mm as fabrication-ready or technically validated.
+
+### 21.5 Current design rules
+
+1. Treat overall axial depth as an assembly-level envelope, not a universal component gauge.
+2. Do not alter the authorized Refinement 03 astronomical geometry to accommodate a shallower body.
+3. Keep the ten gemstone-to-planet assignments and their chart relationships intact while investigating setting architecture.
+4. Do not assume traditional prong, bezel, or pavilion profiles will fit within 3 mm. Investigate actual stone profiles and suitable low-profile retention methods individually.
+5. Do not solve the depth problem by silently deleting the backing, structural carrier, portrait retention, bail load path, or any required gemstone.
+6. The 120 mm digital master and 80 mm physical-design track remain concurrently active. Do not assume the same axial envelope must govern both editions unless Rick confirms that as a design requirement.
+7. Preserve the existing 10 mm 120 mm prototype as a versioned baseline. Any shallow-envelope alternative must be a separate, explicitly named model/configuration; do not overwrite the baseline.
+8. Any dimensional recommendation remains provisional until the complete assembly sections and actual stone/insert profiles have been evaluated. The physical 80 mm track still requires jeweler/CAD specialist review before fabrication.
+
+### 21.6 Updated task ledger
+
+**Completed / evidenced**
+- Authorized front geometry remains Refinement 03.
+- 120 mm body-architecture prototype v0.1 created; mesh bounds and basic mesh integrity checked.
+- Native portrait alpha aperture profile created and basic import/subtraction tested.
+- Portrait-retention alternatives and open inputs documented.
+- Both 80 mm and 120 mm tracks confirmed active.
+
+**In progress / next design investigation**
+- Reconcile the 3.00 mm complete-piece proposal against the existing body architecture.
+- Establish an axial stack budget that explicitly accounts for every front-to-back projection.
+- Compare a 3.00 mm low-profile concept with 4–5 mm and 6 mm exploratory alternatives without presuming any is adequate.
+- Determine whether the depth target is intended to apply to the 80 mm physical edition, the 120 mm digital master, or both before implementing it as a governing constraint.
+
+**Open inputs**
+- Calibrated dimensions, cuts, girdle and pavilion profiles for all ten gemstones.
+- Setting type, seat/bearing depth, retention geometry, and minimum viable material sections for each stone.
+- Portrait insert medium, thickness, edge profile, assembly direction, fit, and retention.
+- Final front and reverse relief heights and inscription treatment.
+- Backing, perimeter, carrier, bail and joint architecture within the selected overall envelope.
+- Alloy, joining/manufacturing route, finishing allowances, tolerances, mass, load and serviceability requirements.
+
+### 21.7 Exact next executable action
+
+Create a **comparative axial-envelope study**, not a revised production model. Start from the existing 120 mm and 80 mm architecture records and make coordinated front-to-back section budgets for 3.00 mm, 4.00–5.00 mm, and 6.00 mm overall envelopes. Show the required functional layers and identify where actual gemstone, portrait, retention, and bail data are missing. Distinguish dimensions that are known from dimensions that are merely allocated or unknown.
+
+Do not invent component gauges to make a stack add up. Do not modify Refinement 03 or overwrite the existing 10 mm 120 mm prototype. Once the comparison exposes the real trade-offs, present the findings and obtain Rick's direction on which envelope(s) to carry forward and which edition(s) they govern.
+
+**Current continuity rule:** This Section 21 supersedes earlier next-action statements where they conflict with the current Tab 16 dimensional-envelope investigation. Earlier sections remain as dated historical records of their respective states. Both edition tracks remain active.
