@@ -522,3 +522,24 @@ Current session checkpoint was updated:
 - Blob SHA: `2cddadd6074f09f3930fb00f33991c0004114894`
 
 **Next medallion action:** Dimension the actual reverse structural body: backing-plate edge, perimeter return, carrier footprint, and two bail-lug footprints. Then test R1 and an alternate portrait/inscription layout against those measured boundaries.
+
+
+### Current medallion priority — 120 mm digital master (2026-11-29)
+
+The immediate target is the **120 mm DIGITAL JEWELRY MASTER**. The 80 mm physical edition is a possible later derivative, not the current work target.
+
+Current digital engineering drawing:
+- [120 mm Digital Engineering Drawing v1.0 (SVG)](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/Luna_Stone_Natal_Medallion_Digital_Engineering_Drawing_120mm_v1.0.svg)
+- [120 mm Digital Engineering Dimension Schedule v1.0](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/Luna_Stone_Natal_Medallion_Digital_Engineering_Drawing_120mm_v1.0.md)
+
+Dimension basis: body/back plate Ø120.00 mm; 2 mm face carrier; 6 mm internal depth; 2 mm back plate; 10 mm nominal core depth; 2 mm perimeter-return wall; two 8 × 12 × 2 mm digital lug pads. These are digital model parameters, not certified physical specifications.
+
+Latest control record:
+- [Master Project Control & Continuity Record v0.9](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_STONE_NATAL_MEDALLION_MASTER_PROJECT_CONTROL_CONTINUITY_RECORD_v0_9.md)
+- Blob SHA: `955553729a973661e3abf78d6ef780b0b1ea8188`
+
+Updated session checkpoint:
+- [Medallion Session Checkpoint — 2026-11-29](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_STONE_NATAL_MEDALLION_SESSION_CHECKPOINT_2026-11-29.md)
+- Blob SHA: `dcf8ea464655cee89c130e0a41d33c50a6270aa9`
+
+**Next action:** Build the editable 120 mm digital 3D medallion from the drawing, beginning with the body, backing plate, perimeter return, and face carrier; then integrate the unchanged front artwork, portrait aperture, and gemstone setting envelopes.
