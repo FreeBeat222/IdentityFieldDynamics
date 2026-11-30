@@ -677,3 +677,11 @@ The 80 mm nominal core-body depth remains **6.67 mm**, as explicitly directed by
 - Refinement 03 remains immutable as the astronomical front-face authority.
 
 **Current control:** This Section 23 clarifies the dimensional meaning of Section 22. It does not change either selected nominal core-body depth or authorize any CAD geometry change.
+
+
+### Supporting 80 mm design-basis record
+
+The current 80 mm nominal core-body depth and its engineering boundaries are recorded in:
+LUNA_STONE_NATAL_MEDALLION_80MM_CORE_BODY_ARCHITECTURE_BASIS_v0_1.md
+
+This supporting record is a design basis only. It does not establish a physical component stack or manufacturing dimensions.
