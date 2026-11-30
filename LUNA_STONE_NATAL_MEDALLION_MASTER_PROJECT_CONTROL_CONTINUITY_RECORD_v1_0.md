@@ -347,8 +347,7 @@ Interpretation:
 - Both pairs overlap in Concept 01.
 - Refinement 01 resolves the graphic-envelope overlap for both pairs.
 - Mercury–Venus receives a further small position adjustment in Refinement 02; Refinement 03 preserves it.
-- Saturn–Neptune centers/envelopes remain unchanged from Refinement 01 through Refinement 03.- Individual planetary glyphs are retained.- Concept 01's aspect network uses distinct chart-marker coordinates for some endpoints, separate from the jewelry-setting centers. The refinements reroute aspect lines to the gemstone-setting boundaries. These coordinate roles must remain distinct.
-- The recovered TAB 2 passage explains the Mercury–Venus design decision and confirms natal longitudes were not changed.
+- Saturn–Neptune centers/envelopes remain unchanged from Refinement 01 through Refinement 03.- Individual planetary glyphs are retained.- Concept 01's aspect network uses distinct chart-marker coordinates for some endpoints, separate from the jewelry-setting centers. The refinements reroute aspect lines to the gemstone-setting boundaries. These coordinate roles must remain distinct.- The recovered TAB 2 passage explains the Mercury–Venus design decision and confirms natal longitudes were not changed.
 - No independent written rationale for the Saturn–Neptune refinement was recovered in this comparison. Do not invent one.
 - Saturn–Neptune's +0.4346-unit clearance is only a 2D SVG measurement, not a physical manufacturing clearance or structural certification.
 
@@ -698,7 +697,6 @@ This approval authorizes the dimensional principle and relationship. It does not
 ## Saturn–Neptune midpoint datum alternate-layout study — 2026-11-30
 Rick approved the concept of using the midpoint of the original Saturn and Neptune station coordinates as their fixed shared reference datum, with the two physical stones moved outward by equal distances in opposite directions along their original center-to-center axis. This is an alternate physical layout only; Refinement 03 remains immutable.
 The source SVG and the existing parametric 3D interface SCAD were retrieved from Library in this session. The original centers are Saturn (604.73, 520.63) and Neptune (642.20, 501.58) SVG units. Their midpoint is (623.465, 511.105), equivalent to (−8.82546, +16.66225) mm in the 80 mm physical XY system. Original center distance is 2.93179 mm; the Saturn-to-Neptune unit vector is (+0.891410, +0.453199).
-
 An exploratory alternate CAD study was created with provisional parameters: equal 3.000 mm face diameters, 0.400 mm clear face gap, equal outward displacement 0.23410 mm from the midpoint, and 0.150 mm radial setting allowance. Resulting centers: Saturn (−9.03414, +16.55615) mm; Neptune (−8.61677, +16.76835) mm. These are study values, not final approved stone or metal dimensions. The midpoint remains a separate astronomical reference datum; physical gemstone centers no longer coincide with it.
 
 Artifacts:
@@ -1048,7 +1046,6 @@ No portrait location was selected.
 Direct measurement against the actual R1 SVG ellipse and dashed shoulder-tip coordinates gives:
 - Candidate A centered: approximately 5.349 mm to the nearest schematic shoulder tip.
 - Candidate B R1 shifted: approximately 1.770 mm to the nearest schematic shoulder tip.
-
 The R1 reverse-map note's earlier approximately 3.95 mm figure is not reproducible from its actual plotted ellipse and shoulder-tip coordinates. The audit records the discrepancy without rewriting the historical v0.1 map.
 
 These are schematic drawing distances only. The shoulder geometry is not a dimensioned lug, joint, structural boundary, or physical clearance.
@@ -1467,3 +1464,93 @@ This is a functional hypothesis, not an approved interface design. No dimensions
 Develop a candidate support/enamel material-system comparison using enamel-specific thermal-expansion and firing data. In parallel, prepare a dimension-neutral section diagram distinguishing artwork, enamel, support plate, counter-enamel, bare-metal retention land, support shoulder, protective wall, and retaining feature. Preserve all material and dimensional choices as OPEN pending evidence and Rick's approval.
 
 **Continuity rule:** Section 42 supersedes Section 41's source-retrieval and preliminary interface-description actions. The selected source and alpha contour are now retrieved and verified, and the first interface architecture principle is documented. The active work is now material-system comparison and section-architecture development.
+
+---
+
+## Section 43 — Tab 21 enamel support-system comparison and section concept — 2026-11-30
+
+### 43.1 Support-system comparison
+
+New artifact:
+- `LUNA_STONE_NATAL_MEDALLION_ENAMEL_SUPPORT_SYSTEM_COMPARISON_v0_1.md`
+- Creation commit: `2cd0cb77f8ccc96efc93a8159c442bd35cc3d80d`
+- Read-back blob SHA: `4a37c380f4d1327b458aeed7422de462de712c35`
+- Full GitHub read-back completed.
+
+The comparison evaluates copper, fine silver, high-karat gold, and conditional sterling silver as enamel-support candidates. It uses Thompson Enamel's published compatibility information and established portrait-miniature precedents.
+
+**Preliminary conclusion:** Pure oxygen-free electrolytic copper is the strongest baseline for process-development coupons because it has direct contemporary portrait-miniature precedent and extensive product-specific enamel support. Fine silver and high-karat gold remain credible precious-metal candidates. Sterling remains conditional because of its copper content and associated surface/colour sensitivities.
+
+This is a ranking of current process-evidence maturity, not a final material recommendation. No support alloy or enamel system has been selected.
+
+### 43.2 Dimension-neutral section concept
+
+New artifact:
+- `LUNA_STONE_NATAL_MEDALLION_ENAMEL_INSERT_SECTION_CONCEPT_v0_1.svg`
+- Creation commit: `65559145ad8dbe975ce56797af011ebac76eee94`
+- Read-back blob SHA: `98098ed2d38992126225875c541e819ef7244b4e`
+- GitHub read-back completed; SVG source content retrieved.
+
+The concept depicts the enamel image layer, metal support plate, counter-enamel, bare-metal retention land, support shoulder, protective perimeter wall, and retaining lip. It is explicitly dimension-neutral and not to scale.
+
+The mechanical concept keeps the visible image/enamel away from retention contacts. The retainer engages the metal support land, while the support shoulder carries the plate. The enamel face is not a structural or clamping surface.
+
+No dimensions, alloy, enamel formulation, clearances, lip geometry, seat depth, or retention method is approved.
+
+### 43.3 Current controls
+
+- Copper is a process-development baseline only; not the selected final support.
+- Fine silver and high-karat gold remain candidates; sterling remains conditional.
+- The material system must be selected as a matched metal/enamel pair.
+- The artwork, enamel, support, and retention boundaries remain distinct.
+- Enamel remains the sole selected portrait medium; all competing portrait media remain CLOSED.
+- Refinement 03 remains immutable and authoritative.
+- Both portrait placements A/B remain open.
+- The 35.56 × 53.34 mm overlay remains coordination-only.
+- 80 mm / 6.67 mm and 120 mm / 10.00 mm tracks remain separate.
+- No CAD geometry changed; no procurement, expenditure, or fabrication is authorized.
+
+**Continuity rule:** Section 43 supersedes Section 42's generic material-system comparison and dimension-neutral section-development task. The candidate support comparison and first section concept are now documented. The next active task is palette-specific process research and definition of a staged coupon programme.
+
+---
+
+## Section 44 — Tab 21 enamel palette research and coupon programme — 2026-11-30
+
+### 44.1 Palette and overpainting research
+
+New artifact:
+- `LUNA_STONE_NATAL_MEDALLION_ENAMEL_PALETTE_AND_OVERPAINTING_RESEARCH_v0_1.md`
+- Creation commit: `0b48b415fa2ba80ccbe63a224bf98b4fc3900496`
+- Read-back blob SHA: `0bba3b0bd6210dc67c9ff559286d2d780cd936db`
+- Full GitHub read-back completed.
+
+Thompson Enamel's technical guidance establishes that support selection and colour selection are coupled. Some transparent cadmium/selenium colours react with copper and silver and turn opaque; certain colours remain transparent on properly prepared high-karat gold under specified base-coat and firing conditions. Silver requires colour-specific clear/opaque undercoats for certain warm/gold-bearing colours. Copper oxide dissolution and overfiring can also alter colours. Reds and oranges can burn out under excessive heat.
+
+The manufacturer distinguishes metal-compatible base enamels, fine-ground painting/overglaze enamels, and glass-painting product families. Glass-screening/painting products must not be presumed suitable for metal without explicit compatibility evidence.
+
+The actual Luna portrait palette must therefore be tested on each candidate support. No enamel colour, product number, or palette is selected.
+
+### 44.2 Test coupon programme
+
+New artifact:
+- `LUNA_STONE_NATAL_MEDALLION_ENAMEL_MATERIAL_SYSTEM_TEST_COUPON_PROGRAM_v0_1.md`
+- Creation commit: `b8738932615efb8deb50e3d7af3a996e743e13b3`
+- Read-back blob SHA: `8f6e09a31e2a998cded281c3ec3bbc7b6b59c2d9`
+- Full GitHub read-back completed.
+
+The staged programme covers:
+1. Product/substrate data capture.
+2. Basic fit and adhesion coupons.
+3. Representative portrait-palette compatibility coupons.
+4. Cumulative firing sequence and colour stability.
+5. Counter-enamel and distortion.
+6. Edge/retention coupon.
+7. Full-scale portrait demonstrator only after earlier gates pass.
+
+The primary material comparison is copper, fine silver, and one precisely specified high-karat gold alloy. Sterling remains conditional. No coupon dimensions are assigned, and no material purchase is authorized.
+
+### 44.3 Current exact next action
+
+Assemble the Stage 0 product/substrate data sheet from current manufacturer documentation. Record the exact supported substrate families, available enamel series, published expansion information and units, firing guidance, base/clear-coat requirements, and colour-specific cautions for copper, fine silver, and high-karat gold. Then define the minimum coupon set without ordering materials or selecting a final support alloy.
+
+**Continuity rule:** Section 44 supersedes Section 43's generic palette-research and coupon-programme task. The programme is now defined. The next action is a source-grounded Stage 0 data sheet to make the coupon matrix specific and testable.
