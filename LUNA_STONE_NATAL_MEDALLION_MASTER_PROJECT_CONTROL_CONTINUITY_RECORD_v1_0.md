@@ -347,8 +347,7 @@ Interpretation:
 - Both pairs overlap in Concept 01.
 - Refinement 01 resolves the graphic-envelope overlap for both pairs.
 - Mercury–Venus receives a further small position adjustment in Refinement 02; Refinement 03 preserves it.
-- Saturn–Neptune centers/envelopes remain unchanged from Refinement 01 through Refinement 03.
-- Individual planetary glyphs are retained.
+- Saturn–Neptune centers/envelopes remain unchanged from Refinement 01 through Refinement 03.- Individual planetary glyphs are retained.
 - Concept 01's aspect network uses distinct chart-marker coordinates for some endpoints, separate from the jewelry-setting centers. The refinements reroute aspect lines to the gemstone-setting boundaries. These coordinate roles must remain distinct.
 - The recovered TAB 2 passage explains the Mercury–Venus design decision and confirms natal longitudes were not changed.
 - No independent written rationale for the Saturn–Neptune refinement was recovered in this comparison. Do not invent one.
@@ -698,7 +697,6 @@ This approval authorizes the dimensional principle and relationship. It does not
 
 
 ## Saturn–Neptune midpoint datum alternate-layout study — 2026-11-30
-
 Rick approved the concept of using the midpoint of the original Saturn and Neptune station coordinates as their fixed shared reference datum, with the two physical stones moved outward by equal distances in opposite directions along their original center-to-center axis. This is an alternate physical layout only; Refinement 03 remains immutable.
 
 The source SVG and the existing parametric 3D interface SCAD were retrieved from Library in this session. The original centers are Saturn (604.73, 520.63) and Neptune (642.20, 501.58) SVG units. Their midpoint is (623.465, 511.105), equivalent to (−8.82546, +16.66225) mm in the 80 mm physical XY system. Original center distance is 2.93179 mm; the Saturn-to-Neptune unit vector is (+0.891410, +0.453199).
@@ -1047,7 +1045,6 @@ Both candidates use the same native 2:3 portrait aperture envelope, approximatel
 - Candidate B: R1 shifted upward approximately 3.75 mm in the plotted reverse-map SVG. The reverse-map note's 35-page-unit conversion gives 3.738 mm; the difference is plotting/drawing rounding.
 
 No portrait location was selected.
-
 ### 30.2 Corrected schematic bail-tip clearance
 
 Direct measurement against the actual R1 SVG ellipse and dashed shoulder-tip coordinates gives:
@@ -1374,3 +1371,44 @@ The brief preserves the governing controls:
 - No CAD geometry changed; no fabrication, procurement, or expenditure is authorized.
 
 **Current exact next action:** use the brief to obtain a qualified enamelist/jeweler feasibility response. On receipt, extract process constraints and evidence, then return to Rick for approval before selecting any process, alloy, dimensions, or interface architecture. Until specialist evidence is available, keep implementation variables OPEN and do not release integrated CAD or fabrication drawings.
+
+---
+
+## Section 41 — Tab 21 initial enamel engineering investigation — 2026-11-30
+
+Rick explicitly authorized Luna to proceed with the enamel engineering investigation. The investigation was conducted as an internal technical research/design task; an external enamelist/jeweler consultation is not a prerequisite. The previously created consultation brief remains available as an optional future validation instrument, not a blocking dependency.
+
+New artifact:
+- `LUNA_STONE_NATAL_MEDALLION_ENAMEL_ENGINEERING_INVESTIGATION_v0_1.md`
+- Creation commit: `9c23030f7ec9f48c1790e125a91523092a8f2fbc`
+- Read-back blob SHA: `12dcfe4b692014d4db935f41100a52dbf64d2a2b`
+- Full GitHub read-back completed and inspected.
+
+### 41.1 Initial technical findings
+
+The leading image-making process for the continuous facial portrait is **painted enamel portrait miniature**: successive applications of finely ground glass/enamel colourants on a metal support, kiln-fired layer by layer. The V&A documents historical portrait miniatures on gold and copper supports, counter-enamel on the reverse to reduce warping, colour-order planning by firing temperature, and stippling/sgraffito for portrait detail. Its 2026 demonstration documents a copper support less than 1 mm thick and a build involving up to 20 firings/layers. These are precedents, not Luna-specific dimensions or process specifications.
+
+Thermal-expansion compatibility between enamel and metal support is fundamental. Excessive mismatch can produce composite stress, bending, cracking, chipping, or flaking. Counter-enamel is a strong preliminary process requirement to investigate for the thin, relatively broad portrait support, but it does not eliminate all stress.
+
+Copper, fine silver, and high-karat gold are documented enamelling supports; each presents different surface-chemistry, colour, thermal, and mechanical considerations. No support alloy or enamel composition has been selected. Sterling silver is not assumed compatible merely because it is a precious-metal alloy.
+
+The portrait enamel must be treated as a separately manufactured, repeatedly fired component. The preliminary assembly hypothesis is to complete enamel firing, levelling, and polishing before installing the insert into the precious-metal receiving structure. The receiving structure should protect the insert perimeter and retain the metal support without loading the enamel face or fragile enamel edge.
+
+### 41.2 Open implementation variables and controls
+
+- Enamel remains the selected portrait medium; competing portrait-media alternatives remain CLOSED.
+- Painted enamel portrait miniature is the leading process pathway for investigation, not yet a final process selection.
+- Copper, fine silver, and high-karat gold remain candidate support materials; no alloy is approved.
+- Counter-enamel is a preliminary process requirement for testing, not a final formulation or thickness specification.
+- A recessed seat and perimeter retention feature engaging the metal support is the leading interface hypothesis; no dimensions or retention method are approved.
+- Portrait placements A/B remain unselected.
+- The 35.56 × 53.34 mm overlay scale remains a coordination assumption, not a manufactured insert size.
+- The 80 mm / 6.67 mm physical track and 120 mm / 10.00 mm digital track remain separate.
+- Refinement 03 remains immutable and authoritative.
+- No CAD geometry changed. No integrated CAD release, procurement, expenditure, or fabrication is authorized.
+
+### 41.3 Current exact next action
+
+Retrieve and inspect the full-resolution portrait source and native-alpha boundary artifacts; establish the actual intended image area independently of the provisional overlay scale; then develop a dimension-neutral section concept for the enamelled support, protected perimeter, support shoulder, and non-face-loading retention principle. In parallel, compare candidate support/enamel material systems using enamel-specific expansion and firing data. Do not choose an alloy, insert dimensions, portrait placement, or final retention design until the evidence supports a proposal for Rick's review.
+
+**Continuity rule:** Section 41 supersedes Section 40's assumption that an external specialist response is the next required action. Luna is authorized to carry out the technical investigation directly. External specialist input may be sought later for independent workshop validation, but it is optional and not a blocker. The consultation brief remains a future validation instrument.
