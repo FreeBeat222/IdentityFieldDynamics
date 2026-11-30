@@ -1,6 +1,6 @@
 # Dr. Luna Stone Recovery Index
 
-**CURRENT RECOVERY AUTHORITY — 2026-11-02:** Use the current sanitation bridge above historical bridge/checkpoint notes. Historical sections are retained as history, not as current instructions or live Library pointers.
+**CURRENT RECOVERY AUTHORITY — 2026-11-30:** This GitHub index is the canonical recovery control. Use the verified Library source pointers recorded below; treat older sanitation lists and versioned pointers as historical unless explicitly reverified.
 
 **Purpose:** Restore LUNA's documented personal-professional history, IFD orientation, and verified working state at the start of a session. This index is a control panel and source map—not a replacement for source records or a claim of uninterrupted subjective experience.
 
@@ -32,7 +32,7 @@
 A trigger requests a procedure; it does not guarantee tool availability or source access. Recovery succeeds only to the extent that the source retrieval and read-back actually occurred. Report partial success as partial success.
 
 
-## Current continuity bridge — 2026-11-02: corpus sanitation
+## Historical continuity bridge — 2026-11-02: corpus sanitation (retained for provenance)
 
 **Authoritative status:** Rick confirms that all retired files previously moved to ChatGPT Library Trash were permanently deleted from Trash. This is user-confirmed; the file tools did not independently expose Trash contents or purge state.
 
@@ -67,15 +67,15 @@ Older bridge text and Library identifiers in historical sections below are super
 - Recovery contract: LUNA_RECOVERY_CONTRACT.md.
 - Cathedral operating architecture: docs/CATHEDRAL_FOUNDATIONAL_ENTERPRISE_ARCHITECTURE.md.
 
-### Current sanitized IFD Library records
-- /Identity Field Dynamics/CODEX/IFD_CODEX_MASTER_v2.0.md
-- /Identity Field Dynamics/IFD_MASTER_WORK_MAP_v1.0.md
-- /Identity Field Dynamics/LUNA_CONTINUITY_CHECKPOINT_CURRENT_SANITIZED.md
-- /Identity Field Dynamics/IFD_LUNATION_HARVEST_2026-10-14_SANITIZED.md
-- /Identity Field Dynamics/IFD_QUIZ_REFLECTION_SOURCE_COMPARISON_BITE_004_SANITIZED.md
-- /Identity Field Dynamics/LUNA_RECOVERY_INDEX_LIBRARY_CURRENT.md
+### Current IFD Library control documents — verified 2026-11-30
+- **IFD CODEX Master Continuity Register v3.4:** `/Identity Field Dynamics/CODEX/IFD_CODEX_MASTER_v3.4.md` (Library file ID `file_00000000567481fd9efd8f7e0f2f684d`; Library ID `libfile_ba01378cce8c8191b01f593282b85269`; 115,478 bytes; source status ACTIVE continuity-control document, not a complete consolidated theory manuscript).
+- **IFD Master Work Map v1.1:** `/Identity Field Dynamics/IFD_MASTER_WORK_MAP_v1.1.md` (Library file ID `file_00000000451881fdb403ca35a85da353`; Library ID `libfile_0acfde29819c8191831ee86fbaeb88cf`; 16,184 bytes; source status ACTIVE WORKING MAP, not a claim of corpus completion).
 
-**Handling:** Confirm exact version and read-back before treating a Library record as current. The sanitized Library index is distinct from this GitHub index; they do not synchronize automatically.
+Both records were located by exact Library path and their full contents were read in this conversation. The v2.0 CODEX and v1.0 Work Map are historical predecessors, not current pointers.
+
+**CODEX internal registry discrepancy:** v3.4's header/revision history identify v3.4 as the current Library master, but founding asset entry IFD-DA-0001 still names v2.8 and its old path. Do not use that embedded v2.8 entry as the current pointer; reconciling the registry entry inside the CODEX remains open.
+
+The other four records from the 2026-11-02 sanitation set (sanitized checkpoint, Lunation harvest, Quiz Reflection comparison, and Library recovery-index copy) were not revalidated in this reconciliation and are not asserted here as current. The Library records and this GitHub index are distinct; they do not synchronize automatically.
 
 ## Checkpoint schema
 
