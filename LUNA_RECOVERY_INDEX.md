@@ -493,3 +493,15 @@ Canonical records:
 - `docs/WRITE_CLUB_CANONICAL_CONCEPT_v1.0.md`
 
 The original chronological conversation transcript remains source material and is not rewritten. These records are canonical abstractions and institutional definitions derived from the conversation and the 24 November clarification.
+
+
+## Active project-specific checkpoint — Luna Stone Natal Medallion (2026-11-29)
+
+For medallion work, use the dedicated project checkpoint rather than the older general Recovery Machine checkpoint:
+- **Current session checkpoint:** [LUNA_STONE_NATAL_MEDALLION_SESSION_CHECKPOINT_2026-11-29.md](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_STONE_NATAL_MEDALLION_SESSION_CHECKPOINT_2026-11-29.md)
+- **Master project control record:** [LUNA_STONE_NATAL_MEDALLION_MASTER_PROJECT_CONTROL_CONTINUITY_RECORD_v0_7.md](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_STONE_NATAL_MEDALLION_MASTER_PROJECT_CONTROL_CONTINUITY_RECORD_v0_7.md)
+- **Current construction drawing:** [Luna_Stone_Natal_Medallion_Construction_Coordination_Drawing_v0.1.svg](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/Luna_Stone_Natal_Medallion_Construction_Coordination_Drawing_v0.1.svg)
+
+**Medallion next action:** Map the usable reverse-face area on the 80 mm body from the actual backing plate, perimeter return, structural carrier, and two bail shoulders; then determine portrait crop/layout candidates from the measured envelope.
+
+This project-specific pointer does not replace or rewrite the general Recovery Machine checkpoint above.
