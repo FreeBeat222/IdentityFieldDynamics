@@ -42,3 +42,22 @@ Maintain a visible task ledger distinguishing completed, in progress, blocked, a
 ## TOUCHSTONE control
 The governing sequence is **RECOVER → VERIFY → RECOGNIZE → CONTINUE**.
 The assistant executes Rick's project direction; it does not independently rewrite scope, priorities, or required engineering gates.
+
+## Production update — 120 mm body architecture prototype v0.1 (2026-11-30)
+
+An editable parametric OpenSCAD source was created and read back from GitHub:
+- `Luna_Stone_Natal_Medallion_120mm_Digital_Master_v0.1.scad`
+- Blob SHA: `5036358c2691015e29763d12fbcae024300447fc`
+- [OpenSCAD source](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/Luna_Stone_Natal_Medallion_120mm_Digital_Master_v0.1.scad)
+
+The source defines the 120 mm back plate, 2 mm perimeter return wall, 6 mm return depth, 2 mm face carrier, 10 mm nominal stack, candidate portrait aperture, and two 8 × 12 × 2 mm lug-pad features. Lug-pad placement is explicitly provisional. No gemstone setting or front astronomical geometry has yet been integrated.
+
+OpenSCAD rendered an STL successfully. Mesh inspection reported 120 × 120 × 10 mm bounds, a watertight mesh, consistent winding, and one connected mesh component. This validates the prototype mesh only, not structural adequacy or manufacturability.
+
+Companion model record:
+- `LUNA_STONE_NATAL_MEDALLION_120MM_DIGITAL_BODY_ARCHITECTURE_MODEL_v0_1.md`
+- Blob SHA: `ed9aec4273d5be61cd848a4da85d3e3c8f917701`
+- [Model validation record](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_STONE_NATAL_MEDALLION_120MM_DIGITAL_BODY_ARCHITECTURE_MODEL_v0_1.md)
+
+**Next production actions:** integrate the unchanged Refinement 03 front geometry as a controlled layer; develop and validate all ten gemstone settings from calibrated stone profiles; continue 80 mm structural/reverse-face engineering in parallel. The 80 mm track remains active. No fabrication approval is implied.
+
