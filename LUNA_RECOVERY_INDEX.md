@@ -574,3 +574,17 @@ The checkpoint preserves the mandatory engineering sequence, open-input policy, 
 
 **Control rule:** The assistant must not suspend, replace, defer, or reorder either track by inference. Required engineering steps may not be silently omitted. Unknown values remain explicit open design inputs. Continue only from verified artifacts and record completion only when supported by an artifact or verifiable result.
 
+## 2026-11-30 — Portrait retention architecture continuation
+
+The 120 mm CAD source imports the native alpha-derived portrait contour as the candidate backing-plate aperture. The image and aperture are aspect-ratio matched, but this does not establish insert fit or retention.
+
+New study:
+- [Portrait Retention Architecture Study v0.1](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_STONE_NATAL_MEDALLION_PORTRAIT_RETENTION_ARCHITECTURE_STUDY_v0_1.md)
+- Blob SHA: `b107274ad45d5c25ec22cff3bc494e97a4bdb1c9`
+
+Updated session checkpoint:
+- [Luna Stone Natal Medallion Session Checkpoint — 2026-11-30](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_STONE_NATAL_MEDALLION_SESSION_CHECKPOINT_2026-11-30.md)
+- Blob SHA: `6548e398b2d6bf7c6b9582db6dc35f8ab9e48aeb`
+
+**Exact next action:** locate or obtain the authoritative portrait insert medium and thickness; establish assembly direction and select a retention architecture before adding dimensioned seat/keeper geometry. Keep 80 mm physical-design development active in parallel; do not scale retention features proportionally.
+
