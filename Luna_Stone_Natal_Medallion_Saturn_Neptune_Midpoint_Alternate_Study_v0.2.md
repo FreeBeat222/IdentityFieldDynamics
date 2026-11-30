@@ -48,7 +48,7 @@ The two stone centers are equidistant from the shared midpoint. Their center sep
 3. Existing aspect-line termini and decorative pad geometry must be reviewed. They must not be silently dragged with the physical stones or treated as unchanged setting edges. A separate decision is required on whether the aspect lines terminate at the shared datum, at revised stone boundaries, or at a deliberately constructed station marker.
 4. The current SCAD study uses simplified independent annular setting envelopes. It does not establish metal thickness adequacy, fastening, seat bearing, tool access, body-carrier sections, backing clearances, or portrait-stack compatibility.
 5. The 0.150 mm radial setting allowance is a modeling placeholder, not a validated minimum wall. The full surrounding geometry and all pairwise 3D clearances still require analysis.
-6.. No changes are made to the other eight planetary centers, the source SVG, or the original 80 mm/120 mm design authority.
+6. No changes are made to the other eight planetary centers, the source SVG, or the original 80 mm/120 mm design authority.
 
 ## CAD artifact
 
