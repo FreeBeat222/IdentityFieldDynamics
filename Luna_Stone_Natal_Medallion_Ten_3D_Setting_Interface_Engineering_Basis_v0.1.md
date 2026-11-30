@@ -63,9 +63,9 @@ The stated relief depths in Section 4 are minimum CAD cavity depths from the fro
 - Ruby, emerald, diamond, yellow sapphire, blue sapphire: continuous micro-bezel retention with a polished rounded lip. The seat floor/shoulder supports the girdle region; the pavilion and culet remain free of contact.
 - Pearl: broad, smooth peripheral bearing land and a low-pressure rounded retaining rim. No point loading on nacre; no drilling.
 - Red coral: broad, smooth flat-back support and rounded retaining rim; avoid concentrated edge pressure.
-- Black mother-of-pearl: flat bed with 0.050 mm bedding layer, mechanically captive perimeter, and four low-pressure rounded keeper points aligned with the existing four decorative edge-pad positions. Gold glyph remains flush and unobstructed.
+- Black mother-of-pearl: flat bed with 0.050 mm bedding layer and a continuous low-pressure perimeter capture lip. Do not use the four decorative edge-pad circles as physical keeper tabs; they are not retention features. Gold glyph remains flush and unobstructed.
 
-The SVG's four edge-pad circles are existing visual geometry. Their use as keeper locations is a proposed physical interpretation, not an established fact about the original artwork. Do not enlarge, move, or redraw them in the master SVG.
+The SVG's four edge-pad circles are existing visual geometry. A fresh radial-extents check shows that some pad circles extend beyond their own first-circle outer envelope: Mercury by 0.2094 mm, Venus by 0.4318 mm, and Saturn/Neptune by 0.1214 mm at 80 mm scale. Sun/Moon, Mars/Jupiter, and Uranus/Pluto pads remain inside their circular envelopes. All pad circles were checked against every other setting's outer circle and against all other pad circles; no cross-setting overlaps were found. These pads remain decorative only and are not used as physical retainers. New retention features remain within the gold-ring boundary and may not be based on the first-circle envelope alone.
 
 ## 4. Ten-setting dimensional interface schedule — 80 mm physical edition
 
@@ -130,7 +130,7 @@ The 2D interference audit established the three closest envelope pairs:
 | Mercury–Venus | 0.5497 mm |
 | Mars–Jupiter | 0.9723 mm |
 
-These are clearances between the existing outer circular envelopes, not guaranteed finished metal-web dimensions. The 3D CAD model must preserve both envelopes and must not allow the retaining lip, bezel wall, keeper, or backing feature to project outside its envelope.
+These are clearances between the existing outer circular envelopes. The four decorative pad circles were separately included in a complete cross-setting footprint test (each pad against every other setting's outer circle and every other pad); no overlaps were found. The minimum combined-footprint clearance remains Saturn–Neptune at 0.1419 mm. This is not a guaranteed finished metal-web dimension. New 3D retention features must remain within the existing gold-ring boundary; the decorative pads are not structural retainers.
 
 **Saturn–Neptune is the governing pair.** No outward-projecting prong or external bezel is permitted. Keep both retention systems entirely within their respective existing circular envelopes. Model the common backing/body web as a separate solid and inspect its minimum section in the actual CAD assembly. Do not declare the 0.1419 mm plan-view gap structurally adequate without material, process, and load-path review.
 
@@ -157,7 +157,7 @@ If the approved stack cannot accommodate a local relief, do not thin the stone o
 - Flat seat-floor flatness: 0.010 mm for pearl, coral, and mother-of-pearl seats.
 - Pavilion/culet minimum clearance: 0.100 mm nominal CAD clearance.
 - Mother-of-pearl bedding layer: 0.050 mm nominal; control to ±0.010 mm.
-- Keeper location: ±0.020 mm relative to its specified pad center.
+- Continuous bezel/lip concentricity: ±0.010 mm relative to the stone-seat axis.
 - No metal feature may cross the original outer envelope.
 
 These are proposed design/inspection targets, not validated process capabilities. Verify measurement method and achievable tolerances with the chosen machining, casting, forming, and finishing process before fabrication release.
