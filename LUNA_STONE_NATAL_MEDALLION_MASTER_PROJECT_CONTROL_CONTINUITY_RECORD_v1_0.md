@@ -988,3 +988,41 @@ GitHub commit: `360a758cd93e57ab106cf4100a3f8d8fb0b8a12e`.
 The 80 mm component stack split remains unapproved. The 120 mm 2/6/2 mm stack and its arithmetic 1.333/4.000/1.333 mm 2:3 reference do not automatically define the 80 mm physical gauges. The next engineering work is to map setting footprints, portrait aperture, and bail attachment against the 80 mm envelope, then develop a constraint-led 6.67 mm core-body section allocation with unknown material sections explicitly marked TBD.
 
 **Current continuity rule:** Section 28 is the current Tab 19 checkpoint. The ten-setting interface is now integrated and mesh-checked as a separate layer; the 80 mm structural core-body integration and component section allocation remain in progress. Refinement 03 remains immutable and authoritative.
+
+
+---
+
+## 29. Tab 19 continuation — 80 mm plan-envelope coordination study — 2026-11-30
+
+A plan-envelope coordination study was completed and committed:
+
+- `LUNA_STONE_NATAL_MEDALLION_80MM_PLAN_ENVELOPE_COORDINATION_STUDY_v0_1.md`
+- Creation commit: `d6b3df0deca33e5e53bef590e226cddc3f663f76`
+- Read-back blob SHA: `6be715748b5ad8e4dcc1d20ea90674fcccb05753`
+
+### 29.1 Ten-setting radial fit
+
+The ten setting centers were mapped to the 80 mm body datum using 80/1147 mm per Refinement 03 SVG unit. Corrected Refinement 04 physical centers were used for Saturn and Neptune. The eight remaining setting footprints use their existing Refinement 03 outer graphic radii; Saturn and Neptune use the exploratory 3.300 mm setting OD from interface assembly v0.2.
+
+All ten plan footprints lie inside the Ø80 mm circular envelope. Minimum calculated radial body-edge clearance is approximately 16.887 mm at Venus. This is a plan-envelope result only; it does not establish structural carrier continuity, setting/pavilion clearance, or fabrication adequacy.
+
+### 29.2 Portrait placement discrepancy discovered
+
+Two incompatible placement conventions exist in current sources:
+
+- The 120 mm CAD prototype centers the native-alpha 53.34 × 80.10 mm aperture at the body origin. Its mathematical 80 mm envelope is 35.56 × 53.40 mm, centered at (0,0).
+- The R1 reverse-face envelope map places a 35.56 × 53.40 mm portrait envelope approximately 3.738 mm above the body center.
+
+Neither source establishes the controlling 80 mm portrait center. These placements must remain separate candidates pending explicit selection and coordination against the reverse composition and bail region.
+
+The projected front-setting / reverse-aperture overlap is an axial-section coordination issue, not by itself proof of collision. Stone pavilion, setting, seat, retaining geometry, backing plate, and portrait insert must be evaluated in a common body-integrated model.
+
+### 29.3 Bail-lug boundary
+
+The 120 mm prototype's 8 × 12 × 2 mm lug pads at x=±13.33 mm, y=+53.00 mm are expressly provisional. Their arithmetic 2:3 representation at 80 mm would be 5.333 × 8.000 mm pads centered at x=±8.887 mm, y=+35.333 mm. This is a comparison envelope only, not an approved physical lug design or location.
+
+### 29.4 Current exact next action
+
+Resolve the portrait-placement authority before body integration. Compare the centered native-alpha candidate with the R1 shifted candidate against the reverse composition and provisional bail region. Keep insert medium/thickness and all retention parameters TBD until authoritative inputs exist. Establish a common reverse-face coordinate datum, then create a coordinated axial section through the portrait aperture and nearest front setting/pavilion interfaces. Only after that section study should the 6.67 mm core-body section allocation and integrated 80 mm CAD derivative proceed.
+
+**Current continuity rule:** Section 29 supersedes the Section 28 generic footprint/aperture/bail mapping task as the active checkpoint. Refinement 03 remains immutable. The ten-setting interface remains a separate verified layer. No 80 mm portrait placement, bail geometry, component gauge, or fabrication specification is approved by this update.
