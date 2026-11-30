@@ -713,3 +713,18 @@ Artifacts:
 The original setting-ring constraint is removed for these two stones in the alternate model. The source circles remain reference geometry. Existing aspect-line termini and decorative pad relationships are unresolved; do not assume they follow the moved stones. Body-carrier thickness, metal sections, seat/retention adequacy, portrait-stack compatibility, and fabrication release remain unverified.
 
 **Current exact next action:** run a controlled comparison of 2.75, 3.00, and 3.25 mm equal face diameters (with explicit face-gap/setting-envelope assumptions) about the fixed midpoint; then resolve the astronomical station-marker and aspect-line registration rule before body integration. Preserve Refinement 03 unchanged.
+
+
+### Midpoint layout parameter comparison — 2026-11-30
+
+A controlled comparison was run at a fixed 0.400 mm face gap and 0.150 mm radial setting allowance:
+
+| Equal face diameter | Outward offset per stone | Setting OD | Outside setting gap | Mesh check |
+|---:|---:|---:|---:|---|
+| 2.75 mm | 0.10910 mm | 3.05 mm | 0.10 mm | 10 connected components; watertight |
+| 3.00 mm | 0.23410 mm | 3.30 mm | 0.10 mm | 10 connected components; watertight |
+| 3.25 mm | 0.35910 mm | 3.55 mm | 0.10 mm | Watertight, but 11 components; retaining element separation requires correction/review |
+
+The 3.00 mm study remains the clean current comparison baseline, not a final selection. The 3.25 mm case is not accepted as-is. No scenario has been checked against the final body carrier/backing/portrait stack or structural minimum sections.
+
+**Updated next action:** preserve the shared midpoint as the astronomical station datum and revise the Saturn/Neptune aspect-line registration to converge on that shared datum rather than follow the relocated physical stone centers. Then correct and validate the 3.25 mm retention geometry and perform local section/interference analysis before selecting a final stone diameter.
