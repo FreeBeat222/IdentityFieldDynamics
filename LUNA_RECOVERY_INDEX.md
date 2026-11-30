@@ -608,3 +608,18 @@ The current medallion session checkpoint was updated and read back:
 - Blob SHA: `db8b423aa1ac17046113320557fdf9c874626756`
 
 **Current medallion next action:** obtain calibrated cut/profile and dimensional specifications for all ten gemstones; then develop individual 3D seat/retention envelopes, prioritizing Saturn–Neptune, Mercury–Venus, and Mars–Jupiter. Continue the 120 mm digital and 80 mm physical-design tracks in parallel. Refinement 03 remains immutable geometry.
+
+
+## Current medallion engineering checkpoint — ten-stone dimensional input schedule — 2026-11-30
+
+The ten-stone nominal face-circle dimensions were extracted from the authoritative Refinement 03 SVG, converted to both edition scales, and recorded in:
+- `Luna_Stone_Natal_Medallion_Ten_Stone_Dimensional_Input_Procurement_Schedule_v0.1.md`
+- Verified GitHub blob SHA: `58d1dc3a17deb328a90a6fcd43569fec473553fa`
+
+The schedule records all ten setting positions and distinguishes 2D nominal face-circle dimensions from actual calibrated stone dimensions. No species, cut, purchase size, or seat dimension has been inferred. Actual profiles, girdle/pavilion dimensions, total depth, and supplier tolerances remain TBD.
+
+The session checkpoint was updated to include this schedule and the current engineering next action:
+- `LUNA_STONE_NATAL_MEDALLION_SESSION_CHECKPOINT_2026-11-30.md`
+- Blob SHA: `9c643e570fb0e09f3388ec55720f11440fde59f3`
+
+**Current next action:** obtain actual candidate stone specifications and dimensioned profiles for all ten positions; then build per-stone 3D interface inputs and engineer seats, pavilion clearance, retention, adjacent-setting interfaces, and assembly/tool access. Prioritize Saturn–Neptune, Mercury–Venus, then Mars–Jupiter. Preserve Refinement 03 as immutable geometry.
