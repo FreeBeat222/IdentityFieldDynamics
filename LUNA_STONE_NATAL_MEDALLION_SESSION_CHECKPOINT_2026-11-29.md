@@ -72,3 +72,27 @@ A proportional reverse-face map was created and read-back verified:
 
 ### Updated exact next action
 Create a dimensioned reverse cross-section and rear plan from the actual structural body design. Define the backing-plate edge, perimeter return, carrier footprint, and two bail-lug footprints. Replace the schematic inner-ring and shoulder references with those measured boundaries. Then test R1 and at least one alternate against the verified usable area before selecting the portrait aperture and inscription positions.
+
+
+## Major correction and deliverable — 120 mm digital engineering drawing
+
+The immediate project target is the **120 mm DIGITAL JEWELRY MASTER**. The prior work over-weighted the later 80 mm physical edition and did not deliver the requested digital engineering drawing. That priority is corrected.
+
+Created and read-back verified:
+- `Luna_Stone_Natal_Medallion_Digital_Engineering_Drawing_120mm_v1.0.svg`
+- Blob SHA: `5c6e7f11db024cb66a197c25eb48a5e9317a861a`
+- `Luna_Stone_Natal_Medallion_Digital_Engineering_Drawing_120mm_v1.0.md`
+- Blob SHA: `7fd7a9c74256ef51d28efce10cefb7b13284d8be`
+
+Drawing contents:
+- Front elevation retains the existing astronomical artwork.
+- Back plate is explicitly dimensioned to the same outside diameter as the front/body: **Ø120.00 mm**.
+- Digital axial stack: 2.00 mm face carrier + 6.00 mm cavity/spacer depth + 2.00 mm backing plate = **10.00 mm nominal core depth**.
+- Perimeter return: 2.00 mm radial wall through the 6.00 mm internal depth.
+- Two digital bail-lug pads: 8 × 12 × 2 mm each.
+- Portrait oval candidate scaled from the prior R1 study: 53.34 × 80.10 mm.
+
+The 2 mm / 6 mm / 2 mm stack, return-wall thickness, and lug-pad envelope are declared digital design parameters chosen to complete an editable 3D design basis. They are not jeweler-certified physical dimensions. The 80 mm physical edition is a later scale derivative, not the immediate target.
+
+### Exact next action
+Build the 120 mm digital 3D medallion from this drawing: establish the body/back plate/return/carrier volumes first, then integrate the unchanged front geometry, portrait aperture, and gemstone setting envelopes. Keep the digital model editable and versioned. Physical manufacturing validation is a separate later task.
