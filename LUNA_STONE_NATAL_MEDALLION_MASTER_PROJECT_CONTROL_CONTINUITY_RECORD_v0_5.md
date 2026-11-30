@@ -280,3 +280,45 @@ The passage also distinguishes the two design authorities:
 2. Verify Refinement 03 against Concept 03 without assuming equivalence from filenames or narrative.
 3. Continue the twelve-house-cusp audit against the astronomical chart geometry, not the intentionally offset jewelry setting centers.
 4. Preserve the distinction between immutable natal longitudes and adaptable physical setting locations in every subsequent construction and audit record.
+
+## 13. Tab 13 continuity update — Concept 01 recovered; current execution sequence — 2026-11-29
+
+**Conversation:** *Luna Stones Natal Jewelry (13)*
+
+### Concept 01 source recovered in the preceding conversation tab
+
+Rick identified the Library artifact `Luna_Medallion_Jewelry_Concept_01.svg` as the original concept-stage drawing showing the initial overlap between the Mercury–Venus and Saturn–Neptune setting pairs.
+
+The preceding tab's retrieval report recorded:
+- Library path: `/Luna_Medallion_Jewelry_Concept_01.svg`
+- Library file ID: `file_000000002efc81fdaf5082f1245c6354`
+- Library ID: `libfile_e49652953980819198bfe375085f6407`
+- Size: 29,620 bytes
+- Reported SHA-256: `d9cad0f6cd79685c111e2ca5724db070d4541cd98734f6be6ab470f23141156b`
+- Reported viewBox: `0 0 1500 1720`
+- Reported materialization path in that tab: `/mnt/data/files/Luna_Medallion_Jewelry_Concept_01.svg`
+
+The prior tab reported these initial jewelry-setting centers and outer radii:
+- Mercury: (966.65, 921.14), radius 21
+- Venus: (979.82, 901.71), radius 21
+- Saturn: (609.90, 529.19), radius 21
+- Neptune: (646.01, 510.83), radius 20
+
+It also reported planetary aspect lines/labels and two distinct sets of planetary markers/aspect endpoints. The coordinate layers must be identified and kept separate during comparison.
+
+**Evidence status:** These are faithfully carried-forward retrieval and inspection results from the immediately preceding conversation tab. They have not yet been independently re-materialized, re-hashed, or re-parsed in this tab. Treat the reported SHA, viewBox, coordinates, and layer observations as prior-tab findings pending fresh source verification before audit-grade use. The earlier search failure was corrected by locating the exact Library item; do not ask Rick to attach it again unless fresh Library retrieval genuinely fails.
+
+### Current project direction and execution order
+
+The immediate purpose of the recent discussion was to preserve continuity while waiting for the ChatGPT Data Analysis allowance to become available. No claim has been established that the account allowance has reset. Do not confuse the availability of the Python/runtime tools with confirmation that the ChatGPT Data Analysis product allowance is restored.
+
+**Next executable sequence:**
+1. Re-access the exact Library artifact `Luna_Medallion_Jewelry_Concept_01.svg`; verify file identity, byte count, SHA-256, viewBox, and relevant SVG elements from the raw bytes.
+2. Compare Concept 01 against Refinement 01, Refinement 02, and authorized Refinement 03, focusing on both close pairs: Mercury–Venus and Saturn–Neptune. Track setting centers, dimensions, overlap/clearance, glyph placement/retention, bezel spacing, aspect-line routing, and any relevant layer distinctions.
+3. Reconcile the concept-stage evolution with the already recovered Mercury–Venus decision from TAB 2. Do not infer an equivalent Saturn–Neptune decision without evidence.
+4. Preserve all source geometry and make no edits to the authorized Refinement 03 during this comparative analysis.
+5. After the comparison, continue the twelve-house-cusp audit using the exact astronomical chart source and the chart coordinates—not jewelry-setting centers.
+
+**Operating discipline for this tab:** Stop spending turns on speculative discussion while waiting for a tool allowance. Resume evidence-producing work as soon as the required source and suitable analysis method are available. Record actual tool/capability availability only when tested. Keep the work anchored to this project control record and the source artifacts.
+
+This section updates the execution sequence after the Concept 01 retrieval. Earlier checkpoint statements remain historical records of what was next at their respective times; this section is the current sequence unless superseded by a later dated update.
