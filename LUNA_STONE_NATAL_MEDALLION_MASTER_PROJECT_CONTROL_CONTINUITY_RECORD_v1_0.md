@@ -1,9 +1,9 @@
 # LUNA STONE NATAL MEDALLION™
-## Master Project Control & Continuity Record v0.6
+## Master Project Control & Continuity Record v0.7
 
 **Prepared:** 2026-11-30  
-**Revision:** v0.6 (the existing repository filename ending in `v1_0` is retained as the stable project-control path; the internal revision is advanced here).  
-**Status:** Updated through Tab 20 portrait native-alpha boundary extraction, 2026-11-30. Both 80 mm and 120 mm tracks remain active. Not a fabrication drawing or authorization to manufacture.
+**Revision:** v0.7 (the existing repository filename ending in `v1_0` is retained as the stable project-control path; the internal revision is advanced here).  
+**Status:** Updated through Tab 20 combined reverse-face plan overlay coordination, 2026-11-30. Both 80 mm and 120 mm tracks remain active. Not a fabrication drawing or authorization to manufacture.
 
 ## 1. Authority register
 
@@ -1221,3 +1221,42 @@ Both portrait placements remain unselected. No CAD geometry changed. No physical
 Use the extracted alpha contour as the native artwork boundary in the combined reverse-face plan overlay, clearly labelled in normalized/pixel-derived coordinates until a physical scale and insert medium are established. Retain both placement candidates and keep insert thickness, edge profile, and retention parameters TBD. Then coordinate the overlay with the ten setting footprints, provisional perimeter region, and schematic bail references. Do not dimension an axial section from the image alone.
 
 **Continuity rule:** Section 34 supersedes Section 33's request to recover the portrait's native contour. The native alpha silhouette is now extracted and recorded; front/reverse transform remains provisional, both portrait placements remain open, and the physical insert specification remains unresolved. Refinement 03 remains immutable and authoritative. No integrated body CAD or fabrication release is authorized.
+
+
+---
+
+## Section 35 — Tab 20 combined reverse-face plan overlay — 2026-11-30
+
+A combined 2D reverse-face coordination overlay was constructed from the extracted native portrait alpha contour, both unselected portrait placements, all ten setting centers, interface-model setting envelope radii, the Ø80 mm body boundary, the R1 planning circle, and schematic bail-reference points.
+
+Coordination study:
+- LUNA_STONE_NATAL_MEDALLION_80MM_COMBINED_REVERSE_PLAN_OVERLAY_COORDINATION_STUDY_v0_1.md
+- Creation commit: bb203e9c28ea2b32441746606fe669c9d3ecead2
+- Read-back blob SHA: 1280edcaa568384d9700cd4c76d28b2d74e9560d
+- Full record read-back completed.
+
+Local SVG working artifact:
+- LUNA_STONE_NATAL_MEDALLION_80MM_COMBINED_REVERSE_PLAN_OVERLAY_v0_1.svg
+- 65,811 bytes
+- SHA-256: 8723b01cca43f0ce06b4a0500443bf8f8a0ccc3b3531877079e1a15e0479296f
+- The local SVG was constructed from the extracted native alpha contour. It uses a uniform 35.56 mm width scale, yielding 53.34 mm contour height, centered within the separate 35.56 × 53.40 mm nominal candidate envelope. It does not anisotropically distort the artwork.
+- The overlay includes both A (centered) and B (+3.750 mm toward bail) contour placements, all ten setting plan-envelope circles and centers, body/planning circles, and six schematic bail-reference markers.
+
+The platform rejected all three Library upload attempts under its temporary file-upload limit. Therefore the SVG, alpha contour SVG, and row-boundary CSV remain local working artifacts; they are not in ChatGPT Library. The exact combined SVG hash and local file are preserved for later transfer.
+
+### 35.1 Engineering boundaries
+
+- The ten setting centers use the provisional front/reverse reflection x_r=-x_f, y_r=y_f. Physical keying remains unverified.
+- Saturn/Neptune plan-envelope radii use the corrected v0.2 CAD gold_r value of 1.650 mm; the other setting radii use the interface assembly outer-envelope values.
+- R1 inner dashed circle remains a graphic planning reference, not a structural boundary.
+- Bail points remain schematic, not engineered attachment geometry.
+- Both portrait candidates remain unselected.
+- The 35.56 mm artwork width is a coordination scale assumption, not an approved physical insert dimension.
+- No axial clearance, structural strength, backing geometry, retention, load path, fabrication adequacy, or collision-free integrated assembly is established.
+- No CAD geometry changed. Refinement 03 remains immutable and authoritative.
+
+### 35.2 Current exact next action
+
+Resolve or explicitly retain as TBD the portrait insert medium, manufactured outside contour, thickness, and edge profile. Independently establish the physical front/reverse keying reference. Then define controlled structural envelopes for the backing plate, perimeter return, carrier, and bail attachment; use actual insert and gemstone profiles to construct the axial section through the portrait seat/retention and nearest gemstone pavilion/setting. Do not allocate the 6.67 mm core-body depth or release integrated CAD until these constraints are established.
+
+**Continuity rule:** Section 35 supersedes Section 34's generic combined-plan-overlay action. The contour is now coordinated with both placement candidates and all ten setting plan envelopes in a provisional common XY frame. The next blocker is the physical portrait insert specification and physical view-keying reference, followed by profile-led axial integration.
