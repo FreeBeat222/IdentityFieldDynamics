@@ -33,11 +33,14 @@ Unknown values remain explicit open design inputs. Provisional digital parameter
 The 120 mm digital engineering drawing v1.0 exists, but it is not a substitute for the complete editable 3D model or the remaining engineering package. The 80 mm project has prior structural/reverse-face work and remaining dimensioning, setting, and verification tasks. This recovery exchange produced no new CAD geometry, engineering calculations, or validation results.
 
 ## Exact continuation
-Resume production from the existing artifacts and execute the next required engineering work on both tracks:
-- **120 mm:** build the editable 3D body architecture from the v1.0 drawing, then integrate the preserved front geometry and develop the remaining portrait, setting, and detail layers.
-- **80 mm:** continue the structural/reverse-face usable-area mapping and coordinated construction definition, while retaining all mandatory setting, material, load-path, and specialist-validation requirements.
 
-Maintain a visible task ledger distinguishing completed, in progress, blocked, and open-input items. Do not report a step complete without an artifact or verifiable result.
+The latest Tab 16 design issue is the proposed **3.00 mm overall axial envelope** for the complete jewelry piece. This means total front-to-back depth from the foremost to rearmost surface, including all body, portrait, gemstone, relief, retention, and attachment projections. It is not a 3 mm insert thickness or a universal component gauge. It remains a proposal, not an approved final dimension.
+
+The proposal conflicts with the existing nominal architecture references (10.00 mm for the 120 mm prototype and 6.67 mm for the 80 mm mathematical derivative). Preserve those existing artifacts as baselines; do not silently compress or overwrite them.
+
+**Next executable action:** create a comparative axial-envelope study—not a revised production model—covering 3.00 mm, 4.00–5.00 mm, and 6.00 mm total depth options. Prepare front-to-back section budgets for both active tracks, identify known dimensions versus allocations and unknowns, and account for the complete functional assembly. Do not invent metal gauges or stone/retention dimensions. Clarify whether the proposed target is intended to govern the 80 mm edition, the 120 mm master, or both before applying it as a constraint.
+
+Both project tracks remain active. Refinement 03 remains the authorized front geometry. The existing 120 mm 10 mm prototype remains preserved. No fabrication approval is implied.
 
 ## TOUCHSTONE control
 The governing sequence is **RECOVER → VERIFY → RECOGNIZE → CONTINUE**.
@@ -94,3 +97,14 @@ No retention geometry was added to the authoritative assembly CAD. The current a
 
 **Next action:** obtain or locate an authoritative specification for portrait insert medium and thickness; then determine assembly direction and retention architecture before generating dimensional seat/keeper CAD. Continue 80 mm design development in parallel; no proportional scaling of retention details.
 
+
+
+## Tab 16 continuity update — overall axial-envelope proposal — 2026-11-30
+
+Rick clarified that 3.00 mm is a proposed **complete-piece axial envelope**, measured frontmost surface to rearmost surface. It includes all projecting structural, portrait, gemstone-setting/stone, decorative-relief, retaining, and attachment features. Individual components may have different thicknesses. The proposal is not a 3 mm plate, a 3 mm portrait insert, or a universal 3 mm component thickness.
+
+Status: proposed and under evaluation; no geometry or CAD was changed. The 3.00 mm target is materially shallower than the 120 mm prototype's 10.00 mm nominal depth and the 80 mm derivative's 6.67 mm scale-derived reference. Those existing designs remain baselines, not values to overwrite. The previously mentioned 4–5 mm and 6 mm alternatives are exploratory comparison values only, not verified minimums or approved dimensions.
+
+The next task is a comparative axial-envelope study for 3.00 mm, 4.00–5.00 mm, and 6.00 mm. It must show full front-to-back functional stack budgets for both active editions, label unknowns rather than inventing dimensions, preserve Refinement 03, and keep the current 120 mm prototype intact. The scope of the proposed envelope (80 mm, 120 mm, or both) must be clarified before it becomes a governing design constraint.
+
+This Tab 16 update supersedes earlier checkpoint continuation wording where it conflicts with this current next action.
