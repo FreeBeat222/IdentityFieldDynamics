@@ -1,9 +1,9 @@
 # LUNA STONE NATAL MEDALLION™
-## Master Project Control & Continuity Record v0.7
+## Master Project Control & Continuity Record v0.8
 
 **Prepared:** 2026-11-30  
-**Revision:** v0.7 (the existing repository filename ending in `v1_0` is retained as the stable project-control path; the internal revision is advanced here).  
-**Status:** Updated through Tab 20 combined reverse-face plan overlay coordination, 2026-11-30. Both 80 mm and 120 mm tracks remain active. Not a fabrication drawing or authorization to manufacture.
+**Revision:** v0.8 (the existing repository filename ending in `v1_0` is retained as the stable project-control path; the internal revision is advanced here).  
+**Status:** Updated through Tab 20 portrait-to-setting plan overlap audit, 2026-11-30. Both 80 mm and 120 mm tracks remain active. Not a fabrication drawing or authorization to manufacture.
 
 ## 1. Authority register
 
@@ -1260,3 +1260,27 @@ The platform rejected all three Library upload attempts under its temporary file
 Resolve or explicitly retain as TBD the portrait insert medium, manufactured outside contour, thickness, and edge profile. Independently establish the physical front/reverse keying reference. Then define controlled structural envelopes for the backing plate, perimeter return, carrier, and bail attachment; use actual insert and gemstone profiles to construct the axial section through the portrait seat/retention and nearest gemstone pavilion/setting. Do not allocate the 6.67 mm core-body depth or release integrated CAD until these constraints are established.
 
 **Continuity rule:** Section 35 supersedes Section 34's generic combined-plan-overlay action. The contour is now coordinated with both placement candidates and all ten setting plan envelopes in a provisional common XY frame. The next blocker is the physical portrait insert specification and physical view-keying reference, followed by profile-led axial integration.
+
+
+---
+
+## Section 36 — Tab 20 portrait-to-setting plan overlap audit — 2026-11-30
+
+The current Library SVG `LUNA_STONE_NATAL_MEDALLION_80MM_COMBINED_REVERSE_PLAN_OVERLAY_v0_1.svg` was retrieved and its two native-alpha portrait paths and ten setting envelope circles were parsed directly. The exact path vertices and SVG transforms were used to calculate minimum center-to-contour distances and signed boundary margins for both portrait placements.
+
+Audit record:
+- `LUNA_STONE_NATAL_MEDALLION_80MM_PORTRAIT_TO_SETTING_PLAN_OVERLAP_AUDIT_v0_1.md`
+- Creation commit: 773bae8bbf8db2c94cf75ec8ff4223a2392cd2af
+- Full file read-back verification pending at time of this master update.
+
+Results:
+- Candidate A (centered): three plan-boundary crossings — Moon (−2.3216 mm), Venus (−0.0886 mm), Uranus (−1.4515 mm). Seven other setting envelope circles are wholly inside the portrait projection or separated from it.
+- Candidate B (+3.750 mm toward bail): six plan-boundary crossings — Sun (−1.2603 mm), Moon (−1.3232 mm), Mercury (−0.7691 mm), Mars (−1.6907 mm), Jupiter (−0.0681 mm), Uranus (−1.3473 mm). Venus is separated outside the silhouette by +1.1972 mm; Saturn, Neptune, and Pluto are wholly inside the portrait projection.
+- Positive margin with center inside means the entire setting circle lies inside the portrait silhouette in plan. Positive margin with center outside means the circle is separated from the silhouette. Negative margin means the circle crosses the silhouette boundary.
+- These are 2D projection relationships only, not 3D collisions, axial clearances, or physical interference findings.
+
+No placement is selected. The physical front/reverse keying remains provisional. The 35.56 mm portrait width remains a coordination scale assumption. The setting circles remain plan-envelope references. No CAD geometry changed; Refinement 03 remains immutable.
+
+### 36.1 Current next action
+
+Resolve or explicitly retain as TBD the portrait insert medium, manufactured outside contour, thickness, and edge profile. Independently establish the physical front/reverse keying reference. Obtain actual gemstone pavilion and setting profiles, then build axial sections through the plan-crossing relationships identified in Section 36. Do not infer 3D interference or approve a portrait placement from plan projection alone.
