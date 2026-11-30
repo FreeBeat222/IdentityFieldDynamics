@@ -161,3 +161,24 @@ Results within the 2D SVG scope:
 This is a 2D front-view geometry audit only. It does not establish calibrated gemstone fit, 3D clearance, setting feasibility, metal sections, tolerances, structural adequacy, or fabrication readiness.
 
 **Updated exact next action:** obtain calibrated cut/profile and dimensional specifications for all ten gemstones. Then develop individual 3D seat and retention envelopes, prioritizing Saturn–Neptune, Mercury–Venus, and Mars–Jupiter. Continue the 120 mm digital and 80 mm physical-design tracks in parallel. Preserve Refinement 03 as immutable geometry and keep unknown stone/manufacturing inputs explicit.
+
+
+## Ten-stone dimensional input schedule — 2026-11-30
+
+The authorized Refinement 03 SVG was re-retrieved and parsed for the ten gemstone-face circles. Their nominal graphic diameters have been converted to both edition scales and recorded in:
+- `Luna_Stone_Natal_Medallion_Ten_Stone_Dimensional_Input_Procurement_Schedule_v0.1.md`
+- Verified GitHub blob SHA: `58d1dc3a17deb328a90a6fcd43569fec473553fa`
+- Creation commit: `c9d98921a1489a46a85bd3ad4888bc52706c1073`
+
+The schedule was fetched back from GitHub and checked for all ten setting rows and its explicit procurement/engineering controls.
+
+Nominal face-circle diameters (80 mm edition / 120 mm digital edition):
+- Sun and Moon: 3.9058 / 5.8588 mm
+- Mercury and Venus: 2.7899 / 4.1848 mm
+- Mars and Jupiter: 3.3479 / 5.0218 mm
+- Saturn and Neptune: 2.0366 / 3.0549 mm
+- Uranus and Pluto: 3.6269 / 5.4403 mm
+
+These are 2D SVG face-circle dimensions only. They are not calibrated stone sizes, purchase sizes, or seat diameters. Species, cut, actual face dimensions, total depth, girdle, pavilion/culet, crown profile, tolerance, and supplier data remain TBD. No stone species or cut has been inferred from the illustrative SVG rendering.
+
+**Current exact next action:** obtain actual candidate stone specifications and dimensioned profiles for all ten positions. If stones are not selected, request supplier options against the nominal face envelopes. After measured profiles are available, create per-stone 3D interface inputs and engineer seats, pavilion clearance, retention, adjacent-setting interfaces, and assembly/tool access. Prioritize Saturn–Neptune, Mercury–Venus, then Mars–Jupiter. Preserve Refinement 03 as immutable geometry.
