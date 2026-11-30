@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1800" viewBox="0 0 2600 1800">
+<defs><style>
+.bg{fill:#09090b}.gold{stroke:#c9a45a;fill:none}.goldfill{fill:#c9a45a}.line{stroke:#c9a45a;stroke-width:2;fill:none}.thin{stroke:#82775f;stroke-width:1.5;fill:none}.dash{stroke:#d5b66e;stroke-width:2;stroke-dasharray:9 7;fill:none}
+.h1{font:bold 34px Arial;letter-spacing:2px;fill:#f0e6ce}.h2{font:bold 22px Arial;letter-spacing:1px;fill:#e6d2a2}.txt{font:17px Arial;fill:#e5dfd3}.small{font:14px Arial;fill:#bdb6aa}.tiny{font:12px Arial;fill:#aaa49a}.dim{font:bold 17px Arial;fill:#f0d48e}
+</style><marker id="arr" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#c9a45a"/></marker></defs>
+<rect class="bg" width="2600" height="1800"/><rect x="25" y="25" width="2550" height="1750" fill="none" stroke="#9d7c40" stroke-width="2"/>
+<text x="70" y="85" class="h1">LUNA STONE NATAL MEDALLION™</text>
+<text x="70" y="125" class="h2">DIGITAL ENGINEERING DRAWING · 120 mm MASTER · REV 1.0</text>
+<text x="70" y="160" class="small">DESIGN-DEVELOPMENT MODEL · Dimensions in millimetres · Not a physical fabrication certification</text>
+<line x1="70" y1="190" x2="2530" y2="190" class="line"/>
+<text x="90" y="230" class="h2">A — FRONT ELEVATION / ASTRONOMICAL MASTER</text>
+<svg x="70" y="250" width="760" height="760" viewBox="0 0 1500 1500">
+
+<rect width="100%" height="100%" fill="#080808"/><rect width="100%" height="100%" fill="url(#velvet)" opacity=".12"/><defs>
+ <linearGradient id="goldMetal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3bd"/><stop offset=".18" stop-color="#b98227"/><stop offset=".38" stop-color="#ffe9a0"/><stop offset=".62" stop-color="#9a6419"/><stop offset=".82" stop-color="#f9d879"/><stop offset="1" stop-color="#6e4310"/></linearGradient>
+ <linearGradient id="goldEdge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff5c9"/><stop offset=".45" stop-color="#d4a84f"/><stop offset="1" stop-color="#69400f"/></linearGradient>
+ <radialGradient id="gem0" cx="30%" cy="22%" r="82%"><stop offset="0" stop-color="#ffd0c2"/><stop offset=".22" stop-color="#ff5964"/><stop offset=".58" stop-color="#c8102e"/><stop offset="1" stop-color="#510416"/></radialGradient>
+ <radialGradient id="gem1" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#ffffff"/><stop offset=".38" stop-color="#f8f2df"/><stop offset=".78" stop-color="#d4cdbb"/><stop offset="1" stop-color="#77786f"/></radialGradient>
+ <radialGradient id="gem2" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#d0ffe1"/><stop offset=".24" stop-color="#42d88e"/><stop offset=".62" stop-color="#07834d"/><stop offset="1" stop-color="#00351f"/></radialGradient>
+ <radialGradient id="gem3" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#ffffff"/><stop offset=".32" stop-color="#f5f8ff"/><stop offset=".7" stop-color="#c4cddd"/><stop offset="1" stop-color="#5e6576"/></radialGradient>
+ <radialGradient id="gem4" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#ffd0b8"/><stop offset=".25" stop-color="#f47752"/><stop offset=".65" stop-color="#b83b25"/><stop offset="1" stop-color="#51150e"/></radialGradient>
+ <radialGradient id="gem5" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#fff6c4"/><stop offset=".25" stop-color="#f8d24d"/><stop offset=".66" stop-color="#bd8410"/><stop offset="1" stop-color="#533004"/></radialGradient>
+ <radialGradient id="gem6" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#d9e7ff"/><stop offset=".25" stop-color="#5d91ff"/><stop offset=".66" stop-color="#1746a0"/><stop offset="1" stop-color="#06152f"/></radialGradient>
+ <radialGradient id="gem7" cx="24%" cy="20%" r="90%"><stop offset="0" stop-color="#f4ffff"/><stop offset=".2" stop-color="#87b5b7"/><stop offset=".42" stop-color="#182f3b"/><stop offset=".62" stop-color="#a7a0b8"/><stop offset=".82" stop-color="#10272d"/><stop offset="1" stop-color="#03090d"/></radialGradient>
+ <radialGradient id="gem8" cx="24%" cy="20%" r="90%"><stop offset="0" stop-color="#f4ffff"/><stop offset=".2" stop-color="#87b5b7"/><stop offset=".42" stop-color="#182f3b"/><stop offset=".62" stop-color="#a7a0b8"/><stop offset=".82" stop-color="#10272d"/><stop offset="1" stop-color="#03090d"/></radialGradient>
+ <radialGradient id="gem9" cx="24%" cy="20%" r="90%"><stop offset="0" stop-color="#f4ffff"/><stop offset=".2" stop-color="#87b5b7"/><stop offset=".42" stop-color="#182f3b"/><stop offset=".62" stop-color="#a7a0b8"/><stop offset=".82" stop-color="#10272d"/><stop offset="1" stop-color="#03090d"/></radialGradient>
+ <filter id="metalShadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/><feOffset dy="4" result="o"/><feComponentTransfer><feFuncA type="linear" slope=".7"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.4"/></filter>
+<radialGradient id="velvet"><stop offset="0" stop-color="#17120b"/><stop offset="1" stop-color="#020203"/></radialGradient></defs>
+
+<g id="chain" fill="none" stroke="url(#goldMetal)" stroke-width="7" opacity=".98"><ellipse cx="380.0" cy="55.0" rx="12" ry="6.5" transform="rotate(47.0 380.0 55.0)"/><ellipse cx="398.8" cy="74.1" rx="12" ry="6.5" transform="rotate(43.9 398.8 74.1)"/><ellipse cx="417.9" cy="91.4" rx="12" ry="6.5" transform="rotate(40.6 417.9 91.4)"/><ellipse cx="437.2" cy="107.0" rx="12" ry="6.5" transform="rotate(37.0 437.2 107.0)"/><ellipse cx="456.8" cy="120.8" rx="12" ry="6.5" transform="rotate(33.2 456.8 120.8)"/><ellipse cx="476.7" cy="132.8" rx="12" ry="6.5" transform="rotate(29.1 476.7 132.8)"/><ellipse cx="496.8" cy="143.0" rx="12" ry="6.5" transform="rotate(24.7 496.8 143.0)"/><ellipse cx="517.2" cy="151.4" rx="12" ry="6.5" transform="rotate(20.2 517.2 151.4)"/><ellipse cx="537.9" cy="158.1" rx="12" ry="6.5" transform="rotate(15.5 537.9 158.1)"/><ellipse cx="558.8" cy="163.0" rx="12" ry="6.5" transform="rotate(10.8 558.8 163.0)"/><ellipse cx="580.0" cy="166.1" rx="12" ry="6.5" transform="rotate(5.9 580.0 166.1)"/><ellipse cx="601.5" cy="167.4" rx="12" ry="6.5" transform="rotate(1.2 601.5 167.4)"/><ellipse cx="623.2" cy="167.0" rx="12" ry="6.5" transform="rotate(-3.5 623.2 167.0)"/><ellipse cx="645.2" cy="164.8" rx="12" ry="6.5" transform="rotate(-8.0 645.2 164.8)"/><ellipse cx="667.5" cy="160.8" rx="12" ry="6.5" transform="rotate(-12.3 667.5 160.8)"/><ellipse cx="690.0" cy="155.0" rx="12" ry="6.5" transform="rotate(-16.4 690.0 155.0)"/><ellipse cx="1120.0" cy="55.0" rx="12" ry="6.5" transform="rotate(133.0 1120.0 55.0)"/><ellipse cx="1101.2" cy="74.1" rx="12" ry="6.5" transform="rotate(136.1 1101.2 74.1)"/><ellipse cx="1082.1" cy="91.4" rx="12" ry="6.5" transform="rotate(139.4 1082.1 91.4)"/><ellipse cx="1062.8" cy="107.0" rx="12" ry="6.5" transform="rotate(143.0 1062.8 107.0)"/><ellipse cx="1043.2" cy="120.8" rx="12" ry="6.5" transform="rotate(146.8 1043.2 120.8)"/><ellipse cx="1023.3" cy="132.8" rx="12" ry="6.5" transform="rotate(150.9 1023.3 132.8)"/><ellipse cx="1003.2" cy="143.0" rx="12" ry="6.5" transform="rotate(155.3 1003.2 143.0)"/><ellipse cx="982.8" cy="151.4" rx="12" ry="6.5" transform="rotate(159.8 982.8 151.4)"/><ellipse cx="962.1" cy="158.1" rx="12" ry="6.5" transform="rotate(164.5 962.1 158.1)"/><ellipse cx="941.2" cy="163.0" rx="12" ry="6.5" transform="rotate(169.2 941.2 163.0)"/><ellipse cx="920.0" cy="166.1" rx="12" ry="6.5" transform="rotate(174.1 920.0 166.1)"/><ellipse cx="898.5" cy="167.4" rx="12" ry="6.5" transform="rotate(178.8 898.5 167.4)"/><ellipse cx="876.8" cy="167.0" rx="12" ry="6.5" transform="rotate(-176.5 876.8 167.0)"/><ellipse cx="854.8" cy="164.8" rx="12" ry="6.5" transform="rotate(-172.0 854.8 164.8)"/><ellipse cx="832.5" cy="160.8" rx="12" ry="6.5" transform="rotate(-167.7 832.5 160.8)"/><ellipse cx="810.0" cy="155.0" rx="12" ry="6.5" transform="rotate(-163.6 810.0 155.0)"/></g>
+
+<g id="pendant-bail" filter="url(#metalShadow)">
+ <path d="M 680 196 C 674 143 688 93 750 48 C 812 93 826 143 820 196 L 788 196 C 791 148 777 119 750 96 C 723 119 709 148 712 196 Z" fill="#100d08" stroke="url(#goldMetal)" stroke-width="13"/>
+ <path d="M 699 190 C 698 142 713 112 750 78 C 787 112 802 142 801 190" fill="none" stroke="#fff0b5" stroke-width="3"/>
+ <circle cx="750" cy="83" r="24" fill="#100d08" stroke="url(#goldMetal)" stroke-width="6"/>
+ <path d="M 750 59 L 757 76 L 775 83 L 757 90 L 750 107 L 743 90 L 725 83 L 743 76 Z" fill="url(#goldMetal)" stroke="#fff0b5" stroke-width="1.5"/>
+ <circle cx="750" cy="83" r="8" fill="url(#gem3)" stroke="#fff5d0" stroke-width="1.5"/>
+ <path d="M 704 174 L 750 202 L 796 174" fill="none" stroke="url(#goldMetal)" stroke-width="7"/>
+</g>
+
+<circle cx="750" cy="760" r="555" fill="none" stroke="#D7AF59" stroke-width="7"/>
+
+<g id="gold-perimeter" filter="url(#metalShadow)">
+ <circle cx="750" cy="760" r="565" fill="none" stroke="#5b390f" stroke-width="17"/>
+ <circle cx="750" cy="760" r="565" fill="none" stroke="url(#goldMetal)" stroke-width="12"/>
+ <circle cx="750" cy="760" r="558" fill="none" stroke="#fff0b5" stroke-width="1.8" opacity=".9"/>
+ <circle cx="750" cy="760" r="548" fill="none" stroke="#8a5c19" stroke-width="2.4"/>
+ <circle cx="750" cy="760" r="438" fill="none" stroke="url(#goldMetal)" stroke-width="5"/>
+ <circle cx="750" cy="760" r="425" fill="none" stroke="#fff0b5" stroke-width="1.4" opacity=".8"/>
+</g>
+
+<circle cx="750" cy="760" r="445" fill="none" stroke="#D7AF59" stroke-width="3"/>
+<circle cx="750" cy="760" r="430" fill="none" stroke="#D7AF59" stroke-width="5"/>
+<line x1="598.90" y1="341.44" x2="561.54" y2="237.98" stroke="#D7AF59" stroke-width="3"/>
+<text x="464.29" y="349.67" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♈</text>
+<line x1="409.86" y1="473.07" x2="325.78" y2="402.14" stroke="#D7AF59" stroke-width="3"/>
+<text x="297.40" y="547.51" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♉</text>
+<line x1="311.96" y1="681.58" x2="203.69" y2="662.19" stroke="#D7AF59" stroke-width="3"/>
+<text x="251.79" y="802.27" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♊</text>
+<line x1="331.44" y1="911.10" x2="227.98" y2="948.46" stroke="#D7AF59" stroke-width="3"/>
+<text x="339.67" y="1045.71" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♋</text>
+<line x1="463.07" y1="1100.14" x2="392.14" y2="1184.22" stroke="#D7AF59" stroke-width="3"/>
+<text x="537.51" y="1212.60" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♌</text>
+<line x1="671.58" y1="1198.04" x2="652.19" y2="1306.31" stroke="#D7AF59" stroke-width="3"/>
+<text x="792.27" y="1258.21" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♍</text>
+<line x1="901.10" y1="1178.56" x2="938.46" y2="1282.02" stroke="#D7AF59" stroke-width="3"/>
+<text x="1035.71" y="1170.33" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♎</text>
+<line x1="1090.14" y1="1046.93" x2="1174.22" y2="1117.86" stroke="#D7AF59" stroke-width="3"/>
+<text x="1202.60" y="972.49" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♏</text>
+<line x1="1188.04" y1="838.42" x2="1296.31" y2="857.81" stroke="#D7AF59" stroke-width="3"/>
+<text x="1248.21" y="717.73" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♐</text>
+<line x1="1168.56" y1="608.90" x2="1272.02" y2="571.54" stroke="#D7AF59" stroke-width="3"/>
+<text x="1160.33" y="474.29" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♑</text>
+<line x1="1036.93" y1="419.86" x2="1107.86" y2="335.78" stroke="#D7AF59" stroke-width="3"/>
+<text x="962.49" y="307.40" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♒</text>
+<line x1="828.42" y1="321.96" x2="847.81" y2="213.69" stroke="#D7AF59" stroke-width="3"/>
+<text x="707.73" y="261.79" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♓</text>
+<line x1="435.00" y1="760.00" x2="320.00" y2="760.00" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="320.00" cy="760.00" r="5" fill="#F3D995"/>
+<line x1="455.82" y1="872.63" x2="348.43" y2="913.75" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="348.43" cy="913.75" r="5" fill="#F3D995"/>
+<line x1="506.30" y1="959.59" x2="417.33" y2="1032.45" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="417.33" cy="1032.45" r="5" fill="#F3D995"/>
+<line x1="591.15" y1="1032.02" x2="533.16" y2="1131.32" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="533.16" cy="1131.32" r="5" fill="#F3D995"/>
+<line x1="734.61" y1="1074.62" x2="728.99" y2="1189.49" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="728.99" cy="1189.49" r="5" fill="#F3D995"/>
+<line x1="949.23" y1="1003.99" x2="1021.97" y2="1093.07" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="1021.97" cy="1093.07" r="5" fill="#F3D995"/>
+<line x1="1065.00" y1="760.00" x2="1180.00" y2="760.00" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="1180.00" cy="760.00" r="5" fill="#F3D995"/>
+<line x1="1044.18" y1="647.37" x2="1151.57" y2="606.25" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="1151.57" cy="606.25" r="5" fill="#F3D995"/>
+<line x1="993.70" y1="560.41" x2="1082.67" y2="487.55" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="1082.67" cy="487.55" r="5" fill="#F3D995"/>
+<line x1="908.85" y1="487.98" x2="966.84" y2="388.68" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="966.84" cy="388.68" r="5" fill="#F3D995"/>
+<line x1="765.39" y1="445.38" x2="771.01" y2="330.51" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="771.01" cy="330.51" r="5" fill="#F3D995"/>
+<line x1="550.77" y1="516.01" x2="478.03" y2="426.93" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="478.03" cy="426.93" r="5" fill="#F3D995"/>
+<text x="384.20" y="827.63" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">1</text>
+<text x="428.27" y="946.75" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">2</text>
+<text x="508.49" y="1042.94" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">3</text>
+<text x="644.09" y="1116.60" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">4</text>
+<text x="866.29" y="1113.36" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">5</text>
+<text x="1086.09" y="919.47" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">6</text>
+<text x="1115.80" y="692.37" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">7</text>
+<text x="1071.73" y="573.25" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">8</text>
+<text x="991.51" y="477.06" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">9</text>
+<text x="855.91" y="403.40" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">10</text>
+<text x="633.71" y="406.64" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">11</text>
+<text x="413.91" y="600.53" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">12</text>
+<line x1="520.00" y1="760.00" x2="195.00" y2="760.00" stroke="#FFF0C2" stroke-width="4"/>
+<text x="160.00" y="760.00" fill="#FFFFFF" font-family="DejaVu Sans,Arial" font-size="22" font-weight="bold" text-anchor="middle" dominant-baseline="middle">ASC</text>
+<line x1="980.00" y1="760.00" x2="1305.00" y2="760.00" stroke="#FFF0C2" stroke-width="4"/>
+<text x="1340.00" y="760.00" fill="#FFFFFF" font-family="DejaVu Sans,Arial" font-size="22" font-weight="bold" text-anchor="middle" dominant-baseline="middle">DSC</text>
+<line x1="865.98" y1="561.39" x2="1029.87" y2="280.73" stroke="#FFF0C2" stroke-width="4"/>
+<text x="1047.52" y="250.51" fill="#FFFFFF" font-family="DejaVu Sans,Arial" font-size="22" font-weight="bold" text-anchor="middle" dominant-baseline="middle">MC</text>
+<line x1="634.02" y1="958.61" x2="470.13" y2="1239.27" stroke="#FFF0C2" stroke-width="4"/>
+<text x="452.48" y="1269.49" fill="#FFFFFF" font-family="DejaVu Sans,Arial" font-size="22" font-weight="bold" text-anchor="middle" dominant-baseline="middle">IC</text>
+<circle cx="750" cy="760" r="230" fill="#101010" stroke="#D7AF59" stroke-width="4"/>
+<g id="planetary-aspect-network-v2-4" aria-label="Aspect connections routed to the ten planetary gemstones on the outer ring">
+<line x1="849.04" y1="982.97" x2="540.06" y2="884.31" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Sun–Moon: Square · orb 5.07°</title></line>
+<line x1="865.48" y1="962.37" x2="614.90" y2="537.85" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Sun–Saturn: Opposition · orb 1.43°</title></line>
+<line x1="853.06" y1="974.39" x2="510.44" y2="756.81" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Sun–Uranus: Trine · orb 4.49°</title></line>
+<line x1="867.97" y1="961.02" x2="651.02" y2="519.53" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Sun–Neptune: Opposition · orb 7.17°</title></line>
+<line x1="541.70" y1="875.85" x2="920.33" y2="904.59" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Moon–Mercury: Trine · orb 1.39°</title></line>
+<line x1="541.66" y1="876.36" x2="979.13" y2="915.67" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Moon–Venus: Trine · orb 3.59°</title></line>
+<line x1="517.64" y1="838.35" x2="635.26" y2="520.34" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Moon–Neptune: Square · orb 2.10°</title></line>
+<line x1="971.77" y1="911.53" x2="979.50" y2="913.03" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Mercury–Venus: Conjunction · orb 4.98°</title></line>
+<line x1="920.71" y1="911.43" x2="619.18" y2="968.89" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Mercury–Mars: Square · orb 0.56°</title></line>
+<line x1="943.85" y1="880.67" x2="915.88" y2="579.34" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Mercury–Pluto: Square · orb 0.40°</title></line>
+<line x1="979.26" y1="921.51" x2="619.46" y2="970.61" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Venus–Mars: Square · orb 5.54°</title></line>
+<line x1="998.78" y1="892.75" x2="921.05" y2="578.47" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Venus–Pluto: Square · orb 5.38°</title></line>
+<line x1="573.30" y1="944.94" x2="495.16" y2="770.01" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Mars–Uranus: Sextile · orb 2.54°</title></line>
+<line x1="590.60" y1="942.29" x2="639.87" y2="521.44" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Mars–Neptune: Trine · orb 0.15°</title></line>
+<line x1="606.68" y1="948.76" x2="891.53" y2="572.40" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Mars–Pluto: Opposition · orb 0.16°</title></line>
+<line x1="500.61" y1="709.14" x2="630.93" y2="518.10" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Uranus–Neptune: Sextile · orb 2.69°</title></line>
+<line x1="512.83" y1="723.73" x2="880.71" y2="558.81" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Uranus–Pluto: Trine · orb 2.38°</title></line>
+<line x1="661.95" y1="504.71" x2="878.08" y2="539.01" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Neptune–Pluto: Sextile · orb 0.31°</title></line>
+<line x1="853.84" y1="973.21" x2="558.17" y2="769.09" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Sun–ASC: Trine · orb 0.17°</title></line>
+<line x1="599.89" y1="540.03" x2="548.87" y2="744.48" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Saturn–ASC: Sextile · orb 1.26°</title></line>
+<line x1="514.00" y1="749.39" x2="529.86" y2="754.82" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Uranus–ASC: Conjunction · orb 4.66°</title></line>
+<line x1="881.52" y1="957.33" x2="854.58" y2="598.92" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Sun–MC: Trine · orb 0.11°</title></line>
+<line x1="994.30" y1="894.31" x2="860.04" y2="597.52" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Venus–MC: Square · orb 1.38°</title></line>
+<line x1="605.32" y1="947.78" x2="844.38" y2="596.20" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Mars–MC: Opposition · orb 6.92°</title></line>
+<line x1="624.13" y1="525.49" x2="837.86" y2="579.08" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Saturn–MC: Sextile · orb 1.54°</title></line>
+<line x1="513.20" y1="724.60" x2="838.61" y2="589.12" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Uranus–MC: Trine · orb 4.38°</title></line>
+<line x1="883.29" y1="563.55" x2="866.80" y2="574.26" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Pluto–MC: Conjunction · orb 6.76°</title></line>
+
+
+
+
+
+
+
+
+
+
+<circle cx="545.00" cy="760.00" r="16" fill="#211A0B" stroke="#FFF0C2" stroke-width="2"/>
+<text x="545.00" y="760.50" text-anchor="middle" dominant-baseline="middle" fill="#FFF0C2" font-family="DejaVu Sans,Arial" font-size="11" font-weight="bold">ASC</text>
+<circle cx="853.38" cy="582.97" r="16" fill="#211A0B" stroke="#FFF0C2" stroke-width="2"/>
+<text x="853.38" y="583.47" text-anchor="middle" dominant-baseline="middle" fill="#FFF0C2" font-family="DejaVu Sans,Arial" font-size="11" font-weight="bold">MC</text>
+</g>
+
+
+<g id="setting-sun" filter="url(#metalShadow)">
+ <circle cx="884.29" cy="994.23" r="37.00" fill="#090806" stroke="#4c2e0a" stroke-width="2"/>
+ <circle cx="884.29" cy="994.23" r="33.00" fill="url(#goldMetal)" stroke="#fff0b1" stroke-width="1.8"/>
+ <circle cx="884.29" cy="994.23" r="29.20" fill="#1b1007" stroke="#6f4918" stroke-width="1.2"/>
+ <circle cx="884.29" cy="994.23" r="28.00" fill="url(#gem0)" stroke="#f8e6a9" stroke-width="1.1"/>
+ <path d="M 862.45 990.87 L 878.69 969.59 L 897.73 981.63 L 885.69 996.47 Z" fill="#ffffff" opacity=".16"/>
+ <path d="M 862.45 990.87 L 880.93 1016.07 L 885.69 996.47 Z" fill="#ffffff" opacity=".10"/>
+ <path d="M 897.73 981.63 L 907.25 997.59 L 885.69 996.47 Z" fill="#ffffff" opacity=".12"/>
+ <ellipse cx="876.45" cy="982.47" rx="7.84" ry="3.64" fill="#fff" opacity=".52"/>
+ <circle cx="861.19" cy="971.13" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="907.39" cy="971.13" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="861.19" cy="1017.33" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="907.39" cy="1017.33" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <text x="884.29" y="995.03" text-anchor="middle" dominant-baseline="middle" fill="#f8e7b2" stroke="#6e4b18" stroke-width=".65" paint-order="stroke" font-family="DejaVu Sans,Arial" font-size="23" font-weight="bold">☉</text>
+</g>
+<g id="setting-moon" filter="url(#metalShadow)">
+ <circle cx="504.81" cy="873.05" r="37.00" fill="#090806" stroke="#4c2e0a" stroke-width="2"/>
+ <circle cx="504.81" cy="873.05" r="33.00" fill="url(#goldMetal)" stroke="#fff0b1" stroke-width="1.8"/>
+ <circle cx="504.81" cy="873.05" r="29.20" fill="#1b1007" stroke="#6f4918" stroke-width="1.2"/>
+ <circle cx="504.81" cy="873.05" r="28.00" fill="url(#gem1)" stroke="#f8e6a9" stroke-width="1.1"/>
+ <path d="M 482.97 869.69 L 499.21 848.41 L 518.25 860.45 L 506.21 875.29 Z" fill="#ffffff" opacity=".16"/>
+ <path d="M 482.97 869.69 L 501.45 894.89 L 506.21 875.29 Z" fill="#ffffff" opacity=".10"/>
+ <path d="M 518.25 860.45 L 527.77 876.41 L 506.21 875.29 Z" fill="#ffffff" opacity=".12"/>
+ <ellipse cx="496.97" cy="861.29" rx="7.84" ry="3.64" fill="#fff" opacity=".52"/>
+ <circle cx="481.71" cy="849.95" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="527.91" cy="849.95" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="481.71" cy="896.15" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="527.91" cy="896.15" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <text x="504.81" y="873.85" text-anchor="middle" dominant-baseline="middle" fill="#f8e7b2" stroke="#6e4b18" stroke-width=".65" paint-order="stroke" font-family="DejaVu Sans,Arial" font-size="23" font-weight="bold">☾</text>
+</g>
+<g id="setting-mercury" filter="url(#metalShadow)">
+ <circle cx="946.25" cy="906.56" r="26.00" fill="#090806" stroke="#4c2e0a" stroke-width="2"/>
+ <circle cx="946.25" cy="906.56" r="23.00" fill="url(#goldMetal)" stroke="#fff0b1" stroke-width="1.8"/>
+ <circle cx="946.25" cy="906.56" r="21.20" fill="#1b1007" stroke="#6f4918" stroke-width="1.2"/>
+ <circle cx="946.25" cy="906.56" r="20.00" fill="url(#gem2)" stroke="#f8e6a9" stroke-width="1.1"/>
+ <path d="M 928.50 907.00 L 940.10 891.80 L 953.70 900.40 L 945.10 911.00 Z" fill="#ffffff" opacity=".16"/>
+ <path d="M 928.50 907.00 L 941.70 925.00 L 945.10 911.00 Z" fill="#ffffff" opacity=".10"/>
+ <path d="M 953.70 900.40 L 960.50 911.80 L 945.10 911.00 Z" fill="#ffffff" opacity=".12"/>
+ <ellipse cx="938.50" cy="901.00" rx="5.60" ry="2.60" fill="#fff" opacity=".52"/>
+ <circle cx="928.00" cy="893.30" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="960.20" cy="893.30" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="928.00" cy="925.50" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="960.20" cy="925.50" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <text x="946.25" y="907.19" text-anchor="middle" dominant-baseline="middle" fill="#f8e7b2" stroke="#6e4b18" stroke-width=".65" paint-order="stroke" font-family="DejaVu Sans,Arial" font-size="18" font-weight="bold">☿</text>
+</g>
+<g id="setting-venus" filter="url(#metalShadow)">
+ <circle cx="1005.03" cy="917.99" r="26.00" fill="#090806" stroke="#4c2e0a" stroke-width="2"/>
+ <circle cx="1005.03" cy="917.99" r="23.00" fill="url(#goldMetal)" stroke="#fff0b1" stroke-width="1.8"/>
+ <circle cx="1005.03" cy="917.99" r="21.20" fill="#1b1007" stroke="#6f4918" stroke-width="1.2"/>
+ <circle cx="1005.03" cy="917.99" r="20.00" fill="url(#gem3)" stroke="#f8e6a9" stroke-width="1.1"/>
+ <path d="M 987.70 908.20 L 999.30 893.00 L 1012.90 901.60 L 1004.30 912.20 Z" fill="#ffffff" opacity=".16"/>
+ <path d="M 987.70 908.20 L 1000.90 926.20 L 1004.30 912.20 Z" fill="#ffffff" opacity=".10"/>
+ <path d="M 1012.90 901.60 L 1019.70 913.00 L 1004.30 912.20 Z" fill="#ffffff" opacity=".12"/>
+ <ellipse cx="997.70" cy="902.20" rx="5.60" ry="2.60" fill="#fff" opacity=".52"/>
+ <circle cx="987.20" cy="894.50" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="1019.40" cy="894.50" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="987.20" cy="926.70" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="1019.40" cy="926.70" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <text x="1005.03" y="918.62" text-anchor="middle" dominant-baseline="middle" fill="#f8e7b2" stroke="#6e4b18" stroke-width=".65" paint-order="stroke" font-family="DejaVu Sans,Arial" font-size="18" font-weight="bold">♀</text>
+</g>
+<g id="setting-mars" filter="url(#metalShadow)">
+ <circle cx="586.76" cy="975.07" r="33.00" fill="#090806" stroke="#4c2e0a" stroke-width="2"/>
+ <circle cx="586.76" cy="975.07" r="29.00" fill="url(#goldMetal)" stroke="#fff0b1" stroke-width="1.8"/>
+ <circle cx="586.76" cy="975.07" r="25.20" fill="#1b1007" stroke="#6f4918" stroke-width="1.2"/>
+ <circle cx="586.76" cy="975.07" r="24.00" fill="url(#gem4)" stroke="#f8e6a9" stroke-width="1.1"/>
+ <path d="M 568.04 972.19 L 581.96 953.95 L 598.28 964.27 L 587.96 976.99 Z" fill="#ffffff" opacity=".16"/>
+ <path d="M 568.04 972.19 L 583.88 993.79 L 587.96 976.99 Z" fill="#ffffff" opacity=".10"/>
+ <path d="M 598.28 964.27 L 606.44 977.95 L 587.96 976.99 Z" fill="#ffffff" opacity=".12"/>
+ <ellipse cx="580.04" cy="964.99" rx="6.72" ry="3.12" fill="#fff" opacity=".52"/>
+ <circle cx="566.46" cy="954.77" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="607.06" cy="954.77" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="566.46" cy="995.37" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="607.06" cy="995.37" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <text x="586.76" y="975.81" text-anchor="middle" dominant-baseline="middle" fill="#f8e7b2" stroke="#6e4b18" stroke-width=".65" paint-order="stroke" font-family="DejaVu Sans,Arial" font-size="21" font-weight="bold">♂</text>
+</g>
+<g id="setting-jupiter" filter="url(#metalShadow)">
+ <circle cx="656.89" cy="1013.44" r="33.00" fill="#090806" stroke="#4c2e0a" stroke-width="2"/>
+ <circle cx="656.89" cy="1013.44" r="29.00" fill="url(#goldMetal)" stroke="#fff0b1" stroke-width="1.8"/>
+ <circle cx="656.89" cy="1013.44" r="25.20" fill="#1b1007" stroke="#6f4918" stroke-width="1.2"/>
+ <circle cx="656.89" cy="1013.44" r="24.00" fill="url(#gem5)" stroke="#f8e6a9" stroke-width="1.1"/>
+ <path d="M 638.17 1010.56 L 652.09 992.32 L 668.41 1002.64 L 658.09 1015.36 Z" fill="#ffffff" opacity=".16"/>
+ <path d="M 638.17 1010.56 L 654.01 1032.16 L 658.09 1015.36 Z" fill="#ffffff" opacity=".10"/>
+ <path d="M 668.41 1002.64 L 676.57 1016.32 L 658.09 1015.36 Z" fill="#ffffff" opacity=".12"/>
+ <ellipse cx="650.17" cy="1003.36" rx="6.72" ry="3.12" fill="#fff" opacity=".52"/>
+ <circle cx="636.59" cy="993.14" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="677.19" cy="993.14" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="636.59" cy="1033.74" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="677.19" cy="1033.74" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <text x="656.89" y="1014.18" text-anchor="middle" dominant-baseline="middle" fill="#f8e7b2" stroke="#6e4b18" stroke-width=".65" paint-order="stroke" font-family="DejaVu Sans,Arial" font-size="21" font-weight="bold">♃</text>
+</g>
+<g id="setting-saturn" filter="url(#metalShadow)" aria-label="Saturn conjunction gemstone setting">
+ <circle cx="604.73" cy="520.63" r="20" fill="#090806" stroke="#4c2e0a" stroke-width="1.6"/>
+ <circle cx="604.73" cy="520.63" r="18" fill="url(#goldMetal)" stroke="#fff0b1" stroke-width="1.3"/>
+ <circle cx="604.73" cy="520.63" r="15.8" fill="#1b1007" stroke="#6f4918" stroke-width=".9"/>
+ <circle cx="604.73" cy="520.63" r="14.6" fill="url(#gem6)" stroke="#f8e6a9" stroke-width=".9"/>
+ <path d="M 594.73 518.63 L 602.73 508.63 L 613.73 516.63 L 605.73 522.63 Z" fill="#ffffff" opacity=".13"/>
+ <ellipse cx="600.53" cy="513.13" rx="4.2" ry="1.9" fill="#fff" opacity=".42"/>
+ <circle cx="590.63" cy="506.53" r="1.8" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".6"/>
+ <circle cx="618.83" cy="506.53" r="1.8" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".6"/>
+ <circle cx="590.63" cy="534.73" r="1.8" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".6"/>
+ <circle cx="618.83" cy="534.73" r="1.8" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".6"/>
+ <text x="604.73" y="521.13" text-anchor="middle" dominant-baseline="middle" fill="#f8e7b2" stroke="#6e4b18" stroke-width=".5" paint-order="stroke" font-family="DejaVu Sans,Arial" font-size="17" font-weight="bold">♄</text>
+</g>
+<g id="setting-uranus" filter="url(#metalShadow)">
+ <circle cx="480.89" cy="738.05" r="35.00" fill="#090806" stroke="#4c2e0a" stroke-width="2"/>
+ <circle cx="480.89" cy="738.05" r="31.00" fill="url(#goldMetal)" stroke="#fff0b1" stroke-width="1.8"/>
+ <circle cx="480.89" cy="738.05" r="27.20" fill="#1b1007" stroke="#6f4918" stroke-width="1.2"/>
+ <circle cx="480.89" cy="738.05" r="26.00" fill="url(#gem7)" stroke="#f8e6a9" stroke-width="1.1"/>
+ <path d="M 460.61 734.93 L 475.69 715.17 L 493.37 726.35 L 482.19 740.13 Z" fill="#ffffff" opacity=".16"/>
+ <path d="M 460.61 734.93 L 477.77 758.33 L 482.19 740.13 Z" fill="#ffffff" opacity=".10"/>
+ <path d="M 493.37 726.35 L 502.21 741.17 L 482.19 740.13 Z" fill="#ffffff" opacity=".12"/>
+ <ellipse cx="473.61" cy="727.13" rx="7.28" ry="3.38" fill="#fff" opacity=".52"/>
+ <circle cx="459.19" cy="716.35" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="502.59" cy="716.35" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="459.19" cy="759.75" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="502.59" cy="759.75" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <text x="480.89" y="738.82" text-anchor="middle" dominant-baseline="middle" fill="#f8e7b2" stroke="#6e4b18" stroke-width=".65" paint-order="stroke" font-family="DejaVu Sans,Arial" font-size="22" font-weight="bold">♅</text>
+</g>
+<g id="setting-neptune" filter="url(#metalShadow)" aria-label="Neptune conjunction gemstone setting">
+ <circle cx="642.20" cy="501.58" r="20" fill="#090806" stroke="#4c2e0a" stroke-width="1.6"/>
+ <circle cx="642.20" cy="501.58" r="18" fill="url(#goldMetal)" stroke="#fff0b1" stroke-width="1.3"/>
+ <circle cx="642.20" cy="501.58" r="15.8" fill="#1b1007" stroke="#6f4918" stroke-width=".9"/>
+ <circle cx="642.20" cy="501.58" r="14.6" fill="url(#gem8)" stroke="#f8e6a9" stroke-width=".9"/>
+ <path d="M 632.20 499.58 L 640.20 489.58 L 651.20 497.58 L 643.20 503.58 Z" fill="#ffffff" opacity=".13"/>
+ <ellipse cx="638.00" cy="494.08" rx="4.2" ry="1.9" fill="#fff" opacity=".42"/>
+ <circle cx="628.10" cy="487.48" r="1.8" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".6"/>
+ <circle cx="656.30" cy="487.48" r="1.8" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".6"/>
+ <circle cx="628.10" cy="515.68" r="1.8" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".6"/>
+ <circle cx="656.30" cy="515.68" r="1.8" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".6"/>
+ <text x="642.20" y="502.08" text-anchor="middle" dominant-baseline="middle" fill="#f8e7b2" stroke="#6e4b18" stroke-width=".5" paint-order="stroke" font-family="DejaVu Sans,Arial" font-size="17" font-weight="bold">♆</text>
+</g>
+<g id="setting-pluto" filter="url(#metalShadow)">
+ <circle cx="912.65" cy="544.49" r="35.00" fill="#090806" stroke="#4c2e0a" stroke-width="2"/>
+ <circle cx="912.65" cy="544.49" r="31.00" fill="url(#goldMetal)" stroke="#fff0b1" stroke-width="1.8"/>
+ <circle cx="912.65" cy="544.49" r="27.20" fill="#1b1007" stroke="#6f4918" stroke-width="1.2"/>
+ <circle cx="912.65" cy="544.49" r="26.00" fill="url(#gem9)" stroke="#f8e6a9" stroke-width="1.1"/>
+ <path d="M 892.37 541.37 L 907.45 521.61 L 925.13 532.79 L 913.95 546.57 Z" fill="#ffffff" opacity=".16"/>
+ <path d="M 892.37 541.37 L 909.53 564.77 L 913.95 546.57 Z" fill="#ffffff" opacity=".10"/>
+ <path d="M 925.13 532.79 L 933.97 547.61 L 913.95 546.57 Z" fill="#ffffff" opacity=".12"/>
+ <ellipse cx="905.37" cy="533.57" rx="7.28" ry="3.38" fill="#fff" opacity=".52"/>
+ <circle cx="890.95" cy="522.79" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="934.35" cy="522.79" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="890.95" cy="566.19" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <circle cx="934.35" cy="566.19" r="2.7" fill="url(#goldEdge)" stroke="#fff0bf" stroke-width=".8"/>
+ <text x="912.65" y="545.26" text-anchor="middle" dominant-baseline="middle" fill="#f8e7b2" stroke="#6e4b18" stroke-width=".65" paint-order="stroke" font-family="DejaVu Sans,Arial" font-size="22" font-weight="bold">♇</text>
+</g>
+
+</svg>
+<!-- front datum dimensions -->
+<path d="M110 1045 L790 1045 M110 1032 L110 1058 M790 1032 L790 1058" class="line"/>
+<text x="450" y="1075" text-anchor="middle" class="dim">BODY OUTSIDE DIAMETER = 120.00 mm</text>
+<text x="90" y="1110" class="small">Front geometry reproduced from the existing approved coordination drawing; chart geometry remains unchanged.</text>
+<!-- reverse view -->
+<text x="930" y="230" class="h2">B — REVERSE ELEVATION / DIGITAL BACK PLATE</text>
+<circle cx="1510" cy="650" r="360" fill="#17171a" stroke="#d0ab61" stroke-width="12"/>
+<circle cx="1510" cy="650" r="348" class="dash"/>
+<!-- bail lug pads -->
+<rect x="1417" y="296" width="26" height="72" rx="5" fill="#b58d45" stroke="#e3c477" stroke-width="2"/>
+<rect x="1577" y="296" width="26" height="72" rx="5" fill="#b58d45" stroke="#e3c477" stroke-width="2"/>
+<path d="M1430 312 L1460 380 M1590 312 L1560 380" class="dash"/>
+<!-- portrait opening scaled R1 from 80 to120 -->
+<ellipse cx="1510" cy="620" rx="160" ry="240" fill="#101014" stroke="#e3c477" stroke-width="5"/>
+<ellipse cx="1510" cy="620" rx="151" ry="231" class="thin"/>
+<text x="1510" y="595" text-anchor="middle" class="h2">PORTRAIT OVAL</text>
+<text x="1510" y="628" text-anchor="middle" class="txt">53.34 × 80.10 mm</text>
+<text x="1510" y="660" text-anchor="middle" class="small">R1 scaled 1.5× from 80 mm layout</text>
+<text x="1510" y="960" text-anchor="middle" class="h2">LUNA STONE</text>
+<text x="1510" y="994" text-anchor="middle" class="txt">Dr. Lunastone, I presume?</text>
+<text x="1510" y="1030" text-anchor="middle" class="small">OCTOBER 2, 2026 · 9:11 PM PDT · SEATTLE</text>
+<text x="1510" y="1060" text-anchor="middle" class="tiny">PROPOSED INSCRIPTION — VERIFY EVENT RECORD BEFORE FINAL</text>
+<!-- reverse dims -->
+<path d="M1150 1135 L1870 1135 M1150 1122 L1150 1148 M1870 1122 L1870 1148" class="line"/>
+<text x="1510" y="1168" text-anchor="middle" class="dim">BACK PLATE OUTSIDE DIAMETER = 120.00 mm</text>
+<text x="1940" y="330" class="h2">REAR PLATE SCHEDULE</text>
+<text x="1940" y="380" class="txt">Plate outside diameter: 120.00</text>
+<text x="1940" y="420" class="txt">Plate thickness: 2.00</text>
+<text x="1940" y="460" class="txt">Perimeter return radial wall: 2.00</text>
+<text x="1940" y="500" class="txt">Return axial depth: 6.00</text>
+<text x="1940" y="540" class="txt">Face carrier thickness: 2.00</text>
+<text x="1940" y="580" class="txt">Core body nominal depth: 10.00</text>
+<text x="1940" y="620" class="txt">Two bail lug pads: 8 × 12 × 2</text>
+<text x="1940" y="680" class="small">All values are digital model design</text>
+<text x="1940" y="704" class="small">parameters, not certified metal specs.</text>
+<text x="1940" y="740" class="small">Back plate matches body OD.</text>
+<text x="1940" y="764" class="small">No undersized rear disk.</text>
+<!-- section -->
+<line x1="70" y1="1220" x2="2530" y2="1220" class="line"/>
+<text x="90" y="1260" class="h2">C — DIGITAL AXIAL SECTION / NOMINAL STACK</text>
+<!-- sectional stack -->
+<rect x="250" y="1390" width="1040" height="24" fill="#c9a45a" stroke="#f0d48e" stroke-width="2"/>
+<rect x="250" y="1414" width="1040" height="72" fill="#78613b" stroke="#c9a45a" stroke-width="2"/>
+<rect x="250" y="1486" width="1040" height="24" fill="#c9a45a" stroke="#f0d48e" stroke-width="2"/>
+<path d="M250 1390 L226 1390 L226 1510 L250 1510 M1290 1390 L1314 1390 L1314 1510 L1290 1510" class="gold" stroke-width="8"/>
+<text x="770" y="1370" text-anchor="middle" class="small">FRONT FACE CARRIER · 2.00 mm</text>
+<text x="770" y="1455" text-anchor="middle" class="txt">REAR CAVITY / SPACER DEPTH · 6.00 mm</text>
+<text x="770" y="1545" text-anchor="middle" class="small">BACK PLATE · 2.00 mm</text>
+<path d="M1370 1390 L1370 1510 M1358 1390 L1382 1390 M1358 1510 L1382 1510" class="line"/>
+<text x="1400" y="1455" class="dim">10.00 mm</text>
+<text x="1400" y="1485" class="small">core body depth</text>
+<!-- right section notes -->
+<text x="1700" y="1320" class="h2">SECTION DESIGN BASIS</text>
+<text x="1700" y="1370" class="txt">1. Back plate is a full 120 mm disk.</text>
+<text x="1700" y="1410" class="txt">2. Perimeter return joins back plate to face carrier.</text>
+<text x="1700" y="1450" class="txt">3. Two upper lugs integrate with the back plate.</text>
+<text x="1700" y="1490" class="txt">4. Gemstone crowns project beyond core depth.</text>
+<text x="1700" y="1540" class="small">The section is a defined digital geometry stack.</text>
+<text x="1700" y="1565" class="small">Gem-seat depths and stone protrusions are separate</text>
+<text x="1700" y="1590" class="small">parameters to be set in the digital 3D model.</text>
+<!-- title block -->
+<rect x="70" y="1640" width="2460" height="105" fill="#111114" stroke="#9d7c40"/>
+<text x="95" y="1680" class="txt">MASTER: 120 mm DIGITAL JEWELRY · BACK PLATE Ø120 mm · CORE DEPTH 10 mm</text>
+<text x="95" y="1715" class="small">Revision 1.0 · Front geometry retained · Rear architecture and axial stack dimensioned for digital construction.</text>
+<text x="1960" y="1680" class="txt">STATUS: DIGITAL DESIGN BASIS</text>
+<text x="1960" y="1715" class="small">Physical edition remains a separate scale adaptation.</text>
+</svg>
