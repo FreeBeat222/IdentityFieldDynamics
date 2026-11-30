@@ -829,7 +829,7 @@ A direct XML/geometry comparison was performed between Refinement 03 and Refinem
 - Exactly eight aspect-line endpoints were redirected to the fixed shared midpoint (623.46500, 511.10500): Sun–Saturn, Sun–Neptune, Moon–Neptune, Mars–Neptune, Uranus–Neptune, Neptune–Pluto, Saturn–ASC, and Saturn–MC.
 - All other aspect endpoints remain unchanged. No non-coordinate aspect-line attributes changed.
 - Saturn and Neptune setting groups are independently transformed around the original station positions. Their new physical centers are (601.73801, 522.15115) and (645.19199, 500.05885) SVG units.
-- Their displacement vectors from the original midpoint are equal and opposite: (−21.72699, +11.04615) and (+21.72699, −11.04615), each 24.37375 SVG units in magnitude.
+- Their position vectors relative to the midpoint are equal and opposite: (−21.72699, +11.04615) and (+21.72699, −11.04615), each 24.37375 SVG units in magnitude. The actual movement from each original setting center is equal and opposite: 3.35647 SVG units (0.23410 mm) per stone.
 - A new separately identified shared station-datum marker was added at the original midpoint.
 - The identified-element comparison found no removed IDs. The only added ID is `saturn-neptune-shared-station-datum`; the intentionally modified existing groups are Saturn, Neptune, and the aspect network.
 - The derivative was rendered to PNG and visually inspected.
@@ -860,3 +860,66 @@ The audit is limited to the 2D SVG and its rendered presentation. It does not va
 Resume the controlled correction and validation of the **3.250 mm Saturn–Neptune retaining-element separation** in the alternate 3D setting study. Then perform local section/interference analysis, retaining the 3.000 mm study as the clean comparison baseline. Integrate the verified midpoint datum and relocated physical centers into the body assembly only through a versioned derivative. Preserve Refinement 03 unchanged. Do not release any model for fabrication.
 
 **Current continuity rule:** Section 25 supersedes Section 24.5's recovery/recreation action, which is now complete. The next active engineering task is the 3.250 mm retention correction and local 3D analysis.
+
+
+---
+
+## 26. Tab 19 engineering correction — 3D midpoint placement root cause and corrected CAD v0.3 — 2026-11-30
+
+### 26.1 Root-cause correction
+
+Inspection of the previously archived `Luna_Stone_Natal_Medallion_Saturn_Neptune_Midpoint_Alternate_Study_v0.2.scad` found a coordinate-placement error.
+
+The model used `sn_center_offset` as the entire distance from each physical stone center to the shared midpoint. That parameter is only the additional outward displacement from each original stone center. The correct midpoint-relative center distance is:
+
+`sn_original_center_distance / 2 + sn_center_offset`
+
+In the 3.000 mm face / 0.400 mm face-gap case, v0.2 therefore placed the two modeled centers only 0.46821 mm apart, not 3.40000 mm apart. The stones/settings were consequently misplaced and could merge. The prior ten-component mesh count did not prove that Saturn and Neptune were correctly separated. The earlier 3.250 mm eleven-component result was also generated from this incorrect placement and must not be interpreted as an isolated retaining-lip failure.
+
+### 26.2 Corrected CAD source and alignment
+
+A corrected, separately versioned source was created:
+
+- `Luna_Stone_Natal_Medallion_Saturn_Neptune_Midpoint_Alternate_Study_v0.3.scad`
+- GitHub blob SHA: `88173acb741221a5aa04b900025d7e3526031133`
+- Creation commit: `7fd0c2133a80b5f4c1c8f340aa37770be3c10b57`
+- Fetched back from GitHub; both corrected X and Y placement formulas verified.
+
+The corrected 80 mm coordinates align with Refinement 04:
+
+| Datum | X (mm) | Y (mm) |
+|---|---:|---:|
+| Shared midpoint | −8.825458 | +16.662249 |
+| Saturn physical center | −10.340854 | +15.891812 |
+| Neptune physical center | −7.310062 | +17.432687 |
+
+Refinement 04 center separation is 3.3999995 mm. The outward movement from each original center is 0.234104 mm, symmetrically along the original axis. The midpoint remains a separate datum.
+
+### 26.3 Corrected mesh comparison
+
+OpenSCAD 2021.01 builds were run from v0.3 at 2.75, 3.00, and 3.25 mm equal face diameters, with 0.400 mm face gap and 0.150 mm radial setting allowance.
+
+| Face diameter | Center separation | Setting OD | Outside setting gap | Components | Mesh result |
+|---:|---:|---:|---:|---:|---|
+| 2.75 mm | 3.15 mm | 3.05 mm | 0.10 mm | 10 | All watertight |
+| 3.00 mm | 3.40 mm | 3.30 mm | 0.10 mm | 10 | All watertight |
+| 3.25 mm | 3.65 mm | 3.55 mm | 0.10 mm | 10 | All watertight |
+
+For each corrected build, Trimesh found ten connected components, all individual components watertight, and consistent combined winding. OpenSCAD reported a simple 3D object. The corrected 3.25 mm build no longer exhibits the earlier eleven-component result.
+
+The build findings are recorded in:
+`Luna_Stone_Natal_Medallion_Saturn_Neptune_3D_Placement_Correction_and_Mesh_Check_v0_1.md`
+
+GitHub commit: `9df1ab8ccce9f0700deec721bce878c8b2fb98f2`.
+
+### 26.4 Interpretation and limits
+
+The coordinate error is corrected in v0.3; v0.2 remains preserved as historical source and must not be used as the current midpoint-placement model.
+
+The corrected meshes establish geometric separation/topological integrity for the modeled setting assemblies only. They do not establish material adequacy or fabrication readiness. Current modeled nominal values include a 0.120 mm radial setting wall, a 0.080 mm axial retaining lip, and 0.040 mm nominal radial aperture overlap. These are exploratory parameters, not approved minimum sections. Actual custom stone profiles, seat/bearing fit, retention performance, tool access, carrier thickness, portrait/body-stack compatibility, and structural loading remain open.
+
+### 26.5 Current exact next action
+
+Integrate the corrected v0.3 Saturn–Neptune centers into a versioned ten-setting/body-stack assembly. Preserve the midpoint as a separate station datum and retain Refinement 03 as the immutable astronomical source. Then perform local section and retention analysis, adjacent-setting clearance checks, and integration against the 80 mm core-body and portrait-retention architecture. Keep the 120 mm digital master coordinated as a separate 1.5× representation. Do not treat mesh watertightness as structural validation and do not release for fabrication.
+
+**Current continuity rule:** Section 26 supersedes Section 25.5 and the prior interpretation of the 3.250 mm result. The next active task is body-stack integration using corrected v0.3 placement, followed by local section/retention and full-assembly interference analysis.
