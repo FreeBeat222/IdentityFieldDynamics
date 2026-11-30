@@ -61,3 +61,24 @@ Companion model record:
 
 **Next production actions:** integrate the unchanged Refinement 03 front geometry as a controlled layer; develop and validate all ten gemstone settings from calibrated stone profiles; continue 80 mm structural/reverse-face engineering in parallel. The 80 mm track remains active. No fabrication approval is implied.
 
+## Production update — native portrait alpha fit (2026-11-30)
+
+Retrieved and inspected the exact-name Library image `portrait_oval_candidate_native.png` (1024 × 1536 RGBA; 2,451,669 bytes). Source SHA-256: `4bbcc2075ecf8e57e97e65b63f41b7a30fc20c81acb59c92174445603a015b82`. The alpha silhouette bounding ratio is exactly 2:3, matching the existing 53.34 × 80.10 mm candidate aperture ratio. The source image was not modified.
+
+Created the alpha-derived candidate aperture profile:
+- `portrait_oval_candidate_native_aperture_profile_v0.1.svg`
+- Blob SHA: `81be67ca2bc96b24d784cb4d2bcf18fa86889776`
+- 70 contour vertices, alpha threshold >=128, 1-source-pixel simplification.
+
+Updated the editable 120 mm OpenSCAD source to import this profile for the backing-plate cutout:
+- `Luna_Stone_Natal_Medallion_120mm_Digital_Master_v0.1.scad`
+- Blob SHA: `d1791e06a84d71880a8b11023bbccc7f878d3917`
+
+OpenSCAD import/extrusion/subtraction test passed; test plate mesh is watertight and one connected component. This verifies profile import and basic subtraction only. Retaining bezel, edge clearance, portrait insert, reverse-face placement, and physical fit remain open.
+
+Analysis record:
+- `LUNA_STONE_NATAL_MEDALLION_PORTRAIT_OVAL_NATIVE_FIT_ANALYSIS_v0_1.md`
+- Blob SHA: `59bde4ba5cc9767b5731d208f4ad70385eb7869d`
+
+Next: define the portrait retaining architecture and edge clearance as explicit open inputs, coordinate the aperture with reverse-face structure/bail/inscriptions, and perform equivalent 80 mm review without proportional assumptions for physical retention features.
+
