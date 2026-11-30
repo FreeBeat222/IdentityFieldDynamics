@@ -228,3 +228,21 @@ Build/geometry check record:
 - Verified blob SHA: `efcb188fef31d68806dd9a6223c4cbff657b032f`.
 
 **Current exact next action:** integrate the ten setting assemblies into the actual 80 mm body stack and portrait-retention model. Resolve face-carrier thickness, local cavity depth, backing-plate clearance, and attachment structure. Then run full 3D interference and minimum-section analysis, prioritizing Saturn–Neptune, Mercury–Venus, and Mars–Jupiter. Refinement 03 remains unchanged. The body stack, structural sections, process capability, first-article stone profiles, and fabrication release remain unverified.
+
+
+## Saturn–Neptune midpoint datum alternate-layout study — 2026-11-30
+
+Rick approved the concept of using the midpoint of the original Saturn and Neptune station coordinates as their fixed shared reference datum, with the two physical stones moved outward by equal distances in opposite directions along their original center-to-center axis. This is an alternate physical layout only; Refinement 03 remains immutable.
+
+The source SVG and the existing parametric 3D interface SCAD were retrieved from Library in this session. The original centers are Saturn (604.73, 520.63) and Neptune (642.20, 501.58) SVG units. Their midpoint is (623.465, 511.105), equivalent to (−8.82546, +16.66225) mm in the 80 mm physical XY system. Original center distance is 2.93179 mm; the Saturn-to-Neptune unit vector is (+0.891410, +0.453199).
+
+An exploratory alternate CAD study was created with provisional parameters: equal 3.000 mm face diameters, 0.400 mm clear face gap, equal outward displacement 0.23410 mm from the midpoint, and 0.150 mm radial setting allowance. Resulting centers: Saturn (−9.03414, +16.55615) mm; Neptune (−8.61677, +16.76835) mm. These are study values, not final approved stone or metal dimensions. The midpoint remains a separate astronomical reference datum; physical gemstone centers no longer coincide with it.
+
+Artifacts:
+- `Luna_Stone_Natal_Medallion_Saturn_Neptune_Midpoint_Alternate_Study_v0.2.md` — verified GitHub blob SHA `8ec5cc724bf6d35be0863592a46c971eebab5440`.
+- `Luna_Stone_Natal_Medallion_Saturn_Neptune_Midpoint_Alternate_Study_v0.2.scad` — verified GitHub blob SHA `e252b212c155e160a7baaa4de3529c3094ccb35c`.
+- STL generated from the fetched-back SCAD and validated locally: 10 connected components; combined mesh watertight; all components watertight; consistent winding. This validates the study mesh only, not structural or fabrication feasibility.
+
+The original setting-ring constraint is removed for these two stones in the alternate model. The source circles remain reference geometry. Existing aspect-line termini and decorative pad relationships are unresolved; do not assume they follow the moved stones. Body-carrier thickness, metal sections, seat/retention adequacy, portrait-stack compatibility, and fabrication release remain unverified.
+
+**Current exact next action:** run a controlled comparison of 2.75, 3.00, and 3.25 mm equal face diameters (with explicit face-gap/setting-envelope assumptions) about the fixed midpoint; then resolve the astronomical station-marker and aspect-line registration rule before body integration. Preserve Refinement 03 unchanged.
