@@ -651,3 +651,20 @@ The exact Refinement 03 SVG was retrieved from the Library and its ten setting g
 Critical envelope clearances remain Saturn–Neptune 0.1419 mm, Mercury–Venus 0.5497 mm, and Mars–Jupiter 0.9723 mm. Saturn–Neptune governs the 3D study. No retaining feature may project beyond its original SVG envelope. The document explicitly keeps structural adequacy, local carrier thickness, final wall/keeper sections, portrait clearance, and fabrication release open.
 
 **Current exact next action:** build a parametric 3D assembly from the exact source centers/radii and the custom stone profiles. Model all ten seat, bezel/keeper, and backing interfaces; run full 3D interference and minimum-wall analysis, starting with Saturn–Neptune. Then check every axial relief against the actual 80 mm face-carrier/cavity/backing stack and portrait retention architecture. Refinement 03 remains immutable. No fabrication release until first-article and structural/process checks pass.
+
+
+## CAD build and expanded footprint audit — 2026-11-30
+
+The parametric 10-setting interface assembly source was created and saved:
+- `Luna_Stone_Natal_Medallion_Ten_Setting_Interface_Assembly_v0.1.scad`
+- Verified blob SHA: `88c2963ee68101f6e45d94b48e5b46079651b204`.
+
+The assembly was exported to STL using OpenSCAD 2021.01. Mesh validation: 10 connected components (one per setting), each watertight; combined mesh watertight; no inter-setting intersections in the modeled assembly. The intentional bezel-lip/stone-edge contact is not an unintended collision. Combined mesh volume ~144.3338 mm³; bounds X −20.9318 to +19.3918 mm, Y −20.3969 to +18.5820 mm, Z −2.4830 to 0.0000 mm. A desktop PNG preview was unavailable because the headless environment had no X server; STL export and mesh validation succeeded.
+
+A complete decorative-pad footprint check found outward protrusions beyond the first-circle circular envelopes at Mercury (0.2094 mm), Venus (0.4318 mm), Saturn (0.1214 mm), and Neptune (0.1214 mm). Other six settings' pads remain inside. All pad circles were checked against every other setting's outer circle and all other pad circles; no cross-setting overlaps were found. The combined-footprint minimum clearance remains Saturn–Neptune 0.1419 mm. Decorative pads are not physical keeper tabs; mother-of-pearl uses continuous perimeter capture. The 3D interface basis was corrected accordingly.
+
+Build/geometry check record:
+- `Luna_Stone_Natal_Medallion_3D_Interface_Assembly_Build_Check_v0.1.md`
+- Verified blob SHA: `efcb188fef31d68806dd9a6223c4cbff657b032f`.
+
+**Current exact next action:** integrate the ten setting assemblies into the actual 80 mm body stack and portrait-retention model. Resolve face-carrier thickness, local cavity depth, backing-plate clearance, and attachment structure. Then run full 3D interference and minimum-section analysis, prioritizing Saturn–Neptune, Mercury–Venus, and Mars–Jupiter. Refinement 03 remains unchanged. The body stack, structural sections, process capability, first-article stone profiles, and fabrication release remain unverified.
