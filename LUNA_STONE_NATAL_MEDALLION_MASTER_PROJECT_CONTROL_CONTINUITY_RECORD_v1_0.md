@@ -1284,3 +1284,36 @@ No placement is selected. The physical front/reverse keying remains provisional.
 ### 36.1 Current next action
 
 Resolve or explicitly retain as TBD the portrait insert medium, manufactured outside contour, thickness, and edge profile. Independently establish the physical front/reverse keying reference. Obtain actual gemstone pavilion and setting profiles, then build axial sections through the plan-crossing relationships identified in Section 36. Do not infer 3D interference or approve a portrait placement from plan projection alone.
+
+---
+
+## Section 37 — Tab 20 enamel portrait insert direction — 2026-11-30
+
+Rick approved the Traditional — Enamel portrait direction: a miniature enamel portrait integrated into a precious-metal setting for a classical heirloom character. He expressly directed that the design otherwise remain OPEN to preserve working space.
+
+Decision record:
+- LUNA_STONE_NATAL_MEDALLION_ENAMEL_PORTRAIT_INSERT_DIRECTION_AND_OPEN_REQUIREMENTS_v0_1.md
+- Creation commit: 260a1d9bde2fdd0652cbe9eadf5dcdd22fd1858e
+- The complete record was fetched from GitHub after creation and checked for the approved direction and open-status language.
+
+### 37.1 Decision boundary
+
+The approval establishes the enamel material family/direction only. It does not select an enamel process/type, substrate, precious-metal alloy, manufactured contour, finished dimensions, thickness, backing, edge profile, firing sequence, seat, attachment, retention, service strategy, portrait placement, or axial position.
+
+The 35.56 mm width / 53.34 mm contour-height used in the existing plan overlay remains a coordination scale assumption, not an approved insert size. Both portrait placements A and B remain unselected. The front/reverse reflection remains provisional pending physical keying/orientation verification.
+
+### 37.2 Engineering implications retained as investigation topics
+
+Enamel-process and substrate compatibility, thermal sequence, differential expansion, edge protection, support, repairability, and retention require specialist input and later engineering coordination. The portrait support remains a distinct insert/interface within the precious-metal framework; it is not assumed to be a structural member.
+
+The Section 36 plan-boundary crossings remain 2D projection relationships only. They do not establish physical interference. Actual insert and gemstone profiles are required before axial integration.
+
+### 37.3 Unchanged controls
+
+Refinement 03 remains immutable and authoritative. The 80 mm physical body remains Ø80.00 mm with 6.67 mm nominal core-body depth; the 120 mm digital master remains Ø120.00 mm with 10.00 mm nominal core-body depth. No depth is allocated to the insert. No CAD geometry changed. No fabrication approval is implied.
+
+### 37.4 Current exact next action
+
+Create a decision-neutral enamel insert interface requirements schedule, separating artwork-derived constraints, enamel-process/substrate questions for specialist confirmation, mechanical interface requirements, unresolved dimensional inputs, and evidence needed before axial integration. Keep all unapproved design variables OPEN. Do not select an enamel process, alloy, insert dimensions, seat, retention method, or portrait placement on the user's behalf.
+
+**Continuity rule:** Section 37 supersedes Section 36's request to resolve the insert material direction. Enamel is now the approved material direction; all detailed insert and integration parameters remain OPEN.
