@@ -3,7 +3,7 @@
 
 **Prepared:** 2026-11-30  
 **Revision:** v0.6 (the existing repository filename ending in `v1_0` is retained as the stable project-control path; the internal revision is advanced here).  
-**Status:** Current through the Tab 16 dimensional-envelope discussion and the 2026-11-30 production checkpoint. Both 80 mm and 120 mm tracks remain active. Not a fabrication drawing or authorization to manufacture.
+**Status:** Updated through Tab 20 portrait native-alpha boundary extraction, 2026-11-30. Both 80 mm and 120 mm tracks remain active. Not a fabrication drawing or authorization to manufacture.
 
 ## 1. Authority register
 
@@ -1167,3 +1167,57 @@ All ten setting center coordinates from the verified v0.2 interface assembly wer
 **Verification boundary:** The available source set did not provide a keyed physical orientation mark or authoritative front/reverse assembly drawing to independently verify the physical view registration. Therefore the transform remains provisional until checked against physical keying or an authoritative assembly reference. No portrait placement was selected. No physical clearance or collision-free integration claim is made. No CAD geometry changed.
 
 **Current next action:** Obtain or confirm the portrait insert medium, actual outside contour, thickness, and edge profile; otherwise retain both portrait candidates and all insert parameters as TBD. Then produce a combined plan overlay using the common reverse XY frame, preserving the provisional-transform warning, and use actual stone/insert profiles for the axial section. Only after those profiles and orientation keying are confirmed should the backing, carrier, perimeter-return, and bail-joint geometry be dimensioned. Maintain the 80 mm 6.67 mm core-depth control and separate 120 mm 10.00 mm digital track; do not scale minimum physical sections mechanically.
+
+
+---
+
+## Section 34 — Tab 20 portrait native alpha boundary extraction — 2026-11-30
+
+A fresh ChatGPT Library search located both named portrait PNGs. Both were retrieved and visually inspected, then materialized and compared by SHA-256.
+
+- `portrait_oval_candidate_native.png`
+  - Library file ID: `file_00000000823c8212874ba571a760c2a2`
+- `portrait_oval_candidate_native(1).png`
+  - Library file ID: `file_00000000121081fdafbb6b83800e45b1`
+- Both are 1024 × 1536 px, 2,451,669 bytes.
+- Both have identical SHA-256: `4bbcc2075ecf8e57e97e65b63f41b7a30fc20c81acb59c92174445603a015b82`.
+
+The parenthetical filename is a byte-identical duplicate, not a distinct portrait candidate. Neither Library record was deleted.
+
+### 34.1 Alpha boundary extraction
+
+The source PNG alpha channel is binary (0 or 255). A reproducible row-wise extraction classified alpha > 0 as inside the source silhouette and recorded the leftmost/rightmost occupied pixel for each row.
+
+- 1,235,176 nontransparent pixels.
+- All 1,536 rows contain one continuous nontransparent run.
+- All 1,024 columns contain nontransparent pixels.
+- Maximum row span: 1,024 px, rows 734–801.
+- Minimum row span: 36 px, top and bottom rows.
+- Every row's left/right boundary midpoint is exactly x=512 px.
+
+The silhouette is a vertically oriented, horizontally symmetric oval-like mask with a flattened side region at maximum width. It is not to be replaced by an ideal mathematical ellipse without an explicit design decision.
+
+### 34.2 New extraction record
+
+- `LUNA_STONE_NATAL_MEDALLION_PORTRAIT_NATIVE_ALPHA_BOUNDARY_EXTRACTION_v0_1.md`
+- Creation commit: `0ff8410bed277998ecc1fd7852818cc81b941672`
+- Read-back blob SHA: `b78ca658574e7aba1ec2821064fb45bb990a4841`
+- Full GitHub read-back completed and inspected.
+
+Local derived working files:
+- `portrait_oval_candidate_alpha_row_boundaries_v0_1.csv` — 1,536 per-row boundary records; SHA-256 `dd6f84f1f79278c7238aa8256c46ed79572252450b6521ec4b63ce6604fdf225`.
+- `portrait_oval_candidate_alpha_contour_v0_1.svg` — pixel-coordinate vector boundary; SHA-256 `a4876a8c27ad9188451f6c773a4b1306e8a5ff09c0ab24d5fee28307ae1b9d8f`.
+
+These two derived files are local working artifacts and have not been committed to GitHub or uploaded to ChatGPT Library.
+
+### 34.3 Engineering boundary
+
+The extraction establishes only the artwork alpha silhouette in pixel coordinates. It does not establish a physical scale, insert medium, manufactured outside contour, machining allowance, thickness, bevel, edge radius, seat, or retention system. The prior 35.56 × 53.40 mm candidate envelope remains a separate coordination assumption and is not derived from the PNG without an adopted scale.
+
+Both portrait placements remain unselected. No CAD geometry changed. No physical insert specification has been established.
+
+### 34.4 Current exact next action
+
+Use the extracted alpha contour as the native artwork boundary in the combined reverse-face plan overlay, clearly labelled in normalized/pixel-derived coordinates until a physical scale and insert medium are established. Retain both placement candidates and keep insert thickness, edge profile, and retention parameters TBD. Then coordinate the overlay with the ten setting footprints, provisional perimeter region, and schematic bail references. Do not dimension an axial section from the image alone.
+
+**Continuity rule:** Section 34 supersedes Section 33's request to recover the portrait's native contour. The native alpha silhouette is now extracted and recorded; front/reverse transform remains provisional, both portrait placements remain open, and the physical insert specification remains unresolved. Refinement 03 remains immutable and authoritative. No integrated body CAD or fabrication release is authorized.
