@@ -96,3 +96,30 @@ The 2 mm / 6 mm / 2 mm stack, return-wall thickness, and lug-pad envelope are de
 
 ### Exact next action
 Build the 120 mm digital 3D medallion from this drawing: establish the body/back plate/return/carrier volumes first, then integrate the unchanged front geometry, portrait aperture, and gemstone setting envelopes. Keep the digital model editable and versioned. Physical manufacturing validation is a separate later task.
+
+
+## 2026-11-30 — Priority and continuity correction (authoritative)
+
+Rick's instruction is explicit: **both the 80 mm physical-design track and the 120 mm digital-design track remain active.** The 120 mm drawing request did not cancel, suspend, replace, or demote the 80 mm work. The prior Section 19 wording that called the 80 mm piece merely a possible later derivative was an incorrect assistant-imposed priority change. It is superseded by this correction.
+
+### Parallel deliverables
+**Track A — 80 mm physical-design development**
+Continue the 80 mm design and its required engineering sequence. Do not claim fabrication readiness until the complete required design/engineering package and specialist validation are complete.
+
+**Track B — 120 mm digital master**
+Continue the 120 mm digital construction and 3D model from the newly created v1.0 digital engineering drawing. This is an additional active deliverable, not a replacement for Track A.
+
+### Required process — do not skip gates
+1. Preserve and verify the authorized front geometry and gemstone-to-planet assignments.
+2. Establish the complete body architecture: front carrier, continuous full-diameter backing plate, perimeter return, internal cavity, and bail attachment/load path.
+3. Dimension front, reverse, and axial/edge sections at each edition's actual scale.
+4. Resolve portrait source, crop, aperture, reverse composition, inscriptions, and their clearances.
+5. Define every gemstone setting individually: stone profile and calibrated dimensions; seat/bearing; girdle/pavilion/cabochon accommodation; retention method; wall/lip dimensions; setting access; clearances; and relationship to adjacent settings and chart geometry. Prioritize Mercury–Venus and Saturn–Neptune without omitting the other stones.
+6. Resolve material/finish assignments and compatibility, relief heights, assembly/joinery, tolerances, serviceability, and inspection criteria in the design package.
+7. Complete the digital 3D model and coordinated dimensioned drawing set; perform geometry/interference/clearance checks against the actual model.
+8. For the 80 mm physical path, separately obtain jeweler/CAD review, validate material sections and joints, bail/chain loads and proof testing, and issue a fabrication package only when those checks are satisfied.
+
+This is a project control sequence, not a claim that all engineering values are already known. Where a value is not established, record it as an open design input and continue the digital design with a clearly labeled provisional parameter. Do not silently omit it or block unrelated progress.
+
+### Current next action
+Continue both tracks. Immediate production work is the editable 120 mm 3D master; maintain the 80 mm reverse/structural design as an active parallel track and carry its dimensioning, setting, and verification tasks forward. Do not unilaterally close or defer either edition.
