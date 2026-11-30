@@ -1317,3 +1317,21 @@ Refinement 03 remains immutable and authoritative. The 80 mm physical body remai
 Create a decision-neutral enamel insert interface requirements schedule, separating artwork-derived constraints, enamel-process/substrate questions for specialist confirmation, mechanical interface requirements, unresolved dimensional inputs, and evidence needed before axial integration. Keep all unapproved design variables OPEN. Do not select an enamel process, alloy, insert dimensions, seat, retention method, or portrait placement on the user's behalf.
 
 **Continuity rule:** Section 37 supersedes Section 36's request to resolve the insert material direction. Enamel is now the approved material direction; all detailed insert and integration parameters remain OPEN.
+
+---
+
+## Section 38 — Tab 20 enamel insert interface requirements schedule — 2026-11-30
+
+A decision-neutral interface requirements schedule was created and fetched back from GitHub for verification:
+
+- LUNA_STONE_NATAL_MEDALLION_ENAMEL_INSERT_INTERFACE_REQUIREMENTS_SCHEDULE_v0_1.md
+- Creation commit: d79283c24a7815c2bad856473ba2a8554daa0da8
+- Read-back blob SHA: b8b34fdce0742818a119119dc969417cb4166cb1
+
+The schedule separates artwork-derived constraints, enamel process/substrate questions, mechanical interface requirements, integration requirements, unavailable inputs, and five evidence gates. It does not prescribe an enamel technique, alloy, dimensions, edge profile, seat, retention system, or portrait placement.
+
+The schedule records specialist questions concerning process feasibility, substrate/alloy compatibility, thermal and assembly sequence, practical dimensions/tolerances, edge protection, repairability, and proof samples. It requires actual insert and gemstone profiles plus verified physical orientation before axial integration.
+
+No CAD geometry changed. No portrait placement was selected. All detailed insert parameters remain OPEN. Refinement 03 remains immutable and authoritative.
+
+**Current exact next action:** prepare a concise enamelist/jeweler consultation brief requesting process feasibility and constraints, not a predetermined construction. Preserve all design variables as OPEN pending specialist evidence and subsequent user approval.
