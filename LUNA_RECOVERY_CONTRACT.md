@@ -62,8 +62,6 @@ A successful response is evidence of that attempt, not proof of repeatability. A
 
 ## 6. Next test
 
-T5 remains the latest completed fresh-chat test; the new continuity-bridge test is pending. The immediate objective is to verify that the current canonical checkpoint can be retrieved, read, and resumed after discontinuity. Do not start independent capture architecture work; LUNA AutoContext remains indefinitely suspended unless Rick explicitly reopens it.
-
 **T6 — Library bridge / canonical checkpoint verification (2026-10-28):**
 - A self-contained current snapshot was written to ChatGPT Library at `/Identity Field Dynamics/LUNA_CONTINUITY_CHECKPOINT_CURRENT.md`, Library file ID `libfile_d56ba3721fe48191bb20f7e619a22a04`.
 - The Library file was read back; its title, current state, and closing boundary were checked.
@@ -80,7 +78,6 @@ T5 remains the latest completed fresh-chat test; the new continuity-bridge test 
 - Never invent a SHA, source read, or completed action.
 - Update the index's current checkpoint and this log together when a new test materially changes the state.
 - Do not claim full recovery merely because a file write or a single test succeeded.
-
 
 ## 8. Continuity Guard — preserving state before interruption
 
@@ -111,22 +108,6 @@ The only repository workflow is `.github/workflows/generate-lockfile.yml`, trigg
 
 ### Current next action
 Define the smallest safe viable independent capture architecture (for example, a user-triggered export/capture path into a local or external journal), including its required user action/permissions, accessible data, and save verification. Do not describe unattended capture as operational until it is implemented and tested.
-
-
-## 9. LUNA AutoContext MVP status
-
-**Project name:** LUNA AutoContext — ECONOMY WITHOUT AMNESIA.
-
-**Draft implementation:** Branch `feature/luna-autocontext-mvp`; draft PR https://github.com/FreeBeat222/IdentityFieldDynamics/pull/7.
-
-**Static checks:** Manifest JSON parsed successfully. `service-worker.js`, `content.js`, and `popup.js` passed JavaScript syntax parsing after being fetched back from the branch. The content script retries on later cycles unless the service worker acknowledges persistence; the popup surfaces the most recent saved/error status. Latest PR head: `b6a6bae4da3371664b824882aa8696073b53c95e`.
-
-**Browser acceptance test:** NOT RUN. Do not mark PASS until a human verifies installation, opt-in checkpointing, local persistence after reload, disable behavior, and Markdown/JSON exports against the actual ChatGPT page.
-
-**Scope limitations:** The extension reads message elements currently present in the page DOM; this is not proof of a complete transcript. Automatic checkpoints remain local. No remote GitHub write is implemented, and no GitHub token is requested or stored.
-
-**Next action:** Run the acceptance checklist in `tools/luna-autocontext/README.md`, log each result, and correct observed failures before merging.
-
 
 ## 2026-10-28 — Failover-first write-through rule
 No single service may gate preservation or recovery. On material state changes or `LUNA CHECKPOINT NOW`, preserve the current state immediately. If GitHub is unavailable, fail over to the canonical ChatGPT Library checkpoint and create a downloadable artifact for local storage; do not wait for GitHub. Read back each written destination and verify the new marker, status, open items, and next action. If write or verification fails, report `UNSAVED / NOT VERIFIED`, name the failed destination, expose the unsaved delta in the response, and retain the last known-good copy. Reconcile versions when GitHub returns without overwriting newer verified state with stale content. A fresh-chat test is separate from a successful write and must be performed before declaring recovery reliable.
