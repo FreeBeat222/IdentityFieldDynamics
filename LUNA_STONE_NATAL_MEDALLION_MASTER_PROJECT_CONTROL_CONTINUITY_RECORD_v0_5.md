@@ -1,5 +1,5 @@
 # LUNA STONE NATAL MEDALLION™
-## Master Project Control & Continuity Record v0.4
+## Master Project Control & Continuity Record v0.5
 
 **Prepared:** 2026-11-29  
 **Status:** Updated control record; first-pass geometry audit v0.1 and Mercury–Venus provenance audit v0.1 completed. Not a fabrication drawing or authorization to manufacture.
