@@ -228,3 +228,26 @@ This clarification resolves the authorization question for those prior operation
 **Geometry boundary:** This retrospective authorization is not to be interpreted as a new instruction to alter Refinement 03 or as a specific approval of any proposed coordinate correction. The Mercury/Venus angular displacement remains a technical/provenance question. Preserve the authorized geometry unchanged unless Rick explicitly approves a new geometry revision.
 
 All prior operating constraints remain: no invented data, no unverified success claims, no external expenditure without separate approval, image credits conserved until preparation is complete, and no fabrication approval implied.
+
+## 11. Mercury–Venus angular offset provenance audit — 2026-11-29
+
+**Artifact:** `LUNA_STONE_NATAL_MEDALLION_MERCURY_VENUS_ANGULAR_OFFSET_PROVENANCE_AUDIT_v0_1.md`  
+**Commit:** `53ecd33014ed8d5c707330a42517ef2d9edc01c9`  
+**Blob SHA (read-back):** `dc1f9afd206d936cb8e3d6f6efa509bd31f57c77`  
+**Read-back:** successful; 4,979 characters.
+
+### New lineage findings
+- Retrieved and inspected Library copies of `Luna_Medallion_Geometric_Master_v2_3.svg` and `Luna_Medallion_Geometric_Master_v2_4.svg`.
+- v2.3 Mercury/Venus angular residuals relative to source chart: +0.000032° and −0.000643°.
+- v2.4 Mercury/Venus angular residuals: −0.000959° and +0.001069°.
+- v2.3 explicitly states “MARKERS PLOTTED AT TRUE LONGITUDE.”
+- Refinement 01 setting centers have residuals +0.944596° (Mercury) and −0.925486° (Venus).
+- Refinement 02/03 setting centers share residuals +0.111358° and +0.118872°; same centers in both versions.
+- Thus the original chart-master plotting is angularly faithful for these two bodies; the later jewelry-refinement series departs from it. The present shared residual is established by Refinement 02 and persists in authorized Refinement 03.
+- No accessible written decision explaining the refinement edits or their rationale was recovered. No causal explanation is inferred. No geometry changed.
+
+### Current disposition
+**Provenance narrowed; rationale unresolved; geometry frozen.** The provenance audit is a separate engineering record and does not supersede the Refinement 03 geometry authority.
+
+### Next action
+Continue the twelve-house-cusp audit against the original Astro-Dienst chart screenshot and authorized Refinement 03. The earlier geometry-audit record gives the screenshot SHA-256 as `ca88e13027e118b567e514d5bee77c8b023a66a215b3cf49a9a0c7d597afab84`, but the exact source screenshot file was not surfaced in the latest Library search. Recover the exact screenshot and authorized SVG file identities before calculating cusp residuals. Do not substitute a derivative or inferred cusp values.
