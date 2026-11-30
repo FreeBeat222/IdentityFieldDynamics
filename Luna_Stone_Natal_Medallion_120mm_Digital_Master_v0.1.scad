@@ -9,7 +9,8 @@
 //   selected DIGITAL design parameters, not certified physical specifications.
 // - Lug pad placement is an approximate interpretation of the reverse-view
 //   schematic and remains a provisional location pending coordinate definition.
-// - Portrait aperture is the drawing's 53.34 x 80.10 mm candidate, not final approval.
+// - Portrait aperture uses the native image alpha silhouette, scaled to 53.34 x 80.10 mm.
+//   It remains a candidate fit profile, not final approval.
 // - No gemstone seats, retention geometry, reliefs, inscriptions, or load-rated bail
 //   are represented in this first body-architecture model.
 // - Units: millimetres.
@@ -45,9 +46,10 @@ core_depth = back_plate_thickness + return_wall_axial + face_carrier_thickness;
 
 // ---------- GEOMETRY MODULES ----------
 module portrait_cutout_2d() {
-    // Oval axis is vertical in plan view. Position is centered provisionally.
-    scale([portrait_aperture_width/2, portrait_aperture_height/2])
-        circle(r=1);
+    // Derived from the native PNG alpha contour (alpha >= 128), simplified to 1 px.
+    // Profile SVG uses mm dimensions and is centered on the body datum.
+    translate([-portrait_aperture_width/2, -portrait_aperture_height/2])
+        import("portrait_oval_candidate_native_aperture_profile_v0.1.svg");
 }
 
 module back_plate() {
