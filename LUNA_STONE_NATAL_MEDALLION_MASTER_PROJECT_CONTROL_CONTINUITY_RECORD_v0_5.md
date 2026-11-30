@@ -357,3 +357,20 @@ Interpretation:
 
 ### Updated next executable action
 Recover the specific Saturn–Neptune design decision/source record if one exists; otherwise preserve its rationale as unverified. Then continue the twelve-house-cusp audit against the exact Astro-Dienst chart source and authorized astronomical chart geometry—not jewelry-setting centers. Continue 3D structural/setting development and reverse-face usable-area mapping only when their required engineering inputs are established.
+
+## 15. Correction — Saturn–Neptune repair decision was already supplied; construction takes priority — 2026-11-29
+
+The prior Section 14 wording that called the Saturn–Neptune rationale unrecovered was wrong. Rick had already supplied the Saturn–Neptune repair decision alongside the Mercury–Venus conjunction discussion. The assistant failed to carry that instruction into the comparison and then incorrectly treated it as missing.
+
+**Established Saturn–Neptune repair instruction:**
+- Saturn and Neptune are a conjunction.
+- Downsize both settings.
+- Keep the two settings adjacent and fully inside the planetary ring.
+- Preserve both natal angular positions.
+- Change only the physical jewelry-setting layout and the associated aspect-line endpoints; do not alter natal chart geometry.
+
+This decision is established project direction. Do not ask Rick to repeat it, reopen it as an unresolved rationale question, or spend further cycles searching for a separate explanation.
+
+**Construction priority:** The objective is to produce a finished piece of jewelry. Use the supplied SBG, authorized Refinement 03 geometry, and existing structural/design decisions to advance the physical construction architecture. Verification must support construction, not become a substitute for it. The twelve-house-cusp audit remains a separate task and must not displace the immediate jewelry-construction work.
+
+**Correction to comparative audit:** `LUNA_STONE_NATAL_MEDALLION_CONCEPT_01_TO_REFINEMENT_03_COMPARATIVE_AUDIT_v0_1.md` was corrected in commit `af044ee44d4704e1208e2c9a17930d2245d58118`; read-back blob SHA `dc2938b886628fac9ea3800c477c453878edf633`. The incorrect “rationale unrecovered” statement was removed and replaced with Rick's established repair instruction.
