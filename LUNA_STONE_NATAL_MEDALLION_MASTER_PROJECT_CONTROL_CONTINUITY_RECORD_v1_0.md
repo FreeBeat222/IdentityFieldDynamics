@@ -1070,3 +1070,27 @@ The comparative geometry audit is complete, but portrait placement remains unres
 Next: establish the common 80 mm reverse-body datum; derive the backing-plate perimeter and perimeter-return inner edge; replace schematic bail shoulders with an explicitly provisional attachment envelope and load-path concept; overlay both portrait candidates and inscriptions; then construct an axial section through the portrait region and nearest front setting/pavilion interfaces. Keep insert medium, thickness, edge profile, retention, and all unapproved section dimensions TBD.
 
 Both the 80 mm physical design (6.67 mm nominal core depth) and 120 mm digital master (10.00 mm nominal core depth) remain active. Refinement 03 remains immutable and authoritative. No CAD geometry or portrait placement was changed by this audit.
+
+
+---
+
+## 31. Tab 19 continuation — 80 mm reverse-face coordinate datum — 2026-11-30
+
+Defined and committed a reproducible 2D reverse-face coordinate datum from the actual R1 reverse-map SVG:
+
+- `LUNA_STONE_NATAL_MEDALLION_80MM_REVERSE_FACE_DATUM_AND_ENVELOPE_SCHEDULE_v0_1.md`
+- Creation commit: `744b45cf5b2b3faee12235e1cd05fbb49f100bac`
+- Read-back blob SHA: `1181c63205556325f97d68103d5eaab9dfa88faf`
+
+Datum:
+- Origin: center of the Ø80 mm body.
+- +X: right in the reverse-face drawing view.
+- +Y: toward the bail/crown side in the reverse-face drawing view.
+- Scale: 12 px/mm from the actual R1 SVG.
+- No Z datum is assigned; axial datum must come from the structural section model.
+
+Mapped the R1 portrait candidates, inner dashed planning ring, and selected schematic bail-shoulder points into this coordinate system. The two portrait candidates remain at (0,0) and (0,+3.750 mm) respectively, using the nominal 35.56 × 53.40 mm envelope. Schematic bail points are now reproducible in millimetres, but they remain drawing references—not engineered lug coordinates or physical attachment geometry.
+
+**Current exact next action:** establish the structural 80 mm body architecture in this datum: define the backing plate, perimeter return, front carrier, and bail attachment envelopes while keeping unapproved sections and joints TBD. Then overlay both portrait candidates and construct the axial section through the portrait and nearest gemstone interfaces.
+
+Section 31 does not select a portrait location, approve any lug dimensions, or allocate the 6.67 mm core-body depth. Both 80 mm physical and 120 mm digital tracks remain active. Refinement 03 remains immutable.
