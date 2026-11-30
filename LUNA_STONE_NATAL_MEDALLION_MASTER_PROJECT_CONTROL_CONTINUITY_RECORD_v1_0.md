@@ -1,9 +1,9 @@
 # LUNA STONE NATAL MEDALLION™
-## Master Project Control & Continuity Record v0.8
+## Master Project Control & Continuity Record v0.9
 
 **Prepared:** 2026-11-30  
-**Revision:** v0.8 (the existing repository filename ending in `v1_0` is retained as the stable project-control path; the internal revision is advanced here).  
-**Status:** Updated through Tab 20 portrait-to-setting plan overlap audit, 2026-11-30. Both 80 mm and 120 mm tracks remain active. Not a fabrication drawing or authorization to manufacture.
+**Revision:** v0.9 (the existing repository filename ending in `v1_0` is retained as the stable project-control path; the internal revision is advanced here).  
+**Status:** Updated through Tab 21 enamelist/jeweler consultation brief, 2026-11-30. Both 80 mm and 120 mm tracks remain active. Enamel is the selected portrait medium; competing portrait-medium alternatives are closed. Implementation details remain open. Not a fabrication drawing or authorization to manufacture.
 
 ## 1. Authority register
 
