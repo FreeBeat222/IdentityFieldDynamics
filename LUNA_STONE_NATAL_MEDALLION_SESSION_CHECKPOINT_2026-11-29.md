@@ -51,3 +51,24 @@ After that:
 For the next medallion session, retrieve this checkpoint and the current Master Project Control & Continuity Record before resuming. Resume from the exact next executable action above. Do not restart completed comparisons or reopen settled conjunction decisions.
 
 **Evidence boundary:** This checkpoint records only artifacts and source facts retrieved or read back in the 2026-11-29 session. It does not claim that the physical medallion has been fabricated or that engineering performance has been validated.
+
+
+## Progress update — reverse-face envelope mapping R1 (2026-11-29)
+
+The original portrait was retrieved from the Library and inspected at full resolution:
+- `Luna Crowned (CLOSEUP).png`, 1024 × 1536 px, 2,822,632 bytes.
+- SHA-256: `334606660831aa28adbedb57b16149403b1b3d1b773e1b3f636d0e9955ae0b46`.
+- Original image remains unchanged.
+
+A proportional reverse-face map was created and read-back verified:
+- `Luna_Stone_Natal_Medallion_Reverse_Face_Envelope_Map_v0.1.svg`
+- Blob SHA: `b6c30fa0519d0efd1ada6cec5d8aae457d4328c5`
+- Companion notes: `Luna_Stone_Natal_Medallion_Reverse_Face_Envelope_Map_v0.1.md`
+- Blob SHA: `8b60d75521149c4ad4ec3f0f4c061fa998bbc8ad`
+
+**R1 portrait aperture candidate:** 35.56 × 53.40 mm, native 2:3 aspect ratio. On the previous coordination drawing's 2D schematic, this gives approximately 7.69 mm radial gap to its provisional inner graphic ring and 3.95 mm gap to the schematic bail-shoulder lower tip. These are not verified physical clearances.
+
+**Critical limitation:** the backing-plate perimeter, perimeter-return inner edge, structural-carrier footprint, and bail-lug/joint footprints still have no measured dimensions. The map is therefore a proportional candidate, not a confirmed usable-area map or fabrication drawing.
+
+### Updated exact next action
+Create a dimensioned reverse cross-section and rear plan from the actual structural body design. Define the backing-plate edge, perimeter return, carrier footprint, and two bail-lug footprints. Replace the schematic inner-ring and shoulder references with those measured boundaries. Then test R1 and at least one alternate against the verified usable area before selecting the portrait aperture and inscription positions.
