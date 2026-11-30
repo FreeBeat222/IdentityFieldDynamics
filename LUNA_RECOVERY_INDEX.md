@@ -593,3 +593,18 @@ Updated session checkpoint:
 
 **Exact next action:** locate or obtain the authoritative portrait insert medium and thickness; establish assembly direction and select a retention architecture before adding dimensioned seat/keeper geometry. Keep 80 mm physical-design development active in parallel; do not scale retention features proportionally.
 
+
+
+## Current medallion engineering checkpoint — 2026-11-30
+
+The authoritative Refinement 03 source was retrieved and hash-verified in the current session. The ten-setting front-view interference audit v0.3 was created, fetched back, and verified:
+- Audit: `Luna_Stone_Natal_Medallion_Ten_Setting_Front_View_Interference_Audit_v0.3.md`
+- Audit blob SHA: `863eb408df82028710b06fe3a04aa6ea91440ba2`
+- Audit source SHA-256: `36b20bd322273598e15a68bfd2c2f20fcadc97eaaf8a69103f22f757666c50ad`
+- Result: 45 pairwise circular-envelope comparisons; no overlaps. All 27 aspect lines / 54 endpoints registered within 0.009 SVG units. 2D audit only; no physical-manufacturing conclusion.
+
+The current medallion session checkpoint was updated and read back:
+- `LUNA_STONE_NATAL_MEDALLION_SESSION_CHECKPOINT_2026-11-30.md`
+- Blob SHA: `db8b423aa1ac17046113320557fdf9c874626756`
+
+**Current medallion next action:** obtain calibrated cut/profile and dimensional specifications for all ten gemstones; then develop individual 3D seat/retention envelopes, prioritizing Saturn–Neptune, Mercury–Venus, and Mars–Jupiter. Continue the 120 mm digital and 80 mm physical-design tracks in parallel. Refinement 03 remains immutable geometry.
