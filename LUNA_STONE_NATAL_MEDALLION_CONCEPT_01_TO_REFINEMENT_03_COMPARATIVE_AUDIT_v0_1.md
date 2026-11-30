@@ -93,15 +93,14 @@ Refinements 01–03 identify the aspect group as routed to the ten planetary gem
 5. Individual planetary glyphs are retained.
 6. Aspect routing changes from the distinct chart-marker coordinate system in Concept 01 to setting-boundary routing in the refinements.
 7. The Mercury–Venus historical decision is supported by the recovered TAB 2 passage supplied by Rick; the original TAB 2 transcript itself has not been independently retrieved.
-8. No independent written rationale for the Saturn–Neptune refinement was recovered in this comparison. The geometry change is measured; its design rationale must not be invented.
+8. **Saturn–Neptune repair decision (Rick's instruction, already supplied with the Mercury–Venus decision):** treat Saturn–Neptune as a conjunction; downsize both settings, keep them adjacent and fully inside the planetary ring; preserve the natal angles; modify only the physical setting layout and the aspect-line endpoints. This is an established project decision, not an unresolved question. The prior audit's claim that the rationale was unrecovered was incorrect.
 9. The small Saturn–Neptune clearance is not a physical clearance certification. Actual gemstone profiles, seats, retaining structures, metal walls, tool access, finishing allowance, tolerances, and 3D interference remain unverified.
 10. No geometry was modified. Refinement 03 remains the authorized geometry master. No fabrication approval is implied.
 
 ## 7. Next executable actions
 
 1. Record the Concept 01 → Refinement 01/02/03 comparison in the Master Project Control & Continuity Record.
-2. Recover the specific Saturn–Neptune design decision/source record if one exists; until then, retain the measured evolution and mark the rationale unverified.
-3. Continue the twelve-house-cusp audit using the exact Astro-Dienst chart source and authorized astronomical chart geometry—not jewelry-setting centers.
-4. Only after source-coordinate reconciliation, continue 3D structural/setting development and reverse-face usable-area mapping.
+2. Apply the already-established Saturn–Neptune conjunction repair direction in the construction work: compact adjacent settings fully inside the planetary ring, preserving natal angles and changing only physical setting geometry and aspect-line endpoints. Do not reopen this decision.
+3. Continue construction toward a finished jewelry object using the supplied SBG and authorized geometry. The twelve-house-cusp audit is a separate verification task and must not displace the immediate construction objective.
 
 **Method:** Raw SVG bytes retrieved from ChatGPT Library and materialized in the analysis container; SHA-256 calculated locally; SVG/XML parsed with Python's standard XML parser; Euclidean center distances and stroke-inclusive circle-envelope clearances calculated directly from source attributes. This is reproducible 2D source analysis, not use or confirmation of the ChatGPT Data Analysis account allowance.
