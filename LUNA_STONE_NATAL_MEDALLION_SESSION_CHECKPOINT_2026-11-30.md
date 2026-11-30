@@ -130,3 +130,6 @@ The 10.00 mm (120 mm edition) and 6.67 mm (80 mm edition) values are **nominal c
 A new 80 mm core-body architecture basis has been created. It records the 6.67 mm target, existing 2D setting data, structural concepts, unknown manufacturing inputs, and controlled next steps. The 120 mm body-architecture record has also been corrected to reference the current SCAD blob and clarify the same core-depth distinction.
 
 **Next executable task:** verify the authoritative Refinement 03 source asset in the current working set, then reproduce the ten-setting front-view interference audit and proceed with controlled jewelry-layer studies. Do not alter the astronomical source or invent stone/metal dimensions.
+
+
+**Supporting design-basis file:** LUNA_STONE_NATAL_MEDALLION_80MM_CORE_BODY_ARCHITECTURE_BASIS_v0_1.md — created in GitHub and read back. It records the 80 mm / 6.67 mm core-body baseline, current 2D setting-envelope references, structural direction, unknown inputs, and next engineering sequence.
