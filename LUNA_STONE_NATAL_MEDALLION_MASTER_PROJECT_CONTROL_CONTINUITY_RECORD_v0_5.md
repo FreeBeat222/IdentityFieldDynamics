@@ -322,3 +322,38 @@ The immediate purpose of the recent discussion was to preserve continuity while 
 **Operating discipline for this tab:** Stop spending turns on speculative discussion while waiting for a tool allowance. Resume evidence-producing work as soon as the required source and suitable analysis method are available. Record actual tool/capability availability only when tested. Keep the work anchored to this project control record and the source artifacts.
 
 This section updates the execution sequence after the Concept 01 retrieval. Earlier checkpoint statements remain historical records of what was next at their respective times; this section is the current sequence unless superseded by a later dated update.
+
+## 14. Concept 01 → Refinements 01–03 comparison completed — 2026-11-29
+
+**Comparative audit:** `LUNA_STONE_NATAL_MEDALLION_CONCEPT_01_TO_REFINEMENT_03_COMPARATIVE_AUDIT_v0_1.md`  
+**Audit blob SHA (read-back):** `60555c8b4255e5d54f1fef7eb827cf830a456aef`  
+**Audit commit:** `921915cb4109543e4c16eac8555fa0d5d80caf9c`  
+**Read-back:** successful; source hashes, measurements, scope limits, and next actions checked.
+
+### Fresh source retrieval and verification
+All four exact Library SVGs were located, materialized as raw files, parsed as XML, and independently SHA-256 hashed in the current conversation tab:
+- Concept 01: 29,620 bytes; SHA-256 `d9cad0f6cd79685c111e2ca5724db070d4541cd98734f6be6ab470f23141156b`.
+- Refinement 01: 36,379 bytes; SHA-256 `558058b09108e9a8a9d6925110c54260d2eace3cd3c0a2d9e4cb260f32ed4e66`.
+- Refinement 02: 36,493 bytes; SHA-256 `319717114a9eed0fac02dae48d1e4ce79a52d75565612b3621669cac22ebd180`.
+- Refinement 03: 35,972 bytes; SHA-256 `36b20bd322273598e15a68bfd2c2f20fcadc97eaaf8a69103f22f757666c50ad`.
+
+### Comparative results
+Stroke-inclusive 2D graphic-envelope clearances (negative = overlap):
+- Mercury–Venus: Concept 01 −21.5272 units; Refinement 01 +5.2122; Refinement 02 +5.8810; Refinement 03 +5.8810.
+- Saturn–Neptune: Concept 01 −3.4905 units; Refinements 01, 02, and 03 each +0.4346.
+
+Interpretation:
+- Both pairs overlap in Concept 01.
+- Refinement 01 resolves the graphic-envelope overlap for both pairs.
+- Mercury–Venus receives a further small position adjustment in Refinement 02; Refinement 03 preserves it.
+- Saturn–Neptune centers/envelopes remain unchanged from Refinement 01 through Refinement 03.
+- Individual planetary glyphs are retained.
+- Concept 01's aspect network uses distinct chart-marker coordinates for some endpoints, separate from the jewelry-setting centers. The refinements reroute aspect lines to the gemstone-setting boundaries. These coordinate roles must remain distinct.
+- The recovered TAB 2 passage explains the Mercury–Venus design decision and confirms natal longitudes were not changed.
+- No independent written rationale for the Saturn–Neptune refinement was recovered in this comparison. Do not invent one.
+- Saturn–Neptune's +0.4346-unit clearance is only a 2D SVG measurement, not a physical manufacturing clearance or structural certification.
+
+**No geometry was modified. Refinement 03 remains the authorized geometry master. No fabrication approval is implied.**
+
+### Updated next executable action
+Recover the specific Saturn–Neptune design decision/source record if one exists; otherwise preserve its rationale as unverified. Then continue the twelve-house-cusp audit against the exact Astro-Dienst chart source and authorized astronomical chart geometry—not jewelry-setting centers. Continue 3D structural/setting development and reverse-face usable-area mapping only when their required engineering inputs are established.
