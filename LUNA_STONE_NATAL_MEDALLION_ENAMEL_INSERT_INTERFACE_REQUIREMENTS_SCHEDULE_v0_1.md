@@ -9,6 +9,8 @@
 
 Translate the approved enamel-portrait direction into a controlled set of interface requirements and evidence gates without prematurely selecting an enamel process, substrate, alloy, insert dimensions, seat, retention method, or portrait placement.
 
+**Material decision is closed:** enamel is the selected portrait medium. Glass/crystal, ceramic/porcelain, engraved precious metal, printed metal, resin, and carved stone are closed as competing portrait-medium options. They are not to be reopened absent explicit user direction. Remaining OPEN items are implementation choices within the enamel path.
+
 The portrait is an image-bearing insert supported by the precious-metal framework. The insert is not assumed to be a structural member.
 
 ## 2. Requirement classes
