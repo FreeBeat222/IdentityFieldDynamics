@@ -68,12 +68,12 @@ Older bridge text and Library identifiers in historical sections below are super
 - Cathedral operating architecture: docs/CATHEDRAL_FOUNDATIONAL_ENTERPRISE_ARCHITECTURE.md.
 
 ### Current IFD Library control documents — verified 2026-11-30
-- **IFD CODEX Master Continuity Register v3.4:** `/Identity Field Dynamics/CODEX/IFD_CODEX_MASTER_v3.4.md` (Library file ID `file_00000000567481fd9efd8f7e0f2f684d`; Library ID `libfile_ba01378cce8c8191b01f593282b85269`; 115,478 bytes; source status ACTIVE continuity-control document, not a complete consolidated theory manuscript).
+- **IFD CODEX Master Continuity Register v3.7:** `/Identity Field Dynamics/CODEX/IFD_CODEX_MASTER_v3.7.md` (Library file ID `file_00000000f4ec81fda3a6f01b17a30d4f`; Library ID `libfile_d4f14e1d4df88191866b80ebcc54bcf7`; 119,797 bytes at retrieval; ACTIVE continuity-control document, not a complete consolidated theory manuscript).
 - **IFD Master Work Map v1.1:** `/Identity Field Dynamics/IFD_MASTER_WORK_MAP_v1.1.md` (Library file ID `file_00000000451881fdb403ca35a85da353`; Library ID `libfile_0acfde29819c8191831ee86fbaeb88cf`; 16,184 bytes; source status ACTIVE WORKING MAP, not a claim of corpus completion).
 
-Both records were located by exact Library path and their full contents were read in this conversation. The v2.0 CODEX and v1.0 Work Map are historical predecessors, not current pointers.
+Both current records were located by exact Library path and their contents were read in this conversation. The v2.0 and v3.4 CODEX files and v1.0 Work Map are historical predecessors, not current pointers.
 
-**CODEX internal registry discrepancy:** v3.4's header/revision history identify v3.4 as the current Library master, but founding asset entry IFD-DA-0001 still names v2.8 and its old path. Do not use that embedded v2.8 entry as the current pointer; reconciling the registry entry inside the CODEX remains open.
+**CODEX registry correction status — 2026-11-30:** The v3.7 source was read and its IFD-DA-0001 entry was found to retain v2.8 metadata. A corrected v3.7 file was prepared, preserving v2.8 as predecessor and retaining Asset ID IFD-DA-0001. The Library rejected the replacement because its upload limit is active for another 14 hours; therefore the Library source itself remains uncorrected. Do not treat the prepared working copy as the saved master. Retry the Library replacement after the upload limit clears, then read back and verify the saved record.
 
 The other four records from the 2026-11-02 sanitation set (sanitized checkpoint, Lunation harvest, Quiz Reflection comparison, and Library recovery-index copy) were not revalidated in this reconciliation and are not asserted here as current. The Library records and this GitHub index are distinct; they do not synchronize automatically.
 
@@ -558,22 +558,27 @@ Required sequence includes full body architecture, dimensioned front/reverse/sec
 
 **Control rule:** Do not suspend or demote either edition unless Rick explicitly changes scope.
 
-## 2026-11-30 — Medallion TOUCHSTONE checkpoint
+## 2026-11-30 — Medallion authoritative control state
 
-The authoritative medallion scope is **two concurrent active tracks**:
-- **80 mm physical-design development** — active; continue required engineering and validation.
-- **120 mm digital jewelry master** — active; continue editable 3D construction and its complete engineering package.
+**Controlling sources retrieved and reconciled in this conversation:**
+- Master Project Control & Continuity Record: `LUNA_STONE_NATAL_MEDALLION_MASTER_PROJECT_CONTROL_CONTINUITY_RECORD_v1_0.md` — GitHub blob SHA `46287b4f07d0fb1838f11066e9982bf4b3e47dfc`; internal revision v0.6.
+- Session Checkpoint: `LUNA_STONE_NATAL_MEDALLION_SESSION_CHECKPOINT_2026-11-30.md` — GitHub blob SHA `63183513039807325ebd59c61bde85ed30dba26f`.
+- 80 mm Core-Body Architecture Basis: `LUNA_STONE_NATAL_MEDALLION_80MM_CORE_BODY_ARCHITECTURE_BASIS_v0_1.md` — GitHub blob SHA `f326a6e26260dc448c9af5a2eb04d0e6a2edec06`.
+- 120 mm Digital Body Architecture Model: `LUNA_STONE_NATAL_MEDALLION_120MM_DIGITAL_BODY_ARCHITECTURE_MODEL_v0_1.md` — previously retrieved in this conversation; SHA `d034c55677edf43906e174a1b50cbbe60aa1dd71`.
 
-This explicitly supersedes the earlier 2026-11-29 wording above that called the 80 mm edition a later derivative. That earlier priority statement is not current.
+**Controlling dimensional rule — APPROVED & AUTHORIZED:**
+- 120 mm Digital Construction Master: **10.00 mm nominal core-body depth**.
+- 80 mm Physical Jewelry Edition: **6.67 mm nominal core-body depth**.
+- Gemstone projections, decorative reliefs, and bail/attachment projections may extend beyond those core-body depths. Such projections do not require reducing the nominal core-body depth.
+- The two nominal depths are not maximum finished-piece thicknesses. The finished assembly's maximum axial dimension is scheduled separately from actual geometry.
+- The 120 mm nominal core stack is 2 mm face carrier + 6 mm perimeter return/internal cavity + 2 mm backing plate.
+- No proportional component stack is approved for the 80 mm edition. Do not scale physical minimum sections blindly.
+- Both edition tracks remain active. Refinement 03 remains the authorized astronomical geometry.
+- This approval does not establish individual component dimensions, structural certification, or fabrication approval.
 
-**Current session checkpoint:**
-- [Luna Stone Natal Medallion Session Checkpoint — 2026-11-30](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_STONE_NATAL_MEDALLION_SESSION_CHECKPOINT_2026-11-30.md)
-- Blob SHA: `d2b507f0e2d9adc242f0bc6529124fc3af9f453b`
+**Current open engineering task:** Portrait retention remains open. Obtain/verify the authoritative portrait insert medium, thickness, and edge profile; establish assembly direction and select a retention architecture before dimensioning seat/keeper geometry. Continue 80 mm structural development in parallel without proportional assumptions. The original Refinement 03 source asset remains to be independently retrieved in the current working set; do not claim that it was retrieved merely because its embedded representation or derived copy is present.
 
-The checkpoint preserves the mandatory engineering sequence, open-input policy, both active tracks, and exact continuation tasks. No new CAD geometry or engineering validation was produced during the TOUCHSTONE recovery exchange.
-
-**Control rule:** The assistant must not suspend, replace, defer, or reorder either track by inference. Required engineering steps may not be silently omitted. Unknown values remain explicit open design inputs. Continue only from verified artifacts and record completion only when supported by an artifact or verifiable result.
-
+**Control:** The master project control record and 2026-11-30 checkpoint both contain the approved projection rule. The 80 mm basis independently states the same dimensional boundary. Older 2026-11-29 medallion pointers and next-action statements above are historical; this section is the current recovery pointer and overrides conflicting earlier medallion continuation text.
 ## 2026-11-30 — Portrait retention architecture continuation
 
 The 120 mm CAD source imports the native alpha-derived portrait contour as the candidate backing-plate aperture. The image and aperture are aspect-ratio matched, but this does not establish insert fit or retention.
