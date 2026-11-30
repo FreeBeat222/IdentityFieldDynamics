@@ -121,3 +121,12 @@ Rick explicitly directed use of the existing nominal body depths: **10.00 mm at 
 The earlier 3.00 mm overall-envelope proposal and exploratory 4–5 mm / 6 mm alternatives are historical discussion only. The comparative-envelope study is cancelled as the next action unless Rick reopens the issue. No CAD or astronomical geometry was changed by this decision.
 
 Continue both active tracks at their respective nominal depths. The 120 mm prototype remains the preserved baseline; the 80 mm edition proceeds with coordinated engineering at 6.67 mm, without blindly scaling minimum physical sections. These values do not constitute structural certification or fabrication approval.
+
+
+## Dimensional terminology clarification — 2026-11-30
+
+The 10.00 mm (120 mm edition) and 6.67 mm (80 mm edition) values are **nominal core-body depths**, not maximum assembled front-to-back projections. The 120 mm engineering drawing defines its 10.00 mm core as 2.00 mm face carrier + 6.00 mm internal return/cavity + 2.00 mm backing plate, explicitly excluding gemstones, decorative relief, and bail projection. The 80 mm component split remains unengineered; do not treat a 2:3 scaling of individual 120 mm gauges as physical approval.
+
+A new 80 mm core-body architecture basis has been created. It records the 6.67 mm target, existing 2D setting data, structural concepts, unknown manufacturing inputs, and controlled next steps. The 120 mm body-architecture record has also been corrected to reference the current SCAD blob and clarify the same core-depth distinction.
+
+**Next executable task:** verify the authoritative Refinement 03 source asset in the current working set, then reproduce the ten-setting front-view interference audit and proceed with controlled jewelry-layer studies. Do not alter the astronomical source or invent stone/metal dimensions.
