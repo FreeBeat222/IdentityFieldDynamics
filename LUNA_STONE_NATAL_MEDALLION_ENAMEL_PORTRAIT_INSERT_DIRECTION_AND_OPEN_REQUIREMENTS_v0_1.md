@@ -10,9 +10,11 @@ Rick selected and approved:
 
 **Traditional — Enamel portrait:** a miniature enamel portrait integrated into a precious-metal setting, intended to give the medallion a classical heirloom character.
 
-The user expressly directed that the design remain otherwise OPEN to preserve working space for continued development.
+The user expressly directed that the design otherwise remain OPEN to preserve working space for continued development.
 
-This establishes the material family/direction only. It does not select a specific enamel process, substrate, backing, alloy, dimensions, or construction method.
+**Material-path disposition:** enamel is the selected and approved portrait medium. The previously considered alternatives—glass/crystal, ceramic/porcelain, engraved precious metal, printed metal, resin, and carved stone—are CLOSED as competing portrait-medium options for this project. Do not reopen or continue comparing those alternatives unless Rick explicitly reverses this decision.
+
+This closes the material-family decision only. It does not select a specific enamel process, substrate, backing, alloy, dimensions, or construction method.
 
 ## 2. Preserved authority and geometry
 
