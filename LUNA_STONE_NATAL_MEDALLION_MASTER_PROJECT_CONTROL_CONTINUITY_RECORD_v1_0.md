@@ -347,8 +347,7 @@ Interpretation:
 - Both pairs overlap in Concept 01.
 - Refinement 01 resolves the graphic-envelope overlap for both pairs.
 - Mercury–Venus receives a further small position adjustment in Refinement 02; Refinement 03 preserves it.
-- Saturn–Neptune centers/envelopes remain unchanged from Refinement 01 through Refinement 03.- Individual planetary glyphs are retained.- Concept 01's aspect network uses distinct chart-marker coordinates for some endpoints, separate from the jewelry-setting centers. The refinements reroute aspect lines to the gemstone-setting boundaries. These coordinate roles must remain distinct.- The recovered TAB 2 passage explains the Mercury–Venus design decision and confirms natal longitudes were not changed.- No independent written rationale for the Saturn–Neptune refinement was recovered in this comparison. Do not invent one.
-- Saturn–Neptune's +0.4346-unit clearance is only a 2D SVG measurement, not a physical manufacturing clearance or structural certification.
+- Saturn–Neptune centers/envelopes remain unchanged from Refinement 01 through Refinement 03.- Individual planetary glyphs are retained.- Concept 01's aspect network uses distinct chart-marker coordinates for some endpoints, separate from the jewelry-setting centers. The refinements reroute aspect lines to the gemstone-setting boundaries. These coordinate roles must remain distinct.- The recovered TAB 2 passage explains the Mercury–Venus design decision and confirms natal longitudes were not changed.- No independent written rationale for the Saturn–Neptune refinement was recovered in this comparison. Do not invent one.- Saturn–Neptune's +0.4346-unit clearance is only a 2D SVG measurement, not a physical manufacturing clearance or structural certification.
 
 **No geometry was modified. Refinement 03 remains the authorized geometry master. No fabrication approval is implied.**
 
@@ -697,8 +696,7 @@ This approval authorizes the dimensional principle and relationship. It does not
 Rick approved the concept of using the midpoint of the original Saturn and Neptune station coordinates as their fixed shared reference datum, with the two physical stones moved outward by equal distances in opposite directions along their original center-to-center axis. This is an alternate physical layout only; Refinement 03 remains immutable.
 The source SVG and the existing parametric 3D interface SCAD were retrieved from Library in this session. The original centers are Saturn (604.73, 520.63) and Neptune (642.20, 501.58) SVG units. Their midpoint is (623.465, 511.105), equivalent to (−8.82546, +16.66225) mm in the 80 mm physical XY system. Original center distance is 2.93179 mm; the Saturn-to-Neptune unit vector is (+0.891410, +0.453199).
 An exploratory alternate CAD study was created with provisional parameters: equal 3.000 mm face diameters, 0.400 mm clear face gap, equal outward displacement 0.23410 mm from the midpoint, and 0.150 mm radial setting allowance. Resulting centers: Saturn (−9.03414, +16.55615) mm; Neptune (−8.61677, +16.76835) mm. These are study values, not final approved stone or metal dimensions. The midpoint remains a separate astronomical reference datum; physical gemstone centers no longer coincide with it.
-Artifacts:
-- `Luna_Stone_Natal_Medallion_Saturn_Neptune_Midpoint_Alternate_Study_v0.2.md` — verified GitHub blob SHA `8ec5cc724bf6d35be0863592a46c971eebab5440`.
+Artifacts:- `Luna_Stone_Natal_Medallion_Saturn_Neptune_Midpoint_Alternate_Study_v0.2.md` — verified GitHub blob SHA `8ec5cc724bf6d35be0863592a46c971eebab5440`.
 - `Luna_Stone_Natal_Medallion_Saturn_Neptune_Midpoint_Alternate_Study_v0.2.scad` — verified GitHub blob SHA `e252b212c155e160a7baaa4de3529c3094ccb35c`.
 - STL generated from the fetched-back SCAD and validated locally: 10 connected components; combined mesh watertight; all components watertight; consistent winding. This validates the study mesh only, not structural or fabrication feasibility.
 
@@ -1048,7 +1046,6 @@ The R1 reverse-map note's earlier approximately 3.95 mm figure is not reproducib
 These are schematic drawing distances only. The shoulder geometry is not a dimensioned lug, joint, structural boundary, or physical clearance.
 
 ### 30.3 Inner dashed planning ring
-
 Calculated graphic gaps to the R1 SVG's inner dashed circle are approximately 11.417 mm for Candidate A and 7.667 mm for Candidate B. The inner ring is not a verified backing-plate or perimeter-return boundary; these values are not structural clearances.
 
 ### 30.4 Current decision and next action
@@ -1583,3 +1580,62 @@ The exact support alloy, product numbers, COE units, base/clear combinations, an
 Define the specific enamel products and one precisely identified high-karat gold alloy for the first coupon screen. Obtain exact product-level compatibility and expansion data where available, then prepare the matched coupon geometry and record sheet. Preserve copper and fine silver as primary comparison candidates, keep sterling conditional, and do not order materials or authorize fabrication.
 
 **Continuity rule:** Section 45 supersedes Section 44's general Stage 0 documentation task. The first manufacturer data sheet is now recorded and verified. The next work is product/alloy-level test definition, not material selection or fabrication release.
+
+---
+
+## Section 46 — Tab 21 specific gold coupon candidate and enamel coupon record template — 2026-11-30
+
+### 46.1 Specific gold coupon candidate
+
+New artifact:
+- `LUNA_STONE_NATAL_MEDALLION_GOLD_SUPPORT_COUPON_CANDIDATE_AND_PRODUCT_MATRIX_v0_1.md`
+- Creation commit: `d7bdf2846bbb14028957fd6b95e7151e7b981a0d`
+- Read-back blob SHA: `32872ac3252aa92dbac107959eb0721c3670fd05`
+- Full GitHub read-back completed; RA08 code, alloy constituents, and non-selection status checked.
+
+The proposed gold comparison coupon is **Stuller 18K Yellow For Rolling, master-alloy code RA08**, a sheet/wire fabrication alloy. Stuller's table lists Cu 9.30%, Ag 15.00%, Zn 0.60%; the Au balance is approximately 75.10% by calculation. Published annealed hardness is 141 HV and melting range 1620–1665°F.
+
+This is a test candidate only. Its repeated-firing annealing/softening behaviour is not established. Its enamel compatibility must be demonstrated with the actual product system. No purchase is authorized.
+
+### 46.2 Initial support coupon set
+
+The minimum first comparison is now:
+- CU-01 — pure oxygen-free electrolytic copper;
+- AG-01 — fine silver;
+- AU-18RA08 — Stuller 18K Yellow For Rolling RA08.
+
+Sterling silver remains conditional and is excluded from the minimum screen unless a specific alloy/surface-treatment route is justified.
+
+Product candidates include:
+- copper: 1000–2000 series; 2030 clear candidate;
+- fine silver: 1000–2000 series; 2020 clear candidate;
+- RA08: 1000–2000 series; 2020 and/or 2030 clear candidates subject to exact product confirmation;
+- 1010/1030 undercoat candidates as appropriate;
+- P-1 black overglaze as a possible detail test only, not a complete portrait palette.
+
+No enamel product, palette, support alloy, or final support is selected.
+
+### 46.3 Coupon record template
+
+New artifact:
+- `LUNA_STONE_NATAL_MEDALLION_ENAMEL_COUPON_RECORD_SHEET_TEMPLATE_v0_1.md`
+- Creation commit: `6b5907128a3674a24e979c9a69325ef01a8d5afc`
+- Read-back blob SHA: `5b07623b951c712905bac91295fa5b7c2b7d710c`
+- Full GitHub read-back completed; firing log, mechanical interface fields, and traceability rule checked.
+
+The template captures alloy identity/composition, surface preparation, exact enamel products/batches, expansion data/units, firing cycles, counter-enamel, dimensions, flatness, colour, defects, edge/retention observations, and result classification.
+
+### 46.4 Current controls
+
+- Copper, fine silver, and RA08 18K yellow gold are the primary proposed coupon substrates.
+- RA08 is a coupon candidate, not an approved final insert material.
+- No support thickness, coupon dimensions, enamel product, palette, or firing schedule is approved.
+- The 35.56 × 53.34 mm portrait coordination envelope remains unapproved as a manufactured dimension.
+- Refinement 03 remains immutable; placements A/B remain open.
+- No CAD geometry changed. No material purchase, procurement, expenditure, or fabrication is authorized.
+
+### 46.5 Current exact next action
+
+Define a matched coupon geometry for the first material/fit and palette tests, distinguishing small chemistry/colour coupons from a larger aspect-ratio representative distortion coupon. Specify only test-specimen dimensions and measurement methods, not the medallion insert dimensions. Then populate the coupon record with the exact candidate material and enamel product information that is verified from current supplier documentation.
+
+**Continuity rule:** Section 46 supersedes Section 45's open-ended gold-alloy identification task. A specific high-karat gold comparison candidate and the coupon record template are now established. The next task is matched test-coupon geometry and the detailed experimental matrix.
