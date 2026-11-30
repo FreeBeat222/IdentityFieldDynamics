@@ -27,10 +27,10 @@ The 80 mm nominal depth is the existing 2:3 mathematical derivative, now explici
 
 ## 3. Fixed front-face control
 
-- Astronomical authority: Luna_Stone_Natal_Medallion_Conjunction_Refinement_03.svg.
-- Recorded source SHA-256: 36b20bd322273598e15a68bfd2c2f20fcadc97eaaf8a69103f22f757666c50ad.
+- Current construction authority: Luna_Stone_Natal_Medallion_Conjunction_Refinement_04.svg.
+- Recorded source SHA-256: 79c353ffa7db5d82986b8b8ad03cbc353fb26f68c5a25da78dad05e1e0dfdc6d.
 - Body scale conversion: 1 SVG unit = 0.069747166521 mm, based on the 1147-unit outside diameter.
-- Preserve planetary centers, zodiacal longitudes, house divisions, axes, glyph identities, gemstone assignments, and aspect directions.
+- Preserve Refinement 04 planetary centers, zodiacal longitudes, house divisions, axes, glyph identities, gemstone assignments, and updated aspect-line routing.
 - Any physical setting accommodation remains in the jewelry/structural layer. Do not alter the astronomical source.
 
 ## 4. Existing 2D setting data — reference only
@@ -47,12 +47,11 @@ The Ten-Setting Dimensional Audit v0.2 reports the following plan-view graphic m
 
 These are derived from SVG graphic envelopes and fill circles. They are not calibrated gemstone order dimensions and do not define pavilion, girdle, seat, wall, retention, or setting-tool geometry.
 
-Critical plan-view clearances:
-- Saturn–Neptune: 0.0303 mm between existing outer graphic envelopes.
-- Mercury–Venus: 0.4100 mm.
-- Mars–Jupiter: 0.8325 mm.
+Historical Refinement 03 graphic-boundary measurements:
+- Saturn–Neptune: 0.141904 mm between radius-20.00 circle paths.
+- Saturn–Neptune: 0.030309 mm between visible SVG stroke extents.
 
-These are 2D drawing clearances, not 3D manufacturing clearances.
+These values are not the active physical setting clearance under Refinement 04. The current 3 mm setting study uses 0.400 mm face-to-face gap and 0.100 mm outer-wall-to-outer-wall plan clearance. Mercury–Venus and Mars–Jupiter remain at their existing 2D source-envelope clearances of 0.4100 mm and 0.8325 mm, respectively. All are plan-view values, not 3D manufacturing clearances.
 
 ## 5. Current structural architecture direction
 
@@ -89,7 +88,7 @@ No component gauge, alloy, joint, seat depth, retention lip, bridge width, or fi
 
 ## 7. Next executable engineering sequence
 
-1. Establish and verify the authoritative Refinement 03 source file in the current working set before extracting or integrating any front geometry.
+1. Establish and verify the authoritative Refinement 04 source file in the current working set before extracting or integrating any front geometry.
 2. Reproduce the ten-setting front-view interference audit from the authoritative source, including the setting envelopes, glyphs, decorative details, and all aspect-line endpoints.
 3. Carry the established Saturn–Neptune shared-carrier / separate-seat concept and Mercury–Venus independent-setting / relieved-facing-wall concept into controlled jewelry-layer studies only; do not alter chart coordinates.
 4. Obtain calibrated stone profiles and the selected alloy/manufacturing route before assigning seat, wall, bridge, and retention dimensions.
