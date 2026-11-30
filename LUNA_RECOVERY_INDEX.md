@@ -637,3 +637,17 @@ The specification preserves the assigned materials and resolves the profiles: ru
 The previous instruction to obtain commercial stone candidates is superseded. Refinement 03 remains immutable.
 
 **Current exact next action:** engineer the individual 3D stone-setting interfaces from the resolved profiles: seats/bearings, pavilion/culet clearance, flat-back support and retention, metal wall/lip sections, adjacent-setting clearances, and tool/assembly access. Prioritize Saturn–Neptune, Mercury–Venus, then Mars–Jupiter; complete all ten. First-article profile validation and material/process qualification remain required before fabrication release. Both 80 mm physical-design and 120 mm digital-master tracks remain active.
+
+
+## Engineering update — ten 3D setting interfaces — 2026-11-30
+
+Created, saved, and fetched back the preliminary dimensioned interface basis:
+- `Luna_Stone_Natal_Medallion_Ten_3D_Setting_Interface_Engineering_Basis_v0.1.md`
+- Verified GitHub blob SHA: `923a6ba7e60359645786cf179ebda71c631a6f37`
+- All ten positions and schedule fields were checked on read-back.
+
+The exact Refinement 03 SVG was retrieved from the Library and its ten setting groups inspected. Concentric source radii (SVG units) are documented for the outer envelope, gold ring, dark inner ring, and gem-face circle. The proposed interface rules are: seat pocket ID = stone face D + 0.060 mm (±0.010 mm); retaining aperture = face D − 0.080 mm (±0.010 mm); faceted pavilion relief = total stone depth + 0.100 mm; cabochon seat follows the flat-back profile; mother-of-pearl relief includes a 0.050 mm bedding layer. The 80 mm physical scale controls; 120 mm is a 1.5× digital representation.
+
+Critical envelope clearances remain Saturn–Neptune 0.1419 mm, Mercury–Venus 0.5497 mm, and Mars–Jupiter 0.9723 mm. Saturn–Neptune governs the 3D study. No retaining feature may project beyond its original SVG envelope. The document explicitly keeps structural adequacy, local carrier thickness, final wall/keeper sections, portrait clearance, and fabrication release open.
+
+**Current exact next action:** build a parametric 3D assembly from the exact source centers/radii and the custom stone profiles. Model all ten seat, bezel/keeper, and backing interfaces; run full 3D interference and minimum-wall analysis, starting with Saturn–Neptune. Then check every axial relief against the actual 80 mm face-carrier/cavity/backing stack and portrait retention architecture. Refinement 03 remains immutable. No fabrication release until first-article and structural/process checks pass.
