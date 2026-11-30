@@ -965,3 +965,26 @@ This is a ten-setting interface assembly only. The 80 mm structural core body, c
 Integrate the versioned ten-setting interface layer with the 80 mm core-body architecture at the adopted **6.67 mm nominal core-body depth**. Do not treat 6.67 mm as the complete assembled maximum thickness; schedule projecting stones, settings, relief, and bail separately. The 80 mm component stack remains to be engineered without blindly scaling minimum physical sections from the 120 mm digital model. Portrait insert medium/thickness/edge/retention and bail/load-path inputs remain open. Coordinate the 120 mm digital master as a 1.5× representation, preserving separate physical engineering constraints.
 
 **Current continuity rule:** Section 27 supersedes Section 26.5's setting-integration task, which is now completed at the ten-setting interface layer. The next active task is integration with the 80 mm core-body architecture.
+
+
+---
+
+## 28. Tab 19 engineering coordination — axial projection schedule v0.1 — 2026-11-30
+
+The corrected ten-setting interface assembly v0.2 was used to extract each setting assembly's frontward axial projection from the face-carrier datum (Z = 0). The schedule records all ten projections at 80 mm and their mathematical 1.5× equivalents for the 120 mm digital representation.
+
+- Maximum modeled 80 mm front projection: 2.483 mm (Sun).
+- Maximum 120 mm 1.5× representation: 3.7245 mm (Sun).
+- 80 mm nominal core-body depth: 6.67 mm.
+- 120 mm nominal core-body depth: 10.00 mm.
+
+The corresponding partial front-to-rear coordination sums are 9.153 mm at 80 mm and 13.7245 mm at 120 mm, before any rearward projections or other unmodeled features. These are not final maximum-thickness claims.
+
+The schedule is recorded in:
+`Luna_Stone_Natal_Medallion_Axial_Projection_Coordination_Schedule_v0_1.md`
+
+GitHub commit: `360a758cd93e57ab106cf4100a3f8d8fb0b8a12e`.
+
+The 80 mm component stack split remains unapproved. The 120 mm 2/6/2 mm stack and its arithmetic 1.333/4.000/1.333 mm 2:3 reference do not automatically define the 80 mm physical gauges. The next engineering work is to map setting footprints, portrait aperture, and bail attachment against the 80 mm envelope, then develop a constraint-led 6.67 mm core-body section allocation with unknown material sections explicitly marked TBD.
+
+**Current continuity rule:** Section 28 is the current Tab 19 checkpoint. The ten-setting interface is now integrated and mesh-checked as a separate layer; the 80 mm structural core-body integration and component section allocation remain in progress. Refinement 03 remains immutable and authoritative.
