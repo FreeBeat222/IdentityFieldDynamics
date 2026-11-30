@@ -543,3 +543,17 @@ Updated session checkpoint:
 - Blob SHA: `dcf8ea464655cee89c130e0a41d33c50a6270aa9`
 
 **Next action:** Build the editable 120 mm digital 3D medallion from the drawing, beginning with the body, backing plate, perimeter return, and face carrier; then integrate the unchanged front artwork, portrait aperture, and gemstone setting envelopes.
+
+
+### Authoritative medallion scope correction — 2026-11-30
+
+**Both editions remain active.** The 120 mm digital master does not replace, suspend, or defer the 80 mm physical-design track. Any earlier wording that described the 80 mm piece as merely a possible later derivative is superseded.
+
+- [Master Project Control & Continuity Record v1.0](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_STONE_NATAL_MEDALLION_MASTER_PROJECT_CONTROL_CONTINUITY_RECORD_v1_0.md)
+- Blob SHA: `9e362b8213f7aff43f6f3ea8e149d5805ae97338`
+- [Updated session checkpoint](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_STONE_NATAL_MEDALLION_SESSION_CHECKPOINT_2026-11-29.md)
+- Blob SHA: `2e84d0fbce2e54118fd12c73f8c9f2e8b79cbe93`
+
+Required sequence includes full body architecture, dimensioned front/reverse/section views, portrait and inscription fit, individual engineering of all gemstone settings, material and assembly design, editable 3D model, geometry/interference checks, and—on the 80 mm physical path—specialist review and load/proof validation. Unresolved parameters remain visible as open inputs; required work is not silently skipped.
+
+**Control rule:** Do not suspend or demote either edition unless Rick explicitly changes scope.
