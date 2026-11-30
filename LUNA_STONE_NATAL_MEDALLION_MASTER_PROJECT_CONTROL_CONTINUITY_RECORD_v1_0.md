@@ -804,3 +804,59 @@ The Library copy of the project-control record v0.1 is older than the GitHub pro
 After Refinement 04 is verified and archived, resume correction of the 3.250 mm retaining-element separation and the local 3D section/interference study. The 3.000 mm case remains the comparison baseline only. Do not release any model for fabrication.
 
 **Current continuity rule:** This Section 24 is the current Tab 19 checkpoint. It supersedes the earlier midpoint next-action sentence in the preceding section because the user subsequently authorized midpoint station-marker and aspect-line registration. Refinement 03 remains immutable and authoritative.
+
+
+---
+
+## 25. Tab 19 production update — Refinement 04 recovered, audited, and archived — 2026-11-30
+
+### 25.1 Recovery and identity verification
+
+Rick identified the exact Library artifact `Luna_Stone_Natal_Medallion_Conjunction_Refinement_04.svg` as the latest development achievement point. The file was found in the ChatGPT Library and its raw bytes materialized for inspection.
+
+- Library file ID: `file_00000000066c81fdb734d440a31468aa`
+- Library file size: 37,211 bytes.
+- SHA-256 recalculated from the materialized file: `79c353ffa7db5d82986b8b8ad03cbc353fb26f68c5a25da78dad05e1e0dfdc6d`.
+- The calculated hash matches the hash reported in the preceding session.
+- Refinement 03 was independently retrieved and its SHA-256 recalculated as `36b20bd322273598e15a68bfd2c2f20fcadc97eaaf8a69103f22f757666c50ad`, matching the recorded source hash.
+
+### 25.2 Geometry comparison results
+
+A direct XML/geometry comparison was performed between Refinement 03 and Refinement 04.
+
+- Both SVG files parse successfully and retain the 1500 × 1500 viewBox.
+- The aspect network contains 27 lines in each version; all 27 aspect titles are identical.
+- Exactly eight aspect-line endpoints were redirected to the fixed shared midpoint (623.46500, 511.10500): Sun–Saturn, Sun–Neptune, Moon–Neptune, Mars–Neptune, Uranus–Neptune, Neptune–Pluto, Saturn–ASC, and Saturn–MC.
+- All other aspect endpoints remain unchanged. No non-coordinate aspect-line attributes changed.
+- Saturn and Neptune setting groups are independently transformed around the original station positions. Their new physical centers are (601.73801, 522.15115) and (645.19199, 500.05885) SVG units.
+- Their displacement vectors from the original midpoint are equal and opposite: (−21.72699, +11.04615) and (+21.72699, −11.04615), each 24.37375 SVG units in magnitude.
+- A new separately identified shared station-datum marker was added at the original midpoint.
+- The identified-element comparison found no removed IDs. The only added ID is `saturn-neptune-shared-station-datum`; the intentionally modified existing groups are Saturn, Neptune, and the aspect network.
+- The derivative was rendered to PNG and visually inspected.
+
+### 25.3 Audit and GitHub archive
+
+The audit is recorded in:
+`Luna_Stone_Natal_Medallion_Refinement_04_Geometry_Verification_Audit_v0_1.md`
+
+GitHub commit: `274266804fc6b4b473e2b9a28914dae4372f3496`.
+
+The exact Refinement 04 SVG was also archived in the GitHub repository root:
+- Path: `Luna_Stone_Natal_Medallion_Conjunction_Refinement_04.svg`
+- GitHub blob SHA: `cdac165886a17d3c707dfc6e9f3bfc1a41b49484`
+- Creation commit: `a6b724923c6ff3907307c380bd15ec57486b809a`
+- GitHub read-back was fetched and compared with the Library read-back; exact text equality passed (37,051 Unicode characters).
+
+### 25.4 Disposition and engineering boundary
+
+Refinement 04 **passes the intended 2D construction-derivative checks** and is now present in both the ChatGPT Library and GitHub. It is a verified and archived derivative of Refinement 03.
+
+This does not make Refinement 04 a replacement astronomical master. Refinement 03 remains immutable and authoritative for astronomical geometry. Refinement 04's status is a construction derivative; formal adoption as the governing construction standard remains subject to Rick's explicit direction.
+
+The audit is limited to the 2D SVG and its rendered presentation. It does not validate 3D seat/retention geometry, minimum material sections, structural adequacy, body-stack or portrait compatibility, manufacturing tolerances, or fabrication readiness.
+
+### 25.5 Current exact next action
+
+Resume the controlled correction and validation of the **3.250 mm Saturn–Neptune retaining-element separation** in the alternate 3D setting study. Then perform local section/interference analysis, retaining the 3.000 mm study as the clean comparison baseline. Integrate the verified midpoint datum and relocated physical centers into the body assembly only through a versioned derivative. Preserve Refinement 03 unchanged. Do not release any model for fabrication.
+
+**Current continuity rule:** Section 25 supersedes Section 24.5's recovery/recreation action, which is now complete. The next active engineering task is the 3.250 mm retention correction and local 3D analysis.
