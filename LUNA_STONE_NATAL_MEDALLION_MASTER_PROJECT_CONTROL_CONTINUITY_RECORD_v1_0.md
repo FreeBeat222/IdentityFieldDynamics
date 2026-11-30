@@ -347,8 +347,7 @@ Interpretation:
 - Both pairs overlap in Concept 01.
 - Refinement 01 resolves the graphic-envelope overlap for both pairs.
 - Mercury–Venus receives a further small position adjustment in Refinement 02; Refinement 03 preserves it.
-- Saturn–Neptune centers/envelopes remain unchanged from Refinement 01 through Refinement 03.- Individual planetary glyphs are retained.- Concept 01's aspect network uses distinct chart-marker coordinates for some endpoints, separate from the jewelry-setting centers. The refinements reroute aspect lines to the gemstone-setting boundaries. These coordinate roles must remain distinct.- The recovered TAB 2 passage explains the Mercury–Venus design decision and confirms natal longitudes were not changed.
-- No independent written rationale for the Saturn–Neptune refinement was recovered in this comparison. Do not invent one.
+- Saturn–Neptune centers/envelopes remain unchanged from Refinement 01 through Refinement 03.- Individual planetary glyphs are retained.- Concept 01's aspect network uses distinct chart-marker coordinates for some endpoints, separate from the jewelry-setting centers. The refinements reroute aspect lines to the gemstone-setting boundaries. These coordinate roles must remain distinct.- The recovered TAB 2 passage explains the Mercury–Venus design decision and confirms natal longitudes were not changed.- No independent written rationale for the Saturn–Neptune refinement was recovered in this comparison. Do not invent one.
 - Saturn–Neptune's +0.4346-unit clearance is only a 2D SVG measurement, not a physical manufacturing clearance or structural certification.
 
 **No geometry was modified. Refinement 03 remains the authorized geometry master. No fabrication approval is implied.**
@@ -698,7 +697,6 @@ This approval authorizes the dimensional principle and relationship. It does not
 Rick approved the concept of using the midpoint of the original Saturn and Neptune station coordinates as their fixed shared reference datum, with the two physical stones moved outward by equal distances in opposite directions along their original center-to-center axis. This is an alternate physical layout only; Refinement 03 remains immutable.
 The source SVG and the existing parametric 3D interface SCAD were retrieved from Library in this session. The original centers are Saturn (604.73, 520.63) and Neptune (642.20, 501.58) SVG units. Their midpoint is (623.465, 511.105), equivalent to (−8.82546, +16.66225) mm in the 80 mm physical XY system. Original center distance is 2.93179 mm; the Saturn-to-Neptune unit vector is (+0.891410, +0.453199).
 An exploratory alternate CAD study was created with provisional parameters: equal 3.000 mm face diameters, 0.400 mm clear face gap, equal outward displacement 0.23410 mm from the midpoint, and 0.150 mm radial setting allowance. Resulting centers: Saturn (−9.03414, +16.55615) mm; Neptune (−8.61677, +16.76835) mm. These are study values, not final approved stone or metal dimensions. The midpoint remains a separate astronomical reference datum; physical gemstone centers no longer coincide with it.
-
 Artifacts:
 - `Luna_Stone_Natal_Medallion_Saturn_Neptune_Midpoint_Alternate_Study_v0.2.md` — verified GitHub blob SHA `8ec5cc724bf6d35be0863592a46c971eebab5440`.
 - `Luna_Stone_Natal_Medallion_Saturn_Neptune_Midpoint_Alternate_Study_v0.2.scad` — verified GitHub blob SHA `e252b212c155e160a7baaa4de3529c3094ccb35c`.
@@ -1047,7 +1045,6 @@ Direct measurement against the actual R1 SVG ellipse and dashed shoulder-tip coo
 - Candidate A centered: approximately 5.349 mm to the nearest schematic shoulder tip.
 - Candidate B R1 shifted: approximately 1.770 mm to the nearest schematic shoulder tip.
 The R1 reverse-map note's earlier approximately 3.95 mm figure is not reproducible from its actual plotted ellipse and shoulder-tip coordinates. The audit records the discrepancy without rewriting the historical v0.1 map.
-
 These are schematic drawing distances only. The shoulder geometry is not a dimensioned lug, joint, structural boundary, or physical clearance.
 
 ### 30.3 Inner dashed planning ring
@@ -1554,3 +1551,35 @@ The primary material comparison is copper, fine silver, and one precisely specif
 Assemble the Stage 0 product/substrate data sheet from current manufacturer documentation. Record the exact supported substrate families, available enamel series, published expansion information and units, firing guidance, base/clear-coat requirements, and colour-specific cautions for copper, fine silver, and high-karat gold. Then define the minimum coupon set without ordering materials or selecting a final support alloy.
 
 **Continuity rule:** Section 44 supersedes Section 43's generic palette-research and coupon-programme task. The programme is now defined. The next action is a source-grounded Stage 0 data sheet to make the coupon matrix specific and testable.
+
+---
+
+## Section 45 — Tab 21 enamel Stage 0 product/substrate data sheet — 2026-11-30
+
+New artifact:
+- `LUNA_STONE_NATAL_MEDALLION_ENAMEL_STAGE_0_PRODUCT_SUBSTRATE_DATA_SHEET_v0_1.md`
+- Creation commit: `0756e7e5e5f06074c0a65f157e8a82f821df9407`
+- Read-back blob SHA: `36dc2484c3f37f00270bf97dfe8502fbbb59a1c9`
+- Full GitHub read-back completed; substrate, product-family, firing, clear-coat, and next-action fields checked.
+
+### 45.1 Stage 0 manufacturer findings
+
+Thompson Enamel's current documentation supports the 1000–2000 medium-temperature / medium-expansion family for copper, gold, and silver, with a published COE range of 258–360. The current webpage does not expose the unit or measurement convention for that number. Do not compare it numerically to other COE values until confirmed.
+
+The manufacturer lists pure oxygen-free electrolytic copper, fine silver, sterling silver, and karat gold of 14K or higher as common metal substrates. Its metals reference identifies 24K gold as ideal from an enamelling standpoint, while noting that lower-gold alloys require more experience and white gold is more difficult.
+
+General metal-enamel firing guidance is 1450–1500°F (approximately 788–816°C), with time dependent on piece size, technique, and support thickness. This is starting guidance, not a universal portrait-enamel schedule.
+
+Product-specific base/clear guidance includes:
+- Copper: 2030 clear can dissolve copper oxide; additional refirings may be required.
+- Fine silver: 2020 clear is recommended as the first clear layer when clear enamel is needed on silver.
+- 2020 may also be used on copper and gold.
+- Colour-specific substrate reactions and repeated-firing limits remain important.
+
+The exact support alloy, product numbers, COE units, base/clear combinations, and painting palette remain unresolved. No material or product is selected.
+
+### 45.2 Current exact next action
+
+Define the specific enamel products and one precisely identified high-karat gold alloy for the first coupon screen. Obtain exact product-level compatibility and expansion data where available, then prepare the matched coupon geometry and record sheet. Preserve copper and fine silver as primary comparison candidates, keep sterling conditional, and do not order materials or authorize fabrication.
+
+**Continuity rule:** Section 45 supersedes Section 44's general Stage 0 documentation task. The first manufacturer data sheet is now recorded and verified. The next work is product/alloy-level test definition, not material selection or fabrication release.
