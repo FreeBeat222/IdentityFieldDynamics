@@ -1,8 +1,8 @@
 # LUNA STONE NATAL MEDALLION™
-## Master Project Control & Continuity Record v1.6
+## Master Project Control & Continuity Record v1.9
 
 **Prepared:** 2026-11-30  
-**Revision:** v1.6 — Refinement 04 adoption propagated into the 80 mm core-body and 3D setting engineering bases.  
+**Revision:** v1.9 — MATERIAL ALPHA™ TG/01 functionally graded titanium–gold architecture incorporated; three-topology computational design programme opened.  
 **Status:** Updated through 2026-11-30 Round 05-A geometry decision. Refinement 04 is the current construction specification. Both 80 mm and 120 mm tracks remain active. Enamel remains the selected portrait medium. Not a fabrication drawing or authorization to manufacture.
 
 **Revision basis:** This revision preserves the complete v1.0 record and adds Section 48. It incorporates the separately published, user-authorized MATERIAL ALPHA™ Governing Design Directive v1.0. The separate directive is the controlling authority for MATERIAL ALPHA™ and prevails over conflicting earlier material-architecture assumptions in this record.
@@ -2211,82 +2211,3 @@ The Ti–Au system contains multiple intermetallic phases. Published Au–Ti all
 The design objectives of reduced relative movement, fretting, corrosion, and long-term degradation remain to be demonstrated through comparative coupons and physical tests. No bond route, interlayer stack, alloy condition, or process temperature is yet selected. No procurement or physical test is authorized by this entry.
 
 The new interface record supersedes the v0.1 mechanical-interlock-first direction. All other design protections for both medallion editions remain unchanged.
-
-
----
-
-## 60. MATERIAL ALPHA™ TG/01 — Functionally Graded Titanium–Gold Architecture incorporated
-
-**Date:** 2026-11-30  
-**Canonical design asset:** `MATERIAL_ALPHA_TG01_FUNCTIONALLY_GRADED_TITANIUM_GOLD_ARCHITECTURE_v0_1.md`  
-**Verified source blob SHA:** `6d21a66509b167adebdeeab6fed7fa39133b8f9f`  
-**Source URL:** https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/MATERIAL_ALPHA_TG01_FUNCTIONALLY_GRADED_TITANIUM_GOLD_ARCHITECTURE_v0_1.md  
-**Status:** Incorporated by reference and summarized here. TG/01 remains a designed concept; it has not been computationally modelled, manufactured, measured, or physically verified.
-
-### 60.1 Record synchronization and authority
-
-This revision explicitly incorporates the separately created TG/01 v0.1 specification into the medallion Master Project Control & Continuity Record. The source TG/01 file remains a distinct canonical design artifact; incorporation does not overwrite, rename, or misrepresent its provenance.
-
-The master record v1.8 ended with Section 59, the user-authorized metallurgically bonded titanium/gold interface development v0.2. TG/01 was created subsequently and was not present in that earlier record. This Section 60 is the synchronization entry.
-
-The TG/01 specification is the current lead material-architecture concept for MATERIAL ALPHA™. It supersedes the earlier mechanical-interlock-first proposal as the lead direction. Mechanical interlock remains a comparison/fallback architecture. The earlier interface-development v0.2 remains part of the historical technical record and is not erased.
-
-### 60.2 TG/01 identity and architecture
-
-**Designation:** MATERIAL ALPHA™ TG/01 — Functionally Graded Titanium–Gold.  
-**Architecture class:** Hierarchical, functionally graded, three-dimensional interpenetrating metallurgical composite with a continuous environmental envelope.
-
-TG/01 replaces a conventional planar titanium/gold joint with a volumetric transition intended to distribute load transfer through a continuous, progressively changing architecture.
-
-Five functional regions govern the design:
-
-- **Region A — Titanium structural backbone:** continuous titanium-rich load-bearing core and principal high-specific-strength load path; distributes loads from body, setting carrier, perimeter return, and bail-root regions.
-- **Region B — Titanium-rich transition:** continuous compositional/structural gradient from the backbone into the hybrid interphase, avoiding an abrupt property discontinuity.
-- **Region C — Interpenetrating metallurgical transition:** three-dimensional interpenetration of titanium-rich and gold-rich domains, with hierarchical connectivity, branching/interlocking geometry, progressive local composition, distributed crack deflection, and no single continuous planar separation path. Any high-hardness reaction phases are conceptually discontinuous and spatially distributed, not a continuous brittle sheet.
-- **Region D — Gold-rich structural carrier:** continuous gold-rich structural region integrating the transition and distributing loads into the visible body and independently seated/retained gemstones.
-- **Region E — Continuous environmental envelope:** gold-rich exterior envelope enclosing titanium-bearing regions, including returns, edges, apertures, and transition boundaries; sealing geometry is part of the architecture.
-
-### 60.3 Governing functional objectives
-
-TG/01 is designed to suppress relative movement, cyclic micro-slip/fretting, corrosion/environmental degradation, and long-term loss of structural continuity. The proposed mechanisms are volumetric metallurgical continuity, removal of designed sliding planes, graded strain transfer, continuous environmental isolation, distributed load transfer, and interruption of planar crack paths.
-
-These remain design hypotheses. No achieved or verified physical superiority is claimed.
-
-### 60.4 Protected project constraints
-
-TG/01 must be developed in conjunction with both medallion tracks and may not solve a material problem by violating protected geometry:
-
-- 80 mm physical design: 80.00 mm body OD and 6.67 mm nominal core-body depth.
-- 120 mm digital construction master: 120.00 mm OD and 10.00 mm nominal core-body depth, preserving the existing 2.00 + 6.00 + 2.00 mm digital stack. This is not authorization for a physical 120 mm edition.
-- Refinement 04 remains the sole active front-face geometry authority.
-- Preserve ten gemstone positions/dimensions, independent seats and retainers, Saturn–Neptune common carrier, enamel portrait medium and separate firing process, decorative relief, inscriptions, visible precious-metal surfaces, perimeter, and bail/chain interface.
-- Transition width, domain scale, composition profile, envelope thickness, and local section geometry are optimization variables. Do not assign arbitrary physical gauges or dimensions.
-- No procurement, physical coupon manufacture, physical testing, or fabrication is authorized.
-
-### 60.5 Computational representation requirements
-
-TG/01 must be represented as an explicit three-dimensional material field, not merely as two conventional CAD solids with a bonded label. Geometry variables include transition topology/volume, interpenetration depth and connectivity, branching/domain scale, composition gradient, reaction-phase domain distribution/connectivity, environmental-envelope closure, and local transitions into carrier/perimeter/bail-root structures.
-
-Material-field variables include spatially varying elastic/plastic response, thermal response, fracture/damage parameters, interface cohesion/separation, environmental transport/permeability, and corrosion-protection continuity. Where authoritative property data are unavailable, retain symbolic or bounded parameters; do not invent measured values.
-
-Required digital demonstrations: kinematic continuity; cyclic slip/fretting response; environmental ingress/isolation; long-term structural integrity and damage sensitivity; thermal mismatch response; and comparative performance against abrupt Ti/Au, mechanical-interlock, and precious-metal-only controls under matched geometry and boundary conditions.
-
-Optimization is multi-objective. Minimize relative displacement, cyclic slip amplitude, stress/strain localization, connected ingress paths, crack-path continuity, and damage concentration. Maximize 3D connectivity, load-transfer uniformity, envelope continuity, crack deflection/damage tolerance, and retention of protected external geometry. Preserve the Pareto set and declare selection priorities.
-
-### 60.6 Immediate executable programme
-
-The next design operation is the separate TG/01 topology-alternatives specification. It shall define at least three materially distinct 3D transition families:
-
-1. **TG/01-A — Branching interpenetrating transition.**
-2. **TG/01-B — Bicontinuous graded transition.**
-3. **TG/01-C — Hierarchical cellular transition.**
-
-Each candidate must define topology, parameterization, material-field mapping, load-transfer mechanism, crack-path behavior, envelope closure, and integration points. All candidates and controls must be evaluated under common boundary conditions. No candidate is to be declared the winner before comparative analysis.
-
-### 60.7 Evidence status and next checkpoint
-
-TG/01 source specification retrieved and read-back verified in this conversation. Master record v1.8 and TG/01 v0.1 were independently retrieved; their distinct provenance was confirmed. This revision records the subsequent incorporation.
-
-Current status: **DESIGNED CONCEPT / MASTER RECORD SYNCHRONIZED**. Computational implementation and evaluation remain pending. Physical specimen, measurement, and verification do not exist.
-
-**Next executable action:** complete TG/01-A/B/C parameterized topology definitions and a matched comparative modelling protocol; then implement the candidates in a reproducible 3D model and record actual outputs, assumptions, and limitations. Integrate the leading candidate into the Refinement 04 80 mm assembly and 120 mm digital master only after comparative results justify selection.
