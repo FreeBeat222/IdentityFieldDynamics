@@ -728,3 +728,79 @@ A controlled comparison was run at a fixed 0.400 mm face gap and 0.150 mm radial
 The 3.00 mm study remains the clean current comparison baseline, not a final selection. The 3.25 mm case is not accepted as-is. No scenario has been checked against the final body carrier/backing/portrait stack or structural minimum sections.
 
 **Updated next action:** preserve the shared midpoint as the astronomical station datum and revise the Saturn/Neptune aspect-line registration to converge on that shared datum rather than follow the relocated physical stone centers. Then correct and validate the 3.25 mm retention geometry and perform local section/interference analysis before selecting a final stone diameter.
+
+
+---
+
+## 24. Tab 19 update — midpoint registration decision and Refinement 04 recovery status — 2026-11-30
+
+**Internal control revision:** v0.7. The repository path ending in `v1_0.md` remains the stable project-control path; prior dated sections are retained as history. This section supersedes the previous midpoint-layout next-action wording only where it conflicts with the later user-authorized endpoint-registration decision.
+
+### 24.1 User-authorized construction decision
+
+Following the controlled midpoint comparison in the preceding section, Rick authorized the Saturn–Neptune physical-layout direction and accepted the following construction architecture:
+
+1. Preserve the original Saturn–Neptune astronomical midpoint, (623.465, 511.105) SVG units, as a fixed station datum.
+2. Move the two physical gemstone settings symmetrically outward along the original center-to-center axis.
+3. Keep the astronomical datum independent of the displaced physical gemstone centers.
+4. Register the affected Saturn/Neptune aspect-line endpoints to the shared midpoint datum rather than to the relocated physical gemstone centers.
+5. Add a distinct visible station marker at the shared midpoint.
+6. Leave Mercury–Venus unchanged unless later physical 3D analysis demonstrates a comparable setting conflict.
+
+The 3.000 mm equal face / 0.400 mm clear gap / 0.150 mm radial allowance case remains the clean working comparison baseline. It is exploratory, not a final stone-order specification, validated metal-wall minimum, or fabrication approval. The 3.250 mm study remains unresolved because the earlier mesh check reported 11 connected components and a retaining-element separation requiring correction/review.
+
+### 24.2 Refinement 04 derivative — prior-session report, not yet verified
+
+The preceding conversation reported creation of:
+`Luna_Stone_Natal_Medallion_Conjunction_Refinement_04.svg`
+
+Reported SHA-256:
+`79c353ffa7db5d82986b8b8ad03cbc353fb26f68c5a25da78dad05e1e0dfdc6d`
+
+The preceding conversation reported that this derivative:
+- derives from immutable Refinement 03;
+- symmetrically relocates the Saturn and Neptune physical setting groups around their original midpoint;
+- retains a separate midpoint station marker;
+- reroutes eight affected aspect lines to the midpoint;
+- leaves Mercury and Venus unchanged; and
+- includes provenance identifying Refinement 03 as its source.
+
+The prior session reported that Library upload was throttled and no GitHub commit was made. In Tab 19, the exact Refinement 04 file was not found in the Library search or the GitHub repository root, and its reported local path was not present in the active working runtime. Therefore its bytes, reported hash, and claimed visual/structural changes have **not** been independently verified in Tab 19. Treat these as prior-session reports, not current verification. Refinement 04 is not archived, not read-back verified, and not formally adopted.
+
+### 24.3 Verified source and persistent project records in Tab 19
+
+- Refinement 03 was re-materialized from Library. Its 35,972-byte file SHA-256 was recalculated as `36b20bd322273598e15a68bfd2c2f20fcadc97eaaf8a69103f22f757666c50ad`, matching the previously recorded source hash. Root viewBox: `0 0 1500 1500`.
+- `Luna_Stone_Natal_Medallion_Ten_Setting_Audit_v0.2.md` was re-materialized; its local SHA-256 is `705ddf3e5818952fa82f98e56a6b2abdc3cf4b11e7e56fda1f0bdf3c8bc124a3`. This remains a 2D graphic-envelope audit, not a 3D validation.
+- The Saturn–Neptune alternate-layout Markdown and SCAD studies were retrieved from Library. The corresponding GitHub records already exist:
+  - Markdown blob SHA: `8ec5cc724bf6d35be0863592a46c971eebab5440`.
+  - SCAD blob SHA: `e252b212c155e160a7baaa4de3529c3094ccb35c`.
+- Preliminary ten-setting interface SCAD/STL records also exist. Their scope is limited to the modeled interface geometry; no final body-stack, structural, material, or fabrication validation is established.
+
+The Library copy of the project-control record v0.1 is older than the GitHub project-control record. The canonical GitHub path is `LUNA_STONE_NATAL_MEDALLION_MASTER_PROJECT_CONTROL_CONTINUITY_RECORD_v1_0.md`; its internal revision before this update was v0.6. Do not treat the older Library v0.1 copy as the latest checkpoint.
+
+### 24.4 Current engineering boundaries
+
+- Refinement 03 remains the only user-authorized astronomical geometry master.
+- The midpoint redesign is a construction-layer adaptation, not a new astronomical chart.
+- The midpoint station marker and aspect-line registration must not alter the original planetary angular relationships or any unrelated chart geometry.
+- The eight affected lines and their source/destination identities must be checked individually; the complete 27-line network must also be checked for unintended changes.
+- The physical setting groups, glyphs, decorative pads, neighboring settings, and midpoint marker require front-view interference review.
+- The alternate SCAD model remains simplified. Local carrier sections, retaining-element continuity, seat/bearing geometry, pavilion or inlay support, tool access, backing clearance, portrait-stack compatibility, and full-body interference remain open.
+- No fabrication approval, alloy, final stone size, metal gauge, tolerance, structural safety, or manufacturing process has been established.
+
+### 24.5 Exact next executable action
+
+**Recover or recreate Refinement 04 from the verified Refinement 03 source and the user-authorized midpoint decisions.** Do not rely on the unavailable prior-session file. Rebuild the derivative as a separately named construction artifact with explicit source provenance, then:
+
+1. Verify its source SHA and exact geometry inputs.
+2. Confirm the original astronomical midpoint is unchanged and independently marked.
+3. Confirm Saturn and Neptune are displaced symmetrically by equal amounts on the original axis.
+4. Confirm all eight affected aspect-line endpoints register to the shared midpoint, with correct line identities.
+5. Compare the full 27-line network and all unrelated chart elements against Refinement 03 to detect unintended changes.
+6. Inspect the rendered derivative for collisions, obscured glyphs, line crossings, and legibility.
+7. Run a front-view envelope check against all neighboring settings and decorative elements.
+8. Archive the exact derivative in GitHub and/or Library, fetch it back, and verify the exact bytes/hash before asking Rick to adopt it as the construction standard.
+
+After Refinement 04 is verified and archived, resume correction of the 3.250 mm retaining-element separation and the local 3D section/interference study. The 3.000 mm case remains the comparison baseline only. Do not release any model for fabrication.
+
+**Current continuity rule:** This Section 24 is the current Tab 19 checkpoint. It supersedes the earlier midpoint next-action sentence in the preceding section because the user subsequently authorized midpoint station-marker and aspect-line registration. Refinement 03 remains immutable and authoritative.
