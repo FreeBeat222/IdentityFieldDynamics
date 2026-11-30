@@ -133,3 +133,7 @@ A new 80 mm core-body architecture basis has been created. It records the 6.67 m
 
 
 **Supporting design-basis file:** LUNA_STONE_NATAL_MEDALLION_80MM_CORE_BODY_ARCHITECTURE_BASIS_v0_1.md — created in GitHub and read back. It records the 80 mm / 6.67 mm core-body baseline, current 2D setting-envelope references, structural direction, unknown inputs, and next engineering sequence.
+
+## APPROVED & AUTHORIZED — projecting features beyond nominal core depth — 2026-11-30
+
+Rick approved that gemstone projections, decorative relief, and bail projections may exceed the 10.00 mm (120 mm edition) and 6.67 mm (80 mm edition) nominal core-body depths. These are core-body standards, not maximum finished-piece thickness limits. The assembled maximum axial dimension is dimensioned separately. This authorizes the dimensional principle only; detailed projections and structural dimensions remain engineering inputs. No astronomical geometry was changed.
