@@ -100,3 +100,25 @@ The close-pair clearances are especially small when expressed at jewelry scale. 
 ## 7. Next engineering action
 
 Continue the controlled jewelry-layer study from the verified 2D geometry: obtain calibrated stone profiles and dimensions for all ten gemstones, then develop individual 3D seat/retention envelopes and evaluate the close pairs first (Saturn–Neptune, Mercury–Venus, Mars–Jupiter). Preserve Refinement 03 as immutable geometry. Continue the 120 mm digital and 80 mm physical-design tracks in parallel.
+
+
+## 6. Full setting-footprint check — decorative edge pads — 2026-11-30
+
+The initial circular-envelope audit uses the first circle in each setting group as its conservative circular envelope. A separate inspection of the four `url(#goldEdge)` pad circles in each setting found that some decorative pad circles extend beyond that first-circle envelope:
+
+| Setting | Maximum pad-circle radial extent relative to first-circle envelope (80 mm scale) |
+|---|---:|
+| Sun | 0.1138 mm inside |
+| Moon | 0.1138 mm inside |
+| Mercury | 0.2094 mm outside |
+| Venus | 0.4318 mm outside |
+| Mars | 0.1110 mm inside |
+| Jupiter | 0.1110 mm inside |
+| Saturn | 0.1214 mm outside |
+| Uranus | 0.1124 mm inside |
+| Neptune | 0.1214 mm outside |
+| Pluto | 0.1124 mm inside |
+
+All four pads from every setting were then checked against every other setting's first-circle envelope and against all pads in every other setting. No cross-setting pad/envelope or pad/pad overlaps were found. The minimum combined-footprint clearance remains Saturn–Neptune at 0.1419 mm; Mercury–Venus remains 0.5497 mm; Mars–Jupiter remains 0.9723 mm.
+
+**Engineering consequence:** the first-circle radius alone is not a complete footprint boundary for the four settings with outward-extending decorative pads. Treat the pad circles as separate existing visual geometry. They are not to be converted into physical keeper tabs. New retaining features must remain inside the gold-ring boundary and must be checked against the complete pad-circle footprint. The original SVG remains unchanged.
