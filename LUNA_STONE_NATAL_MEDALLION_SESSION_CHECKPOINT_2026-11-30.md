@@ -188,7 +188,7 @@ These are 2D SVG face-circle dimensions only. They are not calibrated stone size
 
 Rick clarified that the stones are to be custom-created to the existing medallion geometry, not procured as commercially calibrated stones. The previously created procurement/input schedule is superseded for this purpose by a resolved custom manufacturing specification:
 - `Luna_Stone_Natal_Medallion_Ten_Custom_Stone_Manufacturing_Specification_v0.1.md`
-- Verified GitHub blob SHA: `6ff35a4193eaf04d5a304a305a79235d05434249`
+- Verified GitHub blob SHA: `6a971aff4cd262a615c985bbe18c25fce70e7557`
 - Creation commit: `898ef040fa45efcd77f91bd4c96e55629f0006d0`; subsequent precision correction commit: `aed8c5834fcd018723ce6310e57a65850b7723dc`.
 - The final file was fetched back from GitHub; all ten planetary positions, cut/profile definitions, depth fields, and dimensional tolerances were checked.
 
