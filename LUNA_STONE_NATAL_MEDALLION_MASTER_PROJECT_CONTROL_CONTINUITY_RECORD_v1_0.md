@@ -1094,3 +1094,55 @@ Mapped the R1 portrait candidates, inner dashed planning ring, and selected sche
 **Current exact next action:** establish the structural 80 mm body architecture in this datum: define the backing plate, perimeter return, front carrier, and bail attachment envelopes while keeping unapproved sections and joints TBD. Then overlay both portrait candidates and construct the axial section through the portrait and nearest gemstone interfaces.
 
 Section 31 does not select a portrait location, approve any lug dimensions, or allocate the 6.67 mm core-body depth. Both 80 mm physical and 120 mm digital tracks remain active. Refinement 03 remains immutable.
+
+
+---
+
+## 32. Tab 19 continuation — 80 mm structural architecture framework v0.1 — 2026-11-30
+
+A topology-level structural architecture framework was created from the accessible reverse-face datum, plan-envelope study, and ten-setting interface source:
+
+- `LUNA_STONE_NATAL_MEDALLION_80MM_STRUCTURAL_ARCHITECTURE_FRAMEWORK_v0_1.md`
+- Creation commit: `816c3728fb0476e80205ad4b02f2069dbe8eb14c`
+- Read-back blob SHA: `313cfec943af94da19a079b9011777528518c278`
+- GitHub read-back completed; the complete returned content was inspected.
+
+### 32.1 Architecture established at topology level
+
+The working structural topology is now explicitly organized into:
+1. Front carrier supporting the ten setting interfaces.
+2. Backing plate providing rear closure and load distribution.
+3. Perimeter return joining front carrier and backing plate.
+4. Portrait aperture/seat/retention system within the backing architecture.
+5. Paired bail-attachment concept with a continuous hypothesized load path into reinforced perimeter/backing junctions.
+
+The Ø80.00 mm outside boundary and 6.67 mm nominal core-body depth remain the only adopted physical envelope/depth controls. Backing inner boundary, carrier webs and thickness, perimeter-return inner contour and gauge, portrait seat/retention geometry, bail attachment geometry, joints, and all minimum sections remain TBD.
+
+### 32.2 Coordination references preserved
+
+Both portrait candidates remain active and unselected:
+- A centered at (0,0), nominal envelope 35.56 × 53.40 mm.
+- B shifted to (0,+3.750 mm), same nominal envelope.
+
+R1 shoulder points remain schematic coordination references only. Their mapped range (approximately X=−9.417 to +9.417 mm; Y=+31.417 to +34.417 mm) is not a physical attachment envelope. The previously measured 5.349 mm and 1.770 mm candidate-to-tip gaps remain drawing distances, not structural clearances.
+
+The R1 inner dashed circle remains a graphic planning reference, not an adopted backing or perimeter boundary. No Z datum has been inferred from the reverse-face plan drawing. The ten-setting CAD's Z=0 is a source-local face-carrier reference only.
+
+### 32.3 Retrieval limitation and engineering boundary
+
+The older structural architecture and section-concept files listed in earlier inventory notes were not retrievable at their expected repository-root paths during this pass. The new framework does not claim to have revalidated them. It relies on the source records that were successfully fetched and records its topology as a controlled working architecture, not a completed structural design.
+
+No CAD geometry was changed. No portrait placement, material, fabrication method, section gauge, joint, load rating, or fabrication approval was selected.
+
+### 32.4 Current exact next action
+
+Before drafting an integrated 80 mm body CAD model:
+1. Recover/confirm the portrait insert medium, actual outside contour, thickness, and edge profile; if unavailable, preserve both portrait candidates and keep these parameters TBD.
+2. Establish and document the front-to-reverse view transformation so the ten-setting plan and reverse-face aperture occupy one controlled XY datum.
+3. Build the combined plan overlay of all ten setting footprints, both portrait candidates, the proposed aperture/retention zone, perimeter coordination region, and schematic bail-reference zone.
+4. Use actual gemstone profiles and the portrait insert profile to construct the axial section through the closest projected setting/aperture relationship.
+5. Only then define backing/carrier/return joints, bail load path geometry, and a constraint-led allocation of the 6.67 mm core depth.
+
+Keep the 120 mm digital master active at 10.00 mm nominal core depth as a separate 1.5× representation; do not scale minimum physical sections mechanically. Refinement 03 remains immutable and authoritative.
+
+**Current continuity rule:** Section 32 supersedes Section 31's generic structural-architecture action. The architecture topology is now documented; the next active task is controlled front/reverse datum unification and profile-led plan/axial coordination. No integrated body CAD or fabrication release is authorized by this update.
