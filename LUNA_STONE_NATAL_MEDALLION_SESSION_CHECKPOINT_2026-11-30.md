@@ -82,3 +82,15 @@ Analysis record:
 
 Next: define the portrait retaining architecture and edge clearance as explicit open inputs, coordinate the aperture with reverse-face structure/bail/inscriptions, and perform equivalent 80 mm review without proportional assumptions for physical retention features.
 
+## Production update — portrait retention architecture study (2026-11-30)
+
+Created `LUNA_STONE_NATAL_MEDALLION_PORTRAIT_RETENTION_ARCHITECTURE_STUDY_v0_1.md` (blob SHA `b107274ad45d5c25ec22cff3bc494e97a4bdb1c9`).
+
+The study separates the visible portrait boundary, actual insert outside boundary, and metal opening/retention boundary. It documents three candidate approaches: stepped seat with keeper lip; separate bezel/retaining frame; bonded insert (not selected as default). It defines the parameter relationships and lists unresolved inputs without assigning unapproved values.
+
+Open inputs include insert medium/thickness/edge profile, assembly direction, retention architecture, fit allowance, retaining overlap, seat depth, keeper section, serviceability, surface presentation, and reverse-face coordinates.
+
+No retention geometry was added to the authoritative assembly CAD. The current alpha-derived opening remains a candidate cutout only. This is deliberate: material and assembly assumptions are not yet established.
+
+**Next action:** obtain or locate an authoritative specification for portrait insert medium and thickness; then determine assembly direction and retention architecture before generating dimensional seat/keeper CAD. Continue 80 mm design development in parallel; no proportional scaling of retention details.
+
