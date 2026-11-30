@@ -643,3 +643,37 @@ Resume the existing engineering sequence using the established nominal depths:
 - For both editions, maintain a task ledger and record unknown dimensions explicitly. Do not substitute another overall-depth target without Rick's direction.
 
 **Current control:** Section 22 supersedes Section 21's proposed comparative-envelope study and any conflicting continuation instruction. Both edition tracks remain active.
+
+
+---
+
+## 23. Dimensional terminology correction — nominal core-body depth — 2026-11-30
+
+The established nominal dimensions in Section 22 refer to the **core structural body depth**, not necessarily the maximum front-to-back projection of the fully assembled jewelry object.
+
+This distinction is explicit in the 120 mm Digital Engineering Drawing v1.0:
+- Nominal core-body depth: **10.00 mm**.
+- Defined axial core stack, front to rear: 2.00 mm face carrier + 6.00 mm internal return/cavity depth + 2.00 mm backing plate.
+- The drawing states that this 10.00 mm core depth excludes gemstones, decorative relief, and bail projection.
+
+The 80 mm nominal core-body depth remains **6.67 mm**, as explicitly directed by Rick. It is the 2:3 scale-derived nominal core-depth baseline. No 80 mm component stack split is approved by this dimensional direction alone.
+
+### Control interpretation
+
+1. Retain 10.00 mm as the 120 mm core structural body depth.
+2. Retain 6.67 mm as the 80 mm core structural body depth.
+3. Record gemstone crown/pavilion projections, decorative relief, bail/attachment projections, and any other features beyond the core body as separate axial dimensions.
+4. Do not report either nominal core depth as the finished object's maximum overall thickness.
+5. The 120 mm 2/6/2 mm stack is an existing digital construction parameter set, not a certified physical specification.
+6. The 80 mm component stack remains to be engineered. The arithmetic 2:3 scaling of the 120 mm layers (1.333/4.000/1.333 mm) may be shown as a mathematical reference only; it is **not** adopted as the physical edition's component gauges or minimum sections.
+7. Do not invent stone profiles, seat depths, retaining lips, backing gauges, bail joints, or finishing allowances to force a section budget.
+
+### Current engineering sequence
+
+- Preserve the validated 120 mm body prototype and its 10.00 mm core stack.
+- Develop the 80 mm core-body architecture to the 6.67 mm target with independently engineered physical sections; do not blindly scale minimum material dimensions.
+- Keep the complete assembled axial projection schedule separate from the nominal core-body depth.
+- Continue with the ten setting envelopes, portrait retention, reverse-face layout, and two-shoulder bail load path using verified inputs.
+- Refinement 03 remains immutable as the astronomical front-face authority.
+
+**Current control:** This Section 23 clarifies the dimensional meaning of Section 22. It does not change either selected nominal core-body depth or authorize any CAD geometry change.
