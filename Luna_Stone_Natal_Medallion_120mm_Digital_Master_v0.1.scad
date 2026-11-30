@@ -81,17 +81,19 @@ module lug_pad_pair() {
     for (sx = [-1, 1]) {
         translate([sx*lug_pad_center_x - lug_pad_width/2,
                    lug_pad_center_y - lug_pad_length/2,
-                   back_plate_thickness])
+                   back_plate_thickness - 0.20])
             cube([lug_pad_width, lug_pad_length, lug_pad_thickness]);
     }
 }
 
 module assembly() {
+    union() {
     color("silver") back_plate();
     color("dimgray") perimeter_return();
     color("gainsboro") face_carrier();
     if (lug_pad_enabled)
         color("gold") lug_pad_pair();
+    }
 }
 
 // ---------- OUTPUT ----------
