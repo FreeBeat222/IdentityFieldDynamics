@@ -72,3 +72,7 @@ The user's current direction is to retain:
 The 80 mm component stack has not been dimensioned. A proportional 2:3 arithmetic derivative of the 120 mm 2/6/2 stack is not approval of 1.333/4.000/1.333 mm physical component gauges. Minimum metal sections, joints, seats, and retention must be established independently for the physical edition.
 
 No CAD geometry was changed by this continuity correction.
+
+## User approval — projecting features beyond nominal core depth — 2026-11-30
+
+APPROVED & AUTHORIZED. Gemstone projections, decorative relief, and bail projections may exceed the 10.00 mm nominal core-body depth. The 10.00 mm value defines the core body only, not the maximum finished-piece thickness. The assembled maximum axial dimension is scheduled separately. Detailed projection heights, settings, materials, joints, tolerances, and structural adequacy remain engineering inputs. No CAD geometry is changed by this approval.
