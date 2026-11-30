@@ -98,3 +98,7 @@ No component gauge, alloy, joint, seat depth, retention lip, bridge width, or fi
 7. Validate the bail load path with the selected chain, estimated pendant mass, material, joint process, and proof-test requirements.
 
 **Control:** The 6.67 mm value is the adopted nominal core-body depth. It is not a complete-piece maximum thickness and does not authorize proportional scaling of physical minimum sections.
+
+## User approval — projecting features beyond nominal core depth — 2026-11-30
+
+APPROVED & AUTHORIZED. Gemstone projections, decorative relief, and bail projections may exceed the 6.67 mm nominal core-body depth. The 6.67 mm value is not a maximum finished-piece thickness limit. The assembled maximum axial dimension is scheduled separately. Detailed stone profiles, projection heights, settings, materials, joints, tolerances, and structural adequacy remain engineering inputs. No CAD geometry is changed by this approval.
