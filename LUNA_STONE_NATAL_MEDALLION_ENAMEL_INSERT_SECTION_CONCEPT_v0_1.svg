@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Luna Stone Natal Medallion — enamel portrait insert, dimension-neutral section concept</title>
+  <desc id="desc">Schematic section showing portrait enamel on a metal support plate, counter-enamel on the reverse, a bare-metal retention land, a support shoulder, protective perimeter wall, and a retaining lip engaging metal rather than enamel. Not to scale and not a fabrication drawing.</desc>
+  <defs>
+    <style>
+      .bg{fill:#101014}
+      .gold{stroke:#d6b36a;fill:none;stroke-width:3}
+      .metal{fill:#b78c43;stroke:#f0cf83;stroke-width:2}
+      .glass{fill:#7f9fba;stroke:#d8e9f4;stroke-width:2}
+      .counter{fill:#8b6d43;stroke:#d6b36a;stroke-width:2}
+      .carrier{fill:#393a42;stroke:#b8b8c0;stroke-width:2}
+      .retainer{fill:#b78c43;stroke:#f0cf83;stroke-width:2}
+      .line{stroke:#d6d2c9;stroke-width:1.8;fill:none}
+      .dash{stroke:#9fa4ad;stroke-width:1.6;stroke-dasharray:7 6;fill:none}
+      .title{font: bold 26px Georgia,serif; fill:#f3e5c4}
+      .sub{font: 15px Arial,sans-serif; fill:#c5c2ba}
+      .label{font: bold 17px Arial,sans-serif; fill:#f3e5c4}
+      .note{font: 14px Arial,sans-serif; fill:#d2d0ca}
+      .small{font: 12px Arial,sans-serif; fill:#bdb9b0}
+      .call{stroke:#d6b36a;stroke-width:1.6;fill:none}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="760"/>
+  <text x="60" y="58" class="title">LUNA STONE NATAL MEDALLION</text>
+  <text x="60" y="88" class="sub">ENAMEL PORTRAIT INSERT — DIMENSION-NEUTRAL SECTION CONCEPT v0.1</text>
+
+  <!-- Main cross-section -->
+  <text x="60" y="150" class="label">A — Functional section (schematic, not to scale)</text>
+
+  <!-- enamel image layer, intentionally inset from plate edge -->
+  <rect x="350" y="275" width="500" height="32" rx="3" class="glass"/>
+  <text x="600" y="297" text-anchor="middle" class="small" fill="#101014">PAINTED PORTRAIT ENAMEL</text>
+
+  <!-- metal support plate with bare lands left and right -->
+  <rect x="220" y="307" width="760" height="38" class="metal"/>
+  <text x="600" y="333" text-anchor="middle" class="small" fill="#17130c">METAL SUPPORT PLATE</text>
+
+  <!-- counter enamel -->
+  <rect x="220" y="345" width="760" height="24" class="counter"/>
+  <text x="600" y="362" text-anchor="middle" class="small">COUNTER-ENAMEL</text>
+
+  <!-- receiving carrier / backing -->
+  <path d="M170 420 L170 390 L245 390 L245 369 L955 369 L955 390 L1030 390 L1030 420 Z" class="carrier"/>
+  <text x="600" y="411" text-anchor="middle" class="small">CARRIER / BACKING STRUCTURE</text>
+
+  <!-- shoulders -->
+  <rect x="220" y="369" width="100" height="21" class="carrier"/>
+  <rect x="880" y="369" width="100" height="21" class="carrier"/>
+
+  <!-- protective perimeter walls -->
+  <path d="M190 270 L190 390 L220 390 L220 307 L190 307" class="gold"/>
+  <path d="M1010 270 L1010 390 L980 390 L980 307 L1010 307" class="gold"/>
+
+  <!-- retaining lips on bare metal lands -->
+  <path d="M190 270 L190 255 L300 255 L300 275 L220 275 L220 307" class="retainer"/>
+  <path d="M1010 270 L1010 255 L900 255 L900 275 L980 275 L980 307" class="retainer"/>
+
+  <!-- labels and leaders -->
+  <text x="60" y="215" class="label">Protective perimeter wall</text>
+  <path d="M270 210 L210 210 L205 270" class="call"/>
+  <text x="60" y="510" class="label">Support shoulder</text>
+  <path d="M220 505 L275 505 L275 390" class="call"/>
+
+  <text x="865" y="170" class="label">Retaining lip</text>
+  <path d="M950 176 L950 235 L930 255" class="call"/>
+  <text x="865" y="210" class="note">Contacts bare metal land only</text>
+  <path d="M1030 215 L1030 245 L945 275" class="call"/>
+
+  <text x="450" y="220" class="label">Visible image area</text>
+  <path d="M600 226 L600 270" class="call"/>
+  <text x="440" y="465" class="label">Enamel face carries no structural load</text>
+  <path d="M600 447 L600 310" class="call"/>
+
+  <text x="60" y="565" class="label">B — Boundary separation</text>
+  <rect x="60" y="590" width="1080" height="100" rx="8" fill="#1a1b21" stroke="#55545b" stroke-width="1.5"/>
+  <text x="90" y="622" class="note">Artwork boundary</text>
+  <text x="90" y="645" class="note">Enamel boundary</text>
+  <text x="90" y="668" class="note">Support-plate boundary</text>
+  <text x="370" y="622" class="note">Defines the visible source image; not a manufactured edge.</text>
+  <text x="370" y="645" class="note">Fired glass extent; should remain clear of mechanical retention contacts.</text>
+  <text x="370" y="668" class="note">Metal component outline; includes a candidate bare-metal retention land.</text>
+
+  <text x="60" y="725" class="small">Concept only — no dimensions, alloy, enamel formulation, clearances, lip geometry, or retention method approved.</text>
+</svg>
