@@ -34,13 +34,18 @@ The 120 mm digital engineering drawing v1.0 exists, but it is not a substitute f
 
 ## Exact continuation
 
-The latest Tab 16 design issue is the proposed **3.00 mm overall axial envelope** for the complete jewelry piece. This means total front-to-back depth from the foremost to rearmost surface, including all body, portrait, gemstone, relief, retention, and attachment projections. It is not a 3 mm insert thickness or a universal component gauge. It remains a proposal, not an approved final dimension.
+Rick has directed that the existing nominal body depths govern:
+- **120 mm Digital Construction Master:** 10.00 mm nominal body depth.
+- **80 mm Physical Jewelry Edition:** 6.67 mm nominal body depth.
 
-The proposal conflicts with the existing nominal architecture references (10.00 mm for the 120 mm prototype and 6.67 mm for the 80 mm mathematical derivative). Preserve those existing artifacts as baselines; do not silently compress or overwrite them.
+The 80 mm value was originally a 2:3 scale derivative; Rick has now explicitly adopted it as the nominal design baseline. The prior 3.00 mm proposal and exploratory 4–5 mm / 6 mm alternatives are historical only, not active design targets. Do not run the comparative-envelope study unless Rick reopens that question.
 
-**Next executable action:** create a comparative axial-envelope study—not a revised production model—covering 3.00 mm, 4.00–5.00 mm, and 6.00 mm total depth options. Prepare front-to-back section budgets for both active tracks, identify known dimensions versus allocations and unknowns, and account for the complete functional assembly. Do not invent metal gauges or stone/retention dimensions. Clarify whether the proposed target is intended to govern the 80 mm edition, the 120 mm master, or both before applying it as a constraint.
+**Next actions:**
+- **120 mm:** continue the editable 3D body architecture at 10.00 mm nominal depth. Preserve the validated prototype as the baseline and make subsequent changes as versioned derivatives.
+- **80 mm:** develop the coordinated physical-design architecture at 6.67 mm nominal depth. Resolve front/reverse sections, portrait retention, all ten gemstone settings, backing/perimeter construction, and bail/load path. Do not blindly scale minimum component dimensions.
+- For both tracks, record unknown dimensions explicitly and continue the mandatory engineering sequence.
 
-Both project tracks remain active. Refinement 03 remains the authorized front geometry. The existing 120 mm 10 mm prototype remains preserved. No fabrication approval is implied.
+Both tracks remain active. Refinement 03 remains the authorized front geometry. These nominal depths are design baselines, not structural certification or fabrication approval.
 
 ## TOUCHSTONE control
 The governing sequence is **RECOVER → VERIFY → RECOGNIZE → CONTINUE**.
@@ -108,3 +113,11 @@ Status: proposed and under evaluation; no geometry or CAD was changed. The 3.00 
 The next task is a comparative axial-envelope study for 3.00 mm, 4.00–5.00 mm, and 6.00 mm. It must show full front-to-back functional stack budgets for both active editions, label unknowns rather than inventing dimensions, preserve Refinement 03, and keep the current 120 mm prototype intact. The scope of the proposed envelope (80 mm, 120 mm, or both) must be clarified before it becomes a governing design constraint.
 
 This Tab 16 update supersedes earlier checkpoint continuation wording where it conflicts with this current next action.
+
+## Tab 16 decision — nominal body depths retained — 2026-11-30
+
+Rick explicitly directed use of the existing nominal body depths: **10.00 mm at 120 mm scale and 6.67 mm at 80 mm scale**. The 80 mm value, previously described as a mathematical scale derivative, is now adopted as the nominal design baseline by explicit user direction.
+
+The earlier 3.00 mm overall-envelope proposal and exploratory 4–5 mm / 6 mm alternatives are historical discussion only. The comparative-envelope study is cancelled as the next action unless Rick reopens the issue. No CAD or astronomical geometry was changed by this decision.
+
+Continue both active tracks at their respective nominal depths. The 120 mm prototype remains the preserved baseline; the 80 mm edition proceeds with coordinated engineering at 6.67 mm, without blindly scaling minimum physical sections. These values do not constitute structural certification or fabrication approval.
