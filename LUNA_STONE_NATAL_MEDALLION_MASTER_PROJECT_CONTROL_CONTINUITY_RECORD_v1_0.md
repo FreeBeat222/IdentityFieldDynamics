@@ -923,3 +923,45 @@ The corrected meshes establish geometric separation/topological integrity for th
 Integrate the corrected v0.3 Saturn–Neptune centers into a versioned ten-setting/body-stack assembly. Preserve the midpoint as a separate station datum and retain Refinement 03 as the immutable astronomical source. Then perform local section and retention analysis, adjacent-setting clearance checks, and integration against the 80 mm core-body and portrait-retention architecture. Keep the 120 mm digital master coordinated as a separate 1.5× representation. Do not treat mesh watertightness as structural validation and do not release for fabrication.
 
 **Current continuity rule:** Section 26 supersedes Section 25.5 and the prior interpretation of the 3.250 mm result. The next active task is body-stack integration using corrected v0.3 placement, followed by local section/retention and full-assembly interference analysis.
+
+
+---
+
+## 27. Tab 19 production update — corrected ten-setting interface assembly v0.2 — 2026-11-30
+
+### 27.1 Integrated source
+
+A new versioned ten-setting interface assembly was created from v0.1:
+
+- `Luna_Stone_Natal_Medallion_Ten_Setting_Interface_Assembly_v0.2.scad`
+- GitHub blob SHA: `89e51bf5402f42a6b2dc4ab317f92d5cdf3f8877`
+- Creation commit: `8c442a818d9473f2d724a794c50fa4515afc5e9f`.
+
+The eight unaffected settings retain their prior v0.1 positions and profile parameters. Saturn and Neptune now use the corrected Refinement 04 physical centers, 3.000 mm equal face-diameter study, 0.400 mm face gap, and 0.150 mm radial setting allowance. Their original Refinement 03 graphic envelopes remain reference geometry; the shared midpoint is not used as either stone center.
+
+### 27.2 Build verification
+
+OpenSCAD 2021.01 produced a simple 3D object. Trimesh verification found:
+- 10 connected components, corresponding to ten separate setting assemblies;
+- combined mesh watertight;
+- all ten components individually watertight;
+- consistent winding;
+- combined mesh volume approximately 153.044985 mm³;
+- bounds X −20.9318 to +19.3918 mm, Y −20.3969 to +19.0827 mm, Z −2.4830 to 0.0000 mm.
+
+The Saturn and Neptune components are separate and centered at approximately (−10.3409, +15.8918) mm and (−7.3101, +17.4327) mm, respectively, matching the Refinement 04-derived coordinates.
+
+Build report:
+`Luna_Stone_Natal_Medallion_Ten_Setting_Interface_Assembly_Build_Check_v0_2.md`
+
+GitHub commit: `0e11fc8b46fd098f6f6e219ef2d5a1eeecb86551`.
+
+### 27.3 Engineering boundary
+
+This is a ten-setting interface assembly only. The 80 mm structural core body, carrier, backing plate, perimeter return, portrait insert/retention, reverse-face architecture, and bail/load path are not integrated. Mesh integrity does not establish minimum wall adequacy, stone retention, structural safety, process capability, or fabrication readiness. The 3.000 mm Saturn–Neptune dimensions and the current nominal 0.120 mm radial setting wall / 0.080 mm axial lip remain exploratory.
+
+### 27.4 Current exact next action
+
+Integrate the versioned ten-setting interface layer with the 80 mm core-body architecture at the adopted **6.67 mm nominal core-body depth**. Do not treat 6.67 mm as the complete assembled maximum thickness; schedule projecting stones, settings, relief, and bail separately. The 80 mm component stack remains to be engineered without blindly scaling minimum physical sections from the 120 mm digital model. Portrait insert medium/thickness/edge/retention and bail/load-path inputs remain open. Coordinate the 120 mm digital master as a 1.5× representation, preserving separate physical engineering constraints.
+
+**Current continuity rule:** Section 27 supersedes Section 26.5's setting-integration task, which is now completed at the ten-setting interface layer. The next active task is integration with the 80 mm core-body architecture.
