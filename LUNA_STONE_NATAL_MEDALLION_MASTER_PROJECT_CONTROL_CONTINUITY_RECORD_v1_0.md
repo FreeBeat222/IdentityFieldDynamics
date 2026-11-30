@@ -685,3 +685,13 @@ The current 80 mm nominal core-body depth and its engineering boundaries are rec
 LUNA_STONE_NATAL_MEDALLION_80MM_CORE_BODY_ARCHITECTURE_BASIS_v0_1.md
 
 This supporting record is a design basis only. It does not establish a physical component stack or manufacturing dimensions.
+
+## APPROVED & AUTHORIZED — projecting features beyond nominal core depth — 2026-11-30
+
+Rick explicitly approved this governing dimensional interpretation:
+
+Gemstone projections, decorative reliefs, and bail projections may exceed the nominal core-body depths of 10.00 mm at 120 mm scale and 6.67 mm at 80 mm scale.
+
+The 10.00 mm and 6.67 mm values define the nominal core bodies only. They are not maximum finished-piece thickness limits. Projecting features do not require reducing the nominal core-body depth. The finished assembly's maximum axial dimension is governed by its actual combined geometry and is dimensioned separately.
+
+This approval authorizes the dimensional principle and relationship. It does not approve specific gemstone heights, setting profiles, relief heights, bail dimensions, materials, joints, tolerances, structural adequacy, or fabrication. Those details remain to be engineered from verified inputs. No astronomical geometry or Refinement 03 source geometry is changed.
