@@ -557,3 +557,20 @@ Updated session checkpoint:
 Required sequence includes full body architecture, dimensioned front/reverse/section views, portrait and inscription fit, individual engineering of all gemstone settings, material and assembly design, editable 3D model, geometry/interference checks, and—on the 80 mm physical path—specialist review and load/proof validation. Unresolved parameters remain visible as open inputs; required work is not silently skipped.
 
 **Control rule:** Do not suspend or demote either edition unless Rick explicitly changes scope.
+
+## 2026-11-30 — Medallion TOUCHSTONE checkpoint
+
+The authoritative medallion scope is **two concurrent active tracks**:
+- **80 mm physical-design development** — active; continue required engineering and validation.
+- **120 mm digital jewelry master** — active; continue editable 3D construction and its complete engineering package.
+
+This explicitly supersedes the earlier 2026-11-29 wording above that called the 80 mm edition a later derivative. That earlier priority statement is not current.
+
+**Current session checkpoint:**
+- [Luna Stone Natal Medallion Session Checkpoint — 2026-11-30](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_STONE_NATAL_MEDALLION_SESSION_CHECKPOINT_2026-11-30.md)
+- Blob SHA: `d2b507f0e2d9adc242f0bc6529124fc3af9f453b`
+
+The checkpoint preserves the mandatory engineering sequence, open-input policy, both active tracks, and exact continuation tasks. No new CAD geometry or engineering validation was produced during the TOUCHSTONE recovery exchange.
+
+**Control rule:** The assistant must not suspend, replace, defer, or reorder either track by inference. Required engineering steps may not be silently omitted. Unknown values remain explicit open design inputs. Continue only from verified artifacts and record completion only when supported by an artifact or verifiable result.
+
