@@ -182,3 +182,18 @@ Nominal face-circle diameters (80 mm edition / 120 mm digital edition):
 These are 2D SVG face-circle dimensions only. They are not calibrated stone sizes, purchase sizes, or seat diameters. Species, cut, actual face dimensions, total depth, girdle, pavilion/culet, crown profile, tolerance, and supplier data remain TBD. No stone species or cut has been inferred from the illustrative SVG rendering.
 
 **Current exact next action:** obtain actual candidate stone specifications and dimensioned profiles for all ten positions. If stones are not selected, request supplier options against the nominal face envelopes. After measured profiles are available, create per-stone 3D interface inputs and engineer seats, pavilion clearance, retention, adjacent-setting interfaces, and assembly/tool access. Prioritize Saturn–Neptune, Mercury–Venus, then Mars–Jupiter. Preserve Refinement 03 as immutable geometry.
+
+
+## Production update — ten custom stone manufacturing specification v0.1 — 2026-11-30
+
+Rick clarified that the stones are to be custom-created to the existing medallion geometry, not procured as commercially calibrated stones. The previously created procurement/input schedule is superseded for this purpose by a resolved custom manufacturing specification:
+- `Luna_Stone_Natal_Medallion_Ten_Custom_Stone_Manufacturing_Specification_v0.1.md`
+- Verified GitHub blob SHA: `6ff35a4193eaf04d5a304a305a79235d05434249`
+- Creation commit: `898ef040fa45efcd77f91bd4c96e55629f0006d0`; subsequent precision correction commit: `aed8c5834fcd018723ce6310e57a65850b7723dc`.
+- The final file was fetched back from GitHub; all ten planetary positions, cut/profile definitions, depth fields, and dimensional tolerances were checked.
+
+The specification preserves the assigned materials: Sun ruby; Moon cultured pearl; Mercury emerald; Venus diamond; Mars red coral; Jupiter yellow sapphire; Saturn blue sapphire; Uranus, Neptune, and Pluto black mother-of-pearl with gold planetary glyphs. It defines custom round-brilliant profiles for the five faceted stones, flat-backed cabochon profiles for pearl and coral, and engraved circular inlays for the three mother-of-pearl elements. Girdle and pavilion fields are explicitly marked not applicable where the material/profile has no conventional girdle or pavilion, with the corresponding edge/back geometry specified instead.
+
+The 80 mm face diameters remain the controlling physical dimensions. Diameter tolerance is ±0.020 mm; total-depth tolerance is ±0.030 mm; profile-height tolerance is ±0.020 mm; paired stones are matched within 0.010 mm. The 120 mm dimensions are digital-master equivalents only. Refinement 03 geometry was not changed.
+
+**Current exact next action:** translate the resolved stone profiles into individual 3D setting interfaces. Engineer seat/bearing dimensions, pavilion/culet clearances for the faceted stones, flat-back support and retention for pearl/coral/mother-of-pearl, metal wall/lip sections, and tool/assembly access. Prioritize Saturn–Neptune, Mercury–Venus, then Mars–Jupiter; complete all ten. First-article stone/profile validation and material/process qualification remain required before fabrication release. Continue 80 mm physical-design and 120 mm digital-master tracks in parallel.
