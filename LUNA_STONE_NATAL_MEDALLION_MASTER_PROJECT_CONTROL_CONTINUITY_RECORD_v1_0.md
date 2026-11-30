@@ -1026,3 +1026,47 @@ The 120 mm prototype's 8 × 12 × 2 mm lug pads at x=±13.33 mm, y=+53.00 mm are
 Resolve the portrait-placement authority before body integration. Compare the centered native-alpha candidate with the R1 shifted candidate against the reverse composition and provisional bail region. Keep insert medium/thickness and all retention parameters TBD until authoritative inputs exist. Establish a common reverse-face coordinate datum, then create a coordinated axial section through the portrait aperture and nearest front setting/pavilion interfaces. Only after that section study should the 6.67 mm core-body section allocation and integrated 80 mm CAD derivative proceed.
 
 **Current continuity rule:** Section 29 supersedes the Section 28 generic footprint/aperture/bail mapping task as the active checkpoint. Refinement 03 remains immutable. The ten-setting interface remains a separate verified layer. No 80 mm portrait placement, bail geometry, component gauge, or fabrication specification is approved by this update.
+
+
+---
+
+## 30. Tab 19 continuation — portrait placement comparative clearance audit — 2026-11-30
+
+Completed a direct source-geometry comparison of the centered native-alpha portrait candidate and the shifted reverse-map R1 candidate.
+
+Audit:
+- `LUNA_STONE_NATAL_MEDALLION_PORTRAIT_PLACEMENT_COMPARATIVE_CLEARANCE_AUDIT_v0_1.md`
+- Creation commit: `e83a782ebd6d672df634f74b5281c6aa5110449b`
+- Read-back blob SHA: `1080ac42dd20933676e4f35583d16b302424c582`
+
+### 30.1 Candidate placements
+
+Both candidates use the same native 2:3 portrait aperture envelope, approximately 35.56 × 53.40 mm at the 80 mm edition scale.
+
+- Candidate A: centered at (0,0).
+- Candidate B: R1 shifted upward approximately 3.75 mm in the plotted reverse-map SVG. The reverse-map note's 35-page-unit conversion gives 3.738 mm; the difference is plotting/drawing rounding.
+
+No portrait location was selected.
+
+### 30.2 Corrected schematic bail-tip clearance
+
+Direct measurement against the actual R1 SVG ellipse and dashed shoulder-tip coordinates gives:
+
+- Candidate A centered: approximately 5.349 mm to the nearest schematic shoulder tip.
+- Candidate B R1 shifted: approximately 1.770 mm to the nearest schematic shoulder tip.
+
+The R1 reverse-map note's earlier approximately 3.95 mm figure is not reproducible from its actual plotted ellipse and shoulder-tip coordinates. The audit records the discrepancy without rewriting the historical v0.1 map.
+
+These are schematic drawing distances only. The shoulder geometry is not a dimensioned lug, joint, structural boundary, or physical clearance.
+
+### 30.3 Inner dashed planning ring
+
+Calculated graphic gaps to the R1 SVG's inner dashed circle are approximately 11.417 mm for Candidate A and 7.667 mm for Candidate B. The inner ring is not a verified backing-plate or perimeter-return boundary; these values are not structural clearances.
+
+### 30.4 Current decision and next action
+
+The comparative geometry audit is complete, but portrait placement remains unresolved. Candidate A has greater separation from the schematic bail-tip references; Candidate B preserves the R1 reverse composition and lower inscription region but approaches the schematic shoulder tips more closely. Neither can be selected without actual structural boundaries.
+
+Next: establish the common 80 mm reverse-body datum; derive the backing-plate perimeter and perimeter-return inner edge; replace schematic bail shoulders with an explicitly provisional attachment envelope and load-path concept; overlay both portrait candidates and inscriptions; then construct an axial section through the portrait region and nearest front setting/pavilion interfaces. Keep insert medium, thickness, edge profile, retention, and all unapproved section dimensions TBD.
+
+Both the 80 mm physical design (6.67 mm nominal core depth) and 120 mm digital master (10.00 mm nominal core depth) remain active. Refinement 03 remains immutable and authoritative. No CAD geometry or portrait placement was changed by this audit.
