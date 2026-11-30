@@ -602,3 +602,44 @@ Create a **comparative axial-envelope study**, not a revised production model. S
 Do not invent component gauges to make a stack add up. Do not modify Refinement 03 or overwrite the existing 10 mm 120 mm prototype. Once the comparison exposes the real trade-offs, present the findings and obtain Rick's direction on which envelope(s) to carry forward and which edition(s) they govern.
 
 **Current continuity rule:** This Section 21 supersedes earlier next-action statements where they conflict with the current Tab 16 dimensional-envelope investigation. Earlier sections remain as dated historical records of their respective states. Both edition tracks remain active.
+
+
+---
+
+## 22. User direction — retain existing nominal body depths — 2026-11-30
+
+Rick has directed: **“Then USE the existing nominal body depths of 10 mm at 120 mm scale and 6.67 mm at 80 mm scale.”**
+
+This is the current dimensional direction and supersedes the comparative-envelope proposal in Section 21 as the active design task.
+
+### Governing nominal body-depth baselines
+
+| Edition | Nominal body depth | Current disposition |
+|---|---:|---|
+| 120 mm Digital Construction Master | 10.00 mm | Retain existing nominal architecture and prototype baseline |
+| 80 mm Physical Jewelry Edition | 6.67 mm | Adopt as the nominal body-depth baseline by explicit user direction |
+
+The 80 mm value originated as a 2:3 mathematical derivative of the 120 mm nominal 10.00 mm architecture. Rick has now explicitly directed that the existing 6.67 mm value be used for the 80 mm edition. It is therefore no longer merely an unselected comparison value; it is the governing nominal design baseline for that edition.
+
+### Superseded discussion
+
+The proposed 3.00 mm complete-piece envelope and exploratory 4–5 mm and 6 mm alternatives are not current design targets. Preserve that discussion as historical context only. Do not initiate a comparative axial-envelope study unless Rick reopens the question.
+
+### Implementation and engineering boundary
+
+1. Preserve the existing 120 mm prototype at its nominal 10.00 mm body depth; do not compress or replace it on account of the earlier 3 mm discussion.
+2. Use 6.67 mm as the nominal body-depth target for the 80 mm edition.
+3. Continue to distinguish nominal overall body depth from individual component gauges, stone projection, portrait insert thickness, and local relief/retention details.
+4. Coordinate the front carrier, backing, perimeter return, internal cavity, portrait retention, gemstone settings, reverse-face composition, and bail/load path within each edition's nominal depth.
+5. Do not assume every local feature or component has a proportional thickness merely because the overall nominal depth is scaled.
+6. The 6.67 mm 80 mm baseline is an explicit design direction, but its detailed section allocation and physical adequacy still require engineering development and specialist review. Neither nominal depth constitutes fabrication approval or structural certification.
+7. Refinement 03 remains the authorized front geometry. No astronomical coordinates or gemstone-to-planet assignments are changed by this dimensional decision.
+
+### Updated exact next action
+
+Resume the existing engineering sequence using the established nominal depths:
+- **120 mm:** continue the editable 3D body architecture at 10.00 mm nominal depth; preserve the validated prototype as the baseline and integrate subsequent geometry and functional layers through versioned changes.
+- **80 mm:** develop the coordinated physical-design architecture at 6.67 mm nominal depth, resolving front/reverse sections, portrait retention, all ten gemstone settings, backing/perimeter construction, and bail/load path without blindly scaling minimum component dimensions.
+- For both editions, maintain a task ledger and record unknown dimensions explicitly. Do not substitute another overall-depth target without Rick's direction.
+
+**Current control:** Section 22 supersedes Section 21's proposed comparative-envelope study and any conflicting continuation instruction. Both edition tracks remain active.
