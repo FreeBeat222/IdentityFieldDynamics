@@ -1146,3 +1146,24 @@ Before drafting an integrated 80 mm body CAD model:
 Keep the 120 mm digital master active at 10.00 mm nominal core depth as a separate 1.5× representation; do not scale minimum physical sections mechanically. Refinement 03 remains immutable and authoritative.
 
 **Current continuity rule:** Section 32 supersedes Section 31's generic structural-architecture action. The architecture topology is now documented; the next active task is controlled front/reverse datum unification and profile-led plan/axial coordination. No integrated body CAD or fabrication release is authorized by this update.
+
+
+## Section 33 — Front/reverse XY view transformation and ten-setting coordination
+
+**Date:** 2026-11-30  
+**Status:** Provisional coordinate-registration schedule created and read-back verified. Not a verified physical assembly datum or fabrication release.
+
+New artifact:
+- `LUNA_STONE_NATAL_MEDALLION_FRONT_REVERSE_XY_TRANSFORMATION_AND_COORDINATION_SCHEDULE_v0_1.md`
+- Creation commit: `fa48a86af9408258ec5e63edd994df5ce73994d8`
+- Read-back blob SHA: `0cfdc83e14446e0d5e09c74ab1d512b33812c4d0`
+
+The schedule defines the bail-up paired-face view convention and provisional 2D transform:
+- (x_r=-x_f)
+- (y_r=+y_f)
+
+All ten setting center coordinates from the verified v0.2 interface assembly were converted into the reverse-face datum. Both portrait candidates A and B are represented in that same XY frame. The transformation is a horizontal reflection for directly viewed opposite faces with the bail/crown at 12 o'clock; it preserves distances and does not define Z.
+
+**Verification boundary:** The available source set did not provide a keyed physical orientation mark or authoritative front/reverse assembly drawing to independently verify the physical view registration. Therefore the transform remains provisional until checked against physical keying or an authoritative assembly reference. No portrait placement was selected. No physical clearance or collision-free integration claim is made. No CAD geometry changed.
+
+**Current next action:** Obtain or confirm the portrait insert medium, actual outside contour, thickness, and edge profile; otherwise retain both portrait candidates and all insert parameters as TBD. Then produce a combined plan overlay using the common reverse XY frame, preserving the provisional-transform warning, and use actual stone/insert profiles for the axial section. Only after those profiles and orientation keying are confirmed should the backing, carrier, perimeter-return, and bail-joint geometry be dimensioned. Maintain the 80 mm 6.67 mm core-depth control and separate 120 mm 10.00 mm digital track; do not scale minimum physical sections mechanically.
