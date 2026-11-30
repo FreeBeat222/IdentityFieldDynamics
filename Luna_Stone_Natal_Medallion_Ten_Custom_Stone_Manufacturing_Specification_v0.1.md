@@ -45,7 +45,7 @@ All dimensions below are millimetres. Percentages are proportions of the nominal
 | Position | Material / identity | Nominal face D | Cut / face form | Crown or dome height | Girdle / perimeter | Pavilion / back profile | Total depth | Finished D tolerance |
 |---|---|---:|---|---:|---|---|---:|---:|
 | Sun | Ruby | 3.9058 | Round brilliant, 57-facet pattern | Crown 15% D = 0.586 | Continuous faceted girdle, 3% D = 0.117 axial thickness | Conical pavilion, 43% D = 1.680; culet 1% D | 61% D = 2.383 | ±0.020 |
-| Moon | Cultured pearl | 3.9058 | Round, low-domed cabochon; flat-backed | Dome 20% D = 0.781 | No mineral girdle; polished peripheral bearing land, radial width 4% D = 0.156 | Flat, un-drilled back; no pavilion | 55% D = 2.148 | ±0.020 |
+| Moon | Pearl | 3.9058 | Round, low-domed cabochon; flat-backed | Dome 20% D = 0.781 | No mineral girdle; polished peripheral bearing land, radial width 4% D = 0.156 | Flat, un-drilled back; no pavilion | 55% D = 2.148 | ±0.020 |
 | Mercury | Emerald | 2.7899 | Round brilliant, 57-facet pattern | Crown 15% D = 0.418 | Continuous faceted girdle, 3% D = 0.084 axial thickness | Conical pavilion, 43% D = 1.200; culet 1% D | 61% D = 1.702 | ±0.020 |
 | Venus | Diamond | 2.7899 | Round brilliant, 57-facet pattern | Crown 15% D = 0.418 | Continuous faceted girdle, 3% D = 0.084 axial thickness | Conical pavilion, 43% D = 1.200; culet 1% D | 61% D = 1.702 | ±0.020 |
 | Mars | Red coral | 3.3479 | Round, domed cabochon; flat-backed | Dome 25% D = 0.837 | No faceted girdle; polished rounded edge band, radial width 5% D = 0.167 | Flat back; no pavilion | 60% D = 2.008 | ±0.020 |
@@ -73,7 +73,7 @@ The above is the controlled custom design profile. It is not a claim that the fi
 
 ### 3B. Moon — pearl profile
 
-Create a near-round cultured pearl cabochon from a pearl blank, with a polished 20% D low dome and a flat, un-drilled back. Preserve continuous nacre over the finished crown; do not grind through the nacre layer. The peripheral bearing land is 4% D radial width and is polished, not faceted. No pavilion and no conventional mineral girdle apply. Total depth is 55% D. Reject a blank that cannot meet the finished roundness and depth tolerances without compromising nacre integrity.
+Create a near-round pearl cabochon from a pearl blank, with a polished 20% D low dome and a flat, un-drilled back. Preserve continuous nacre over the finished crown; do not grind through the nacre layer. The peripheral bearing land is 4% D radial width and is polished, not faceted. No pavilion and no conventional mineral girdle apply. Total depth is 55% D. Reject a blank that cannot meet the finished roundness and depth tolerances without compromising nacre integrity.
 
 ### 3C. Mars — red coral profile
 
