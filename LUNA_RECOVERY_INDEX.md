@@ -505,3 +505,20 @@ For medallion work, use the dedicated project checkpoint rather than the older g
 **Medallion next action:** Map the usable reverse-face area on the 80 mm body from the actual backing plate, perimeter return, structural carrier, and two bail shoulders; then determine portrait crop/layout candidates from the measured envelope.
 
 This project-specific pointer does not replace or rewrite the general Recovery Machine checkpoint above.
+
+
+### Medallion project continuation — 2026-11-29 update
+
+The latest medallion control record supersedes v0.7:
+- [Master Project Control & Continuity Record v0.8](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_STONE_NATAL_MEDALLION_MASTER_PROJECT_CONTROL_CONTINUITY_RECORD_v0_8.md)
+- Blob SHA: `b84202306bd3fda820bf8dc74610e73b274f9934`
+
+Current reverse-face map:
+- [Reverse-Face Envelope Map v0.1 (R1)](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/Luna_Stone_Natal_Medallion_Reverse_Face_Envelope_Map_v0.1.svg)
+- Notes: [Reverse-Face Envelope Map v0.1](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/Luna_Stone_Natal_Medallion_Reverse_Face_Envelope_Map_v0.1.md)
+
+Current session checkpoint was updated:
+- [Medallion Session Checkpoint — 2026-11-29](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_STONE_NATAL_MEDALLION_SESSION_CHECKPOINT_2026-11-29.md)
+- Blob SHA: `2cddadd6074f09f3930fb00f33991c0004114894`
+
+**Next medallion action:** Dimension the actual reverse structural body: backing-plate edge, perimeter return, carrier footprint, and two bail-lug footprints. Then test R1 and an alternate portrait/inscription layout against those measured boundaries.
