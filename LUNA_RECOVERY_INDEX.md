@@ -623,3 +623,17 @@ The session checkpoint was updated to include this schedule and the current engi
 - Blob SHA: `9c643e570fb0e09f3388ec55720f11440fde59f3`
 
 **Current next action:** obtain actual candidate stone specifications and dimensioned profiles for all ten positions; then build per-stone 3D interface inputs and engineer seats, pavilion clearance, retention, adjacent-setting interfaces, and assembly/tool access. Prioritize Saturn–Neptune, Mercury–Venus, then Mars–Jupiter. Preserve Refinement 03 as immutable geometry.
+
+
+## Current medallion engineering state — custom ten-stone specification — 2026-11-30
+
+Rick clarified that the medallion stones are to be custom-created to the existing face geometry, not selected from commercial stock. The controlling specification is:
+- [Ten Custom Stone Manufacturing Specification v0.1](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/Luna_Stone_Natal_Medallion_Ten_Custom_Stone_Manufacturing_Specification_v0.1.md)
+- Verified blob SHA: `6ff35a4193eaf04d5a304a305a79235d05434249`
+- Final read-back verification: successful; all ten positions and required geometry/tolerance fields checked.
+
+The specification preserves the assigned materials and resolves the profiles: ruby, emerald, diamond, yellow sapphire, and blue sapphire use a common scaled round-brilliant architecture; pearl and red coral use specified flat-backed cabochon profiles; Uranus, Neptune, and Pluto use black mother-of-pearl circular inlays with gold planetary glyphs. Conventional girdle/pavilion fields are explicitly marked not applicable for non-faceted materials and replaced by dimensioned edge/back profiles. Physical 80 mm face diameters govern; 120 mm values are digital equivalents only. Diameter tolerance ±0.020 mm; total-depth tolerance ±0.030 mm; profile-height tolerance ±0.020 mm; paired-stone diameter matching within 0.010 mm.
+
+The previous instruction to obtain commercial stone candidates is superseded. Refinement 03 remains immutable.
+
+**Current exact next action:** engineer the individual 3D stone-setting interfaces from the resolved profiles: seats/bearings, pavilion/culet clearance, flat-back support and retention, metal wall/lip sections, adjacent-setting clearances, and tool/assembly access. Prioritize Saturn–Neptune, Mercury–Venus, then Mars–Jupiter; complete all ten. First-article profile validation and material/process qualification remain required before fabrication release. Both 80 mm physical-design and 120 mm digital-master tracks remain active.
