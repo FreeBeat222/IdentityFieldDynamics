@@ -384,30 +384,31 @@ These limitations are intentionally explicit. They prevent a documented intentio
 
 **Current next executable step:** audit and retrieve the exact Luna v2.4 geometric master and its approved editable construction, then define the machine-readable chart-data schema against that verified reference.
 
+## 14. The Natal Jewelry Accuracy Principle
 
-## 14. Birth-data uncertainty and independent acceptance testing
+**Birth data are inputs, not proof of chart accuracy.** The system must not infer certainty merely because a date, time, and birthplace have been supplied. Birth-data intake initiates verification; it does not certify the chart.
 
-**Birth data are inputs, not proof of chart accuracy.** The engine must not infer certainty merely because a date, local time, and birthplace have been supplied.
+Before construction, the system must establish and preserve:
 
-The Chart Engine must capture, preserve, and expose:
+1. **Birth-data provenance** — the source of each date, time, and birthplace field; whether it is documented, recalled, rounded, estimated, or unknown; and the source artifact or record supporting it.
+2. **Time accuracy** — whether the recorded birth time is exact, rounded, estimated, or uncertain; its stated precision; and any known uncertainty interval. An approximate time must never silently become an exact time.
+3. **Historical time-zone verification** — the applicable historical time-zone identifier and rules for the birthplace and birth date, the UTC offset in force, and any daylight-saving or other civil-time adjustments. Preserve the conversion method and evidence.
+4. **Chart conventions** — zodiac convention, house system, coordinate conventions, ephemeris or calculation source and version, and all calculation settings. Placidus is the project default unless another house system is explicitly selected and recorded.
+5. **Independent chart verification** — independently cross-check planetary positions, Ascendant, Midheaven, and all twelve house cusps against a reliable independent calculation or source. Record the source, method, precision, discrepancies, and validation result.
+6. **Uncertainty disclosure and impact analysis** — identify unresolved uncertainty and determine which downstream outputs it can affect. Birth-time uncertainty may materially affect the Ascendant, Midheaven, house cusps, house assignments, aspect relationships involving angles, and the resulting jewelry geometry. Do not conceal these effects behind a polished presentation.
 
-- **Provenance:** source of each birth-data field and whether it is documented, recalled, rounded, estimated, or unknown.
-- **Time precision and uncertainty:** exact recorded precision and any known uncertainty interval; never silently treat an approximate time as exact.
-- **Historical civil-time resolution:** birthplace coordinates or location basis, historical time-zone identifier/rules, UTC offset applicable on the birth date, and daylight-saving or other civil-time adjustments.
-- **Chart conventions:** zodiac convention, house system, ephemeris/calculation source and version, coordinate conventions, and all relevant settings. Placidus remains the project default unless a different system is explicitly selected and recorded.
-- **Independent verification:** planetary longitudes, ASC, MC, and all twelve house cusps must be cross-checked against a reliable independent calculation or source.
-- **Impact analysis:** uncertainty must be propagated to affected outputs. Birth-time uncertainty can materially affect ASC, MC, house cusps, house assignments, and dependent jewelry geometry.
-
-### Required uncertainty behavior
+### Required system behavior
 
 **NO UNVERIFIED INPUT MAY SILENTLY BECOME VERIFIED OUTPUT.**
 
-Every source value, assumption, conversion, calculation, and derived value must have provenance and a validation state. The engine must retain unresolved uncertainty, report its downstream impact, and block or qualify affected validation gates. It must not manufacture precision or hide uncertainty in a polished presentation.
+Every source value, assumption, time-zone conversion, calculation, and derived value must carry provenance and an explicit validation state. The system must preserve uncertainty, report its downstream impact, and block or qualify affected validation gates. It must not manufacture precision, silently substitute assumptions, or present uncertain chart features as certain.
 
-### Accuracy claims and acceptance
+Where uncertainty can be bounded computationally, the system should calculate and report the range of possible affected chart values and identify which jewelry features remain stable and which are conditional. Where it cannot be bounded reliably, the system must say so and withhold the affected accuracy claim.
+
+### Accuracy certification and release condition
 
 **NO MEDALLION MAY BE CERTIFIED AS GEOMETRICALLY ACCURATE UNTIL ITS SOURCE DATA, CALCULATIONS, AND CONSTRUCTION HAVE PASSED THEIR RESPECTIVE VALIDATION GATES.**
 
-The project will not promise perfection until the Production Engine has passed independent test cases, including the Luna reference case and Rick's independent test case. Passing those cases is necessary evidence, not proof of infallibility; claims must remain bounded by the tested conventions, inputs, tolerances, and construction revision.
+The project will not promise perfection until the Production Engine has passed independent test cases, including the Luna reference case and Rick's independent test case. Passing those cases is necessary evidence, not proof of infallibility. All accuracy claims must remain bounded by the tested inputs, conventions, calculation methods, tolerances, and construction revision.
 
-The intended one-input user experience—verified birth data entering one repeatable process—must not conceal the verification work required to establish that the birth data and chart are reliable. Birth-data intake initiates verification; it does not certify the chart.
+The intended user experience remains simple: one set of birth data enters one repeatable process. That simplicity must not conceal the verification work required to establish whether the data and resulting chart are reliable.
