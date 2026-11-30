@@ -347,8 +347,7 @@ Interpretation:
 - Both pairs overlap in Concept 01.
 - Refinement 01 resolves the graphic-envelope overlap for both pairs.
 - Mercury–Venus receives a further small position adjustment in Refinement 02; Refinement 03 preserves it.
-- Saturn–Neptune centers/envelopes remain unchanged from Refinement 01 through Refinement 03.- Individual planetary glyphs are retained.
-- Concept 01's aspect network uses distinct chart-marker coordinates for some endpoints, separate from the jewelry-setting centers. The refinements reroute aspect lines to the gemstone-setting boundaries. These coordinate roles must remain distinct.
+- Saturn–Neptune centers/envelopes remain unchanged from Refinement 01 through Refinement 03.- Individual planetary glyphs are retained.- Concept 01's aspect network uses distinct chart-marker coordinates for some endpoints, separate from the jewelry-setting centers. The refinements reroute aspect lines to the gemstone-setting boundaries. These coordinate roles must remain distinct.
 - The recovered TAB 2 passage explains the Mercury–Venus design decision and confirms natal longitudes were not changed.
 - No independent written rationale for the Saturn–Neptune refinement was recovered in this comparison. Do not invent one.
 - Saturn–Neptune's +0.4346-unit clearance is only a 2D SVG measurement, not a physical manufacturing clearance or structural certification.
@@ -698,7 +697,6 @@ This approval authorizes the dimensional principle and relationship. It does not
 
 ## Saturn–Neptune midpoint datum alternate-layout study — 2026-11-30
 Rick approved the concept of using the midpoint of the original Saturn and Neptune station coordinates as their fixed shared reference datum, with the two physical stones moved outward by equal distances in opposite directions along their original center-to-center axis. This is an alternate physical layout only; Refinement 03 remains immutable.
-
 The source SVG and the existing parametric 3D interface SCAD were retrieved from Library in this session. The original centers are Saturn (604.73, 520.63) and Neptune (642.20, 501.58) SVG units. Their midpoint is (623.465, 511.105), equivalent to (−8.82546, +16.66225) mm in the 80 mm physical XY system. Original center distance is 2.93179 mm; the Saturn-to-Neptune unit vector is (+0.891410, +0.453199).
 
 An exploratory alternate CAD study was created with provisional parameters: equal 3.000 mm face diameters, 0.400 mm clear face gap, equal outward displacement 0.23410 mm from the midpoint, and 0.150 mm radial setting allowance. Resulting centers: Saturn (−9.03414, +16.55615) mm; Neptune (−8.61677, +16.76835) mm. These are study values, not final approved stone or metal dimensions. The midpoint remains a separate astronomical reference datum; physical gemstone centers no longer coincide with it.
@@ -1048,7 +1046,6 @@ No portrait location was selected.
 ### 30.2 Corrected schematic bail-tip clearance
 
 Direct measurement against the actual R1 SVG ellipse and dashed shoulder-tip coordinates gives:
-
 - Candidate A centered: approximately 5.349 mm to the nearest schematic shoulder tip.
 - Candidate B R1 shifted: approximately 1.770 mm to the nearest schematic shoulder tip.
 
@@ -1412,3 +1409,61 @@ The portrait enamel must be treated as a separately manufactured, repeatedly fir
 Retrieve and inspect the full-resolution portrait source and native-alpha boundary artifacts; establish the actual intended image area independently of the provisional overlay scale; then develop a dimension-neutral section concept for the enamelled support, protected perimeter, support shoulder, and non-face-loading retention principle. In parallel, compare candidate support/enamel material systems using enamel-specific expansion and firing data. Do not choose an alloy, insert dimensions, portrait placement, or final retention design until the evidence supports a proposal for Rick's review.
 
 **Continuity rule:** Section 41 supersedes Section 40's assumption that an external specialist response is the next required action. Luna is authorized to carry out the technical investigation directly. External specialist input may be sought later for independent workshop validation, but it is optional and not a blocker. The consultation brief remains a future validation instrument.
+
+---
+
+## Section 42 — Tab 21 portrait source verification and enamel insert interface architecture — 2026-11-30
+
+The selected portrait source, native-alpha derivative, and row-boundary data were retrieved from the Library and directly verified.
+
+### 42.1 Portrait source verification artifact
+
+- `LUNA_STONE_NATAL_MEDALLION_PORTRAIT_SOURCE_AND_NATIVE_ALPHA_VERIFICATION_v0_1.md`
+- Creation commit: `f3a7efc5e1cad317c290ce7b9effc819d1e7034b`
+- Read-back blob SHA: `28462b7a5961cc40bf957ec1fde49672630d41ea`
+- Full GitHub read-back completed; key hashes and verification claims checked.
+
+Verified source:
+- `Luna Crowned (CLOSEUP).png`, 1024 × 1536 RGB, 2,822,632 bytes.
+- SHA-256: `334606660831aa28adbedb57b16149403b1b3d1b773e1b3f636d0e9955ae0b46`.
+
+Verified native-alpha derivative:
+- `portrait_oval_candidate_native.png`, 1024 × 1536 RGBA, 2,451,669 bytes.
+- SHA-256: `4bbcc2075ecf8e57e97e65b63f41b7a30fc20c81acb59c92174445603a015b82`.
+- The duplicate `portrait_oval_candidate_native(1).png` has the same SHA-256 and byte size; both Library copies are byte-identical.
+- RGB pixels within the opaque alpha region match the original RGB source exactly.
+- Binary alpha mask: 1,235,176 opaque pixels; all 1,536 rows contain one continuous opaque run; maximum row span 1,024 px on rows 734–801; minimum span 36 px on rows 0 and 1535; row-boundary midpoint x=511.5 px.
+- The 1,536-row CSV `portrait_oval_candidate_alpha_row_boundaries_v0_1.csv` was compared against the alpha channel and matched on every row.
+
+The alpha contour is an artwork boundary only. It is not the enamel boundary, manufactured support outline, edge allowance, or retention boundary. The existing 35.56 × 53.34 mm scale remains a coordination assumption.
+
+### 42.2 Enamel interface architecture study
+
+- `LUNA_STONE_NATAL_MEDALLION_ENAMEL_INSERT_INTERFACE_ARCHITECTURE_STUDY_v0_1.md`
+- Creation commit: `d3365acb36147d95e24a313344e12ab5af85a569`
+- Read-back blob SHA: `7ffb1eafa475199d4f704f453a790fde3288612b`
+- Full GitHub read-back completed and inspected.
+
+The study establishes a dimension-neutral functional separation:
+1. Enamelled portrait plate: metal support, front portrait enamel, reverse counter-enamel, and a candidate peripheral metal land.
+2. Precious-metal receiving structure: support shoulder, protective perimeter wall, and mechanical retention engaging the metal support rather than the enamel face/edge.
+
+**New design principle:** keep the artwork boundary, enamel boundary, manufactured support boundary, and mechanical retention boundary distinct. The current native-alpha mask reaches the full image width across a central band. If the enamel image reaches the support's outer edge, a retaining lip risks loading/chipping the enamel. The preferred architecture therefore investigates a metal support perimeter extending beyond the enamel image, providing a bare-metal retention land. No margin width is assigned.
+
+This is a functional hypothesis, not an approved interface design. No dimensions, alloy, enamel formulation, support gauge, seat, retaining lip, clearance, or retention method has been selected.
+
+### 42.3 Current controls
+
+- Enamel remains the sole selected portrait medium; all competing portrait media remain CLOSED.
+- Painted portrait enamel remains the leading process pathway, not a final process selection.
+- Refinement 03 remains immutable and authoritative.
+- Both portrait placements A and B remain unselected.
+- The 35.56 × 53.34 mm overlay remains coordination-only.
+- The 80 mm / 6.67 mm physical track and 120 mm / 10.00 mm digital track remain separate.
+- No CAD geometry changed. No integrated CAD, procurement, expenditure, or fabrication is authorized.
+
+### 42.4 Current exact next action
+
+Develop a candidate support/enamel material-system comparison using enamel-specific thermal-expansion and firing data. In parallel, prepare a dimension-neutral section diagram distinguishing artwork, enamel, support plate, counter-enamel, bare-metal retention land, support shoulder, protective wall, and retaining feature. Preserve all material and dimensional choices as OPEN pending evidence and Rick's approval.
+
+**Continuity rule:** Section 42 supersedes Section 41's source-retrieval and preliminary interface-description actions. The selected source and alpha contour are now retrieved and verified, and the first interface architecture principle is documented. The active work is now material-system comparison and section-architecture development.
