@@ -155,6 +155,48 @@ A conjunction is a meaningful chart relationship and should be visually legible 
 
 The same general rule applies to any future close planetary placements: solve physical setting clearance through controlled setting dimensions and documented layout accommodations, not by falsifying chart coordinates.
 
+
+### General Conjunction and Close-Placement Accommodation Procedure
+
+The Mercury–Venus and Saturn–Neptune conjunctions in the Luna Stone chart are chart-specific instances. Their particular planetary pairs, positions, and resulting layouts are not universal templates. The engineering method used to prevent physical overlap while preserving chart geometry is a reusable production procedure applicable to any natal chart.
+
+This procedure applies whenever two or more planetary settings, glyphs, aspect routes, labels, or other physical elements are sufficiently close that the intended jewelry architecture may produce a collision, inadequate clearance, or loss of legibility. Do not assume that every conjunction requires the same treatment, or that every close placement is an astrological conjunction.
+
+**Governing rule: Astronomical geometry is immutable; jewelry architecture is adaptable.**
+
+1. **Detect**
+   - Identify close planetary angular separations from the locked chart data.
+   - Determine whether proposed gemstone, glyph, and bezel footprints physically overlap or violate required clearances.
+   - Evaluate available circumferential and radial space.
+   - Check potential conflicts with ring boundaries, labels, aspect routes, and neighboring settings.
+2. **Calculate**
+   - Establish candidate gemstone and bezel dimensions from the selected materials and manufacturing constraints.
+   - Calculate minimum clearances using actual object footprints, not merely center-point spacing.
+   - Identify all affected geometry, text, settings, and aspect routes.
+   - Record the constraints and tolerances used.
+3. **Accommodate**
+   - Reduce gemstone or bezel dimensions where technically and aesthetically appropriate.
+   - Arrange close settings as adjacent paired features where feasible, without merging distinct planetary identities.
+   - Evaluate controlled radial staggering or other explicitly permitted layout adjustments when adjacency is insufficient.
+   - Reassess available ring and aspectarian dimensions if necessary.
+   - If no valid layout satisfies the constraints, reject the layout and escalate for architecture review rather than forcing a collision or distorting the chart.
+4. **Preserve**
+   - Never alter natal planetary longitudes to solve a jewelry-engineering problem.
+   - Never misrepresent zodiac or house placement, chart angles, or aspect relationships.
+   - Never omit or falsify an aspect connection to make the layout easier.
+   - Preserve the distinction between chart coordinates and any physical setting-layout accommodation.
+   - Document every accommodation, its reason, its dimensions, and its effect on the physical layout.
+5. **Verify**
+   - Test setting-to-setting, setting-to-ring, setting-to-label, and setting-to-route clearances.
+   - Confirm each planet remains separately identifiable and correctly represented.
+   - Confirm aspect lines terminate at the correct physical setting boundaries.
+   - Re-render from the revised editable construction and inspect it against the locked chart data and geometric master.
+   - Record pass/fail results and unresolved issues. A visual impression alone is not a clearance calculation.
+
+The Luna Mercury–Venus and Saturn–Neptune settings are reference cases for testing this general procedure. Their specific dimensions, pairings, offsets, or accommodations must not be hard-coded as universal rules. Each new chart requires its own collision analysis and documented solution.
+
+The procedure is reusable; the spatial problem and its solution are chart- and design-dependent. The chart defines where the planets are. The jewelry engineer determines how to construct the settings around those positions without changing them.
+
 ## 7. Deterministic construction workflow
 
 ### Phase A — Source acquisition and data lock
