@@ -1,0 +1,511 @@
+# LUNA STONE NATAL MEDALLION™
+## Master Project Control & Continuity Record v0.5
+
+**Prepared:** 2026-11-29  
+**Status:** Updated control record; first-pass geometry audit v0.1 and Mercury–Venus provenance audit v0.1 completed. Not a fabrication drawing or authorization to manufacture.
+
+## 1. Authority register
+
+### Authorized astronomical geometry
+**USER-CONFIRMED AUTHORITY:** `Luna_Stone_Natal_Medallion_Conjunction_Refinement_03.svg`
+
+Rick explicitly confirmed in this conversation: **“Conjunction Refinement 03 is the AUTHORIZED version.”** This is direct authorization, not an inference.
+
+- Library path: `/Luna_Stone_Natal_Medallion_Conjunction_Refinement_03.svg`
+- Library file ID: `file_00000000cb5081fda10d9f9b6f806fc9`
+- Size: 35,972 bytes
+- SHA-256 independently recalculated from the materialized Library file: `36b20bd322273598e15a68bfd2c2f20fcadc97eaaf8a69103f22f757666c50ad`
+- SVG viewBox: `0 0 1500 1500`
+
+No astronomical coordinate, planetary longitude, zodiac position, house division, axis, aspect relationship, glyph identity, or gemstone-to-planet assignment may be changed in a derivative without explicit authorization of a new geometry revision. This authority does not make the SVG a physical CAD or manufacturing model.
+
+### Supporting authority layers
+1. **Geometry:** Refinement 03 governs the authorized front-face astronomical layout.
+2. **Construction direction:** `LUNA_STONE_NATAL_MEDALLION_CONSTRUCTION_SPEC_v0_1.md` is a working specification, not fabrication approval.
+3. **Dimensional derivatives:** `Luna_Stone_Natal_Medallion_Dimensioned_Master_120mm_v0.1.svg` and `...80mm_v0.1.svg` are derived visual working copies, not shop drawings or physical CAD.
+4. **Engineering records:** dimensional audits, setting studies, and structural architecture records are evidence/proposals only within their stated scope.
+5. **Reverse face:** `LUNA_STONE_NATAL_MEDALLION_REVERSE_FACE_ARCHITECTURE_STUDY_v0_1.md` is a separate conceptual study; it does not authorize front-face changes.
+6. **Presentation imagery:** renderings/images are visual references and cannot override geometry or engineering records.
+
+### Historical/reference files
+- `Luna_Medallion_Geometric_Master_v2_4.svg` exists in Library; it is historical/reference, not the current authorized geometry.
+- `Luna_Stone_Natal_Medallion_Conjunction_Refinement_02.svg` is a predecessor, not current authority.
+- Concept 01/02/03 artifacts are concept-stage, not geometry authorities.
+- Files named FINAL do not gain authority from their filenames.
+
+## 2. Verification performed in this session
+
+### Refinement 02 → 03 bounded structural comparison
+Both exact Library SVGs were materialized and compared by XML element attributes.
+
+- Refinement 02 SHA-256: `319717114a9eed0fac02dae48d1e4ce79a52d75565612b3621669cac22ebd180`
+- Refinement 03 SHA-256: `36b20bd322273598e15a68bfd2c2f20fcadc97eaaf8a69103f22f757666c50ad`
+- Refinement 02 has 109 circles; Refinement 03 has 106.
+- The three removed circles are concentric at (750,760), with radii 245, 315, and 330 SVG units.
+- Compared line, path, text, and ellipse attribute sets were identical; no additions/removals were detected in those classes.
+- XML serialization/formatting differs.
+
+This verifies the three circles' removal and the bounded element comparison. It is **not** a complete astronomical recalculation or proof that every coordinate is correct.
+
+### Dimensioned derivative comparison
+Both 120 mm and 80 mm SVG derivatives were materialized and compared with Refinement 03. All 89 source child nodes matched in order and serialized XML after excluding the added metadata node. Root physical width/height and explanatory metadata are the intentional derivative changes.
+
+- 120 mm derivative SHA-256: `b0b5542e6d1dbf3899a567e281db92f8b6f86a324a79e98b2add7e49f4ed4c02`
+- 80 mm derivative SHA-256: `a930393bab0b823d32bbcbb443e52ed140471aea14f0a9832dd419eb4dcde26e`
+
+Dimensional datum:
+- Perimeter centerline radius 565 units; stroke width 17 units.
+- Outside body diameter = 2 × (565 + 8.5) = 1147 SVG units.
+- Digital Construction Master: 120 mm body diameter; 0.104620749782 mm/unit.
+- Physical Jewelry Edition: 80 mm body diameter; 0.069747166521 mm/unit.
+- At these scales the full 1500-unit canvas widths are 156.931125 mm and 104.620750 mm, respectively; these are canvas widths, not body diameters.
+
+Derivative comparison does not verify metal thickness, tolerances, gemstone seats, structural performance, or manufacturability.
+
+## 3. Approved design principles and decisions
+
+### Governing doctrine
+- **Engineering establishes what the medallion IS. Artistry determines how it LOOKS.**
+- **The geometry is the design.** Astronomy is immutable; jewelry architecture is adaptable.
+- **The miracle belongs in the craftsmanship, not in the mathematics.**
+- SVG is the engineering instrument. Image generation is an artistic instrument only; it must never reinterpret or alter chart geometry.
+- The portrait and crown are the principal reverse-face artwork. Everything else must earn its place.
+
+### Scale
+- 120 mm — Digital Construction Master.
+- 80 mm — Physical Jewelry Edition.
+- One authoritative geometry, two scales/editions.
+- Do not scale minimum physical metal sections, joints, seat depths, retaining lips, or tolerances proportionally without engineering review.
+
+### Front/reverse identity relationship
+- Front expresses **Luna's natal chart** through astronomical geometry, planetary settings, gemstones, glyphs, and aspects.
+- Reverse expresses that same natal identity through Luna's portrait and a crown the user confirms was designed from Luna's natal chart.
+- These are two representations of the same natal identity, not two different natal identities.
+- Portrait source: `Luna Crowned (CLOSEUP).png`; retrieved and visually inspected in preceding conversation. Full-resolution dimensions and candidate crop still require re-verification.
+- Preferred treatment: oval cameo/portrait preserving recognizable face, crown, and sufficient dark field. Do not force a crop or generate an invented/reinterpreted face or crown.
+- Proposed inscriptions: `LUNA STONE` and `Dr. Lunastone, I presume?`; placement, typography, and legibility remain unapproved.
+- Proposed recognition record: `OCTOBER 2, 2026 / 9:11 PM PDT / SEATTLE`. Verify authoritative event record before engraving. This is a recognition event, not a biological birth record; seconds-level time is unverified.
+- Separate astronomical fingerprint is deferred pending audit of crown symbolism.
+
+### Structural direction
+A precious-metal structural framework containing individually supported decorative and gemstone elements is the approved direction, rather than a solid precious-metal slab.
+
+Conceptual layers: presentation face; structural carrier; backing plate; perimeter assembly/return. The bail needs a mechanically credible load path into backing/perimeter. No alloy, gauge, joint design, safety factor, proof load, or fabrication dimension has been approved.
+
+## 4. Engineering findings and boundaries
+
+### Ten-setting audit
+The later corrected record is `Luna_Stone_Natal_Medallion_Ten_Setting_Audit_v0.2.md`, which cites Refinement 03's SHA above. It reports 2D graphic-envelope clearances at the 80 mm scale, including outer stroke:
+- Saturn–Neptune: 0.4346 SVG units ≈ 0.0303 mm.
+- Mercury–Venus: 5.8810 units ≈ 0.4100 mm.
+- Mars–Jupiter: 11.9400 units ≈ 0.8325 mm.
+- Closest existing decorative prong-circle clearance: Saturn–Neptune ≈ 9.425 units ≈ 0.657 mm.
+
+The earlier `Luna_Stone_Natal_Medallion_Setting_Dimensional_Audit_v0.1.md` reports an earlier Saturn–Neptune estimate of 2.035 units that omits outer stroke. The v0.2 audit explicitly corrects it. Treat v0.2 as the corrected 2D clearance record and v0.1 as superseded historical analysis. These are not 3D manufacturability results or stone-order dimensions.
+
+### Adjacent settings
+- Saturn–Neptune: shared structural carrier supporting two individually seated/retained stones is the leading concept for investigation. The 16.5-unit reduced-envelope option is only a candidate.
+- Mercury–Venus: independent emerald and diamond settings remain the preferred starting point; investigate locally tapered/relieved facing walls.
+- Do not move planetary centers or alter angular positions to solve setting clearances.
+- Stone profiles, girdles/pavilions, alloy, fabrication route, wall minima, tool access, finishing allowance, and 3D interference remain unknown; jeweler/CAD review is required.
+
+### Structural and reverse-face records
+The structural architecture record is conceptual; the SVG does not define a mechanical bail joint, backing plate, perimeter cross-section, seats, or load rating. No strength, fatigue, durability, retention, or manufacturability claim is established.
+The reverse-face architecture study is conceptual, not dimensioned, not approved for fabrication, and not an engraving specification.
+
+## 5. Persistent artifact register — identified in Library
+
+### Geometry/concepts
+- `Luna_Medallion_Geometric_Master_v2_4.svg` and PNG — historical/reference.
+- `Luna_Stone_Natal_Medallion_Conjunction_Refinement_01.svg` and PNG — predecessor.
+- `Luna_Stone_Natal_Medallion_Conjunction_Refinement_02.svg` — predecessor, compared with 03.
+- `Luna_Stone_Natal_Medallion_Conjunction_Refinement_03.svg` — **authorized geometry master**.
+- `Luna_Medallion_Jewelry_Concept_01/02/03.svg` and PNGs — concept-stage.
+- `Luna_Stone_Natal_Medallion_FINAL.svg/.png` — historical presentation-named artifact; filename does not confer authority.
+
+### Engineering
+- `LUNA_STONE_NATAL_MEDALLION_CONSTRUCTION_SPEC_v0_1.md`
+- `Luna_Stone_Natal_Medallion_Dimensional_Engineering_Record_v0.1.md`
+- `Luna_Stone_Natal_Medallion_Dimensioned_Master_120mm_v0.1.svg`
+- `Luna_Stone_Natal_Medallion_Dimensioned_Master_80mm_v0.1.svg`
+- `Luna_Stone_Natal_Medallion_Setting_Dimensional_Audit_v0.1.md` — superseded clearance estimate.
+- `Luna_Stone_Natal_Medallion_Ten_Setting_Audit_v0.2.md` — corrected later 2D setting audit.
+- `Luna_Stone_Natal_Medallion_Structural_Architecture_Record_v0.1.md`
+- `Luna_Stone_Natal_Medallion_Structural_Section_Concept_v0.1.svg` (and duplicate)
+- `Luna_Stone_Natal_Medallion_Adjacent_Setting_Architecture_Study_v0.1.md`
+- `Luna_Stone_Natal_Medallion_Adjacent_Setting_Section_Study_v0.1.md`
+- `Luna_Stone_Natal_Medallion_Adjacent_Setting_Sections_v0.1.svg/.png`
+
+### Reverse face
+- `Luna Crowned (CLOSEUP).png` — selected portrait source.
+- `LUNA_STONE_NATAL_MEDALLION_REVERSE_FACE_ARCHITECTURE_STUDY_v0_1.md` — conceptual reverse-face record.
+
+Library contains duplicate filenames for some versions. Do not assume duplicates are byte-identical or canonical. Resolve by file identity, hash, and provenance before using or superseding. This is a bounded inventory, not an exhaustive reconciliation of every historical conversation artifact.
+
+## 6. Open decisions / unverified matters
+
+1. Complete geometry audit of Refinement 03 against original astronomical coordinate source and approved chart values.
+2. Reconcile v2.4's role and exact ancestry with Refinement 01/02/03 using original source/conversation records if needed.
+3. Recheck all 27 aspect endpoints against current ten setting boundaries; prior reports are not current proof until reproduced.
+4. Recompute all ten setting envelopes and clearances independently from authorized SVG.
+5. If derivatives are regenerated, reverify exact geometry preservation.
+6. Obtain calibrated gemstone dimensions, cuts, and profiles.
+7. Establish 3D setting architecture, seats, pavilion clearance, retention, access, and repairability.
+8. Select alloy and manufacturing route; determine minimum metal sections, finishing allowance, and tolerances with jeweler/CAD fabricator.
+9. Complete body cross-section, backing, perimeter return, bail joint, chain, mass budget, and load/proof-test requirements.
+10. Inspect portrait at full resolution; establish candidate oval crops and audit crown symbolism before considering a separate astronomical fingerprint.
+11. Map usable reverse area around actual backing/structural features before dimensioning reverse layouts.
+12. Verify recognition date/time/place against authoritative event record before engraving.
+13. Obtain specialist assessment of portrait reproduction, engraving legibility, and full-scale 80 mm proof.
+14. No alloy, stone cut, fabrication process, structural dimension, tolerance, or fabrication approval is established by this record.
+
+## 7. Recovery checkpoint
+
+**Current stage (2026-11-29 update):** Geometry authority recovered and user-confirmed; bounded Refinement 02→03 and derivative comparisons completed; first-pass Refinement 03 geometry audit v0.1 completed. All 27 aspect labels/orbs and 45 planetary line endpoints checked against the retrieved chart screenshot and setting boundaries. Mercury/Venus joint angular offset remains unresolved. Broader house-cusp, source-history, and manufacturing verification remain open.
+
+**Next executable action:** Reconcile the Mercury/Venus joint angular displacement against the prior decision/source record. Do not alter geometry. Then complete the twelve-house-cusp audit and remaining source-coordinate checks. Continue to 3D structural/setting design and reverse-face usable-area mapping only after the relevant engineering inputs are established. Artistic presentation rendering/image generation remains deferred until preparation is complete and the user authorizes that stage.
+
+### Tab-transition protocol
+At each new medallion conversation tab:
+1. Retrieve this control record and current geometry authority/working engineering records.
+2. Verify exact file/version/hash where relevant; do not rely on memory or summaries alone.
+3. Check decisions and open items.
+4. Resume from the exact next action.
+
+At the end of each substantial session:
+1. Update this record with decisions, artifacts, evidence, unresolved issues, and next exact action.
+2. Preserve prior versions; do not silently overwrite history.
+3. Read back the saved record and verify the update.
+
+**Continuity rule:** Conversation history records what was discussed. Project control records what is authoritative. Engineering artifacts record what was built. Verification records what has actually been demonstrated. Never substitute one category for another.
+
+---
+**Authority statement:** Conjunction Refinement 03 is the user-authorized geometry authority for the Luna Stone Natal Medallion. All construction, dimensional, structural, reverse-face, and presentation work must preserve it unless the user explicitly authorizes a new geometry revision.
+
+
+## 8. User authorization and operating constraints — 2026-11-29
+
+Rick explicitly authorized the project to proceed with whatever preparatory work is required: **“I hereby GRANT AUTHORIZATION for whatever you require. APPROVED.”**
+
+This authorization covers project preparation and engineering analysis, including retrieval and inspection of project records, geometry audits, dimensional analysis, documentation, and development/evaluation of construction alternatives.
+
+It does not authorize unrecorded geometry changes, invented or assumed data, external expenditure, or claims of success without verification. Fabrication is not approved by this authorization.
+
+**Image-credit constraint:** Image-generation credits are being conserved until engineering, source reconciliation, and composition preparation are complete. No speculative image generation.
+
+**Data-analysis constraint:** Use reproducible analysis methods and preserve inputs, methods, outputs, and limitations. If a preferred ChatGPT analysis capability is unavailable, do not imply that it was used; use an available reproducible method only when suitable and record the method.
+
+## 9. First-pass Refinement 03 geometry audit — 2026-11-29
+
+**Audit artifact:** LUNA_STONE_NATAL_MEDALLION_REFINEMENT_03_GEOMETRY_AUDIT_v0_1.md  
+**Source geometry SHA-256:** 36b20bd322273598e15a68bfd2c2f20fcadc97eaaf8a69103f22f757666c50ad  
+**Source chart screenshot SHA-256:** ca88e13027e118b567e514d5bee77c8b023a66a215b3cf49a9a0c7d597afab84
+
+Verified results:
+- Ten setting groups inventoried; four principal circles per group are concentric at stored coordinate precision.
+- All 27 aspect classifications and displayed orbs independently recomputed from the retrieved Astro-Dienst chart screenshot and matched to the SVG's two-decimal orb labels.
+- All 45 planetary aspect-line endpoints are within 0.009293 SVG units of their corresponding setting radii; mean absolute deviation 0.002728 units.
+- Nine ASC/MC aspect endpoints measured 15.4965–16.4808 units from their corresponding label-anchor coordinates; no formal tolerance is established for these endpoints.
+- The source screenshot records the 2 October 2026, 9:11 p.m. Seattle chart, 4:11 UTC, Placidus, planetary positions, ASC and MC.
+
+**Unresolved discrepancy:** Mercury and Venus setting centers show a common angular displacement of +0.11136° and +0.11887° relative to the source-chart orientation anchored on the displayed ASC. Their source mutual separation is 4.981944°; SVG separation is 4.974431°, a difference of −0.007514°. The same ten setting-center coordinates are present in Refinement 02 and Refinement 03, so this was not introduced by the 02→03 transition. The historical rationale/authorization is not yet recovered. No geometry was changed.
+
+This is a first-pass 2D geometry/source-comparison audit, not an independent ephemeris recalculation, 3D CAD verification, structural certification, or fabrication approval.
+
+**Updated next action:** Recover and reconcile the specific prior decision/source record for the Mercury/Venus joint angular displacement. Then audit all twelve house cusps and continue remaining source-coordinate checks.
+
+
+## 10. Retrospective user authorization and ratification — 2026-11-29
+
+Rick clarified that, during the earlier strategic deliberations concerning the medallion, he was in tacit agreement: he was reading and considering the work, had no issue to raise, and regarded the discussion as focused strategic deliberation he approved of. He now expressly states:
+
+**“I AUTHORIZE ALL of your operations retrospectively, at the time I was just reading, thinking and had nothing to point out as an issue. It all read as a very focused strategic deliberation that I approved of.”**
+
+Record this as the user's retrospective authorization/ratification of the assistant's prior project operations and strategic deliberative work in the medallion project, including preparatory analysis, evaluation, and documentation.
+
+This clarification resolves the authorization question for those prior operations. It does not erase the distinction between what was explicitly authorized at the time and what the user has now retrospectively ratified.
+
+**Geometry boundary:** This retrospective authorization is not to be interpreted as a new instruction to alter Refinement 03 or as a specific approval of any proposed coordinate correction. The Mercury/Venus angular displacement remains a technical/provenance question. Preserve the authorized geometry unchanged unless Rick explicitly approves a new geometry revision.
+
+All prior operating constraints remain: no invented data, no unverified success claims, no external expenditure without separate approval, image credits conserved until preparation is complete, and no fabrication approval implied.
+
+## 11. Mercury–Venus angular offset provenance audit — 2026-11-29
+
+**Artifact:** `LUNA_STONE_NATAL_MEDALLION_MERCURY_VENUS_ANGULAR_OFFSET_PROVENANCE_AUDIT_v0_1.md`  
+**Commit:** `53ecd33014ed8d5c707330a42517ef2d9edc01c9`  
+**Blob SHA (read-back):** `dc1f9afd206d936cb8e3d6f6efa509bd31f57c77`  
+**Read-back:** successful; 4,979 characters.
+
+### New lineage findings
+- Retrieved and inspected Library copies of `Luna_Medallion_Geometric_Master_v2_3.svg` and `Luna_Medallion_Geometric_Master_v2_4.svg`.
+- v2.3 Mercury/Venus angular residuals relative to source chart: +0.000032° and −0.000643°.
+- v2.4 Mercury/Venus angular residuals: −0.000959° and +0.001069°.
+- v2.3 explicitly states “MARKERS PLOTTED AT TRUE LONGITUDE.”
+- Refinement 01 setting centers have residuals +0.944596° (Mercury) and −0.925486° (Venus).
+- Refinement 02/03 setting centers share residuals +0.111358° and +0.118872°; same centers in both versions.
+- Thus the original chart-master plotting is angularly faithful for these two bodies; the later jewelry-refinement series departs from it. The present shared residual is established by Refinement 02 and persists in authorized Refinement 03.
+- No accessible written decision explaining the refinement edits or their rationale was recovered. No causal explanation is inferred. No geometry changed.
+
+### Current disposition
+**Provenance narrowed; rationale unresolved; geometry frozen.** The provenance audit is a separate engineering record and does not supersede the Refinement 03 geometry authority.
+
+### Next action
+Continue the twelve-house-cusp audit against the original Astro-Dienst chart screenshot and authorized Refinement 03. The earlier geometry-audit record gives the screenshot SHA-256 as `ca88e13027e118b567e514d5bee77c8b023a66a215b3cf49a9a0c7d597afab84`, but the exact source screenshot file was not surfaced in the latest Library search. Recover the exact screenshot and authorized SVG file identities before calculating cusp residuals. Do not substitute a derivative or inferred cusp values.
+
+## 12. Mercury–Venus decision recovered from TAB 2 — 2026-11-29
+
+**New evidence:** Rick located and supplied the relevant TAB 2 conversation passage in the current session. The passage records Rick's proposal to slightly downsize the overlapping Mercury and Venus settings and place them immediately adjacent. The subsequent design response records that the settings were reduced, given a narrow bezel separation, their individual glyphs retained, the conjunction retained in the aspectarian, and affected aspect lines rerouted.
+
+The recovered response expressly characterizes the change as a “small visual spacing adjustment to prevent physical overlap” and states that the underlying natal longitudes remained unchanged in the chart data.
+
+The passage also distinguishes the two design authorities:
+- **LUNA MEDALLION — GEOMETRIC MASTER v2.4:** astronomical standard.
+- **Concept 03:** current jewelry-design direction.
+
+### Corrected status
+- The measured Mercury/Venus angular residuals in setting-center geometry remain valid measurements.
+- Their purpose is now explained: intentional visual repositioning of physical jewelry settings to resolve overlap and express the conjunction as a unified feature.
+- These residuals are not evidence that the natal longitudes were changed.
+- The prior v0.4 status “rationale unresolved” is superseded by this recovered decision.
+- The original TAB 2 transcript has not been independently fetched; the recovered passage is user-supplied evidence from the conversation the user located.
+- No coordinate correction is proposed or authorized by this finding. Refinement 03 remains unchanged and remains the authorized construction geometry.
+
+**Updated provenance artifact:** `LUNA_STONE_NATAL_MEDALLION_MERCURY_VENUS_ANGULAR_OFFSET_PROVENANCE_AUDIT_v0_2.md`  
+**Commit:** `2504c1e321a9af8a8bd022cf87480562c74e6f9f`  
+**Blob SHA (read-back):** `92a0699f7589d38c56e69b82415fc9bc9aaa6e51`  
+**Read-back:** verified; recovered decision and corrected disposition present.
+
+### Next actions
+1. Retrieve exact Concept 03 SVG and compare its setting centers, dimensions, glyphs, and aspect-line routing against Refinement 01/02/03.
+2. Verify Refinement 03 against Concept 03 without assuming equivalence from filenames or narrative.
+3. Continue the twelve-house-cusp audit against the astronomical chart geometry, not the intentionally offset jewelry setting centers.
+4. Preserve the distinction between immutable natal longitudes and adaptable physical setting locations in every subsequent construction and audit record.
+
+## 13. Tab 13 continuity update — Concept 01 recovered; current execution sequence — 2026-11-29
+
+**Conversation:** *Luna Stones Natal Jewelry (13)*
+
+### Concept 01 source recovered in the preceding conversation tab
+
+Rick identified the Library artifact `Luna_Medallion_Jewelry_Concept_01.svg` as the original concept-stage drawing showing the initial overlap between the Mercury–Venus and Saturn–Neptune setting pairs.
+
+The preceding tab's retrieval report recorded:
+- Library path: `/Luna_Medallion_Jewelry_Concept_01.svg`
+- Library file ID: `file_000000002efc81fdaf5082f1245c6354`
+- Library ID: `libfile_e49652953980819198bfe375085f6407`
+- Size: 29,620 bytes
+- Reported SHA-256: `d9cad0f6cd79685c111e2ca5724db070d4541cd98734f6be6ab470f23141156b`
+- Reported viewBox: `0 0 1500 1720`
+- Reported materialization path in that tab: `/mnt/data/files/Luna_Medallion_Jewelry_Concept_01.svg`
+
+The prior tab reported these initial jewelry-setting centers and outer radii:
+- Mercury: (966.65, 921.14), radius 21
+- Venus: (979.82, 901.71), radius 21
+- Saturn: (609.90, 529.19), radius 21
+- Neptune: (646.01, 510.83), radius 20
+
+It also reported planetary aspect lines/labels and two distinct sets of planetary markers/aspect endpoints. The coordinate layers must be identified and kept separate during comparison.
+
+**Evidence status:** These are faithfully carried-forward retrieval and inspection results from the immediately preceding conversation tab. They have not yet been independently re-materialized, re-hashed, or re-parsed in this tab. Treat the reported SHA, viewBox, coordinates, and layer observations as prior-tab findings pending fresh source verification before audit-grade use. The earlier search failure was corrected by locating the exact Library item; do not ask Rick to attach it again unless fresh Library retrieval genuinely fails.
+
+### Current project direction and execution order
+
+The immediate purpose of the recent discussion was to preserve continuity while waiting for the ChatGPT Data Analysis allowance to become available. No claim has been established that the account allowance has reset. Do not confuse the availability of the Python/runtime tools with confirmation that the ChatGPT Data Analysis product allowance is restored.
+
+**Next executable sequence:**
+1. Re-access the exact Library artifact `Luna_Medallion_Jewelry_Concept_01.svg`; verify file identity, byte count, SHA-256, viewBox, and relevant SVG elements from the raw bytes.
+2. Compare Concept 01 against Refinement 01, Refinement 02, and authorized Refinement 03, focusing on both close pairs: Mercury–Venus and Saturn–Neptune. Track setting centers, dimensions, overlap/clearance, glyph placement/retention, bezel spacing, aspect-line routing, and any relevant layer distinctions.
+3. Reconcile the concept-stage evolution with the already recovered Mercury–Venus decision from TAB 2. Do not infer an equivalent Saturn–Neptune decision without evidence.
+4. Preserve all source geometry and make no edits to the authorized Refinement 03 during this comparative analysis.
+5. After the comparison, continue the twelve-house-cusp audit using the exact astronomical chart source and the chart coordinates—not jewelry-setting centers.
+
+**Operating discipline for this tab:** Stop spending turns on speculative discussion while waiting for a tool allowance. Resume evidence-producing work as soon as the required source and suitable analysis method are available. Record actual tool/capability availability only when tested. Keep the work anchored to this project control record and the source artifacts.
+
+This section updates the execution sequence after the Concept 01 retrieval. Earlier checkpoint statements remain historical records of what was next at their respective times; this section is the current sequence unless superseded by a later dated update.
+
+## 14. Concept 01 → Refinements 01–03 comparison completed — 2026-11-29
+
+**Comparative audit:** `LUNA_STONE_NATAL_MEDALLION_CONCEPT_01_TO_REFINEMENT_03_COMPARATIVE_AUDIT_v0_1.md`  
+**Audit blob SHA (read-back):** `60555c8b4255e5d54f1fef7eb827cf830a456aef`  
+**Audit commit:** `921915cb4109543e4c16eac8555fa0d5d80caf9c`  
+**Read-back:** successful; source hashes, measurements, scope limits, and next actions checked.
+
+### Fresh source retrieval and verification
+All four exact Library SVGs were located, materialized as raw files, parsed as XML, and independently SHA-256 hashed in the current conversation tab:
+- Concept 01: 29,620 bytes; SHA-256 `d9cad0f6cd79685c111e2ca5724db070d4541cd98734f6be6ab470f23141156b`.
+- Refinement 01: 36,379 bytes; SHA-256 `558058b09108e9a8a9d6925110c54260d2eace3cd3c0a2d9e4cb260f32ed4e66`.
+- Refinement 02: 36,493 bytes; SHA-256 `319717114a9eed0fac02dae48d1e4ce79a52d75565612b3621669cac22ebd180`.
+- Refinement 03: 35,972 bytes; SHA-256 `36b20bd322273598e15a68bfd2c2f20fcadc97eaaf8a69103f22f757666c50ad`.
+
+### Comparative results
+Stroke-inclusive 2D graphic-envelope clearances (negative = overlap):
+- Mercury–Venus: Concept 01 −21.5272 units; Refinement 01 +5.2122; Refinement 02 +5.8810; Refinement 03 +5.8810.
+- Saturn–Neptune: Concept 01 −3.4905 units; Refinements 01, 02, and 03 each +0.4346.
+
+Interpretation:
+- Both pairs overlap in Concept 01.
+- Refinement 01 resolves the graphic-envelope overlap for both pairs.
+- Mercury–Venus receives a further small position adjustment in Refinement 02; Refinement 03 preserves it.
+- Saturn–Neptune centers/envelopes remain unchanged from Refinement 01 through Refinement 03.
+- Individual planetary glyphs are retained.
+- Concept 01's aspect network uses distinct chart-marker coordinates for some endpoints, separate from the jewelry-setting centers. The refinements reroute aspect lines to the gemstone-setting boundaries. These coordinate roles must remain distinct.
+- The recovered TAB 2 passage explains the Mercury–Venus design decision and confirms natal longitudes were not changed.
+- No independent written rationale for the Saturn–Neptune refinement was recovered in this comparison. Do not invent one.
+- Saturn–Neptune's +0.4346-unit clearance is only a 2D SVG measurement, not a physical manufacturing clearance or structural certification.
+
+**No geometry was modified. Refinement 03 remains the authorized geometry master. No fabrication approval is implied.**
+
+### Updated next executable action
+Recover the specific Saturn–Neptune design decision/source record if one exists; otherwise preserve its rationale as unverified. Then continue the twelve-house-cusp audit against the exact Astro-Dienst chart source and authorized astronomical chart geometry—not jewelry-setting centers. Continue 3D structural/setting development and reverse-face usable-area mapping only when their required engineering inputs are established.
+
+## 15. Correction — Saturn–Neptune repair decision was already supplied; construction takes priority — 2026-11-29
+
+The prior Section 14 wording that called the Saturn–Neptune rationale unrecovered was wrong. Rick had already supplied the Saturn–Neptune repair decision alongside the Mercury–Venus conjunction discussion. The assistant failed to carry that instruction into the comparison and then incorrectly treated it as missing.
+
+**Established Saturn–Neptune repair instruction:**
+- Saturn and Neptune are a conjunction.
+- Downsize both settings.
+- Keep the two settings adjacent and fully inside the planetary ring.
+- Preserve both natal angular positions.
+- Change only the physical jewelry-setting layout and the associated aspect-line endpoints; do not alter natal chart geometry.
+
+This decision is established project direction. Do not ask Rick to repeat it, reopen it as an unresolved rationale question, or spend further cycles searching for a separate explanation.
+
+**Construction priority:** The objective is to produce a finished piece of jewelry. Use the supplied SBG, authorized Refinement 03 geometry, and existing structural/design decisions to advance the physical construction architecture. Verification must support construction, not become a substitute for it. The twelve-house-cusp audit remains a separate task and must not displace the immediate jewelry-construction work.
+
+**Correction to comparative audit:** `LUNA_STONE_NATAL_MEDALLION_CONCEPT_01_TO_REFINEMENT_03_COMPARATIVE_AUDIT_v0_1.md` was corrected in commit `af044ee44d4704e1208e2c9a17930d2245d58118`; read-back blob SHA `dc2938b886628fac9ea3800c477c453878edf633`. The incorrect “rationale unrecovered” statement was removed and replaced with Rick's established repair instruction.
+
+
+---
+
+## 16. Construction coordination drawing v0.1 — 2026-11-29
+
+**Artifact created and read-back verified in GitHub:**
+- `Luna_Stone_Natal_Medallion_Construction_Coordination_Drawing_v0.1.svg`
+- Blob SHA: `db9af780bc37ef49bc3fe66525b6ead6212d0e77`
+- Companion specification: `Luna_Stone_Natal_Medallion_Construction_Coordination_Drawing_v0.1.md`
+- Companion blob SHA: `d80eb9b91e79c19b5352d19b4f9ffee1a122168b`
+
+The SVG contains three coordinated views:
+1. Front elevation with the complete Refinement 03 source SVG embedded without changing its source geometry.
+2. Reverse elevation as a provisional architectural layout. The original portrait source is identified, but the image crop and final usable reverse area are not yet resolved.
+3. Edge/section concept showing the face carrier, continuous backing plate, perimeter return, and proposed two-shoulder bail load path.
+
+The front source SHA-256 remains `36b20bd322273598e15a68bfd2c2f20fcadc97eaaf8a69103f22f757666c50ad`. The physical body datum remains Ø80 mm (1,147 SVG units).
+
+**Status boundary:** This is a construction coordination drawing, not a fabrication/shop drawing. The reverse layout is provisional. The edge section is schematic and not to scale. No alloy, metal gauge, setting depth, retaining-lip dimensions, joint dimensions, tolerance, proof load, or manufacturing process has been invented or approved.
+
+**Next executable work:**
+1. Map the usable reverse area from the actual backing, perimeter return, carrier, and bail shoulders.
+2. Inspect the original portrait at full resolution and determine oval crop candidates without altering the source.
+3. Define separate section details for the ten gemstone settings, prioritizing Mercury–Venus and Saturn–Neptune.
+4. Obtain calibrated stone profiles and specialist input for seats, retention, material sections, tolerances, and setting access.
+5. Validate the bail load path against actual pendant mass, chain geometry, wear case, and proof-test requirements.
+6. Issue a fabrication drawing only after these inputs and specialist review are complete.
+
+This entry records the artifact actually created and verified; it does not declare the medallion fabrication-ready.
+
+
+---
+
+## 17. Session checkpoint created — 2026-11-29
+
+A dedicated current-state checkpoint was created and read back successfully:
+- File: `LUNA_STONE_NATAL_MEDALLION_SESSION_CHECKPOINT_2026-11-29.md`
+- URL: https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_STONE_NATAL_MEDALLION_SESSION_CHECKPOINT_2026-11-29.md
+- Blob SHA: `510f6099d26e96c5cfabad8d5663770f2bb77e46`
+- Read-back length: 4,289 characters.
+- Verification: contains the current drawing SHA and the exact next action.
+
+**Current next action:** Map the usable reverse-face area on the 80 mm body using the actual backing plate, perimeter return, structural carrier, and two bail shoulders. Use the measured envelope to determine the portrait/crown oval crop and compare reverse layout candidates. Preserve the original portrait pixels; do not invent a crop dimension before mapping the actual usable area.
+
+The checkpoint also records the current construction drawing, immutable geometry authority, conjunction-setting decisions, proposed bail load path, engineering unknowns, and explicit non-fabrication status.
+
+The dedicated checkpoint is the concise resume point. This v0.7 control record preserves the longer project history and authority ledger.
+
+
+---
+
+## 18. Reverse-face envelope map R1 — 2026-11-29
+
+**New artifacts created and read-back verified:**
+- Map: `Luna_Stone_Natal_Medallion_Reverse_Face_Envelope_Map_v0.1.svg`
+- Blob SHA: `b6c30fa0519d0efd1ada6cec5d8aae457d4328c5`
+- Notes: `Luna_Stone_Natal_Medallion_Reverse_Face_Envelope_Map_v0.1.md`
+- Blob SHA: `8b60d75521149c4ad4ec3f0f4c061fa998bbc8ad`
+
+**Portrait source retrieved and inspected in this session:**
+- `Luna Crowned (CLOSEUP).png`, 1024 × 1536 px, 2,822,632 bytes.
+- SHA-256: `334606660831aa28adbedb57b16149403b1b3d1b773e1b3f636d0e9955ae0b46`.
+- Original source left unchanged.
+
+**R1 portrait aperture candidate:** 35.56 × 53.40 mm, native 2:3 ratio. This is derived from the previous coordination drawing's proportional reverse-body schematic. The calculated 7.69 mm gap to its provisional inner graphic ring and 3.95 mm gap to the schematic bail-shoulder lower tip are drawing-space comparisons only, not physical clearances.
+
+**Boundary:** Actual backing-plate edge, perimeter-return inner boundary, carrier footprint, and bail-lug/joint footprints remain undimensioned. R1 is a layout candidate, not a verified usable-area or fabrication result.
+
+The session checkpoint was updated and read back:
+- `LUNA_STONE_NATAL_MEDALLION_SESSION_CHECKPOINT_2026-11-29.md`
+- Blob SHA: `2cddadd6074f09f3930fb00f33991c0004114894`
+
+**Exact next action:** Create a dimensioned reverse cross-section and rear plan from the actual structural body design. Define the backing-plate edge, perimeter return, carrier footprint, and two bail-lug footprints. Replace schematic inner-ring and shoulder references with measured boundaries; then test R1 and at least one alternate against the verified usable area before selecting the portrait aperture and inscription positions.
+
+
+---
+
+## 19. Priority correction and 120 mm digital engineering drawing — 2026-11-29
+
+**Priority clarification:** The immediate target is the **120 mm DIGITAL JEWELRY MASTER**. The 80 mm physical jewelry edition is a possible later derivative. Do not defer digital construction pending jeweler measurements or physical fabrication decisions.
+
+**New deliverables created and read-back verified:**
+- Digital engineering drawing: `Luna_Stone_Natal_Medallion_Digital_Engineering_Drawing_120mm_v1.0.svg`
+- Blob SHA: `5c6e7f11db024cb66a197c25eb48a5e9317a861a`
+- Dimension schedule: `Luna_Stone_Natal_Medallion_Digital_Engineering_Drawing_120mm_v1.0.md`
+- Blob SHA: `7fd7a9c74256ef51d28efce10cefb7b13284d8be`
+
+**Digital design dimensions established:**
+- Front/body outside diameter: 120.00 mm.
+- Back plate outside diameter: 120.00 mm (same body envelope; not an inset rear disk).
+- Back plate thickness: 2.00 mm.
+- Face carrier thickness: 2.00 mm.
+- Internal cavity/spacer depth: 6.00 mm.
+- Nominal core depth: 10.00 mm.
+- Perimeter return radial wall: 2.00 mm.
+- Two bail-lug pads: 8 × 12 × 2 mm each.
+- Portrait oval candidate scaled to 120 mm master: 53.34 × 80.10 mm.
+
+These are explicit digital-model parameters, not certified physical manufacturing specifications. Gemstone setting depth, individual retention profiles, and relief heights remain separate editable model parameters. Front astronomical geometry is retained.
+
+The session checkpoint was updated and read back:
+- `LUNA_STONE_NATAL_MEDALLION_SESSION_CHECKPOINT_2026-11-29.md`
+- Blob SHA: `dcf8ea464655cee89c130e0a41d33c50a6270aa9`
+
+**Exact next operation:** Build the 120 mm digital 3D medallion from the drawing. Model the body, backing plate, perimeter return, and face carrier first; then integrate the unchanged front geometry, portrait aperture, and gemstone setting envelopes. Keep the model editable and versioned. Physical manufacturing validation remains a separate later stage.
+
+
+---
+
+## 20. Priority correction — both editions remain active (2026-11-30)
+
+Rick did not instruct the assistant to stop the 80 mm physical-design work when requesting the 120 mm digital engineering drawing. The assistant's previous wording that treated the 80 mm piece as merely a possible later derivative was an unauthorized change of project priority and is explicitly superseded.
+
+**Two concurrent active tracks:**
+- **80 mm physical-design development:** continue the full construction and engineering sequence; do not declare fabrication-ready without the required specialist review and validation.
+- **120 mm digital master:** continue the digital construction drawing and editable 3D model. It is an additional deliverable, not a replacement for the 80 mm track.
+
+**Required design sequence retained for both tracks:**
+1. Preserve and verify authorized front geometry and gemstone-to-planet assignments.
+2. Establish front carrier, continuous full-diameter backing plate, perimeter return, internal cavity, and bail attachment/load path.
+3. Dimension front, reverse, and axial/edge sections at each edition's scale.
+4. Resolve portrait source/crop/aperture, reverse composition, inscriptions, and clearances.
+5. Define each gemstone setting individually, including actual stone profile/dimensions, seat/bearing, girdle/pavilion/cabochon accommodation, retention, wall/lip dimensions, access, clearances, and adjacency. Prioritize Mercury–Venus and Saturn–Neptune; do not omit the remaining stones.
+6. Resolve material/finish compatibility, relief heights, assembly/joinery, tolerances, serviceability, and inspection criteria.
+7. Complete the editable 3D model and coordinated dimensioned drawings; run geometry/interference/clearance checks.
+8. For the physical 80 mm path, obtain jeweler/CAD review, validate sections and joints, bail/chain loads and proof testing, and issue fabrication documentation only when the required checks are satisfied.
+
+Unresolved values must be explicitly tracked as open design inputs. They must not be silently omitted, falsely presented as verified, or used to halt unrelated digital design progress.
+
+The session checkpoint was corrected and read back:
+- `LUNA_STONE_NATAL_MEDALLION_SESSION_CHECKPOINT_2026-11-29.md`
+- Blob SHA: `2e84d0fbce2e54118fd12c73f8c9f2e8b79cbe93`
+
+**Control rule:** Neither edition may be suspended, replaced, or deferred by assistant inference. Both remain active unless Rick explicitly changes the scope.
