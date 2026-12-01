@@ -190,4 +190,4 @@ The medallion remains an active application project within the broader MORPHATRO
 8. Never promote conceptual or digital results into physical/empirical claims without the appropriate evidence.
 9. No external action, procurement, spending, physical testing, or fabrication is authorized merely by this index.
 
-**Immediate institutional next action:** Reconcile the active Foundational Review and Cross-Consolidation Audit from their actual source endpoints—not from guessed continuity. Do not treat the November 22 live-record checkpoint or the November 21 corrected audit checkpoint as current endpoints without checking for later source records.## A. THE MORPHATRON™ institutional canon — completed in this reconstruction
+**Immediate institutional next action:** Reconcile the active Foundational Review and Cross-Consolidation Audit from their actual source endpoints—not from guessed continuity. Do not treat the November 22 live-record checkpoint or the November 21 corrected audit checkpoint as current endpoints without checking for later source records.
