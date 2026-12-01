@@ -1,12 +1,12 @@
 # LUNA STONE NATAL MEDALLION
-## MASTER PROJECT CONTROL & CONTINUITY RECORD — v2.1
+## MASTER PROJECT CONTROL & CONTINUITY RECORD — v2.2
 
 **Date:** 2026-12-01  
-**Record type:** Successor continuity control record; Sections 1–61 of v2.0 remain incorporated by reference and unchanged.  
-**Previous master:** [v2.0](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_STONE_NATAL_MEDALLION_MASTER_PROJECT_CONTROL_CONTINUITY_RECORD_v2_0.md)  
-**Previous master blob SHA:** `08c76b04dbb5faa222005691cdd406091d2fa3e2`
+**Record type:** Successor continuity control record; Sections 1–62 of v2.1 are carried forward unchanged, with Section 63 added.  
+**Previous master:** [v2.1](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_STONE_NATAL_MEDALLION_MASTER_PROJECT_CONTROL_CONTINUITY_RECORD_v2_1.md)  
+**Previous master blob SHA:** `f99a13fc22aac6c7ae0a30f3cd601e470c3c0fdd`
 
-This successor records the completion of the next digital construction step identified in v2.0 Section 61.3. It does not supersede or erase any earlier design authority, protected requirement, evidence boundary, or historical section.
+This successor records the ten-setting 80 mm core integration envelope study. It does not supersede or erase any earlier design authority, protected requirement, evidence boundary, or historical section.
 
 ---
 
