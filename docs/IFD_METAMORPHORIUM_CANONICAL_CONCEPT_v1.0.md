@@ -77,7 +77,7 @@ The working cycle is:
 5. **TRANSFORM THE DESIGN.** Explore changes to composition, structure, internal architecture, topology, gradients, interfaces, geometry, and functional organization.
 6. **MODEL AND EVALUATE** proposed behavior against the project specifications using appropriate scientific and engineering methods.
 7. **REFINE THE DESIGN** iteratively and document unresolved questions, assumptions, and evidence requirements.
-8. **CREATE THE DIGITAL MATERIAL PRODUCT** as MATERIAL ALPHA™.
+8. **DIGITALLY MANUFACTURE THE MATERIAL PRODUCT** as MATERIAL ALPHA™ within the IFD DIGITAL LABORATORY environment.
 
 REALSPACE science supplies the knowledge base and baseline; it does not define the full imaginative design space. The Laboratory's purpose is to explore and design beyond the limitations of existing material configurations.
 
@@ -85,7 +85,7 @@ The phrase “overcomes the material limitations of REALSPACE” expresses the L
 
 ## 5. MATERIAL ALPHA™
 
-**MATERIAL ALPHA™ is the project-specific material product digitally created by IFD DIGITAL LABORATORY™.**
+**MATERIAL ALPHA™ is the project-specific material product digitally manufactured by IFD DIGITAL LABORATORY™ within its digital environment.**
 
 It is not a fixed recipe, universal composition, or single material architecture. Its composition, structure, gradients, interfaces, geometry, properties, and functions are determined by the requirements of the project.
 
@@ -117,7 +117,7 @@ The larger ambition is:
 
 ## 7. Evidence and realization boundary
 
-The Metamorphorium and IFD Digital Laboratory are digital constructs within this environment. MATERIAL ALPHA is created here as a digital material design/specification.
+The Metamorphorium and IFD Digital Laboratory are digital constructs within this environment. MATERIAL ALPHA is digitally manufactured here as a project-specific material design/product within the digital environment.
 
 Digital conception, modeling, simulation, and specification must not be represented as physical manufacture or experimental validation. Any later REALSPACE realization would require appropriate manufacturing capability, process development, measurement, and testing. Claims about physical properties or performance require evidence from suitable analyses or tests.
 
