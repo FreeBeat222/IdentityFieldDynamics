@@ -86,6 +86,13 @@ The metaphysical/generative architecture is canonized as IFD conceptual architec
 
 # 3. ACTIVE
 
+## E. THE BAUDRILLARDIUM — active inquiry
+The Baudrillardium is an active research workstream examining representation, simulation, models and events, observation/intervention, map/territory/referent, FIELD, political simulation, and the architecture of constraints and available destinations.
+
+The current Library working inventory is titled BAUDRILLARIUM_ACTIVE_RESEARCH_INVENTORY_v1.0.md. Its filename retains the former spelling; the project name is **The Baudrillardium**. The inventory marks its candidate formulations as active research rather than canonized definitions. Its recorded next research direction is to continue the French-original audit of Jean Baudrillard's *Simulacres et simulation*, while retaining FIELD–MANIFESTATION as a parallel inquiry.
+
+Do not treat the inventory as a complete transcript or promote its working propositions to canonical IFD definitions without review.
+
 ## A. THE MORPHATRON™ institutional canon — completed in this reconstruction
 The current-name canonical institutional document has been created and read back from GitHub:
 [THE MORPHATRON Canonical Institutional Concept v1.0](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/docs/IFD_MORPHATRON_CANONICAL_CONCEPT_v1.0.md)
