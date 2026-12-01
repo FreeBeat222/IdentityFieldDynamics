@@ -76,15 +76,16 @@ Both current records were located by exact Library path and their contents were 
 
 The other four records from the 2026-11-02 sanitation set (sanitized checkpoint, Lunation harvest, Quiz Reflection comparison, and Library recovery-index copy) were not revalidated in this reconciliation and are not asserted here as current. The Library records and this GitHub index are distinct; they do not synchronize automatically.
 
-## Adopted material-platform doctrine — 2026-11-30
+## MATERIAL ALPHA™ / IFD DIGITAL LABORATORY™ — authoritative relationship — 2026-11-30
 
-- **MATERIAL ALPHA™ — The Unified Multifunctional Material Platform**, Document ID `IFD-MAT-ALPHA-001`, v1.0, status **ADOPTED PLATFORM DOCTRINE**.
-- Canonical GitHub record: [MATERIAL_ALPHA_PLATFORM_DOCTRINE_v1.0.md](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/MATERIAL_ALPHA_PLATFORM_DOCTRINE_v1.0.md)
-- Verified blob SHA: `33eede280f7aa1ce03c0f515796937ef931f76aa`.
-- Governing definition: project-adaptive unified multifunctional platform; the project defines the requirements, and MATERIAL ALPHA is designed to meet them. No fixed material recipe, application boundary, or universal “Principal Risks” list.
-- The IFD DIGITAL LABORATORY™ is the research/design/modeling/verification environment; MATERIAL ALPHA™ is a project-adaptive platform developed within it.
-- The medallion is one application, not the platform's definition or limit.
-- The doctrine distinguishes adopted design principles from implementation evidence: project-specific modeling, manufacturing, measurement, and validation remain necessary.
+- **IFD DIGITAL LABORATORY™ is the project-adaptive design platform**: the reusable capability and environment for conceiving, designing, configuring, modeling, simulating, verifying, and developing materials to meet the requirements of any project.
+- **MATERIAL ALPHA™ is the material product created by that platform** for a particular project. It is an output/product, not the design platform.
+- Each MATERIAL ALPHA product is designed around its project's requirements; its composition, properties, architecture, gradients, interfaces, configuration, and manufacturing route are project-determined.
+- Canonical product-definition record: [MATERIAL_ALPHA_PLATFORM_DOCTRINE_v1.0.md](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/MATERIAL_ALPHA_PLATFORM_DOCTRINE_v1.0.md)
+- Current document revision: **v1.1**, status **ADOPTED PRODUCT DEFINITION / PLATFORM RELATIONSHIP**.
+- Verified blob SHA: `fc18084edbe95ea0d9bb68863e189e2861aaf4a7`.
+- The medallion is one application, not a definition or boundary of the Laboratory or MATERIAL ALPHA.
+- Preserve the adopted gradient/manufacturability doctrine and the rule that there is no fixed universal “Principal Risks” list. Project-specific engineering analysis and validation remain necessary.
 
 ## Checkpoint schema
 
