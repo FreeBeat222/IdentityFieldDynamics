@@ -6,6 +6,8 @@
 **Institutional scope:** THE IFD CATHEDRAL and its research programs.  
 **Primary operating rule:** Trim the overhead, not the research. Preserve evidence and provenance; avoid repeating settled work.
 
+**Current IFD continuity authority:** IFD_CODEX_MASTER_v3.9.md, ChatGPT Library path /Identity Field Dynamics/CODEX/IFD_CODEX_MASTER_v3.9.md. The v3.9 record was read in this reconstruction and identifies itself as the current Library master as of 2026-12-01. It is a continuity-control register, not a complete consolidated theory manuscript. The full CODEX master is not synchronized to GitHub by this index.
+
 ---
 
 # 1. INSTITUTIONAL ARCHITECTURE
@@ -129,7 +131,10 @@ Existing source records establish additional design workstreams:
 
 These records are preserved in the repository. Their detailed current status and next operations have not all been reconciled in this index. Do not infer physical validation or manufacturing readiness from the existence of a design record.
 
-## E. Luna Stone Natal Medallion
+## F. Cathedral navigation and institutional architecture
+A Library working record titled CATHEDRAL_NAVIGATION_AND_INSTITUTIONAL_ARCHITECTURE_v1.0.md preserves the navigation doctrine, three-click ceiling, Payload Landing Target Zones, and the distinction between THE LIBRARY and THE MUSEUM. It explicitly states that the architecture is a working design record, not a completed website redesign or implementation.
+
+## G. Luna Stone Natal Medallion
 The medallion remains an active application project within the broader MORPHATRON / IFD DIGITAL LABORATORY research environment—not the whole program.
 
 **Project start point:** [Luna Stone Medallion START HERE](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_STONE_NATAL_MEDALLION_START_HERE.md)  
