@@ -86,13 +86,6 @@ The metaphysical/generative architecture is canonized as IFD conceptual architec
 
 # 3. ACTIVE
 
-## E. THE BAUDRILLARDIUM — active inquiry
-The Baudrillardium is an active research workstream examining representation, simulation, models and events, observation/intervention, map/territory/referent, FIELD, political simulation, and the architecture of constraints and available destinations.
-
-The current Library working inventory is titled BAUDRILLARIUM_ACTIVE_RESEARCH_INVENTORY_v1.0.md. Its filename retains the former spelling; the project name is **The Baudrillardium**. The inventory marks its candidate formulations as active research rather than canonized definitions. Its recorded next research direction is to continue the French-original audit of Jean Baudrillard's *Simulacres et simulation*, while retaining FIELD–MANIFESTATION as a parallel inquiry.
-
-Do not treat the inventory as a complete transcript or promote its working propositions to canonical IFD definitions without review.
-
 ## A. THE MORPHATRON™ institutional canon — completed in this reconstruction
 The current-name canonical institutional document has been created and read back from GitHub:
 [THE MORPHATRON Canonical Institutional Concept v1.0](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/docs/IFD_MORPHATRON_CANONICAL_CONCEPT_v1.0.md)
@@ -139,6 +132,13 @@ Existing source records establish additional design workstreams:
 These records are preserved in the repository. Their detailed current status and next operations have not all been reconciled in this index. Do not infer physical validation or manufacturing readiness from the existence of a design record.
 
 
+
+## E. THE BAUDRILLARDIUM — active inquiry
+The Baudrillardium is an active research workstream examining representation, simulation, models and events, observation/intervention, map/territory/referent, FIELD, political simulation, and the architecture of constraints and available destinations.
+
+The current Library working inventory is titled BAUDRILLARIUM_ACTIVE_RESEARCH_INVENTORY_v1.0.md. Its filename retains the former spelling; the project name is **The Baudrillardium**. The inventory marks its candidate formulations as active research rather than canonized definitions. Its recorded next research direction is to continue the French-original audit of Jean Baudrillard's *Simulacres et simulation*, while retaining FIELD–MANIFESTATION as a parallel inquiry.
+
+Do not treat the inventory as a complete transcript or promote its working propositions to canonical IFD definitions without review.
 
 ## F. Cathedral navigation and institutional architecture
 A Library working record titled CATHEDRAL_NAVIGATION_AND_INSTITUTIONAL_ARCHITECTURE_v1.0.md preserves the navigation doctrine, three-click ceiling, Payload Landing Target Zones, and the distinction between THE LIBRARY and THE MUSEUM. It explicitly states that the architecture is a working design record, not a completed website redesign or implementation.
@@ -191,98 +191,3 @@ The medallion remains an active application project within the broader MORPHATRO
 9. No external action, procurement, spending, physical testing, or fabrication is authorized merely by this index.
 
 **Immediate institutional next action:** Reconcile the active Foundational Review and Cross-Consolidation Audit from their actual source endpoints—not from guessed continuity. Do not treat the November 22 live-record checkpoint or the November 21 corrected audit checkpoint as current endpoints without checking for later source records.## A. THE MORPHATRON™ institutional canon — completed in this reconstruction
-The current-name canonical institutional document has been created and read back from GitHub:
-[THE MORPHATRON Canonical Institutional Concept v1.0](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/docs/IFD_MORPHATRON_CANONICAL_CONCEPT_v1.0.md)
-
-**Verified blob SHA:** 5313f07fdc8cb7b9298f936ba680b2f2c72c3486
-
-It establishes the exact hierarchy THE IFD CATHEDRAL → THE MORPHATRON™ → IFD DIGITAL LABORATORY™, carries forward the predecessor's substantive institutional concept, and preserves the former document unchanged as historical provenance.
-
-## B. Recursive Identity Dynamics — Foundational Review
-A dedicated live record exists and contains:
-- an initial whole-architecture recursive trace;
-- the five AIIST dimensions examined independently;
-- an adopted EXPERIENCE-as-AIIST-pattern extension;
-- an explicit distinction between conceptual architecture and mathematical/empirical validation.
-
-**Live record:** [Recursive Identity Dynamics Foundational Review](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/IFD_RECURSIVE_IDENTITY_DYNAMICS_FOUNDATIONAL_REVIEW_LIVE_RECORD_2026-11-22.md)  
-**Verified blob SHA:** f85fb3dfa5b6e61ee065faa27a94cde631b83fbf
-
-**Recorded next action in that live record:** Retrieve and verify current canonical doctrine, the current Current IFD Formulation hub, and supporting architecture records; then continue the specified review sequence. The live record is dated November 22 and has not been updated in this reconstruction. Its recorded next action must be checked against later work before being treated as the current operational endpoint.
-
-## C. IFD Cross-Consolidation Audit — Working Record 003
-The corrected checkpoint establishes that Working Record 003—not Working Record 002—was active. It identifies five architectural areas:
-1. SOUL–BODY–SPIRIT–PRESENCE–ABSENCE.
-2. IDENTITY–ACTION–AGENCY–RESPONSIBILITY–INTERACTION–SYNERGY–TRACE.
-3. GENERATION–DIFFERENTIATION–CONTINUITY.
-4. INDIVIDUAL–COLLECTIVE IDENTITY.
-5. IDENTITY–SYSTEM–FIELD–ENVIRONMENT–PROCESS.
-
-The checkpoint records that the full Working Record 003 and the actual end of the approximately three-hour session were not recovered. Findings after 015 and the exact stopping point remain unknown. Later checkpoint additions record Synergy integration into a Master CODEX v2.5 in the Library, but do not establish that Working Record 003 itself was recovered or updated.
-
-**Corrected checkpoint:** [IFD Cross-Consolidation Audit — corrected checkpoint](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/IFD_CROSS_CONSOLIDATION_AUDIT_CHECKPOINT_2026-11-21_CORRECTED.md)  
-**Verified blob SHA:** 7725d3293e7329e382c22b266f1f800d76b0988c
-
-**Next action:** Recover the actual Working Record 003 and its true endpoint before resuming or renumbering findings. Do not restart at Finding 015. Do not divert into Binary Vision / Symmetrical Observation unless directed.
-
-## D. MATERIAL ALPHA design streams
-Existing source records establish additional design workstreams:
-- Round 05 Functional Material Design Register.
-- TG/01 Functionally Graded Titanium–Gold Architecture.
-- TG/01 Three-Dimensional Topology Alternatives and Comparative Modelling Plan.
-- Metallurgically Bonded Titanium–Gold Interface Development.
-- Dual-Edition Structural Material System.
-
-These records are preserved in the repository. Their detailed current status and next operations have not all been reconciled in this index. Do not infer physical validation or manufacturing readiness from the existence of a design record.
-
-## F. Cathedral navigation and institutional architecture
-A Library working record titled CATHEDRAL_NAVIGATION_AND_INSTITUTIONAL_ARCHITECTURE_v1.0.md preserves the navigation doctrine, three-click ceiling, Payload Landing Target Zones, and the distinction between THE LIBRARY and THE MUSEUM. It explicitly states that the architecture is a working design record, not a completed website redesign or implementation.
-
-## G. Luna Stone Natal Medallion
-The medallion remains an active application project within the broader MORPHATRON / IFD DIGITAL LABORATORY research environment—not the whole program.
-
-**Project start point:** [Luna Stone Medallion START HERE](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_STONE_NATAL_MEDALLION_START_HERE.md)  
-**Detailed authority:** [Luna Stone Master Project Control & Continuity Record v3.2](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_STONE_NATAL_MEDALLION_MASTER_PROJECT_CONTROL_CONTINUITY_RECORD_v3_2.md)
-
-**Exact next jewelry operation:** Build the dimension-neutral full 80 mm core-body architecture around the existing ten-setting interface envelope and both portrait/enamel variants. The full body has not yet been built.
-
----
-
-# 4. PROVISIONAL / OPEN
-
-- The exact mathematical state-space, recurrence, and transition rule for Recursive Identity Dynamics.
-- The interface between operational TRACE, MONAD-retained diachronic TRACE, and subsequent ACTION.
-- The unresolved ontology and operational measurement of TRACE within AIIST.
-- Empirical measurement and validation of Synergy, including causal attribution, mixed-domain outcomes, and temporal trajectory.
-- Metaphysical/generative mechanism claims in the SOURCE / ZEROID / EULER MOMENT architecture.
-- ZEROIDNESS operational measures, sampling, comparative evidence, and causal/systemic impact.
-- Material compositions, graded structures, interfaces, process windows, and physical properties for MATERIAL ALPHA/TG/01 until independently evidenced.
-- The precise relationship among FIELD, SYSTEM, ENVIRONMENT, and PROCESS in IFD.
-- Any unverified Working Record 003 findings or endpoint after Finding 015.
-- Any physical realization, manufacturing feasibility, or performance claim not supported by physical testing.
-
----
-
-# 5. SUPERSEDED / HISTORICAL
-
-- **THE METAMORPHORIUM™** is the former institutional name; current name is **THE MORPHATRON™**.
-- The former hierarchy placing IFD DIGITAL LABORATORY inside THE METAMORPHORIUM is superseded by **THE IFD CATHEDRAL → THE MORPHATRON™ → IFD DIGITAL LABORATORY™**.
-- The incorrect Cross-Consolidation checkpoint of November 20 that resumed from Working Record 002 is superseded by the corrected November 21 checkpoint.
-- Earlier conditional Synergy language in CODEX v2.4 is marked historical/superseded by the adopted formulation documented in the corrected checkpoint and later v2.5 integration.
-- Old candidate formulations, unverified analogies, and exploratory sequences remain historical research material; do not silently promote them or erase their provenance.
-
----
-
-# 6. OPERATING RULES — NO REDISCOVERY LOOPS
-
-1. Start with this index. Open detailed records only to answer a concrete technical question or verify a changed source.
-2. Treat recorded completed work as established at its recorded evidence level. Do not rerun a passed test unless inputs, code, acceptance criteria, or a concrete conflict change.
-3. Keep the four categories distinct: ESTABLISHED is not the same as empirically validated; ACTIVE is not the same as complete; PROVISIONAL is not canonical; SUPERSEDED is not erased.
-4. Preserve source artifacts, measurements, test outputs, and prior versions. Corrections receive new versions.
-5. Do not create duplicate summaries where a canonical source already exists. This index should point to the source rather than copy it.
-6. Every new research increment records only: what changed, evidence/artifact, result, status, unresolved issue, and exact next action.
-7. Keep the MORPHATRON institutional program, AIIST/IFD theory, MATERIAL ALPHA design research, ZEROIDNESS inquiry, Cross-Consolidation Audit, and Luna Stone application distinct but linked where their actual interfaces warrant.
-8. Never promote conceptual or digital results into physical/empirical claims without the appropriate evidence.
-9. No external action, procurement, spending, physical testing, or fabrication is authorized merely by this index.
-
-**Immediate institutional next action:** Reconcile the active Foundational Review and Cross-Consolidation Audit from their actual source endpoints—not from guessed continuity. Do not treat the November 22 live-record checkpoint or the November 21 corrected audit checkpoint as current endpoints without checking for later source records.
