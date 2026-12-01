@@ -358,3 +358,48 @@ The recursion specification now has four clear components:
 **No new equation or mechanism has been invented.** The canonical structural notation remains the AIIST sequence plus the finalized handoff Tₙ → Aₙ₊₁.
 
 **Next executable action:** Proceed to **Phase II, Step 3 — inventory IFD foundational constructs and relevant supporting constructs**. Build the inventory from current canonical sources, recording each construct's definition, source/version, status, and unresolved interfaces. Do not yet force each construct into an AIIST slot; that is Step 4.
+
+
+## Entry 005 — 2026-12-01 — Phase II, Step 3: foundational construct inventory
+
+**Question examined:** Which foundational and supporting constructs are present in the current IFD formulation and active research corpus, and what are their current roles, statuses, sources, and unresolved interfaces?
+
+**Primary artifact created:** `research/IFD_FOUNDATIONAL_CONSTRUCT_INVENTORY_2026-12-01.md`, current Git blob SHA `893cb1fe04460f6eebd49a5be23f4f825012ce70`. The inventory was fetched back from GitHub after creation.
+
+### Scope and result
+
+The inventory identifies **27 construct entries** in five working classes:
+1. Foundational and generative architecture.
+2. Temporal, manifestation, and identity-continuity constructs.
+3. Relational, consequential, and collective constructs.
+4. Cross-cutting and methodological constructs.
+5. Historical or unresolved material retained for reconciliation.
+
+The 27 entries include IFD itself; ZERO; SOURCE; SOURCE FORMULA; SPARK / EULER MOMENT; the four simultaneous SPARK creations (COSMIC MOMENT, MONAD / SOUL, ZEROID, UIF); ACTION = IDENTITY; AIIST; Recursive Identity Dynamics; TIMECODE; Cosmological Clock / System Clock / Identity History; FLASH; Birth / Branding / Brand; Experience; Interaction; Synergy; Trace and MONAD-retained diachronic Trace; Collective Manifestation; ZEROIDNESS; ALIGN / INTERCONNECT / MANIFEST; LOVE / COHERENCE / EQUILIBRIUM; FIELD / SYSTEM / ENVIRONMENT / PROCESS; PANNING; Observation / Evidence Status; SUBSTANCE; RETRO MOMENT / 88° prenatal-development comparison; and the provisional Identity Representation Study.
+
+### Source review
+
+Current source versions were retrieved from the repository for the Current IFD hub, relevant explanatory pages, finalized AIIST framework, SOURCE / ZEROID / EULER MOMENT entry v1.7, PANNING discovery corpus, ZEROID profile and aggregation ladder, and provisional identity-representation study. Their paths and blob SHAs are recorded in the inventory itself.
+
+### Findings and safeguards
+
+- The inventory distinguishes **canonical IFD conceptual architecture** from independent empirical verification.
+- AIIST is classified as a finalized operational framework; unresolved TRACE ontology, measurement, and mathematical specification do not downgrade that status.
+- The four SPARK creations remain simultaneous. TIMECODE is a temporal address, not a fifth creation. COSMIC MOMENT and TIMECODE are not interchangeable.
+- SOURCE and SOURCE FORMULA are distinct. SPARK / EULER MOMENT is the complete generative event.
+- The AIIST originating Action and subsequent diachronic Actions remain distinct.
+- TRACE's recursive handoff is finalized; the relation between operational TRACE and MONAD-retained diachronic TRACE remains unresolved.
+- Birth / Branding / Brand is retained as a supporting synchronic/diachronic account; its exact relation to SPARK, physical birth, FLASH, and chart representations remains open.
+- Collective manifestation is an active architectural domain, but individual and collective mechanisms are not presumed identical.
+- ZEROIDNESS and the 88° / RETRO MOMENT work remain active research, not independently validated findings.
+- FIELD / SYSTEM / ENVIRONMENT / PROCESS remains an active foundational-definition inquiry; this inventory does not choose among competing field interpretations.
+- SUBSTANCE and the earlier linear generation wording are retained as historical/unresolved material rather than silently inserted into AIIST.
+- ALIGN / INTERCONNECT / MANIFEST and LOVE / COHERENCE / EQUILIBRIUM are cross-cutting principles, not additional AIIST stages.
+
+### Disposition
+
+**Phase II, Step 3 — COMPLETE as an initial source-grounded inventory.** The inventory is broad enough to begin mapping, while preserving uncertainty and provenance. It does not claim that all historical or Library-only material has been exhaustively recovered; it covers the current repository sources retrieved for this increment and the established current index context.
+
+**No new construct was canonized. No AIIST mapping was performed in this step.**
+
+**Next executable action:** Proceed to **Phase II, Step 4 — map the inventoried constructs against AIIST**. Permit multi-dimensional relationships; distinguish direct canonical placement, supporting relationships, analytical applications, and unresolved/no-fit cases. Do not force one-to-one assignment, invent causal arrows, or add a sixth AIIST element.
