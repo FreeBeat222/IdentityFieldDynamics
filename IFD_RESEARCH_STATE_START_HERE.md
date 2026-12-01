@@ -95,16 +95,17 @@ The current-name canonical institutional document has been created and read back
 It establishes the exact hierarchy THE IFD CATHEDRAL → THE MORPHATRON™ → IFD DIGITAL LABORATORY™, carries forward the predecessor's substantive institutional concept, and preserves the former document unchanged as historical provenance.
 
 ## B. Recursive Identity Dynamics — Foundational Review
-A dedicated live record exists and contains:
-- an initial whole-architecture recursive trace;
-- the five AIIST dimensions examined independently;
-- an adopted EXPERIENCE-as-AIIST-pattern extension;
-- an explicit distinction between conceptual architecture and mathematical/empirical validation.
+A dedicated live record contains:
+- the whole-architecture recursive trace and five AIIST dimensions examined independently;
+- the canonized EXPERIENCE-as-AIIST-pattern extension;
+- the Phase I, Step 2 conceptual/operational recursion specification (Entry 004).
 
 **Live record:** [Recursive Identity Dynamics Foundational Review](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/IFD_RECURSIVE_IDENTITY_DYNAMICS_FOUNDATIONAL_REVIEW_LIVE_RECORD_2026-11-22.md)  
-**Verified blob SHA:** f85fb3dfa5b6e61ee065faa27a94cde631b83fbf
+**Verified blob SHA:** d496b2f1b06c683a093db1f4c98bb4eeef8e3150
 
-**Recorded next action in that live record:** Retrieve and verify current canonical doctrine, the current Current IFD Formulation hub, and supporting architecture records; then continue the specified review sequence. The live record is dated November 22 and has not been updated in this reconstruction. Its recorded next action must be checked against later work before being treated as the current operational endpoint.
+**Established:** The Source Formula's originating Action produces ZEROID; subsequent Actions are invoked by preceding Traces and continue the diachronic manifestation of the same originating Identity. Trace valence does not prescribe the next Action or determine the longer Synergistic Trajectory. Recurrence is established conceptually; quantitative state space, transition rule, Trace retention/translation mechanism, and nested/collective cross-scale dynamics remain open.
+
+**Exact next action:** Phase II, Step 3 — inventory IFD foundational constructs and relevant supporting constructs from current canonical sources. Record each construct's definition, source/version, status, and unresolved interfaces. Do not force constructs into AIIST slots yet; that is Step 4.
 
 ## C. IFD Cross-Consolidation Audit — Working Record 003
 The corrected checkpoint establishes that Working Record 003—not Working Record 002—was active. It identifies five architectural areas:
@@ -197,4 +198,4 @@ This reconstruction created two durable GitHub assets: IFD_RESEARCH_STATE_START_
 8. Never promote conceptual or digital results into physical/empirical claims without the appropriate evidence.
 9. No external action, procurement, spending, physical testing, or fabrication is authorized merely by this index.
 
-**Immediate next operation:** Continue Recursive Identity Dynamics Foundational Review at Phase I, Step 2, using Entry 003 as the current source checkpoint. The Cross-Consolidation Audit is reconciled as far as surviving sources allow and is blocked only on recovery of the original Working Record 003; do not repeat its source reconciliation unless that missing source becomes available.
+**Immediate next operation:** Continue Recursive Identity Dynamics Foundational Review at Phase II, Step 3 — inventory IFD foundational constructs and relevant supporting constructs. Phase I, Step 2 is established at the conceptual/structural level in Entry 004; formal mathematical and empirical work remains open. The Cross-Consolidation Audit is reconciled as far as surviving sources allow and is blocked only on recovery of the original Working Record 003; do not repeat its source reconciliation unless that missing source becomes available.
