@@ -114,7 +114,7 @@ The corrected checkpoint establishes that Working Record 003—not Working Recor
 4. INDIVIDUAL–COLLECTIVE IDENTITY.
 5. IDENTITY–SYSTEM–FIELD–ENVIRONMENT–PROCESS.
 
-The checkpoint records that the full Working Record 003 and the actual end of the approximately three-hour session were not recovered. Findings after 015 and the exact stopping point remain unknown. Later checkpoint additions record Synergy integration into a Master CODEX v2.5 in the Library, but do not establish that Working Record 003 itself was recovered or updated.
+The checkpoint records that the full Working Record 003 and the actual end of the approximately three-hour session were not recovered. Findings after 015 and the exact stopping point remain unknown. The checkpoint records an earlier Synergy integration into CODEX v2.5; the current Library continuity master is now v3.9. That later CODEX state does not establish that Working Record 003 itself was recovered or updated.
 
 **Corrected checkpoint:** [IFD Cross-Consolidation Audit — corrected checkpoint](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/IFD_CROSS_CONSOLIDATION_AUDIT_CHECKPOINT_2026-11-21_CORRECTED.md)  
 **Verified blob SHA:** 7725d3293e7329e382c22b266f1f800d76b0988c
