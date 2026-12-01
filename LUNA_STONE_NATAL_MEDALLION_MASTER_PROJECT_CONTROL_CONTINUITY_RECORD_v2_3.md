@@ -128,9 +128,9 @@ Develop the full core-body architecture around the ten-position interface layout
 
 **Date:** 2026-12-01  
 **CAD:** `Luna_Stone_Natal_Medallion_80mm_Front_Reverse_Coordination_v0_2.scad`  
-**CAD blob SHA:** `PENDING_READBACK`  
+**CAD blob SHA:** `097aacb17f6370bb416feddaf6d2391d89f8c7d1`  
 **Reconciliation:** `LUNA_STONE_NATAL_MEDALLION_FRONT_REVERSE_COORDINATE_RECONCILIATION_v0_2.md`  
-**Reconciliation blob SHA:** `PENDING_READBACK`
+**Reconciliation blob SHA:** `8f554769c7291dcac5795bad466b21f072a6060c`
 
 ### 64.1 Source-origin correction
 
