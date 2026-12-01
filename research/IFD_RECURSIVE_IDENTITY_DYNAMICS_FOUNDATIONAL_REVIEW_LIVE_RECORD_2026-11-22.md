@@ -235,3 +235,35 @@ This expresses recursive continuity conceptually; it does not yet specify a math
 **Canonical source created:** `docs/IFD_RECURSIVE_IDENTITY_DYNAMICS_FOUNDATIONAL_DOCTRINE_v1.1.md`  
 **Creation commit:** `2794dc666a7ccdc752107050ced839bf7b9168ea`
 
+
+
+## Entry 003 — 2026-12-01 — Source reconciliation and current review checkpoint
+
+**Workstream:** Foundational Review of Recursive Identity Dynamics; Phase I, Steps 1–2.
+
+### Sources retrieved and verified in this continuation
+
+1. **Canonical doctrine v1.1:** `docs/IFD_RECURSIVE_IDENTITY_DYNAMICS_FOUNDATIONAL_DOCTRINE_v1.1.md`, current Git blob SHA `15c37cf16bb21a16839f959fde7dff8fbb30f69a`. This is the current canonized conceptual doctrine. It includes the Experience-pattern extension and explicitly leaves mathematical specification and empirical validation open.
+2. **Current IFD Formulation hub:** `public/current-ifd-formulation.html`, current Git blob SHA `c10a893e59b20d39fb7ef07e4e0a1b55d34dfbe5`. Read back. It presents the five dimensions as one recursive architecture and retains PANNING and the research-facing structure.
+3. **Operational identity page:** `public/current-ifd/identity-in-operation.html`, current Git blob SHA `5dccb601898120b3dc5b932eaf3c7e9e0710bb05`. Read back. It distinguishes ACTION = IDENTITY from the operational order, and explicitly leaves the feedback relationships requiring further specification.
+4. **Current Synergy page:** `public/current-ifd/synergy.html`, current Git blob SHA `81b3528be70ce4dc1e444682bab3ed561b2758e2`. Read back. The adopted definition remains: interaction necessarily entails Synergy; Synergy is the graduated spectrum from Generative (+) to Destructive (−). Measurement, temporal sampling, baselines, reliability, and domain limits remain open. The page's current hash differs from the earlier hash in the November 21 hold record; the current read-back is authoritative for present source state.
+5. **SOURCE / ZEROID / EULER MOMENT entry v1.7:** `docs/IFD_SOURCE_ZEROID_PRODUCTION_EULER_MOMENT_CANONICAL_ENTRY_v1.7.md`, current Git blob SHA `75ea74aada33b8dd31ab7d84ccb600dc2ba8bee0`. Read back. It preserves four simultaneous SPARK creations and distinguishes operational TRACE from MONAD-retained diachronic TRACE without asserting a mechanism.
+6. **Source integration audit:** `research/IFD_CURRENT_FORMULATION_SOURCE_ZEROID_EULER_MOMENT_INTEGRATION_AUDIT_2026-11-22.md`, current Git blob SHA `4c170f14508db4efff4f8454221b8a4a0fe5c9f7`. Read back. Its v1.7 update records corpus propagation and the remaining open temporal and TRACE relationships.
+7. **RETRO MOMENT QA record:** `research/IFD_RETRO_MOMENT_QA_CANONICAL_RECORD_2026-11-22.md`, current Git blob SHA `3df32ef150b12f71b8f677af7322179656180bef`. Read back. The proposed biological/temporal relationship remains a hypothesis; its research protocol is not complete. It is not evidence for the recursive mechanism.
+8. **Canonical Synergy entry:** `docs/IFD_CODEX_SYNERGY_CANONICAL_ENTRY_v1.0.md`, current Git blob SHA `f0824581e8df3d2511b362df50640c7adf75e3f0`. Read back. It retains open questions around operational distinction, mixed consequences, causal attribution, continuing Synergy, power, membership, and collective identity.
+
+### Reconciled disposition
+
+- **Step 1 — conceptual definition of A>I>I>S>T:** ESTABLISHED at the canonized conceptual level. The five terms have distinct functions; ACTION = IDENTITY remains the foundational proposition; sequence notation alone does not prove causal production.
+- **Step 2 — recursive operation:** ACTIVE. Existing work establishes a conceptual feedback bridge: Trace may inform subsequent conditions and Action. It does not yet define a formal recurrence, state space, transition function, retention mechanism, or rules for nested, overlapping, simultaneous, temporal, and multiscale cycles.
+- **Experience extension:** CANONIZED in doctrine v1.1. Experience is an expression/application of Recursive Identity Dynamics; it is not a sixth AIIST element or a separate doctrine.
+- **SPARK / MONAD / ZEROID / UIF architecture:** Canonical conceptual architecture and current public formulation are reconciled at the source level. Their metaphysical mechanisms remain outside empirical verification.
+- **Synergy:** The current public page and canonical entry agree on the adopted foundational definition. Operational measurement and causal attribution remain open.
+
+### Exact next executable action
+
+Proceed with **Phase I, Step 2**: specify the operation of recursion at the conceptual/operational level by distinguishing (a) the originating SPARK-associated Action, (b) subsequent diachronic Actions, (c) the role of prior Trace in subsequent conditions, and (d) recurrence across nested or collective levels. Identify what is directly stated in current canon versus what remains a proposed mechanism. Do not invent equations, state variables, or causal arrows to fill gaps.
+
+**No re-audit required:** Entry 001's whole-architecture mapping and Entry 002's Experience extension remain intact. This entry verifies the current controlling sources and advances the checkpoint; it does not repeat those analyses.
+
+**Status:** Source reconciliation complete for the records listed above. Foundational Review remains ACTIVE; Step 2 is the next work operation. Mathematical formalization and empirical validation remain open.
