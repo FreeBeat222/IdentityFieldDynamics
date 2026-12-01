@@ -639,3 +639,26 @@ A controlled comparison was run at a fixed 0.400 mm face gap and 0.150 mm radial
 The 3.00 mm study remains the clean current comparison baseline, not a final selection. The 3.25 mm case is not accepted as-is. No scenario has been checked against the final body carrier/backing/portrait stack or structural minimum sections.
 
 **Updated next action:** preserve the shared midpoint as the astronomical station datum and revise the Saturn/Neptune aspect-line registration to converge on that shared datum rather than follow the relocated physical stone centers. Then correct and validate the 3.25 mm retention geometry and perform local section/interference analysis before selecting a final stone diameter.
+
+
+## THE METAMORPHORIUM™ — institutional concept established — 2026-11-30
+
+**Adopted institutional relationship:**
+- **THE IFD CATHEDRAL** is the institutional home.
+- **THE METAMORPHORIUM™** is the active research and invention institution within the Cathedral.
+- **IFD DIGITAL LABORATORY™** exists within the Metamorphorium as a reusable digital environment for imaginative, scientific, mathematical, engineering, and computational material invention.
+- **MATERIAL ALPHA™** is the project-specific digital material product/design created by the Laboratory.
+
+**Research direction:** Transformation of identity. The Metamorphorium investigates how an originating identity can be transformed, what may persist, and when a distinguishable new identity emerges. Its initial working sequence is ORIGIN → BASELINE → IMAGINATION → TRANSFORMATION → NEW IDENTITY → MANIFESTATION → TRACE. This is a research sequence, not an established universal law.
+
+**Laboratory doctrine:** Imagination is the generative mechanism for novel material possibilities. REALSPACE sciences provide the knowledge base and baseline; existing REALSPACE materials and configurations do not define the full imaginative design space. The Laboratory digitally explores transformations of composition, structure, architecture, topology, gradients, interfaces, geometry, properties, and functions to meet project specifications.
+
+**MATERIAL ALPHA scope:** Project-adaptive, not a fixed recipe or architecture. It may seek to integrate multiple structural, protective, thermal, electrical, optical, mechanical, and interfacial functions in a unified material system. Function compatibility remains a project-specific research question.
+
+**First major application:** Luna Stone Natal Medallion. It is the first demanding application, not the program's limit. TG/01 remains a proposed digital titanium–gold architecture, not a physically demonstrated material. Wider application domains may include aerospace, biomedical devices, electronics, architecture, and energy systems.
+
+**Evidence boundary:** The Metamorphorium and Digital Laboratory exist in this digital environment; MATERIAL ALPHA is created here as a digital material design/specification. Digital design or simulation is not physical manufacture or experimental validation. Physical performance claims require suitable analysis and testing.
+
+**Canonical record:** [THE METAMORPHORIUM™ — Canonical Institutional Concept v1.0](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/docs/IFD_METAMORPHORIUM_CANONICAL_CONCEPT_v1.0.md)
+
+**Status:** The institutional concept and hierarchy are adopted. Detailed implementation, individual material designs, and physical realization are separate future work; no physical laboratory or manufactured MATERIAL ALPHA specimen is claimed.
