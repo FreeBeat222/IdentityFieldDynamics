@@ -143,9 +143,6 @@ Do not treat the inventory as a complete transcript or promote its working propo
 ## F. Cathedral navigation and institutional architecture
 A Library working record titled CATHEDRAL_NAVIGATION_AND_INSTITUTIONAL_ARCHITECTURE_v1.0.md preserves the navigation doctrine, three-click ceiling, Payload Landing Target Zones, and the distinction between THE LIBRARY and THE MUSEUM. It explicitly states that the architecture is a working design record, not a completed website redesign or implementation.
 
-## H. CODEX asset-registry update — pending
-This reconstruction created two durable GitHub assets: IFD_RESEARCH_STATE_START_HERE.md and docs/IFD_MORPHATRON_CANONICAL_CONCEPT_v1.0.md. They have not yet been entered into the IFD Digital Asset Registry inside the current Library CODEX v3.9. Preserve this as a small registry-maintenance task; do not create a duplicate registry or modify the CODEX without a verified current-version write path.
-
 ## G. Luna Stone Natal Medallion
 The medallion remains an active application project within the broader MORPHATRON / IFD DIGITAL LABORATORY research environment—not the whole program.
 
@@ -153,6 +150,11 @@ The medallion remains an active application project within the broader MORPHATRO
 **Detailed authority:** [Luna Stone Master Project Control & Continuity Record v3.2](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_STONE_NATAL_MEDALLION_MASTER_PROJECT_CONTROL_CONTINUITY_RECORD_v3_2.md)
 
 **Exact next jewelry operation:** Build the dimension-neutral full 80 mm core-body architecture around the existing ten-setting interface envelope and both portrait/enamel variants. The full body has not yet been built.
+
+
+## H. CODEX asset-registry update — pending
+This reconstruction created two durable GitHub assets: IFD_RESEARCH_STATE_START_HERE.md and docs/IFD_MORPHATRON_CANONICAL_CONCEPT_v1.0.md. They have not yet been entered into the IFD Digital Asset Registry inside the current Library CODEX v3.9. Preserve this as a small registry-maintenance task; do not create a duplicate registry or modify the CODEX without a verified current-version write path.
+
 
 ---
 
