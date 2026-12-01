@@ -1,8 +1,8 @@
 # MATERIAL ALPHA™ — The Unified Multifunctional Material Product
 
 **Document ID:** IFD-MAT-ALPHA-001  
-**Version:** 1.0  
-**Status:** ADOPTED PLATFORM DOCTRINE  
+**Version:** 1.1  
+**Status:** ADOPTED PRODUCT DEFINITION / PLATFORM RELATIONSHIP  
 **Effective date:** 2026-11-30  
 **Discipline:** Identity Field Dynamics (IFD)  
 **Design platform:** IFD DIGITAL LABORATORY™
