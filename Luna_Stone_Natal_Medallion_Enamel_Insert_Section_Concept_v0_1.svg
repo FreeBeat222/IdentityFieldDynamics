@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="920" viewBox="0 0 1500 920">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#d6b76a"/></marker><linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7dc91"/><stop offset="1" stop-color="#9d6c24"/></linearGradient><linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd1d1"/><stop offset="1" stop-color="#276c76"/></linearGradient></defs>
+<rect width="1500" height="920" fill="#111116"/>
+<g font-family="Arial,sans-serif">
+<text x="70" y="72" fill="#f0dca6" font-size="32" font-weight="bold">LUNA STONE — ENAMEL PORTRAIT INSERT</text>
+<text x="70" y="112" fill="#c5c3bd" font-size="18">Dimension-neutral section concept · schematic only · not to scale</text>
+<path d="M170 660 L1330 660 L1330 740 L170 740 Z" fill="#4b3922" stroke="#d4ad5d" stroke-width="3"/>
+<text x="750" y="710" text-anchor="middle" fill="#f3d994" font-size="22">MEDALLION BACKING / STRUCTURAL FRAMEWORK — SECTION TBD</text>
+<path d="M350 660 L350 590 L1150 590 L1150 660" fill="none" stroke="#d6b76a" stroke-width="16" stroke-linejoin="round"/>
+<text x="750" y="555" text-anchor="middle" fill="#d8c28b" font-size="19">Receiving seat / distributed support shoulder</text>
+<path d="M390 490 L1110 490 L1110 570 L390 570 Z" fill="url(#gold)" stroke="#f7df9b" stroke-width="3"/>
+<text x="750" y="535" text-anchor="middle" fill="#24190b" font-size="21" font-weight="bold">METAL SUPPORT PLATE</text>
+<path d="M430 570 L1070 570 L1070 586 L430 586 Z" fill="url(#glass)" stroke="#a8e3df" stroke-width="2"/>
+<text x="750" y="612" text-anchor="middle" fill="#8ed3d0" font-size="18">Counter-enamel · formulation / balance TBD</text>
+<path d="M470 430 L1030 430 L1030 490 L470 490 Z" fill="url(#glass)" stroke="#a8e3df" stroke-width="3"/>
+<text x="750" y="468" text-anchor="middle" fill="#071c20" font-size="21" font-weight="bold">FIRED PORTRAIT ENAMEL</text>
+<path d="M390 430 L470 430 L470 490 L390 490 Z M1030 430 L1110 430 L1110 490 L1030 490 Z" fill="url(#gold)" stroke="#f7df9b" stroke-width="3"/>
+<text x="750" y="395" text-anchor="middle" fill="#e8c879" font-size="20">Bare-metal retention land outside visible enamel boundary</text>
+<path d="M350 430 L350 570 L390 570 L390 430 Z M1110 430 L1110 570 L1150 570 L1150 430 Z" fill="url(#gold)" stroke="#f7df9b" stroke-width="3"/>
+<path d="M350 410 L470 410 L470 430 L390 430 L390 450 L350 450 Z M1150 410 L1030 410 L1030 430 L1110 430 L1110 450 L1150 450 Z" fill="url(#gold)" stroke="#f7df9b" stroke-width="3"/>
+<g fill="#f1e6c9" font-size="17" stroke="#d6b76a" stroke-width="2" marker-end="url(#arr)"><path d="M210 270 L455 450" fill="none"/><path d="M1290 265 L1140 435" fill="none"/><path d="M210 535 L345 535" fill="none"/><path d="M1290 540 L1155 540" fill="none"/></g>
+<g fill="#f1e6c9" font-size="18"><text x="70" y="245">Artwork / visible enamel</text><text x="70" y="270">boundary</text><text x="1160" y="240">Retention contact</text><text x="1160" y="265">engages metal only</text><text x="70" y="510">Protective bezel wall</text><text x="1160" y="515">Metal support edge</text></g>
+<rect x="70" y="790" width="1360" height="80" rx="12" fill="#211d17" stroke="#8f6a2b" stroke-width="2"/>
+<text x="100" y="825" fill="#f2d99a" font-size="20" font-weight="bold">FOUR DISTINCT BOUNDARIES — DO NOT COLLAPSE THEM</text>
+<text x="100" y="852" fill="#ddd4c0" font-size="17">Artwork contour · fired enamel edge · manufactured support-plate edge · mechanical retention contact</text>
+<text x="750" y="900" text-anchor="middle" fill="#aaa7a0" font-size="14">All thicknesses, clearances, overlaps, radii, materials and joints remain unassigned pending process evidence and integrated engineering.</text>
+</g></svg>
