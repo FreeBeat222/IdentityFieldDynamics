@@ -1,25 +1,29 @@
-# MATERIAL ALPHA™ — The Unified Multifunctional Material Platform
+# MATERIAL ALPHA™ — The Unified Multifunctional Material Product
 
 **Document ID:** IFD-MAT-ALPHA-001  
 **Version:** 1.0  
 **Status:** ADOPTED PLATFORM DOCTRINE  
 **Effective date:** 2026-11-30  
 **Discipline:** Identity Field Dynamics (IFD)  
-**Related environment:** IFD DIGITAL LABORATORY™
+**Design platform:** IFD DIGITAL LABORATORY™
 
 ## 1. Governing definition
 
-**MATERIAL ALPHA™ is a project-adaptive, unified multifunctional material platform.**
+**MATERIAL ALPHA™ is the material product created by the IFD DIGITAL LABORATORY™ for a particular project.**
 
-It is designed to provide whatever material system, combination of properties, architecture, configuration, and manufacturing approach a given project requires. It is not a fixed material recipe, a predetermined composition, a single standardized architecture, or a platform restricted to one application.
+The **IFD DIGITAL LABORATORY™** is the project-adaptive design platform: the capability and environment for conceiving, designing, configuring, modeling, and developing materials to meet the requirements of whatever project is being undertaken.
 
-**MATERIAL ALPHA™ is ANYTHING AND EVERYTHING the project requires it to be.**
+**MATERIAL ALPHA™ is the output of that platform—not the platform itself.**
 
-The project defines the requirements. MATERIAL ALPHA is designed to meet them.
+Each MATERIAL ALPHA product is designed around the specific project's requirements. Its composition, material system, properties, architecture, gradients, interfaces, configuration, and manufacturing approach are determined by that project.
+
+**MATERIAL ALPHA™ can be ANYTHING AND EVERYTHING the project requires it to be.**
+
+The project defines the requirements. The IFD DIGITAL LABORATORY designs the material product to meet them.
 
 ## 2. Project-first design rule
 
-MATERIAL ALPHA must be designed anew around the actual requirements of each project. The design is not constrained by assumptions inherited from an earlier application.
+Each MATERIAL ALPHA product is designed anew by the IFD DIGITAL LABORATORY around the actual requirements of its project. The design is not constrained by assumptions inherited from an earlier application.
 
 Depending on the project, the platform may incorporate any required combination of:
 
@@ -35,7 +39,7 @@ This list is illustrative, not exhaustive. No property category is mandatory in 
 
 ## 3. Unified multifunctionality
 
-The platform's objective is to achieve the required combination of functions within one coherent material system wherever the project design calls for it.
+The product's objective is to achieve the required combination of functions within one coherent material system wherever the project design calls for it.
 
 A unified system may use spatially varying composition, structure, density, orientation, phase, or other material parameters. It may use continuous gradients, discrete regions, layered arrangements, embedded features, or combinations of these.
 
@@ -53,9 +57,9 @@ Project-specific process selection, tolerances, measurement, and validation rema
 
 ## 5. No predetermined “Principal Risks”
 
-MATERIAL ALPHA has no fixed or universal list of “Principal Risks” defining the platform.
+MATERIAL ALPHA has no fixed or universal list of “Principal Risks” defining the product or the design platform.
 
-In particular, increased interface count, assembly complexity, and potential differential movement are not to be presented as inherent, unavoidable principal risks of MATERIAL ALPHA. They are design considerations that the project-specific architecture must eliminate, minimize, integrate, accommodate, or otherwise resolve as appropriate.
+In particular, increased interface count, assembly complexity, and potential differential movement are not to be presented as inherent, unavoidable principal risks of MATERIAL ALPHA. They are design considerations for the IFD DIGITAL LABORATORY to eliminate, minimize, integrate, accommodate, or otherwise resolve through the project-specific design, as appropriate.
 
 Do not assume a multi-material or multi-interface architecture when a more unified solution can meet the requirements. Do not assume a single homogeneous material when gradients or internal differentiation better meet them.
 
@@ -63,19 +67,21 @@ Identify genuine project-specific constraints only after the project requirement
 
 This doctrine does not mean that a project may skip engineering analysis, testing, or validation. It means that challenges are addressed as design problems—not treated as fixed attributes or disqualifications of the platform.
 
-## 6. Relationship to IFD DIGITAL LABORATORY™
+## 6. Platform and product relationship
 
-The IFD DIGITAL LABORATORY™ is the research, design, modeling, simulation, verification, and documentation environment.
+**IFD DIGITAL LABORATORY™ — DESIGN PLATFORM**
+The project-adaptive capability and environment for material research, requirements analysis, design, modeling, simulation, verification, manufacturing development, and documentation. It is reusable across projects and is not itself a particular material.
 
-MATERIAL ALPHA™ is a project-adaptive platform developed within that environment. The Laboratory determines what a project requires; MATERIAL ALPHA is configured to meet those requirements; modeling, manufacturing development, and testing evaluate the resulting design.
+**MATERIAL ALPHA™ — MATERIAL PRODUCT**
+The project-specific material system designed and developed by the Laboratory as an output of that platform. Its form and capabilities are determined by the project's requirements.
 
-Neither is limited to the Luna Stone Natal Medallion. The medallion is one application, not the definition or boundary of the platform.
+The Laboratory is the means of design and creation. MATERIAL ALPHA is the resulting material product. The Luna Stone Natal Medallion is one possible application; it does not define or limit either the Laboratory or the MATERIAL ALPHA product family.
 
 ## 7. Operating sequence
 
 1. Identify the project's actual functional and performance requirements.
 2. Translate those requirements into material properties, spatial distributions, interfaces, and measurable specifications.
-3. Design the unified material architecture specifically for that project.
+3. Use the IFD DIGITAL LABORATORY™ design platform to design the project-specific MATERIAL ALPHA™ material product.
 4. Define required gradients and transitions without imposing an artificial restriction to discrete layers or regions.
 5. Select or develop the manufacturing process and controls to realize the design.
 6. Model and analyze the proposed system.
@@ -87,10 +93,11 @@ The sequence is project-adaptive. It does not prescribe one universal material, 
 ## 8. Governing statements
 
 - **THE PROJECT DEFINES THE REQUIREMENTS.**
-- **MATERIAL ALPHA IS DESIGNED TO MEET THEM.**
-- **ONE COHERENT MATERIAL PLATFORM; WHATEVER FUNCTIONS THE PROJECT REQUIRES.**
+- **THE IFD DIGITAL LABORATORY™ IS THE DESIGN PLATFORM.**
+- **MATERIAL ALPHA™ IS THE MATERIAL PRODUCT CREATED BY THAT PLATFORM.**
+- **ONE PROJECT-ADAPTIVE DESIGN PLATFORM; MATERIAL PRODUCTS CONFIGURED FOR WHATEVER FUNCTIONS THE PROJECT REQUIRES.**
 - **NO PREDETERMINED MATERIAL RECIPE.**
-- **NO FIXED “PRINCIPAL RISKS” AS PLATFORM LIMITATIONS.**
+- **NO FIXED “PRINCIPAL RISKS” AS INHERENT PRODUCT OR PLATFORM LIMITATIONS.**
 - **DESIGN FOR THE PROJECT. BUILD FOR THE REQUIREMENT.**
 
 ## 9. Scope and evidence boundary
@@ -101,4 +108,4 @@ Every implementation must be evaluated against its own project requirements. A d
 
 ---
 
-**Canonical principle:** MATERIAL ALPHA™ is not a material that projects must adapt themselves to. It is the material platform that is adapted to the project.
+**Canonical principle:** The IFD DIGITAL LABORATORY™ is the project-adaptive design platform. MATERIAL ALPHA™ is the material product that the Laboratory designs to meet the project's requirements.
