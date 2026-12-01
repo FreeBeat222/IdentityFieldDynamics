@@ -84,8 +84,13 @@ The metaphysical/generative architecture is canonized as IFD conceptual architec
 
 # 3. ACTIVE
 
-## A. THE MORPHATRON™ institutional canon update
-**Next operation:** Create the replacement canonical institutional document under the current name THE MORPHATRON™, preserving the substantive purpose and operating architecture of the former Metamorphorium concept while applying the corrected hierarchy. Do not rewrite the older document; retain it as historical provenance.
+## A. THE MORPHATRON™ institutional canon — completed in this reconstruction
+The current-name canonical institutional document has been created and read back from GitHub:
+[THE MORPHATRON Canonical Institutional Concept v1.0](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/docs/IFD_MORPHATRON_CANONICAL_CONCEPT_v1.0.md)
+
+**Verified blob SHA:** 5313f07fdc8cb7b9298f936ba680b2f2c72c3486
+
+It establishes the exact hierarchy THE IFD CATHEDRAL → THE MORPHATRON™ → IFD DIGITAL LABORATORY™, carries forward the predecessor's substantive institutional concept, and preserves the former document unchanged as historical provenance.
 
 ## B. Recursive Identity Dynamics — Foundational Review
 A dedicated live record exists and contains:
@@ -171,4 +176,4 @@ The medallion remains an active application project within the broader MORPHATRO
 8. Never promote conceptual or digital results into physical/empirical claims without the appropriate evidence.
 9. No external action, procurement, spending, physical testing, or fabrication is authorized merely by this index.
 
-**Immediate institutional next action:** Create the current-name MORPHATRON canonical institutional record, then reconcile the active Foundational Review and Cross-Consolidation Audit from their actual source endpoints—not from guessed continuity.
+**Immediate institutional next action:** Reconcile the active Foundational Review and Cross-Consolidation Audit from their actual source endpoints—not from guessed continuity. Do not treat the November 22 live-record checkpoint or the November 21 corrected audit checkpoint as current endpoints without checking for later source records.
