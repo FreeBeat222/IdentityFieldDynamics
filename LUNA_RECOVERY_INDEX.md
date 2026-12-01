@@ -76,6 +76,16 @@ Both current records were located by exact Library path and their contents were 
 
 The other four records from the 2026-11-02 sanitation set (sanitized checkpoint, Lunation harvest, Quiz Reflection comparison, and Library recovery-index copy) were not revalidated in this reconciliation and are not asserted here as current. The Library records and this GitHub index are distinct; they do not synchronize automatically.
 
+## Adopted material-platform doctrine — 2026-11-30
+
+- **MATERIAL ALPHA™ — The Unified Multifunctional Material Platform**, Document ID `IFD-MAT-ALPHA-001`, v1.0, status **ADOPTED PLATFORM DOCTRINE**.
+- Canonical GitHub record: [MATERIAL_ALPHA_PLATFORM_DOCTRINE_v1.0.md](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/MATERIAL_ALPHA_PLATFORM_DOCTRINE_v1.0.md)
+- Verified blob SHA: `33eede280f7aa1ce03c0f515796937ef931f76aa`.
+- Governing definition: project-adaptive unified multifunctional platform; the project defines the requirements, and MATERIAL ALPHA is designed to meet them. No fixed material recipe, application boundary, or universal “Principal Risks” list.
+- The IFD DIGITAL LABORATORY™ is the research/design/modeling/verification environment; MATERIAL ALPHA™ is a project-adaptive platform developed within it.
+- The medallion is one application, not the platform's definition or limit.
+- The doctrine distinguishes adopted design principles from implementation evidence: project-specific modeling, manufacturing, measurement, and validation remain necessary.
+
 ## Checkpoint schema
 
 For each active workstream, preserve only:
