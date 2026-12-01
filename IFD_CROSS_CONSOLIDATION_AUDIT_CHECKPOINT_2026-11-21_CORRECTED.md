@@ -151,3 +151,33 @@ The supporting repository entry `docs/IFD_CODEX_SYNERGY_CANONICAL_ENTRY_v1.0.md`
 
 
 **Final source verification:** `public/current-ifd/synergy.html` now has explicit `POSITIVE (+) · GENERATIVE` and `NEGATIVE (−) · DESTRUCTIVE` pole labels, plus the baseline-relative neutral/equivalent clarification. Final main-branch blob SHA: `fde6396971824d705af629187823f6de0da64bd1` (fetched after the final edit). This supersedes earlier source blob references in this record.
+
+
+## 2026-12-01 — Source reconciliation checkpoint
+
+**Purpose:** Reconcile the surviving Cross-Consolidation evidence against the current IFD continuity authority without inventing the missing Working Record 003 or repeating completed Synergy work.
+
+### Current authority and surviving records verified
+
+- The current Library continuity authority is `IFD_CODEX_MASTER_v3.9.md` (Library path `/Identity Field Dynamics/CODEX/IFD_CODEX_MASTER_v3.9.md`). It is the current master as of 2026-12-01. Its revision history records the adopted Synergy integration in v2.5 and subsequent AIIST additions in v3.8; v3.9 preserves that lineage. The CODEX is a continuity-control register, not the missing Working Record 003.
+- The Synergy canonical entry `docs/IFD_CODEX_SYNERGY_CANONICAL_ENTRY_v1.0.md` was fetched and read back; current Git blob SHA: `f0824581e8df3d2511b362df50640c7adf75e3f0`.
+- The current published Synergy chapter `public/current-ifd/synergy.html` was fetched and read back; current Git blob SHA: `81b3528be70ce4dc1e444682bab3ed561b2758e2`. It retains the adopted definition and the Generative (+) / Destructive (−) poles. Its current blob SHA supersedes the earlier page SHA recorded in the 2026-11-21 hold material.
+- The supporting hold record `research/IFD_SYNERGY_PUBLICATION_CROSS_CONSOLIDATION_INTEGRATION_HOLD_2026-11-21.md` remains the detailed source for the Synergy material awaiting insertion into Working Record 003. Its sections 8–10 preserve the two-collective identity example, persistent Synergy and changing power dynamics, collective membership, and cross-domain observations, with provisional/evidence boundaries.
+- The corrected checkpoint and the hold record both state that the Synergy formulation was integrated into CODEX v2.5, and that insertion into the actual Working Record 003 remained pending.
+
+### Working Record 003 recovery result
+
+A fresh check of the GitHub `main` repository tree and the inspected ChatGPT Library folder inventory did **not** locate the complete Working Record 003 or its true session endpoint. The existing archival survival report also classifies Working Record 003 as not located. This is a bounded retrieval result; it does not establish that the original record or conversation no longer exists elsewhere in ChatGPT history or an account export.
+
+No finding number has been assigned to the preserved Synergy additions. No missing findings have been reconstructed from memory. The prior instruction not to restart from Finding 015 remains in force.
+
+### Reconciled status
+
+- **ESTABLISHED:** Synergy definition and its positive/negative gradient are integrated at the CODEX and public-formulation levels; the current source versions above were read back.
+- **PENDING INSERTION:** The preserved Synergy cross-domain material and collective-identity extensions have not been inserted into Working Record 003 because that source record remains unavailable.
+- **ACTIVE:** Recover the actual Working Record 003 and its true endpoint from the original conversation history or an account data export, if available.
+- **NOT AUTHORIZED BY THIS CHECKPOINT:** Assigning new finding numbers, reconstructing missing findings, declaring the wider Cross-Consolidation Audit complete, or repeating the already completed CODEX/public Synergy integration.
+
+**Exact next executable action:** Obtain the original Working Record 003 source and its actual end-of-session position. Once recovered, insert/cross-reference the already preserved Synergy material at its existing Interaction ↔ Synergy location, retaining original numbering, chronology, authorship, and evidence status. If the original source cannot be retrieved, record that limitation and continue only with user-authorized work that does not depend on the missing record.
+
+**Status:** Source reconciliation of surviving Cross-Consolidation records completed 2026-12-01. Working Record 003 itself remains unrecovered; the audit is not complete.
