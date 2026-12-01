@@ -119,7 +119,9 @@ The checkpoint records that the full Working Record 003 and the actual end of th
 **Corrected checkpoint:** [IFD Cross-Consolidation Audit — corrected checkpoint](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/IFD_CROSS_CONSOLIDATION_AUDIT_CHECKPOINT_2026-11-21_CORRECTED.md)  
 **Verified blob SHA:** 7725d3293e7329e382c22b266f1f800d76b0988c
 
-**Next action:** Recover the actual Working Record 003 and its true endpoint before resuming or renumbering findings. Do not restart at Finding 015. Do not divert into Binary Vision / Symmetrical Observation unless directed.
+**Current position:** The surviving Synergy work is already integrated at CODEX/public-formulation level; current public Synergy source SHA is `81b3528be70ce4dc1e444682bab3ed561b2758e2`. Its cross-domain examples and collective-identity extensions remain preserved in the hold record, pending insertion into Working Record 003.
+
+**Next action:** Recover the actual Working Record 003 and its true endpoint from original conversation history or an account export, if available. The current GitHub main tree and inspected Library folder inventory did not contain it. Do not restart at Finding 015, invent finding numbers, or repeat the completed Synergy integration. Do not divert into Binary Vision / Symmetrical Observation unless directed.
 
 ## D. MATERIAL ALPHA design streams
 Existing source records establish additional design workstreams:
@@ -195,4 +197,4 @@ This reconstruction created two durable GitHub assets: IFD_RESEARCH_STATE_START_
 8. Never promote conceptual or digital results into physical/empirical claims without the appropriate evidence.
 9. No external action, procurement, spending, physical testing, or fabrication is authorized merely by this index.
 
-**Immediate institutional next action:** Reconcile the active Foundational Review and Cross-Consolidation Audit from their actual source endpoints—not from guessed continuity. Do not treat the November 22 live-record checkpoint or the November 21 corrected audit checkpoint as current endpoints without checking for later source records.
+**Immediate next operation:** Continue Recursive Identity Dynamics Foundational Review at Phase I, Step 2, using Entry 003 as the current source checkpoint. The Cross-Consolidation Audit is reconciled as far as surviving sources allow and is blocked only on recovery of the original Working Record 003; do not repeat its source reconciliation unless that missing source becomes available.
