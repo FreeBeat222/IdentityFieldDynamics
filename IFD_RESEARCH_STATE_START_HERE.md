@@ -19,7 +19,7 @@
 - **IFD DIGITAL LABORATORY™** exists within THE MORPHATRON™. It is the reusable digital environment for imaginative, scientific, mathematical, engineering, and computational material invention.
 - **MATERIAL ALPHA™** is a project-specific digitally designed material product, not an additional institutional tier.
 
-**Naming/version note:** The repository contains the earlier adopted institutional concept under the former name **THE METAMORPHORIUM™** (docs/IFD_METAMORPHORIUM_CANONICAL_CONCEPT_v1.0.md). The subsequent user-directed institutional correction replaces that name with **THE MORPHATRON™** and establishes the exact hierarchy above. The older document remains historical source material for the institution's purpose and operating concept; its former name and former hierarchy must not be repeated as current. A replacement MORPHATRON canonical document has not yet been committed in this reconstruction.
+**Naming/version note:** The repository contains the earlier adopted institutional concept under the former name **THE METAMORPHORIUM™** (docs/IFD_METAMORPHORIUM_CANONICAL_CONCEPT_v1.0.md). The subsequent user-directed institutional correction replaces that name with **THE MORPHATRON™** and establishes the exact hierarchy above. The older document remains historical source material for the institution's purpose and operating concept; its former name and former hierarchy must not be repeated as current. The replacement MORPHATRON canonical document is committed and verified; see §3.A.
 
 ---
 
@@ -98,15 +98,18 @@ It establishes the exact hierarchy THE IFD CATHEDRAL → THE MORPHATRON™ → I
 A dedicated live record contains:
 - the whole-architecture recursive trace and five AIIST dimensions examined independently;
 - the canonized EXPERIENCE-as-AIIST-pattern extension;
-- the Phase I, Step 2 conceptual/operational recursion specification (Entry 004).
+- the Phase I, Step 2 conceptual/operational recursion specification (Entry 004);
+- the Phase II, Step 3 source-grounded inventory of 27 foundational and supporting construct entries (Entry 005).
 
 **Live record:** [Recursive Identity Dynamics Foundational Review](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/IFD_RECURSIVE_IDENTITY_DYNAMICS_FOUNDATIONAL_REVIEW_LIVE_RECORD_2026-11-22.md)  
-**Verified blob SHA:** d496b2f1b06c683a093db1f4c98bb4eeef8e3150
+**Verified blob SHA:** 26e3220c169b0192cc5a164eb3fd1cb59d6a8852
 
-**Established:** The Source Formula's originating Action produces ZEROID; subsequent Actions are invoked by preceding Traces and continue the diachronic manifestation of the same originating Identity. Trace valence does not prescribe the next Action or determine the longer Synergistic Trajectory. Recurrence is established conceptually; quantitative state space, transition rule, Trace retention/translation mechanism, and nested/collective cross-scale dynamics remain open.
+**Step 3 inventory:** [IFD Foundational Construct Inventory — 2026-12-01](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/IFD_FOUNDATIONAL_CONSTRUCT_INVENTORY_2026-12-01.md)  
+**Verified blob SHA:** 893cb1fe04460f6eebd49a5be23f4f825012ce70
 
-**Exact next action:** Phase II, Step 3 — inventory IFD foundational constructs and relevant supporting constructs from current canonical sources. Record each construct's definition, source/version, status, and unresolved interfaces. Do not force constructs into AIIST slots yet; that is Step 4.
+**Established:** Phase I, Steps 1–2 are established at the conceptual/structural level. Phase II, Step 3 is complete as an initial source-grounded inventory: 27 entries across foundational/generative, temporal/continuity, relational/collective, cross-cutting/methodological, and historical/unresolved classes. No new construct was canonized and no construct was yet mapped to an AIIST dimension.
 
+**Exact next action:** Phase II, Step 4 — map the inventory against AIIST, allowing justified multi-dimensional relationships and marking direct canonical placement, supporting relationships, analytical applications, and unresolved/no-fit cases. Do not force one-to-one placement or add a sixth AIIST element.
 ## C. IFD Cross-Consolidation Audit — Working Record 003
 The corrected checkpoint establishes that Working Record 003—not Working Record 002—was active. It identifies five architectural areas:
 1. SOUL–BODY–SPIRIT–PRESENCE–ABSENCE.
@@ -198,4 +201,4 @@ This reconstruction created two durable GitHub assets: IFD_RESEARCH_STATE_START_
 8. Never promote conceptual or digital results into physical/empirical claims without the appropriate evidence.
 9. No external action, procurement, spending, physical testing, or fabrication is authorized merely by this index.
 
-**Immediate next operation:** Continue Recursive Identity Dynamics Foundational Review at Phase II, Step 3 — inventory IFD foundational constructs and relevant supporting constructs. Phase I, Step 2 is established at the conceptual/structural level in Entry 004; formal mathematical and empirical work remains open. The Cross-Consolidation Audit is reconciled as far as surviving sources allow and is blocked only on recovery of the original Working Record 003; do not repeat its source reconciliation unless that missing source becomes available.
+**Immediate next operation:** Continue Recursive Identity Dynamics Foundational Review at Phase II, Step 4 — map the inventoried constructs against AIIST. Phase I, Steps 1–2 and Phase II, Step 3 are recorded as complete at their stated conceptual/source-inventory levels; formal mathematical and empirical work remains open. The Cross-Consolidation Audit is reconciled as far as surviving sources allow and is blocked only on recovery of the original Working Record 003; do not repeat its source reconciliation unless that missing source becomes available.
