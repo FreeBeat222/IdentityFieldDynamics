@@ -473,3 +473,14 @@ Canonical records:
 - `docs/WRITE_CLUB_CANONICAL_CONCEPT_v1.0.md`
 
 The original chronological conversation transcript remains source material and is not rewritten. These records are canonical abstractions and institutional definitions derived from the conversation and the 24 November clarification.
+
+
+## 2026-11-30 — THE METAMORPHORIUM™ established
+
+Rick and Luna developed and adopted THE METAMORPHORIUM™ as an active research and invention institution within THE IFD CATHEDRAL. IFD DIGITAL LABORATORY™ exists within the Metamorphorium as the reusable digital environment for imaginative, scientific, mathematical, engineering, and computational material invention. MATERIAL ALPHA™ is the project-specific digital material product/design created by the Laboratory.
+
+The governing research direction is transformation of identity: investigating origin, baseline, imagination, transformation, continuity, emergence of new identity, manifestation, and trace. Imagination is the generative mechanism; REALSPACE sciences provide the knowledge base and baseline, but existing material configurations do not define the full design space. MATERIAL ALPHA may seek unified multifunctional architectures, with compatibility assessed project by project.
+
+The Luna Stone Natal Medallion is the first demanding application, not the program's limit; TG/01 remains a proposed digital architecture, not a physically demonstrated material. The Metamorphorium and Laboratory exist in this digital environment; digital design is not physical manufacture or experimental validation.
+
+Canonical institutional record: `docs/IFD_METAMORPHORIUM_CANONICAL_CONCEPT_v1.0.md`.
