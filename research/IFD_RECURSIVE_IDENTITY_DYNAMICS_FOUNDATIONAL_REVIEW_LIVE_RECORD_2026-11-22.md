@@ -267,3 +267,94 @@ Proceed with **Phase I, Step 2**: specify the operation of recursion at the conc
 **No re-audit required:** Entry 001's whole-architecture mapping and Entry 002's Experience extension remain intact. This entry verifies the current controlling sources and advances the checkpoint; it does not repeat those analyses.
 
 **Status:** Source reconciliation complete for the records listed above. Foundational Review remains ACTIVE; Step 2 is the next work operation. Mathematical formalization and empirical validation remain open.
+
+
+## Entry 004 — 2026-12-01 — Phase I, Step 2: conceptual and operational specification of recursion
+
+**Question examined:** What does recursion mean operationally in finalized AIIST, and what is established about originating Action, subsequent Actions, Trace-to-Action handoff, transformation across cycles, and recurrence at nested or collective levels?
+
+**Sources actually retrieved in this increment:**
+1. `docs/IFD_AIIST_FINALIZED_FRAMEWORK_v1.0.md`, current Git blob SHA `0df9d2f872b74e1b90a4492ed1441a502e209285`.
+2. `docs/IFD_RECURSIVE_IDENTITY_DYNAMICS_FOUNDATIONAL_DOCTRINE_v1.1.md`, current Git blob SHA `15c37cf16bb21a16839f959fde7dff8fbb30f69a`.
+3. This live review record, current pre-update Git blob SHA `e2c372ebfa2673e6e4412dd536b06db6b7095318`.
+
+### 1. Originating Action versus subsequent Actions
+
+**ESTABLISHED WITHIN CANON:**
+- The initial AIIST Action is performed by the Source Formula.
+- That originating Action produces ZEROID, establishing originating Identity.
+- In the current RIDD mapping, this initial Action is associated with SPARK / EULER MOMENT. The four simultaneous SPARK creations remain simultaneous; they are not converted into successive AIIST stages.
+- Subsequent AIIST cycles describe the diachronic unfolding and manifestation of the originating Identity. They do not originate a new ZEROID or create a wholly new originating Identity in each cycle.
+
+**Operational distinction:** A₁ is the originating generative Action. A₂, A₃, and later Actions are subsequent recursive Actions in the manifestation of the originating Identity. The index (n) distinguishes cycles/manifestations; it does not imply repeated origin events.
+
+### 2. TRACE as recursive handoff
+
+**ESTABLISHED WITHIN FINALIZED AIIST:**
+- TRACE is not the terminal endpoint of the framework.
+- The canonical recursive handoff is **TRACEₙ invokes ACTIONₙ₊₁**.
+- Negative, neutral, and positive traces all participate in this handoff: −TRACE, 0 TRACE, and +TRACE each invoke a subsequent Action.
+- The valence of a Trace does not prescribe one predetermined response rule or determine the direction of the longer-term Synergistic Trajectory.
+
+**Boundary:** “Invokes” records the finalized structural role of TRACE in AIIST. It does not yet identify a physical, biological, cognitive, informational, or metaphysical mechanism by which a Trace is represented, retained, recognized, or translated into a particular subsequent Action. Nor does it mean that TRACE mechanically dictates the content of that Action.
+
+### 3. Recurrence, repetition, and transformation
+
+The finalized framework supports **recurrence**, not mere duplication.
+
+- **Repetition:** A subsequent cycle occurs; this alone says nothing about whether its content is identical to an earlier cycle.
+- **Recurrence:** The prior cycle's TRACE invokes the next ACTION, continuing the diachronic manifestation of the originating Identity.
+- **Transformation:** Successive cycles may produce changing manifestations and outcomes. The authorized Synergistic Trajectory may amplify, stabilize, reverse, or degrade. A single Trace's valence does not determine that trajectory.
+- **Continuity:** The originating Identity remains the referent across successive manifestations; cycle indices do not represent repeated creation of the originating Identity.
+
+These distinctions are conceptual/operational descriptions of the finalized framework. They do not supply a quantitative measure of change or a universal response law.
+
+### 4. Feedback and state transition
+
+**ESTABLISHED AT THE STRUCTURAL LEVEL:** The Trace-to-Action handoff is the recursive feedback relation in AIIST: **Tₙ → Aₙ₊₁**. This is stronger and more specific than saying only that a prior Trace might influence later conditions. The finalized framework states that TRACE invokes the subsequent ACTION.
+
+**STILL OPEN AT THE MECHANISTIC / MATHEMATICAL LEVEL:**
+- What constitutes a Trace as outcome, residue, record, or recognized representation.
+- How a Trace is retained or made available to a subsequent Action.
+- Under what conditions and by what rule Trace valence affects the next Action.
+- What variables or dimensions define the state of a cycle.
+- What transformation rule maps one cycle's state/outcome into the next.
+- Whether the appropriate formal object is a recurrence relation, operator, process, state-transition system, or another mathematical structure.
+- How mixed or domain-specific Synergy outcomes are represented without unjustified aggregation.
+
+Accordingly, the cycle indices and arrows in the canonical framework are structural notation, not a validated quantitative state-space model or universal causal law.
+
+### 5. Nested, overlapping, and collective recurrence
+
+**ESTABLISHED:** AIIST is not restricted to one pass. Its finalized characterization is recursive and diachronic. The RIDD doctrine identifies successive actions, changing scales, developmental processes, and individual/collective identity processes as relevant areas of examination.
+
+**ANALYTICAL APPLICATION — NOT YET A PROVEN MECHANISM:** AIIST may be used to examine possible cycles at individual, relational, organizational, or collective levels. A cycle at one level may be examined in relation to cycles at another level. This does not establish that cycles are synchronized, nested in a specific architecture, or governed by identical mechanisms across levels.
+
+**UNRESOLVED:** Exact rules for nesting, overlap, simultaneity, cross-scale coupling, and the relation between individual and collective cycles. No additional arrows or cross-level causal relations are adopted here.
+
+### 6. Relationship between the two canonical descriptions
+
+The finalized AIIST framework specifies the structural handoff **TRACEₙ invokes ACTIONₙ₊₁**. The RIDD doctrine's Experience extension describes the Trace of one experience as becoming part of the conditions informing a subsequent Action and experience.
+
+These statements are compatible at different levels of description:
+- AIIST states the recursive handoff.
+- The Experience extension identifies a context in which the handoff can be examined.
+- Neither source specifies the mechanism that retains, presents, interprets, or operationally converts Trace into the next Action.
+
+The stronger canonical handoff must not be weakened to optional influence; equally, “invokes” must not be inflated into an unsupported deterministic mechanism.
+
+### 7. Disposition
+
+**Phase I, Step 2 — ESTABLISHED AT THE CONCEPTUAL / STRUCTURAL LEVEL.**
+
+The recursion specification now has four clear components:
+1. **Origin:** Source Formula's initial Action produces ZEROID / originating Identity; this Action is associated in the current RIDD architecture with SPARK / EULER MOMENT.
+2. **Continuation:** Subsequent Actions are invoked by preceding Traces and continue the diachronic manifestation of the same originating Identity.
+3. **Transformation:** Successive Synergistic outcomes form a trajectory that may amplify, stabilize, reverse, or degrade; trace valence alone does not determine trajectory.
+4. **Scale:** Recurrence may be investigated at individual and collective levels, but nesting, coupling, and cross-scale mechanism remain unspecified.
+
+**Not established:** a quantitative recurrence law, state space, transition function, retention/translation mechanism, deterministic response rule, or empirically validated nested/collective dynamics.
+
+**No new equation or mechanism has been invented.** The canonical structural notation remains the AIIST sequence plus the finalized handoff Tₙ → Aₙ₊₁.
+
+**Next executable action:** Proceed to **Phase II, Step 3 — inventory IFD foundational constructs and relevant supporting constructs**. Build the inventory from current canonical sources, recording each construct's definition, source/version, status, and unresolved interfaces. Do not yet force each construct into an AIIST slot; that is Step 4.
