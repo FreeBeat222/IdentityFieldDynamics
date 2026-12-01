@@ -66,15 +66,23 @@ Older bridge text and Library identifiers in historical sections below are super
 - Recovery contract: LUNA_RECOVERY_CONTRACT.md.
 - Cathedral operating architecture: docs/CATHEDRAL_FOUNDATIONAL_ENTERPRISE_ARCHITECTURE.md.
 
-### Current IFD Library control documents — verified 2026-11-30
-- **IFD CODEX Master Continuity Register v3.7:** `/Identity Field Dynamics/CODEX/IFD_CODEX_MASTER_v3.7.md` (Library file ID `file_00000000f4ec81fda3a6f01b17a30d4f`; Library ID `libfile_d4f14e1d4df88191866b80ebcc54bcf7`; 119,797 bytes at retrieval; ACTIVE continuity-control document, not a complete consolidated theory manuscript).
+### Current IFD Library control documents — verified 2026-12-01
+- **IFD CODEX Master Continuity Register v3.8:** `/Identity Field Dynamics/CODEX/IFD_CODEX_MASTER_v3.8.md` (Library file ID `file_00000000c000821283775abafbb08c48`; Library ID `libfile_d1b5d5adb62481918c92a6bb80eedcc4`; 127,097 bytes at read-back; ACTIVE continuity-control document, not a complete consolidated theory manuscript; §21 records the finalized AIIST framework).
 - **IFD Master Work Map v1.1:** `/Identity Field Dynamics/IFD_MASTER_WORK_MAP_v1.1.md` (Library file ID `file_00000000451881fdb403ca35a85da353`; Library ID `libfile_0acfde29819c8191831ee86fbaeb88cf`; 16,184 bytes; source status ACTIVE WORKING MAP, not a claim of corpus completion).
 
-Both current records were located by exact Library path and their contents were read in this conversation. The v2.0 and v3.4 CODEX files and v1.0 Work Map are historical predecessors, not current pointers.
+The current CODEX v3.8 and Work Map v1.1 were located by exact Library path and read in this conversation. The dedicated AIIST framework source was also saved to the CODEX Library folder and read back. The v2.0 and v3.7 CODEX files are historical predecessors, not current pointers. The Library records and this GitHub index are distinct; they do not synchronize automatically.
 
-**CODEX registry correction status — 2026-11-30:** The v3.7 source was read and its IFD-DA-0001 entry was found to retain v2.8 metadata. A corrected v3.7 file was prepared, preserving v2.8 as predecessor and retaining Asset ID IFD-DA-0001. The Library rejected the replacement because its upload limit is active for another 14 hours; therefore the Library source itself remains uncorrected. Do not treat the prepared working copy as the saved master. Retry the Library replacement after the upload limit clears, then read back and verify the saved record.
+**AIIST formalization — 2026-12-01:** AIIST is the finalized IFD framework celebrated by the AIIST Commemorative Set. The missing formal conceptual articulation has now been created as a dedicated canonical source and integrated into CODEX v3.8 §21. The framework is characterized as a model of recursive identity dynamics that diachronically leads to IDENTITY manifestation. See the canonical source pointer below. This update does not claim that the full CODEX master has been mirrored to GitHub.
 
-The other four records from the 2026-11-02 sanitation set (sanitized checkpoint, Lunation harvest, Quiz Reflection comparison, and Library recovery-index copy) were not revalidated in this reconciliation and are not asserted here as current. The Library records and this GitHub index are distinct; they do not synchronize automatically.
+## AIIST — finalized IFD framework — 2026-12-01
+
+- **Canonical source:** [IFD_AIIST_FINALIZED_FRAMEWORK_v1.0.md](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/docs/IFD_AIIST_FINALIZED_FRAMEWORK_v1.0.md)
+- **Document ID:** IFD-AIIST-001; Version v1.0; Status FINALIZED IFD FRAMEWORK — CANONICAL FORMAL ARTICULATION.
+- **Verified GitHub blob SHA:** `0df9d2f872b74e1b90a4492ed1441a502e209285` (fetched and read back 2026-12-01).
+- **Canonical Library copy:** `/Identity Field Dynamics/CODEX/IFD_AIIST_FINALIZED_FRAMEWORK_v1.0.md` (Library file ID `file_000000004da881fd85657b12ec48e8a3`; Library ID `libfile_aa716abbe54c8191aec42ea0c57f1ae6`); read-back completed 2026-12-01.
+- **Current CODEX master:** `/Identity Field Dynamics/CODEX/IFD_CODEX_MASTER_v3.8.md`, §21; Library file ID `file_00000000c000821283775abafbb08c48`; Library ID `libfile_d1b5d5adb62481918c92a6bb80eedcc4`; read-back completed 2026-12-01.
+- **Canonical characterization:** AIIST is a model of recursive identity dynamics that diachronically leads to IDENTITY manifestation. The Source Formula's initial ACTION produces ZEROID, establishing originating identity. TRACEₙ invokes ACTIONₙ₊₁; SYNERGY spans − / 0 / +; **SYNERGISTIC TRAJECTORY** describes the evolving recursive direction, which may amplify, stabilize, reverse, or degrade subsequent manifestations.
+- **Evidence boundary:** Open TRACE ontology and operational questions remain explicitly recorded within the finalized framework. Framework canonization does not assert universal empirical validation.
 
 ## MATERIAL ALPHA™ / IFD DIGITAL LABORATORY™ — authoritative relationship — 2026-11-30
 
