@@ -2,7 +2,7 @@
 ## Master Project Control & Continuity Record v2.0
 
 **Prepared:** 2026-11-30  
-**Revision:** v1.9 — MATERIAL ALPHA™ TG/01 functionally graded titanium–gold architecture incorporated; three-topology computational design programme opened.  
+**Revision:** v2.0 — THE METAMORPHORIUM™ institutional framework recognized; first Refinement 04 Saturn–Neptune common-carrier geometry study created and read-back verified.  
 **Status:** Updated through 2026-11-30 Round 05-A geometry decision. Refinement 04 is the current construction specification. Both 80 mm and 120 mm tracks remain active. Enamel remains the selected portrait medium. Not a fabrication drawing or authorization to manufacture.
 
 **Revision basis:** This revision preserves the complete v1.0 record and adds Section 48. It incorporates the separately published, user-authorized MATERIAL ALPHA™ Governing Design Directive v1.0. The separate directive is the controlling authority for MATERIAL ALPHA™ and prevails over conflicting earlier material-architecture assumptions in this record.
