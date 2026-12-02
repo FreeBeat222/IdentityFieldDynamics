@@ -113,7 +113,11 @@ show_center_axes = true;
 // REFERENCE GEOMETRY
 // ---------------------------------------------------------------------------
 module body_boundary_2d() {
-    circle(r=body_radius);
+    // Draw the body perimeter as a ring, not a filled disk that masks overlays.
+    difference() {
+        circle(r=body_radius);
+        circle(r=body_radius-0.10);
+    }
 }
 
 module center_axes_2d() {
