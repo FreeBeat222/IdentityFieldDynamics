@@ -6,8 +6,8 @@
 ## 1. Source and execution basis
 
 Controlling setting source: `Luna_Stone_Natal_Medallion_Ten_Setting_Construction_Assembly_v0.4.scad`  
-GitHub blob SHA: `a13fdfb330a7f24cf6f2b4b0609565c5371de1b`  
-(The authoritative source blob SHA is recorded in repository listing as `a13fdfb330a7f24cf6f2a6b4b0609565c5371de1b`; use the latter exact SHA for provenance.)  
+GitHub blob SHA: `a13fdfb330a7f24cf72cc99b0609565c5371de1b`  
+(The authoritative source blob SHA is recorded in repository listing as `a13fdfb330a7f24cf72cc99b0609565c5371de1b`; use the latter exact SHA for provenance.)  
 Source URL: https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/Luna_Stone_Natal_Medallion_Ten_Setting_Construction_Assembly_v0.4.scad
 
 The source was fetched and inspected through the GitHub connector. Because connector retrieval did not provide a directly mounted local source file, the ten-setting geometry was transcribed into a local OpenSCAD-equivalent audit driver from the fetched source: same Refinement 04 data rows, coordinate transforms, Saturn–Neptune derived centers, face diameters, ring radii, seat/aperture rules, depth functions, crown/pavilion values, annuli, and stone-profile construction. The audit driver was rendered with OpenSCAD CGAL at $fn=64, matching the source tessellation setting. The generated STL was inspected with Trimesh 4.11.1.
