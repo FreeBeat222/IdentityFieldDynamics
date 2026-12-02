@@ -57,6 +57,15 @@ Six sanitized current Library records were uploaded and read back in the prior s
 
 Older bridge text and Library identifiers in historical sections below are superseded. Do not use them as current recovery pointers.
 
+## MORPHATRON™ — first-exemplar production algorithm — 2026-12-02
+
+- [MORPHATRON™ — First Exemplar to Repeatable Production Algorithm v1.0](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/docs/IFD_MORPHATRON_FIRST_EXEMPLAR_PRODUCTION_ALGORITHM_v1.0.md)
+- Document ID: `IFD-MORPH-PROD-001`
+- Status: ADOPTED DEVELOPMENT PRINCIPLE.
+- Governing strategy: complete the first authoritative digital exemplar; then extract and refine the reusable, parameterized, automatable, and verifiable production method. Do not repeat the full discovery effort for every subsequent output.
+- Safeguard: do not automate unresolved assumptions or bypass project-specific engineering and validation requirements.
+- The Luna Stone Natal Jewelry digital asset is not declared complete by this record; both edition tracks remain active under their own project controls.
+
 ## MORPHATRON™ — current master control record — 2026-12-02
 
 - **Canonical institutional relationship:** [THE METAMORPHORIUM™ / THE MORPHATRON™ — Institutional Relationship & Continuity Record v1.0](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/docs/IFD_METAMORPHORIUM_MORPHATRON_INSTITUTIONAL_RELATIONSHIP_v1.0.md)
