@@ -229,6 +229,8 @@ module guarded_solid_mode() {
          !is_undef(bail_joint_definition) &&
          !is_undef(bail_load_case),
     "Blocked: bail attachment/joint/load case remains undefined.");
+  assert(false,
+    "No structural solid generator exists in v0.1; this file remains an interface/reference model.");
 }
 
 // ---------------------------------------------------------------------------
