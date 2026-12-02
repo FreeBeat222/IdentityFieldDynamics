@@ -40,12 +40,12 @@ The standalone v0.4 Saturn brilliant-stone profile is defined from table plane Z
 - table: 0.000 mm
 - crown/girdle transition: −0.450 mm
 - girdle lower edge: −0.540 mm
-- pavilion/culet limit: −1.380 mm
+- pavilion/culet limit: −1.830 mm
 
 The integrated carrier Saturn profile is defined from girdle datum Z=0:
 - table: +0.450 mm
 - girdle lower edge: −0.090 mm
-- pavilion/culet limit: −1.830 mm
+- pavilion/culet limit: −1.380 mm
 
 The integrated profile is consistent with a +0.450 mm translation of the standalone profile: the v0.4 table at 0 becomes +0.450 mm; the crown/girdle transition at −0.450 becomes 0; the girdle lower edge at −0.540 becomes −0.090; and the culet at −1.830 becomes −1.380 mm. The integrated carrier's girdle is 0.090 mm, matching the v0.4 value of 3% × 3.000 mm. This is a datum translation, not a change to the stone's nominal profile.
 
