@@ -246,7 +246,6 @@ if(show_mode=="source_interfaces") {
 else if(show_mode=="registered_preview") {
   assert(!is_undef(setting_source_to_body_delta),
     "Set an evidenced setting_source_to_body_delta before registered preview.");
-  ten_setting_assemblies();
   translate([0,0,setting_source_to_body_delta]) ten_setting_assemblies();
   body_target_envelope_reference();
 }
