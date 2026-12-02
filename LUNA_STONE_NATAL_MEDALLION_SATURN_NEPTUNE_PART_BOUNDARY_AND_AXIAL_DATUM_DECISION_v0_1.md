@@ -40,16 +40,16 @@ The standalone v0.4 Saturn brilliant-stone profile is defined from table plane Z
 - table: 0.000 mm
 - crown/girdle transition: −0.450 mm
 - girdle lower edge: −0.540 mm
-- pavilion/culet limit: −1.830 mm
+- pavilion/culet limit: −1.380 mm
 
 The integrated carrier Saturn profile is defined from girdle datum Z=0:
 - table: +0.450 mm
 - girdle lower edge: −0.090 mm
 - pavilion/culet limit: −1.830 mm
 
-The profiles are consistent under a +0.450 mm translation of the standalone profile **only if the source v0.4 crown/girdle breakpoints are interpreted identically**. The integrated carrier's stated girdle is 0.090 mm; the v0.4 source uses 3% of 3.000 mm, also 0.090 mm. Therefore the nominal profile vertices correspond after the +0.450 mm translation.
+The integrated profile is consistent with a +0.450 mm translation of the standalone profile: the v0.4 table at 0 becomes +0.450 mm; the crown/girdle transition at −0.450 becomes 0; the girdle lower edge at −0.540 becomes −0.090; and the culet at −1.830 becomes −1.380 mm. The integrated carrier's girdle is 0.090 mm, matching the v0.4 value of 3% × 3.000 mm. This is a datum translation, not a change to the stone's nominal profile.
 
-However, that translation also changes the relation of the stone to the retaining lip and ring. The v0.4 ring/lip is positioned relative to the table datum, while the carrier retainer is positioned relative to the girdle datum. They cannot be overlaid without translating and rechecking the complete retainer/seat geometry.
+However, that translation also changes the relation of the stone to the retaining lip and ring. The v0.4 ring/lip is positioned relative to the table datum, while the carrier retainer is positioned relative to the girdle datum. They cannot be overlaid without translating and rechecking the complete retainer/seat geometry. The integrated carrier's Saturn cavity extends to approximately Z=−1.420 mm (0.090 mm girdle + 1.290 mm pavilion + 0.100 mm axial clearance), giving 0.040 mm nominal clearance below the translated culet at −1.380 mm in that source model.
 
 Neptune's standalone inlay face is at Z=0, while the integrated carrier also places its inlay face at Z=0. Its carrier cavity additionally includes a 0.050 mm bedding layer. That part is axially datum-compatible in principle, but the separate ring must still be suppressed and its retention boundary treated as part of the carrier assembly.
 
