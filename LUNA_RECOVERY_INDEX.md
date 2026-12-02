@@ -63,7 +63,7 @@ Older bridge text and Library identifiers in historical sections below are super
 - **Canonical master control:** [THE MORPHATRON™ — Master Control & Continuity Record v1.0](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/THE_MORPHATRON_MASTER_CONTROL_CONTINUITY_RECORD_v1_0.md)
 - **Path:** `THE_MORPHATRON_MASTER_CONTROL_CONTINUITY_RECORD_v1_0.md`
 - **Document ID:** IFD-MORPHATRON-001; Version v1.0.
-- **Verified GitHub blob SHA:** `fcb1bb00dc1b5fea44b2c71d5ee80a8e2a5da00a` (created, fetched back, and read-back verified 2026-12-02).
+- **Verified GitHub blob SHA:** `6a7f4efc3d59bfc06999148a16875dc4f8018d56` (created, fetched back, and read-back verified 2026-12-02).
 - **Current adopted hierarchy:** THE IFD CATHEDRAL → THE METAMORPHORIUM™ → THE MORPHATRON™ → IFD DIGITAL LABORATORY™.
 - **Institutional relationship authority:** [IFD_METAMORPHORIUM_MORPHATRON_INSTITUTIONAL_RELATIONSHIP_v1.0.md](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/docs/IFD_METAMORPHORIUM_MORPHATRON_INSTITUTIONAL_RELATIONSHIP_v1.0.md), Document ID IFD-META-MORPH-REL-001; controls institutional placement and reconciles the earlier canonical concept records. The Metamorphorium is the institution; the Morphatron is the machine within it.
 - **Core methodology:** THE FABRICADABRA PROCESS™; initial sequence CONCEIVE → GENERATE → MODEL → SYNTHESIZE → ENGINEER → MANIFEST → VERIFY → REFINE (provisional).
