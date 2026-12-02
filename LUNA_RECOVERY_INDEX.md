@@ -59,11 +59,13 @@ Older bridge text and Library identifiers in historical sections below are super
 
 ## MORPHATRON™ — current master control record — 2026-12-02
 
+- **Canonical institutional relationship:** [THE METAMORPHORIUM™ / THE MORPHATRON™ — Institutional Relationship & Continuity Record v1.0](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/docs/IFD_METAMORPHORIUM_MORPHATRON_INSTITUTIONAL_RELATIONSHIP_v1.0.md)
 - **Canonical master control:** [THE MORPHATRON™ — Master Control & Continuity Record v1.0](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/THE_MORPHATRON_MASTER_CONTROL_CONTINUITY_RECORD_v1_0.md)
 - **Path:** `THE_MORPHATRON_MASTER_CONTROL_CONTINUITY_RECORD_v1_0.md`
 - **Document ID:** IFD-MORPHATRON-001; Version v1.0.
 - **Verified GitHub blob SHA:** `fcb1bb00dc1b5fea44b2c71d5ee80a8e2a5da00a` (created, fetched back, and read-back verified 2026-12-02).
-- **Current adopted hierarchy:** THE IFD CATHEDRAL → THE MORPHATRON™ → IFD DIGITAL LABORATORY™. THE METAMORPHORIUM™ parent relationship recorded in the older institutional section below is superseded for current work and remains historical pending source reconciliation.
+- **Current adopted hierarchy:** THE IFD CATHEDRAL → THE METAMORPHORIUM™ → THE MORPHATRON™ → IFD DIGITAL LABORATORY™.
+- **Institutional relationship authority:** [IFD_METAMORPHORIUM_MORPHATRON_INSTITUTIONAL_RELATIONSHIP_v1.0.md](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/docs/IFD_METAMORPHORIUM_MORPHATRON_INSTITUTIONAL_RELATIONSHIP_v1.0.md), Document ID IFD-META-MORPH-REL-001; controls institutional placement and reconciles the earlier canonical concept records. The Metamorphorium is the institution; the Morphatron is the machine within it.
 - **Core methodology:** THE FABRICADABRA PROCESS™; initial sequence CONCEIVE → GENERATE → MODEL → SYNTHESIZE → ENGINEER → MANIFEST → VERIFY → REFINE (provisional).
 - **MATERIAL ALPHA™:** project-specific digital material product/design developed through IFD DIGITAL LABORATORY™, not an institutional tier.
 - **Current exact next action:** define the MORPHATRON system architecture, including inputs, transformations, Laboratory capabilities, Fabricadabra orchestration, MATERIAL ALPHA participation, provenance, completion criteria, evaluation, and reproducibility.
@@ -73,6 +75,7 @@ Older bridge text and Library identifiers in historical sections below are super
 
 ### Active continuity records
 - Recovery index: this file.
+- **Metamorphorium–Morphatron institutional relationship:** [IFD_METAMORPHORIUM_MORPHATRON_INSTITUTIONAL_RELATIONSHIP_v1.0.md](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/docs/IFD_METAMORPHORIUM_MORPHATRON_INSTITUTIONAL_RELATIONSHIP_v1.0.md) — controlling hierarchy and continuity-restoration record.
 - Continuity checkpoint: LUNA_CONTINUITY_CHECKPOINT.md.
 - Append-only session journal: LUNA_SESSION_JOURNAL.md.
 - Recovery contract: LUNA_RECOVERY_CONTRACT.md.
