@@ -57,6 +57,18 @@ Six sanitized current Library records were uploaded and read back in the prior s
 
 Older bridge text and Library identifiers in historical sections below are superseded. Do not use them as current recovery pointers.
 
+## MORPHATRON™ — current master control record — 2026-12-02
+
+- **Canonical master control:** [THE MORPHATRON™ — Master Control & Continuity Record v1.0](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/THE_MORPHATRON_MASTER_CONTROL_CONTINUITY_RECORD_v1_0.md)
+- **Path:** `THE_MORPHATRON_MASTER_CONTROL_CONTINUITY_RECORD_v1_0.md`
+- **Document ID:** IFD-MORPHATRON-001; Version v1.0.
+- **Verified GitHub blob SHA:** `fcb1bb00dc1b5fea44b2c71d5ee80a8e2a5da00a` (created, fetched back, and read-back verified 2026-12-02).
+- **Current adopted hierarchy:** THE IFD CATHEDRAL → THE MORPHATRON™ → IFD DIGITAL LABORATORY™. THE METAMORPHORIUM™ parent relationship recorded in the older institutional section below is superseded for current work and remains historical pending source reconciliation.
+- **Core methodology:** THE FABRICADABRA PROCESS™; initial sequence CONCEIVE → GENERATE → MODEL → SYNTHESIZE → ENGINEER → MANIFEST → VERIFY → REFINE (provisional).
+- **MATERIAL ALPHA™:** project-specific digital material product/design developed through IFD DIGITAL LABORATORY™, not an institutional tier.
+- **Current exact next action:** define the MORPHATRON system architecture, including inputs, transformations, Laboratory capabilities, Fabricadabra orchestration, MATERIAL ALPHA participation, provenance, completion criteria, evaluation, and reproducibility.
+- **Recovery rule:** A fresh session must retrieve and read the master control record; recognition or prior context alone is not a verified restoration.
+
 ## Source map
 
 ### Active continuity records
