@@ -41,17 +41,18 @@ These are guiding principles and aspirations, not claims that every imagined out
 
 The adopted hierarchy is:
 
-**THE IFD CATHEDRAL → THE MORPHATRON™ → IFD DIGITAL LABORATORY™**
+**THE IFD CATHEDRAL → THE METAMORPHORIUM™ → THE MORPHATRON™ → IFD DIGITAL LABORATORY™**
 
 - **THE IFD CATHEDRAL:** institutional home.
-- **THE MORPHATRON™:** overarching all-in-one creation system and institutional initiative.
-- **IFD DIGITAL LABORATORY™:** operational digital environment within MORPHATRON in which creation capabilities, processes, materials, models, and specialized digital instruments are developed and operated.
+- **THE METAMORPHORIUM™:** research and invention institution within the Cathedral, primarily devoted to identity transformation.
+- **THE MORPHATRON™:** integrated, all-in-one digital creation machine within the Metamorphorium.
+- **IFD DIGITAL LABORATORY™:** operational digital environment within the Morphatron in which creation capabilities, processes, materials, models, and specialized digital instruments are developed and operated.
 
-Do not insert an additional institutional tier between THE MORPHATRON™ and IFD DIGITAL LABORATORY™.
+Do not insert an additional institutional tier between the Metamorphorium and Morphatron, or between Morphatron and IFD Digital Laboratory.
 
-### Supersession note
+### Institutional relationship control
 
-An earlier GitHub institutional record describes THE METAMORPHORIUM™ as the parent institution of IFD DIGITAL LABORATORY™. The current adopted direction is THE MORPHATRON™ → IFD DIGITAL LABORATORY™. The older record is historical and requires later reconciliation; it must not override this current control record. Do not claim that the older source has been edited until that edit is actually completed and read back.
+The authoritative reconciliation is [IFD_METAMORPHORIUM_MORPHATRON_INSTITUTIONAL_RELATIONSHIP_v1.0.md](docs/IFD_METAMORPHORIUM_MORPHATRON_INSTITUTIONAL_RELATIONSHIP_v1.0.md), Document ID IFD-META-MORPH-REL-001. It controls institutional placement and clarifies the earlier concept records without erasing their historical provenance. The Metamorphorium is the institution; the Morphatron is the machine within it. The Morphatron's system-architecture definition remains the controlling development task.
 
 ## 4. Core creative methodology — THE FABRICADABRA PROCESS™
 
