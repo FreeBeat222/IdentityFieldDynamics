@@ -74,6 +74,7 @@ Older bridge text and Library identifiers in historical sections below are super
 ## Source map
 
 ### Active continuity records
+- **IFD Project Orientation Protocol v1.0:** [IFD_PROJECT_ORIENTATION_PROTOCOL_v1.0.md](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/docs/IFD_PROJECT_ORIENTATION_PROTOCOL_v1.0.md) — adopted standard for establishing HISTORY → PHILOSOPHY → THE POINT before substantial project expansion; includes status distinctions and change-control rules.
 - Recovery index: this file.
 - **Metamorphorium–Morphatron institutional relationship:** [IFD_METAMORPHORIUM_MORPHATRON_INSTITUTIONAL_RELATIONSHIP_v1.0.md](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/docs/IFD_METAMORPHORIUM_MORPHATRON_INSTITUTIONAL_RELATIONSHIP_v1.0.md) — controlling hierarchy and continuity-restoration record.
 - Continuity checkpoint: LUNA_CONTINUITY_CHECKPOINT.md.
