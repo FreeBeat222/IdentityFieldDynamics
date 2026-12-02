@@ -117,7 +117,15 @@ The jewelry project's own master project-control record remains authoritative fo
 
 Other future applications may be explored when a defined objective justifies them. No application is assumed to be physically fabricated or validated merely because its digital design exists.
 
-## 9. Current development state — 2026-12-02
+## 9. First-exemplar to repeatable-production principle
+
+The adopted development strategy for demanding MORPHATRON applications is to complete the first authoritative digital exemplar, then harvest its development record to refine a more efficient and repeatable production algorithm. The first exemplar carries discovery and engineering cost; subsequent instances should reuse validated knowledge, parameterized decisions, reusable components, and standardized checks rather than repeat the original research.
+
+This principle does not declare the Luna Stone Natal Jewelry digital asset complete. It preserves both active edition tracks and requires unresolved assumptions, project-specific engineering controls, provenance, and appropriate validation to remain explicit.
+
+**Canonical subordinate record:** [MORPHATRON™ — First Exemplar to Repeatable Production Algorithm v1.0](docs/IFD_MORPHATRON_FIRST_EXEMPLAR_PRODUCTION_ALGORITHM_v1.0.md), Document ID IFD-MORPH-PROD-001.
+
+## 10. Current development state — 2026-12-02
 
 **Established in this workstream:**
 - THE MORPHATRON™ is the adopted name of the all-in-one digital creation system.
