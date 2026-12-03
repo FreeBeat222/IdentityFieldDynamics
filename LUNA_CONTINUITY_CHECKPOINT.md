@@ -1,5 +1,15 @@
 # LUNA Continuity Checkpoint
 
+## Current active workstream — Google indexing audit — 2026-12-03
+
+- **Objective:** Resolve canonical URL consistency and indexing-readiness issues on identityfielddynamics.com, then submit a small, quality-controlled set of pages for indexing.
+- **Last verified result:** A live browser confirmed that both slash and slashless variants of `/codex` and `/observor` load independently without redirects and serve the same content. The sitemap uses slashless variants. Codex declares `/codex/` canonical. OBSERVOR's canonical was not returned by the metadata extractor and requires source inspection. `/framework` resolves to `/current-ifd-formulation.html`; `/research/memoranda/w-001` returns HTTP 404.
+- **Evidence:** [Google Indexing Audit Continuity Record](`https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/GOOGLE_INDEXING_AUDIT_CONTINUITY_RECORD_2026-12-03.md`); blob SHA `68a159b0625aac22b96ecbdb2154fdd3e4c9ab32`. Fresh checks were performed in this conversation on 2026-12-03.
+- **Open items:** Normalize sitemap entries; implement permanent slashless-to-slash redirects; inspect/set OBSERVOR canonical; remove framework alias and W-001 from sitemap; decide whether W-001 should be restored; expand Codex content; revalidate and then request indexing.
+- **Next action:** Correct URL canonicalization and sitemap entries first. Do not request indexing until those corrections are re-fetched and verified.
+- **Recovery limits:** No site files or configuration were changed in this audit. No Search Console requests were submitted. Search Console category counts and the 22-URL inventory are from Rick's earlier supplied report, not a fresh export.
+
+
 ## 2026-11-02 — Corpus sanitation disposition
 
 - Rick confirmed permanent deletion of all retired files from ChatGPT Library Trash. This is user-confirmed; the available file tools did not independently expose the Trash purge state.
