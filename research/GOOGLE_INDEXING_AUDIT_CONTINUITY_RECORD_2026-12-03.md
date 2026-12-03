@@ -130,3 +130,32 @@ Do not submit all 22 URLs indiscriminately. First ensure canonical consistency a
 ## 9. Recovery note
 
 This record is an audit and task-continuity artifact, not a complete transcript. The source conversation remains the primary record of the discussion. Its findings distinguish live checks performed on 2026-12-03 from the earlier user-supplied Search Console report and prior inspections.
+
+
+## 10. Source corrections committed — 2026-12-03
+
+Following the audit, source-level corrections were committed to the repository:
+
+**`public/sitemap.xml`**
+- Replaced `/codex` with `/codex/`.
+- Replaced `/observor` with `/observor/`.
+- Removed redirecting alias `/framework`.
+- Removed unresolved 404 URL `/research/memoranda/w-001`.
+- Sitemap now contains 43 URL entries (previously 45).
+
+Commit: `62a02c0bba984a0f3db27e015665d72911c69ae6`
+Verified blob SHA: `e04762acc9a8006efbcd51b4ec51a19e0784e3dd`
+
+**`server.js`**
+- Added a normalization middleware before `express.static("public")`.
+- Slashless `/codex` and `/observor` now receive HTTP 301 redirects to their slash forms.
+- The existing dynamic HTML metadata middleware generates a self-referencing canonical URL from the normalized request path for these dynamic page responses. This is expected to produce `/codex/` and `/observor/` canonical tags after the updated server is deployed.
+
+Commit: `8f2f64167e8f571fac03ed9d5fe46a3998c7f42e`
+Verified blob SHA: `627f918f53b0447354acb54a79f9c46beeb82f6a`
+
+**Read-back verification:** Both changed files were fetched again from the repository. Checks confirmed the two slash canonical sitemap entries are present, `/framework` and W-001 are absent, the sitemap has 43 entries, and the redirect middleware appears before static-file handling and issues 301 responses.
+
+**Deployment boundary:** These are committed source changes only. The hosting deployment has not yet been confirmed, and the live site has not yet been re-tested. Do not claim that Google-facing behavior has changed until deployment and live HTTP verification succeed.
+
+**Exact next action:** deploy/publish the updated repository version through the site's hosting workflow; then test HTTP status and Location headers for slashless Codex and OBSERVOR, verify the canonical tags on both slash URLs, and fetch the live sitemap to confirm the 43-entry version. Only after those checks pass should the sitemap be resubmitted in Search Console.
