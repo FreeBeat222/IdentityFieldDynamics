@@ -497,3 +497,12 @@ Fresh fetch confirmed `/framework` resolves to `/current-ifd-formulation.html`, 
 Search Console counts and the 22 discovered-but-not-indexed URLs were supplied in the preceding conversation; they were not re-exported from Search Console in this audit. No website files were edited, no redirects or canonical tags were changed, and no indexing requests were submitted.
 
 **Exact next action:** normalize the sitemap to `/codex/` and `/observor/`; configure permanent redirects from the slashless variants; verify/add OBSERVOR's self-canonical; remove `/framework` and the unresolved W-001 404 from the sitemap; then re-fetch and validate before requesting indexing.
+
+
+## 2026-12-03 — Google indexing source corrections committed
+
+The Google indexing audit was advanced from diagnosis to source correction. `public/sitemap.xml` was updated to use `/codex/` and `/observor/`, and to remove `/framework` and the unresolved W-001 404 URL. The sitemap now contains 43 URLs. Commit: `62a02c0bba984a0f3db27e015665d72911c69ae6`; verified blob SHA: `e04762acc9a8006efbcd51b4ec51a19e0784e3dd`.
+
+`server.js` now redirects slashless `/codex` and `/observor` to their slash forms with HTTP 301 before static-file handling. The existing server metadata middleware will generate self-referencing canonical tags from those normalized request paths. Commit: `8f2f64167e8f571fac03ed9d5fe46a3998c7f42e`; verified blob SHA: `627f918f53b0447354acb54a79f9c46beeb82f6a`.
+
+Both files were fetched back and checked. These are repository source changes, not confirmed live deployment. **Next action:** publish/deploy, verify live redirects, canonical tags, and sitemap, then submit the sitemap in Search Console.
