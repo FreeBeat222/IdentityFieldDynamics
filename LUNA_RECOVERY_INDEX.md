@@ -8,6 +8,16 @@
 **Engineering constraint:** LOW CYCLES. HIGH RESULTS.  
 **Core rule:** Do not claim a record was recovered, a task was completed, or continuity was verified unless the relevant source or result was actually checked.
 
+
+## Google indexing — source correction status — 2026-12-03
+
+- Sitemap and server source corrections are committed and read-back verified.
+- Sitemap now has 43 URLs, uses `/codex/` and `/observor/`, and excludes `/framework` and W-001.
+- Server issues 301 redirects for slashless Codex and OBSERVOR paths before static-file handling; existing metadata middleware is expected to emit the matching self-canonical tags.
+- Sitemap blob: `e04762acc9a8006efbcd51b4ec51a19e0784e3dd`; server blob: `627f918f53b0447354acb54a79f9c46beeb82f6a`.
+- **Not yet verified:** hosting deployment, live redirect headers, live canonical tags, live sitemap, Search Console resubmission.
+- **Next action:** deploy/publish and perform those live checks before Search Console submission.
+
 ## Latest active workstream — Google indexing audit — 2026-12-03
 
 - **Continuity record:** [Google Indexing Audit — Continuity Record](`https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/GOOGLE_INDEXING_AUDIT_CONTINUITY_RECORD_2026-12-03.md`)
