@@ -432,3 +432,13 @@ The original chronological conversation transcript remains source material and i
 **Canonical record:** [THE METAMORPHORIUM™ — Canonical Institutional Concept v1.0](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/docs/IFD_METAMORPHORIUM_CANONICAL_CONCEPT_v1.0.md)
 
 **Status:** The institutional concept and hierarchy are adopted. Detailed implementation, individual material designs, and physical realization are separate future work; no physical laboratory or manufactured MATERIAL ALPHA specimen is claimed.
+
+
+## 2026-12-03 — Google indexing source corrections committed
+
+- Sitemap updated: canonical entries `/codex/`, `/observor/`; removed `/framework` redirect alias and unresolved W-001 404; 43 URLs remain.
+- Server updated: permanent 301 normalization from slashless `/codex` and `/observor` to slash forms, before static-file handling. Existing metadata middleware is expected to add self-referencing canonicals on the normalized dynamic page responses.
+- Sitemap commit: `62a02c0bba984a0f3db27e015665d72911c69ae6`; blob `e04762acc9a8006efbcd51b4ec51a19e0784e3dd`.
+- Server commit: `8f2f64167e8f571fac03ed9d5fe46a3998c7f42e`; blob `627f918f53b0447354acb54a79f9c46beeb82f6a`.
+- Both files were fetched back and verified. **Deployment and live HTTP behavior are not yet verified.**
+- **Exact next action:** publish/deploy updated source; verify 301 Location headers, canonical tags, and live sitemap; then resubmit sitemap in Search Console.
