@@ -484,3 +484,16 @@ The governing research direction is transformation of identity: investigating or
 The Luna Stone Natal Medallion is the first demanding application, not the program's limit; TG/01 remains a proposed digital architecture, not a physically demonstrated material. The Metamorphorium and Laboratory exist in this digital environment; digital design is not physical manufacture or experimental validation.
 
 Canonical institutional record: `docs/IFD_METAMORPHORIUM_CANONICAL_CONCEPT_v1.0.md`.
+
+
+## 2026-12-03 — Google indexing audit and live URL verification
+
+A read-only Google indexing audit was completed for identityfielddynamics.com. The detailed continuity record is `research/GOOGLE_INDEXING_AUDIT_CONTINUITY_RECORD_2026-12-03.md` (blob SHA `68a159b0625aac22b96ecbdb2154fdd3e4c9ab32`; creation commit `a95a68291d4f5937fc96673180bf11e2859e6bc9`).
+
+Fresh live-browser checks confirmed that both slash and slashless versions of `/codex` and `/observor` load, remain at the address entered, and serve the same page content. They do not redirect. The sitemap lists the slashless versions, creating duplicate-URL exposure. Codex's slash URL declares itself canonical. OBSERVOR's canonical field was not returned by the metadata extractor; absence is not proven and the actual page head must be inspected.
+
+Fresh fetch confirmed `/framework` resolves to `/current-ifd-formulation.html`, while the sitemap still lists the alias. Fresh fetch returned HTTP 404 for `/research/memoranda/w-001`. The Codex landing page is brief; OBSERVOR 2.0 contains a substantive phenomenon/ablation interface. The Encounter Archive remains intentionally noindex and absent from the sitemap, based on the prior page inspection.
+
+Search Console counts and the 22 discovered-but-not-indexed URLs were supplied in the preceding conversation; they were not re-exported from Search Console in this audit. No website files were edited, no redirects or canonical tags were changed, and no indexing requests were submitted.
+
+**Exact next action:** normalize the sitemap to `/codex/` and `/observor/`; configure permanent redirects from the slashless variants; verify/add OBSERVOR's self-canonical; remove `/framework` and the unresolved W-001 404 from the sitemap; then re-fetch and validate before requesting indexing.
