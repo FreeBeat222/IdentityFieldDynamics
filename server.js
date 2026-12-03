@@ -11,6 +11,16 @@ const page = fs.readFileSync("public/homepage-cathedral.html", "utf8");
 
 app.use(express.json({ limit: "2mb" }));
 app.use(express.urlencoded({ extended: false }));
+
+// Normalize the public Codex and OBSERVOR routes before static-file handling.
+// The slashless /codex and /observor paths otherwise collide with extensionless
+// files in /public and can bypass the page routes and canonical metadata layer.
+app.use((req, res, next) => {
+  if (req.path === "/codex" || req.path === "/observor") {
+    return res.redirect(301, req.path + "/");
+  }
+  next();
+});
 app.get("/assets/cathedral.webp", (_req, res) => {
   try {
     const encoded = fs.readFileSync("assets/cathedral.webp.b64", "utf8").trim();
