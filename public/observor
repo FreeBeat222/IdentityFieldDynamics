@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OBSERVOR™ 2.0 — Phenomenon / Ablation</title>
+<meta name="description" content="OBSERVOR 2.0 measures observable behavior through controlled conditions and ablation. Phenomenon before identity; no identity score or inference.">
+<link rel="canonical" href="https://identityfielddynamics.com/observor/">
+<meta property="og:title" content="OBSERVOR™ 2.0 — Phenomenon / Ablation">
+<meta property="og:description" content="Measure behavior first. Test candidate properties through controlled conditions and ablation.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://identityfielddynamics.com/observor/">
+<meta name="twitter:card" content="summary">
 <style>
 :root{--bg:#090909;--panel:#141414;--line:#303030;--text:#eee;--muted:#aaa;--gold:#c9a85c;--good:#8fd19e}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,Segoe UI,sans-serif}
