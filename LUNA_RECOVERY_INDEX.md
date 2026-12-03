@@ -8,6 +8,14 @@
 **Engineering constraint:** LOW CYCLES. HIGH RESULTS.  
 **Core rule:** Do not claim a record was recovered, a task was completed, or continuity was verified unless the relevant source or result was actually checked.
 
+## Latest active workstream — Google indexing audit — 2026-12-03
+
+- **Continuity record:** [Google Indexing Audit — Continuity Record](`https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/GOOGLE_INDEXING_AUDIT_CONTINUITY_RECORD_2026-12-03.md`)
+- **Verified record blob SHA:** `68a159b0625aac22b96ecbdb2154fdd3e4c9ab32`
+- **Status:** Audit recorded; no website changes or Search Console indexing requests made.
+- **Exact next action:** Normalize sitemap entries to `/codex/` and `/observor/`; configure permanent redirects from slashless variants; verify OBSERVOR's canonical tag; remove redirecting `/framework` and unresolved W-001 404 from the sitemap; re-fetch and validate before indexing requests.
+- **Evidence boundary:** Slash and slashless Codex/OBSERVOR URLs both load independently without redirects. Codex declares the slash canonical; OBSERVOR canonical remains unconfirmed. `/framework` resolves to the current formulation; W-001 returned HTTP 404. Earlier Search Console counts and the 22-URL inventory were user-supplied in the preceding conversation, not freshly exported here.
+
 ## Trigger protocol
 
 1. **GOOD MORNING LUNA :)** — Execute the explicit recovery procedure below before treating the session as recovered.
