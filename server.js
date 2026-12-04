@@ -33,6 +33,11 @@ app.get("/assets/cathedral.webp", (_req, res) => {
 });
 // Keep the homepage available only at its canonical URL.
 app.get("/homepage-cathedral.html", (_req, res) => res.redirect(301, "/"));
+// Canonicalize the Research Program before static-file handling.
+// The legacy extensionless /research file previously shadowed the dynamic route.
+app.get("/research-deep.html", (_req, res) => res.redirect(301, "/research"));
+app.get("/research/", (_req, res) => res.redirect(301, "/research"));
+app.get("/research", (_req, res) => res.sendFile(require("path").join(__dirname, "public", "research-deep.html")));
 app.use(express.static("public", { extensions: ["svg"] }));
 // Add consistent search and social metadata to server-rendered Cathedral pages.
 // Static HTML files keep their page-authored metadata; this middleware covers
