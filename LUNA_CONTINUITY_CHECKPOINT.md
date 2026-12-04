@@ -442,3 +442,17 @@ The original chronological conversation transcript remains source material and i
 - Server commit: `8f2f64167e8f571fac03ed9d5fe46a3998c7f42e`; blob `627f918f53b0447354acb54a79f9c46beeb82f6a`.
 - Both files were fetched back and verified. **Deployment and live HTTP behavior are not yet verified.**
 - **Exact next action:** publish/deploy updated source; verify 301 Location headers, canonical tags, and live sitemap; then resubmit sitemap in Search Console.
+
+
+## 2026-12-04 — Current web work: Taxonomy of Identity
+
+Explicitly authorized Cathedral page created and committed:
+- Public route: `https://identityfielddynamics.com/taxonomy-of-identity`
+- Source: `public/taxonomy-of-identity.html`, blob `a01ae360593d3c6265aa9b1528078478598376dd`, commit `4f8d8210bb47e4023a539f7d11fd8af846a7ea18`.
+- Sitemap updated to include the canonical route; blob `65488ed9638cdab8a9d1f73e7622885ec88eb41e`, commit `d1b2e2ba1ac82d17c12440ac4ee1e4e7995a87f6`.
+- Understand gateway linked to the taxonomy; blob `6d5869e66c77238de62c30338151e5d63c05a711`, commit `7c35e09e4d939bc2a37d4476a433a8cba0946768`.
+- All three files read back from GitHub and verified. The live site could not be verified through the available web retrieval path. GoDaddy preview/live publication remains unconfirmed.
+
+Google indexing: sitemap previously reported Success with 43 discovered URLs; OBSERVOR 2.0 and Current IFD Formulation indexing requests accepted; ZEROID Aggregation Ladder reported indexed and priority-queued. Confessional request was rejected due to daily quota and was not submitted.
+
+**Exact next action:** GoDaddy Update Preview → Publish Live; then verify the taxonomy URL and updated sitemap (expected 44 URLs) over the public site. Do not submit another indexing request until live page/sitemap verification succeeds and Search Console quota permits.
