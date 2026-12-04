@@ -506,3 +506,19 @@ The Google indexing audit was advanced from diagnosis to source correction. `pub
 `server.js` now redirects slashless `/codex` and `/observor` to their slash forms with HTTP 301 before static-file handling. The existing server metadata middleware will generate self-referencing canonical tags from those normalized request paths. Commit: `8f2f64167e8f571fac03ed9d5fe46a3998c7f42e`; verified blob SHA: `627f918f53b0447354acb54a79f9c46beeb82f6a`.
 
 Both files were fetched back and checked. These are repository source changes, not confirmed live deployment. **Next action:** publish/deploy, verify live redirects, canonical tags, and sitemap, then submit the sitemap in Search Console.
+
+
+## 2026-12-04 — Cathedral Taxonomy of Identity page created
+
+Following explicit authorization, created the public Cathedral reference page at `/taxonomy-of-identity` as `public/taxonomy-of-identity.html`. The 42,491-character HTML page includes search metadata, canonical URL, Open Graph metadata, Article JSON-LD, expandable taxonomy sections, cross-disciplinary categories, identity dimensions/properties/manifestations/processes, temporal and recognition classifications, open research problems, and the six-level IFD classification architecture. The page distinguishes established disciplinary terminology from descriptive categories and proposed IFD constructs.
+
+Repository changes:
+- `public/taxonomy-of-identity.html` — blob SHA `a01ae360593d3c6265aa9b1528078478598376dd`; creation commit `4f8d8210bb47e4023a539f7d11fd8af846a7ea18`.
+- `public/sitemap.xml` — added canonical URL; 44 URL entries expected; blob SHA `65488ed9638cdab8a9d1f73e7622885ec88eb41e`; commit `d1b2e2ba1ac82d17c12440ac4ee1e4e7995a87f6`.
+- `public/understand.html` — added a Taxonomy of Identity entry to the Understand gateway; blob SHA `6d5869e66c77238de62c30338151e5d63c05a711`; commit `7c35e09e4d939bc2a37d4476a433a8cba0946768`.
+
+All three files were fetched back from the repository and the expected content was verified. Attempted live URL access through the available web retrieval path returned an access error; therefore GoDaddy preview/live deployment and public HTTP rendering are **not verified**. The source changes are committed to GitHub, not confirmed live.
+
+Google indexing continuation: the previous indexing round had sitemap success with 43 discovered pages, indexing requests accepted for OBSERVOR 2.0 and Current IFD Formulation, and ZEROID Aggregation Ladder reported indexed/priority-queued. A further request for `/confessional` was blocked by Search Console daily quota; it was not submitted.
+
+**Next action:** in GoDaddy hosting, update preview and publish the repository changes; then test `https://identityfielddynamics.com/taxonomy-of-identity`, verify the page and updated 44-entry sitemap, and only then consider Search Console submission when quota resets.
