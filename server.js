@@ -36,7 +36,7 @@ app.get("/homepage-cathedral.html", (_req, res) => res.redirect(301, "/"));
 // Canonicalize the Research Program before static-file handling.
 // The legacy extensionless /research file previously shadowed the dynamic route.
 app.get("/research-deep.html", (_req, res) => res.redirect(301, "/research"));
-app.get("/research/", (_req, res) => res.redirect(301, "/research"));
+app.get(/^\/research\/$/, (_req, res) => res.redirect(301, "/research"));
 app.get("/research", (_req, res) => res.sendFile(require("path").join(__dirname, "public", "research-deep.html")));
 app.use(express.static("public", { extensions: ["svg"] }));
 // Add consistent search and social metadata to server-rendered Cathedral pages.
