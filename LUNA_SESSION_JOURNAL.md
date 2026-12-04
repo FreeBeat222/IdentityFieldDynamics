@@ -522,3 +522,14 @@ All three files were fetched back from the repository and the expected content w
 Google indexing continuation: the previous indexing round had sitemap success with 43 discovered pages, indexing requests accepted for OBSERVOR 2.0 and Current IFD Formulation, and ZEROID Aggregation Ladder reported indexed/priority-queued. A further request for `/confessional` was blocked by Search Console daily quota; it was not submitted.
 
 **Next action:** in GoDaddy hosting, update preview and publish the repository changes; then test `https://identityfielddynamics.com/taxonomy-of-identity`, verify the page and updated 44-entry sitemap, and only then consider Search Console submission when quota resets.
+
+
+## 2026-12-04 — Taxonomy route defect diagnosed and corrected in source
+
+After the user published the prior source changes, clicking the Understand gateway link returned `Cannot GET /taxonomy-of-identity`. Diagnosis: Express static middleware is configured with `extensions: ["svg"]`, so it does not resolve the extensionless route to `taxonomy-of-identity.html`. The page and gateway link existed, but no explicit server route had been added.
+
+Added an explicit `app.get("/taxonomy-of-identity", ...sendFile("public/taxonomy-of-identity.html"))` route before static middleware.
+- `server.js` blob SHA: `7d89e6baa9833180e08bad3269f7726be37aa815`
+- Commit: `5d9ed7db3df69bf1320e158ebb19ce2c5d12dbd7`
+
+This is a source correction only. It has not yet been deployed through GoDaddy or tested over live HTTP. **Next action:** GoDaddy Update Preview → Publish Live, then test `https://identityfielddynamics.com/taxonomy-of-identity` and confirm the page renders. Do not claim the route is fixed live until that test passes.
