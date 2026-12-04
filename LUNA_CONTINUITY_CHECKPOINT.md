@@ -456,3 +456,12 @@ Explicitly authorized Cathedral page created and committed:
 Google indexing: sitemap previously reported Success with 43 discovered URLs; OBSERVOR 2.0 and Current IFD Formulation indexing requests accepted; ZEROID Aggregation Ladder reported indexed and priority-queued. Confessional request was rejected due to daily quota and was not submitted.
 
 **Exact next action:** GoDaddy Update Preview → Publish Live; then verify the taxonomy URL and updated sitemap (expected 44 URLs) over the public site. Do not submit another indexing request until live page/sitemap verification succeeds and Search Console quota permits.
+
+
+## 2026-12-04 — Taxonomy route correction
+
+User-reported live symptom after publishing the initial taxonomy page: clicking the Understand gateway link returned `Cannot GET /taxonomy-of-identity`. Source diagnosis: Express static middleware only has `extensions: ["svg"]`; the extensionless route therefore did not map to the .html file. Added explicit GET route before static middleware.
+- `server.js` blob `7d89e6baa9833180e08bad3269f7726be37aa815`; commit `5d9ed7db3df69bf1320e158ebb19ce2c5d12dbd7`.
+- Source correction committed; live deployment and HTTP response remain unverified.
+
+**Exact next action:** GoDaddy Update Preview → Publish Live, then load `https://identityfielddynamics.com/taxonomy-of-identity`. Confirm rendered page before considering this issue closed.
