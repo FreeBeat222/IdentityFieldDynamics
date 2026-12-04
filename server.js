@@ -38,6 +38,8 @@ app.get("/homepage-cathedral.html", (_req, res) => res.redirect(301, "/"));
 app.get("/research-deep.html", (_req, res) => res.redirect(301, "/research"));
 app.get(/^\/research\/$/, (_req, res) => res.redirect(301, "/research"));
 app.get("/research", (_req, res) => res.sendFile(require("path").join(__dirname, "public", "research-deep.html")));
+// Serve the canonical extensionless Taxonomy of Identity URL.
+app.get("/taxonomy-of-identity", (_req, res) => res.sendFile(require("path").join(__dirname, "public", "taxonomy-of-identity.html")));
 app.use(express.static("public", { extensions: ["svg"] }));
 // Add consistent search and social metadata to server-rendered Cathedral pages.
 // Static HTML files keep their page-authored metadata; this middleware covers
