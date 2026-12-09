@@ -268,6 +268,66 @@ module source_typography() {
     }
 }
 
+
+
+// ---------- SOURCE-MAPPED PORTRAIT BEZEL + CHAIN ----------
+// Refinement 04 center medallion: circular dark portrait/enamel field, r=230 px.
+module portrait_bezel() {
+    color([0.035,0.032,0.026])
+        translate([0,0,relief_z+0.025]) cylinder(h=0.10,r=sr(230));
+    color([0.78,0.58,0.24])
+        annulus(sr(230),sr(226),0.34,relief_z+0.13);
+    color([0.96,0.86,0.62])
+        annulus(sr(224),sr(222.8),0.12,relief_z+0.15);
+}
+
+// Chain ellipses are copied from the SVG's 32 individual link centers/angles.
+chain_links = [
+    [380.0, 55.0, 47.0],
+    [398.8, 74.1, 43.9],
+    [417.9, 91.4, 40.6],
+    [437.2, 107.0, 37.0],
+    [456.8, 120.8, 33.2],
+    [476.7, 132.8, 29.1],
+    [496.8, 143.0, 24.7],
+    [517.2, 151.4, 20.2],
+    [537.9, 158.1, 15.5],
+    [558.8, 163.0, 10.8],
+    [580.0, 166.1, 5.9],
+    [601.5, 167.4, 1.2],
+    [623.2, 167.0, -3.5],
+    [645.2, 164.8, -8.0],
+    [667.5, 160.8, -12.3],
+    [690.0, 155.0, -16.4],
+    [1120.0, 55.0, 133.0],
+    [1101.2, 74.1, 136.1],
+    [1082.1, 91.4, 139.4],
+    [1062.8, 107.0, 143.0],
+    [1043.2, 120.8, 146.8],
+    [1023.3, 132.8, 150.9],
+    [1003.2, 143.0, 155.3],
+    [982.8, 151.4, 159.8],
+    [962.1, 158.1, 164.5],
+    [941.2, 163.0, 169.2],
+    [920.0, 166.1, 174.1],
+    [898.5, 167.4, 178.8],
+    [876.8, 167.0, -176.5],
+    [854.8, 164.8, -172.0],
+    [832.5, 160.8, -167.7],
+    [810.0, 155.0, -163.6]
+];
+module source_chain() {
+    color([0.79,0.59,0.25])
+        for (v=chain_links)
+            translate([sx(v[0]),sy(v[1]),relief_z+0.12])
+                rotate([0,0,-v[2]])
+                    difference() {
+                        scale([sr(12),sr(6.5),1]) cylinder(h=0.62,r=1,$fn=32);
+                        translate([0,0,-0.02])
+                            scale([sr(8.5),sr(3.0),1]) cylinder(h=0.66,r=1,$fn=32);
+                    }
+}
+
 // ---------- SOURCE-BASED CHECKS ----------
 assert(body_diameter == 120, "120 mm digital master diameter must remain fixed.");
 assert(px_to_mm*565 == 60, "SVG body radius mapping must remain 60 mm.");
