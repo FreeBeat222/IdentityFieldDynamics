@@ -96,7 +96,20 @@ The updated SCAD was re-fetched from GitHub and its new blob SHA verified: `6387
 
 This is a source-geometry correction. The corrected source was parsed by OpenSCAD and exported to CSG successfully (exit code 0), confirming syntax and model-tree construction. A fresh local CGAL mesh export did not complete within the available execution window; do not represent the corrected revision as newly mesh-validated until that check succeeds.
 
-## 8. Next engineering pass
+## 8. Front-face source geometry layer added
+
+The 120 mm SCAD master now contains a first source-mapped front-face detail layer derived from Refinement 04:
+- All 55 SVG `<line>` elements are represented as shallow raised traces, including zodiac dividers, dashed house/axis markers, principal axes, and the planetary aspect network.
+- SVG stroke widths, source colors, and dash/gap patterns are carried into the model's linework data.
+- Forty front-face text elements are represented: 12 zodiac glyphs, 12 house numerals, 4 outer cardinal-axis labels, 2 inner ASC/MC labels, and 10 planetary glyphs.
+- Saturn and Neptune glyphs use the same transformed group coordinates as their corrected settings.
+- The source caption at the bottom of the 2D artwork is intentionally omitted from the medallion face.
+
+The updated SCAD source was re-fetched from GitHub. Current model blob SHA: `5fcec74b6b76061df74167b19c8c7cbd15ac4bc9`.
+
+This pass is a source-data reconstruction, not a completed render validation. OpenSCAD parsing/CSG export and a fresh CGAL mesh export remain pending for this revision. The raised traces and text are provisional visual relief; their final Z layering, font rendering, overlap behavior, and appearance must be inspected in a top view and oblique render before acceptance.
+
+## 9. Next engineering pass
 
 Continue the visual geometry audit against Refinement 04:
 1. Verify the transformed Saturn/Neptune geometry in a fresh render and inspect all ten setting centers/radii in top view.
