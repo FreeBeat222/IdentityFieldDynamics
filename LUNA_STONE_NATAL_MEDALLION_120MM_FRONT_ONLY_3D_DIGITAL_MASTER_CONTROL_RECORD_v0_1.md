@@ -81,16 +81,29 @@ OpenSCAD CGAL compilation of that exact source completed successfully:
 
 This verifies that the initial parametric model compiles and produces a closed mesh. It does **not** validate full design fidelity or a finished visualization. A first oblique render confirms the basic face disc, raised rings, ten setting locations, and simplified bail are present, but the model remains visually incomplete.
 
-## 7. Next engineering pass
+## 7. Visual geometry audit — first correction
 
-Conduct a visual geometry audit against Refinement 04:
-1. Compare top-view setting centers, radii, and body perimeter against the SVG.
-2. Correct any discrepancies found in the model.
-3. Reconstruct the remaining front-visible elements in controlled layers: zodiac ring and dividers, aspect lines, planetary glyphs, inscriptions, decorative metalwork, exact bail, portrait/enamel region.
-4. Improve material response, gemstone facets, lighting, and camera composition.
+The first source audit confirmed that eight planetary setting groups have no SVG group transform and match their source coordinates directly. Saturn and Neptune are exceptions: Refinement 04 applies `scale(1.47303082)` and explicit translation to each setting group. v0.1 initially used the untransformed coordinates and radii for those two settings.
+
+The model has now been corrected to use the transformed geometry:
+- Saturn center: SVG (601.73801, 522.15115); outer radius 23.65 SVG units; gem radius 21.50 SVG units.
+- Neptune center: SVG (645.19199, 500.05885); outer radius 23.65 SVG units; gem radius 21.50 SVG units.
+- The other eight setting centers and radii remain mapped directly from their source groups.
+
+The updated SCAD was re-fetched from GitHub and its new blob SHA verified: `6387df33f4ff46fcbf9741916ff22ad3b0e2f7b2`.
+
+This is a source-geometry correction. A fresh local CGAL compile of the corrected file has not yet completed in this pass; do not represent the corrected revision as newly mesh-validated until that check succeeds.
+
+## 8. Next engineering pass
+
+Continue the visual geometry audit against Refinement 04:
+1. Verify the transformed Saturn/Neptune geometry in a fresh render and inspect all ten setting centers/radii in top view.
+2. Audit the perimeter and bail silhouette against the SVG.
+3. Reconstruct remaining front-visible elements in controlled layers: zodiac ring and dividers, aspect lines and endpoints, planetary glyphs, inscriptions, detailed decorative metalwork, exact bail and chain, portrait/enamel region.
+4. Improve gemstone facets, optical response, materials, lighting, and camera composition.
 5. Preserve the SVG as the 2D visual authority; do not modify it as a side effect of 3D development.
 
-## 8. Governing principle
+## 9. Governing principle
 
 **Geometric accuracy of the digital representation is required. Physical manufacturability is not.**
 
