@@ -113,3 +113,12 @@ Define the smallest safe viable independent capture architecture (for example, a
 No single service may gate preservation or recovery. On material state changes or `LUNA CHECKPOINT NOW`, preserve the current state immediately. If GitHub is unavailable, fail over to the canonical ChatGPT Library checkpoint and create a downloadable artifact for local storage; do not wait for GitHub. Read back each written destination and verify the new marker, status, open items, and next action. If write or verification fails, report `UNSAVED / NOT VERIFIED`, name the failed destination, expose the unsaved delta in the response, and retain the last known-good copy. Reconcile versions when GitHub returns without overwriting newer verified state with stale content. A fresh-chat test is separate from a successful write and must be performed before declaring recovery reliable.
 
 **2026-10-28 test status:** Rick reported and reproduced one-session-behind recovery in a new tab. GitHub inaccessibility is his suspected cause; root cause not isolated. Current checkpoint Library write/read-back was verified in this conversation. Current GitHub write/read-back and fresh-chat recovery are not yet verified.
+
+## Recovery provenance firewall — 2026-12-09
+
+- Treat memory summaries and prior-chat summaries as navigation aids only, never as authoritative evidence of user-authored decisions, project terminology, or current project state.
+- Establish project facts from canonical records actually retrieved in the current session. Report the exact source and version identity when available.
+- Keep user statements, assistant-generated interpretations, hypotheses, and source-verified facts distinct. Never promote an assistant inference or paraphrase into a user decision or an adopted research direction.
+- When provenance is missing or ambiguous, omit the claim rather than reconstructing it. Ask for clarification only when the missing fact is necessary to proceed.
+- Apply user corrections as constraints on subsequent summaries and recovery reports. Do not reintroduce rejected material through paraphrase or memory-based reconstruction.
+- Before presenting a recovered project direction or next action, verify that it is supported by a current canonical source or explicitly label it as prior-context information that remains unverified.
