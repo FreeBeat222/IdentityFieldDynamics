@@ -141,3 +141,11 @@ Continue the visual geometry audit against Refinement 04:
 **Geometric accuracy of the digital representation is required. Physical manufacturability is not.**
 
 Do not reintroduce reverse-side construction or physical-retention requirements unless Rick explicitly changes the project objective.
+
+## 12. Aspect coloration and final image-output requirements
+
+The planetary aspect network must be rendered in **blue sapphire and ruby red**, with a visibly **glistening, polished gemstone-like shine**. These are visual/material requirements for the aspect traces, not changes to the underlying source geometry. The final color assignment of individual aspect lines to sapphire blue or ruby red must be made consistently in the rendering pass; do not infer or alter astrological aspect meanings or source endpoints as a side effect.
+
+The final approved medallion render must be delivered as a **PNG image at 300 dpi**. The exported PNG must carry 300 dpi resolution metadata (approximately 118.11 pixels per centimetre); merely labeling a lower-resolution image as 300 dpi is not sufficient. Render pixel dimensions and camera framing must preserve the full medallion, bail, and chain without clipping and provide sufficient pixel density for the intended final presentation.
+
+These requirements govern the finished visual render. They do not impose physical manufacturing specifications and do not authorize modification of the approved Refinement 04 SVG.
