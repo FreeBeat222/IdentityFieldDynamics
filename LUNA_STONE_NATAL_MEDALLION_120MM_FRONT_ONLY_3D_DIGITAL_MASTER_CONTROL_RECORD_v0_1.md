@@ -119,7 +119,15 @@ The updated SCAD master was re-fetched from GitHub. Current model blob SHA: `b5c
 
 The new bezel and chain modules are activated in the front assembly. Their appearance has not yet been validated in an OpenSCAD render or mesh export. The portrait/enamel field remains a dark placeholder; no portrait image has been embedded. The bail contour is still simplified and remains to be reconstructed from the source path.
 
-## 10. Next engineering pass
+## 10. Bail silhouette reconstruction
+
+The simplified parametric bail loop has been replaced in the active assembly by a source-derived 2D polygon extruded as shallow visual relief. The polygon samples the SVG's cubic Bezier bail silhouette (outer arch and inner opening), and three pale-gold highlight rails follow the source inner arch.
+
+The updated SCAD master was re-fetched from GitHub. Current model blob SHA: `fca045a9d6e976973ad6ceb5bb5c26e2c6e3e8db`.
+
+The 32 chain-link ellipses remain independently modeled from their source centers and rotations. The new bail geometry has not yet passed a fresh OpenSCAD render or CGAL mesh validation. It is a front-silhouette reconstruction, not a load-bearing bail design.
+
+## 11. Next engineering pass
 
 Continue the visual geometry audit against Refinement 04:
 1. Verify the transformed Saturn/Neptune geometry in a fresh render and inspect all ten setting centers/radii in top view.
