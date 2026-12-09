@@ -18,7 +18,8 @@ This is the research thesis under investigation. It is not yet an empirically es
 ## Canonical recovery order
 1. `COHERENCE_TRANSFORMATION_ORIGINATING_ASSIGNMENT_RECORD_v1.0.md` — purpose, thesis, boundaries, terminology, governance, continuity protocol.
 2. `COHERENCE_TRANSFORMATION_COMPREHENSIVE_TABLE_OF_CONTENTS_v1.0.md` — verbose corpus map, source inventory, conceptual architecture, research questions, and gaps.
-3. Latest `COHERENCE_TRANSFORMATION_SESSION_CHECKPOINT_*.md` — completed work, evidence status, blockers, exact next action.
+3. `COHERENCE_TRANSFORMATION_SOURCE_RECONCILIATION_ADDENDUM_2026-12-09.md` — current CODEX v4.0 and Master Work Map v1.1 inspection findings and source-status corrections.
+4. Latest `COHERENCE_TRANSFORMATION_SESSION_CHECKPOINT_*.md` — completed work, evidence status, blockers, exact next action. The latest checkpoint is currently `COHERENCE_TRANSFORMATION_SESSION_CHECKPOINT_2026-12-09_v2.md`.
 4. Current IFD governance: retrieve the latest CODEX and Master Work Map from the Library; do not assume versions in this archive remain current.
 5. Primary research sources listed in the Table of Contents; retrieve current versions and verify source status before relying on summaries.
 
