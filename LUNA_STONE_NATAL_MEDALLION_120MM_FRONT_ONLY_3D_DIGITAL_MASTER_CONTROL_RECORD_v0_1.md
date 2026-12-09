@@ -149,3 +149,11 @@ The planetary aspect network must be rendered in **blue sapphire and ruby red**,
 The final approved medallion render must be delivered as a **PNG image at 300 dpi**. The exported PNG must carry 300 dpi resolution metadata (approximately 118.11 pixels per centimetre); merely labeling a lower-resolution image as 300 dpi is not sufficient. Render pixel dimensions and camera framing must preserve the full medallion, bail, and chain without clipping and provide sufficient pixel density for the intended final presentation.
 
 These requirements govern the finished visual render. They do not impose physical manufacturing specifications and do not authorize modification of the approved Refinement 04 SVG.
+
+## 13. Final composition scope — front medallion only
+
+The final image composition is the **120 mm circular front medallion only**. The bail and chain are not required and must be excluded from the final render and its framing. Their geometry may remain in historical/source model material for reference, but it is not part of the deliverable composition. The circular face, planetary settings, zodiac/house markings, aspect network, typography, and central portrait/enamel bezel remain in scope.
+
+The aspect network must use sapphire blue and ruby red with a polished, visibly glistening finish. The final exported PNG must carry 300 dpi resolution metadata and must frame the complete circular face without clipping. For a 120 mm face, the minimum nominal image width at 300 dpi is approximately 1417 pixels; use a larger square image canvas as needed for clean framing and presentation.
+
+This composition instruction supersedes the earlier mention of preserving the bail and chain within the final image frame. It does not require deleting their source geometry or modifying the approved 2D SVG.
