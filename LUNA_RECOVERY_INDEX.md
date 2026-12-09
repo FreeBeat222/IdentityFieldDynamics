@@ -713,3 +713,12 @@ The 3.00 mm study remains the clean current comparison baseline, not a final sel
 **Canonical record:** [THE METAMORPHORIUM™ — Canonical Institutional Concept v1.0](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/docs/IFD_METAMORPHORIUM_CANONICAL_CONCEPT_v1.0.md)
 
 **Status:** The institutional concept and hierarchy are adopted. Detailed implementation, individual material designs, and physical realization are separate future work; no physical laboratory or manufactured MATERIAL ALPHA specimen is claimed.
+
+## Recovery provenance firewall — 2026-12-09
+
+- Treat memory summaries and prior-chat summaries as navigation aids only, never as authoritative evidence of user-authored decisions, project terminology, or current project state.
+- Establish project facts from canonical records actually retrieved in the current session. Report the exact source and version identity when available.
+- Keep user statements, assistant-generated interpretations, hypotheses, and source-verified facts distinct. Never promote an assistant inference or paraphrase into a user decision or an adopted research direction.
+- When provenance is missing or ambiguous, omit the claim rather than reconstructing it. Ask for clarification only when the missing fact is necessary to proceed.
+- Apply user corrections as constraints on subsequent summaries and recovery reports. Do not reintroduce rejected material through paraphrase or memory-based reconstruction.
+- Before presenting a recovered project direction or next action, verify that it is supported by a current canonical source or explicitly label it as prior-context information that remains unverified.
