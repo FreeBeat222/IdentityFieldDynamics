@@ -465,3 +465,12 @@ User-reported live symptom after publishing the initial taxonomy page: clicking 
 - Source correction committed; live deployment and HTTP response remain unverified.
 
 **Exact next action:** GoDaddy Update Preview → Publish Live, then load `https://identityfielddynamics.com/taxonomy-of-identity`. Confirm rendered page before considering this issue closed.
+
+## Recovery provenance firewall — 2026-12-09
+
+- Treat memory summaries and prior-chat summaries as navigation aids only, never as authoritative evidence of user-authored decisions, project terminology, or current project state.
+- Establish project facts from canonical records actually retrieved in the current session. Report the exact source and version identity when available.
+- Keep user statements, assistant-generated interpretations, hypotheses, and source-verified facts distinct. Never promote an assistant inference or paraphrase into a user decision or an adopted research direction.
+- When provenance is missing or ambiguous, omit the claim rather than reconstructing it. Ask for clarification only when the missing fact is necessary to proceed.
+- Apply user corrections as constraints on subsequent summaries and recovery reports. Do not reintroduce rejected material through paraphrase or memory-based reconstruction.
+- Before presenting a recovered project direction or next action, verify that it is supported by a current canonical source or explicitly label it as prior-context information that remains unverified.
