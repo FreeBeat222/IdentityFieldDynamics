@@ -121,6 +121,8 @@ module front_master() {
     if (show_settings) planetary_settings();
     source_linework();
     source_typography();
+    portrait_bezel();
+    source_chain();
     if (show_bail) bail_visual();
 }
 
