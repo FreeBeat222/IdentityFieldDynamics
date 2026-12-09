@@ -90,6 +90,8 @@ The model has now been corrected to use the transformed geometry:
 - Neptune center: SVG (645.19199, 500.05885); outer radius 23.65 SVG units; gem radius 21.50 SVG units.
 - The other eight setting centers and radii remain mapped directly from their source groups.
 
+The same SVG audit enumerated 28 explicit `<line>` elements (12 zodiac dividers, 12 aspect-network lines, and 4 principal axes) and 41 `<text>` elements (12 zodiac glyphs, 12 house numerals, 4 cardinal-axis labels, 2 station labels, 10 planetary glyphs, and 1 source caption). Saturn and Neptune planetary glyphs are children of their transformed SVG groups and therefore require the same transformed coordinate treatment as their settings.
+
 The updated SCAD was re-fetched from GitHub and its new blob SHA verified: `6387df33f4ff46fcbf9741916ff22ad3b0e2f7b2`.
 
 This is a source-geometry correction. A fresh local CGAL compile of the corrected file has not yet completed in this pass; do not represent the corrected revision as newly mesh-validated until that check succeeds.
