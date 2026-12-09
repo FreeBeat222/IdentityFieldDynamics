@@ -533,3 +533,7 @@ Added an explicit `app.get("/taxonomy-of-identity", ...sendFile("public/taxonomy
 - Commit: `5d9ed7db3df69bf1320e158ebb19ce2c5d12dbd7`
 
 This is a source correction only. It has not yet been deployed through GoDaddy or tested over live HTTP. **Next action:** GoDaddy Update Preview → Publish Live, then test `https://identityfielddynamics.com/taxonomy-of-identity` and confirm the page renders. Do not claim the route is fixed live until that test passes.
+
+## 2026-12-09 — Recovery provenance control refined
+
+The recovery records now explicitly separate canonical source evidence from memory and prior-chat summaries. Memory is a navigation aid, not authority for project facts, terminology, decisions, or current status. User statements, assistant interpretations, hypotheses, and source-verified facts must remain distinguishable. Ambiguous claims are omitted rather than reconstructed; user corrections constrain subsequent summaries. This is a process-control update, not a change to IFD theory or project scope.
