@@ -123,7 +123,7 @@ module front_master() {
     source_typography();
     portrait_bezel();
     source_chain();
-    if (show_bail) bail_visual();
+    if (show_bail) source_bail();
 }
 
 front_master();
@@ -328,6 +328,65 @@ module source_chain() {
                         translate([0,0,-0.02])
                             scale([sr(8.5),sr(3.0),1]) cylinder(h=0.66,r=1,$fn=32);
                     }
+}
+
+
+
+// ---------- REFINEMENT 04 BAIL SILHOUETTE ----------
+// Polygon samples follow the source SVG cubic Bezier bail silhouette.
+bail_outline = [
+        [-7.43363, 59.89381],
+        [-7.5672, 61.98908],
+        [-7.46681, 64.05199],
+        [-7.09762, 66.08006],
+        [-6.42478, 68.0708],
+        [-5.41344, 70.02171],
+        [-4.02876, 71.93031],
+        [-2.2359, 73.79411],
+        [0, 75.61062],
+        [2.2359, 73.79411],
+        [4.02876, 71.93031],
+        [5.41344, 70.02171],
+        [6.42478, 68.0708],
+        [7.09762, 66.08006],
+        [7.46681, 64.05199],
+        [7.5672, 61.98908],
+        [4.0354, 59.89381],
+        [4.07107, 61.71343],
+        [3.94248, 63.36007],
+        [3.65459, 64.8499],
+        [3.21239, 66.19912],
+        [2.62085, 67.42388],
+        [1.88496, 68.54038],
+        [1.00968, 69.56478],
+        [0, 70.51327],
+        [-1.00968, 69.56478],
+        [-1.88496, 68.54038],
+        [-2.62085, 67.42388],
+        [-3.21239, 66.19912],
+        [-3.65459, 64.8499],
+        [-3.94248, 63.36007],
+        [-4.07107, 61.71343],
+        [-7.433628318584071, 59.89380530973451]
+];
+module source_bail() {
+    color([0.72,0.51,0.20])
+        translate([0,0,relief_z]) linear_extrude(height=0.95) polygon(points=bail_outline);
+    // Highlight rails follow the inner arch and lower crossbar in the source SVG.
+    color([0.96,0.88,0.66]) {
+        hull() {
+            translate([sx(699),sy(190),relief_z+0.96]) cylinder(h=0.045,r=sr(1.5),$fn=12);
+            translate([sx(698),sy(142),relief_z+0.96]) cylinder(h=0.045,r=sr(1.5),$fn=12);
+        }
+        hull() {
+            translate([sx(698),sy(142),relief_z+0.96]) cylinder(h=0.045,r=sr(1.5),$fn=12);
+            translate([sx(750),sy(78),relief_z+0.96]) cylinder(h=0.045,r=sr(1.5),$fn=12);
+        }
+        hull() {
+            translate([sx(750),sy(78),relief_z+0.96]) cylinder(h=0.045,r=sr(1.5),$fn=12);
+            translate([sx(801),sy(190),relief_z+0.96]) cylinder(h=0.045,r=sr(1.5),$fn=12);
+        }
+    }
 }
 
 // ---------- SOURCE-BASED CHECKS ----------
