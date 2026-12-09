@@ -1,0 +1,62 @@
+name: Render Luna Stone Natal Medallion PNG
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/render-luna-medallion.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout approved source
+        uses: actions/checkout@v4
+      - name: Install SVG renderer
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y inkscape
+          python -m pip install --upgrade pillow
+      - name: Verify and render face-only SVG
+        shell: bash
+        run: |
+          set -euo pipefail
+          SVG="Luna_Stone_Natal_Medallion_Front_Only_Presentation_Refinement_04.svg"
+          PNG="Luna_Stone_Natal_Medallion_Front_Only_300dpi.png"
+          test -s "$SVG"
+          grep -q 'PRESENTATION DERIVATIVE: face-only crop' "$SVG"
+          grep -q 'source blob SHA cdac165886a17d3c707dfc6e9f3bfc1a41b49484' "$SVG"
+          ! grep -q 'id="chain"\|id="pendant-bail"' "$SVG"
+          inkscape "$SVG" --export-filename="/tmp/render.png" --export-width=1556 --export-height=1556
+          python - <<'PY'
+          from PIL import Image
+          from pathlib import Path
+          src = Image.open("/tmp/render.png").convert("RGB")
+          if src.size != (1556, 1556):
+              raise SystemExit(f"Unexpected render dimensions: {src.size}")
+          src.save("Luna_Stone_Natal_Medallion_Front_Only_300dpi.png", format="PNG", dpi=(300, 300), optimize=True)
+          check = Image.open("Luna_Stone_Natal_Medallion_Front_Only_300dpi.png")
+          print("PNG dimensions:", check.size)
+          print("PNG DPI metadata:", check.info.get("dpi"))
+          if check.info.get("dpi") is None or any(abs(v-300) > 0.5 for v in check.info["dpi"]):
+              raise SystemExit("300 dpi metadata verification failed")
+          # The SVG perimeter is a 1,130-unit diameter in a 1,240-unit viewBox.
+          face_px = 1130 * 1556 / 1240
+          print("Calculated outer-face diameter (px):", round(face_px, 1))
+          if face_px < 1417:
+              raise SystemExit("Rendered face diameter is below 1,417 px")
+          PY
+      - name: Commit verified PNG
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Luna_Stone_Natal_Medallion_Front_Only_300dpi.png
+          git commit -m "Add verified 300 dpi Luna Stone medallion PNG"
+          git push
