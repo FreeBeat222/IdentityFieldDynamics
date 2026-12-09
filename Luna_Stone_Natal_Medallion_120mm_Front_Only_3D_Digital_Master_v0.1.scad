@@ -90,9 +90,11 @@ module planetary_settings() {
     setting(1005.03,917.99, 26, 20, [0.78,0.86,0.96]); // Venus
     setting(586.76, 975.07, 33, 24, [0.70,0.20,0.10]); // Mars
     setting(656.89,1013.44, 33, 24, [0.88,0.66,0.12]); // Jupiter
-    setting(604.73, 520.63, 16.055333,14.6,[0.10,0.28,0.72]); // Saturn
+    // Refinement 04 applies a 1.47303082 SVG group transform to each setting.
+    // Use the transformed center and radii, not the source coordinates inside the group.
+    setting(601.73801, 522.15115, 23.65,21.50,[0.10,0.28,0.72]); // Saturn (transformed)
     setting(480.89, 738.05, 35, 26, [0.08,0.22,0.27]); // Uranus
-    setting(642.20, 501.58, 16.055333,14.6,[0.10,0.30,0.34]); // Neptune
+    setting(645.19199, 500.05885, 23.65,21.50,[0.10,0.30,0.34]); // Neptune (transformed)
     setting(912.65, 544.49, 35, 26, [0.10,0.22,0.30]); // Pluto
 }
 
