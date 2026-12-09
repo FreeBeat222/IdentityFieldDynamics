@@ -109,7 +109,17 @@ The updated SCAD source was re-fetched from GitHub. Current model blob SHA: `5fc
 
 This pass is a source-data reconstruction, not a completed render validation. OpenSCAD parsing/CSG export and a fresh CGAL mesh export remain pending for this revision. The raised traces and text are provisional visual relief; their final Z layering, font rendering, overlap behavior, and appearance must be inspected in a top view and oblique render before acceptance.
 
-## 9. Next engineering pass
+## 9. Center bezel and chain geometry added
+
+The next visual-detail pass added two source-derived components:
+- A dark circular central portrait/enamel field at the SVG's exact 230-unit radius, with concentric raised gold and pale-gold bezel rings.
+- All 32 individual chain-link ellipses from the SVG, retaining their source centers, 12 × 6.5 unit radii, and individual rotations. The Y-axis reflection is accounted for when converting SVG rotation to model coordinates.
+
+The updated SCAD master was re-fetched from GitHub. Current model blob SHA: `b5c40df5a040a7abd32c1421a4715ac7fe8d3035`.
+
+The new bezel and chain modules are activated in the front assembly. Their appearance has not yet been validated in an OpenSCAD render or mesh export. The portrait/enamel field remains a dark placeholder; no portrait image has been embedded. The bail contour is still simplified and remains to be reconstructed from the source path.
+
+## 10. Next engineering pass
 
 Continue the visual geometry audit against Refinement 04:
 1. Verify the transformed Saturn/Neptune geometry in a fresh render and inspect all ten setting centers/radii in top view.
