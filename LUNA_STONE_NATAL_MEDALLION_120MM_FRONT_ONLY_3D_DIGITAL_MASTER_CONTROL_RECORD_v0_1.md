@@ -94,7 +94,7 @@ The same SVG audit enumerated 28 explicit `<line>` elements (12 zodiac dividers,
 
 The updated SCAD was re-fetched from GitHub and its new blob SHA verified: `6387df33f4ff46fcbf9741916ff22ad3b0e2f7b2`.
 
-This is a source-geometry correction. A fresh local CGAL compile of the corrected file has not yet completed in this pass; do not represent the corrected revision as newly mesh-validated until that check succeeds.
+This is a source-geometry correction. The corrected source was parsed by OpenSCAD and exported to CSG successfully (exit code 0), confirming syntax and model-tree construction. A fresh local CGAL mesh export did not complete within the available execution window; do not represent the corrected revision as newly mesh-validated until that check succeeds.
 
 ## 8. Next engineering pass
 
