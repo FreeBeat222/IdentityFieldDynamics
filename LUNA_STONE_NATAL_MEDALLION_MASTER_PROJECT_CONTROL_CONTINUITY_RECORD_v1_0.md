@@ -1676,3 +1676,77 @@ The 0.80 mm gauge is an experimental starting point informed by the V&A's docume
 Populate specimen IDs and product-specific layer plans from verified supplier data. Confirm that 0.80 mm stock is available in copper, fine silver, and RA08 18K yellow gold. Then submit the coupon plan for Rick's review before any purchase or physical testing begins.
 
 **Continuity rule:** Section 47 supersedes Section 46's open-ended geometry task. A dimensioned experimental coupon proposal and 12-specimen initial screen are now documented. The next step is to complete the supplier/product/stock verification and prepare the coupon plan for review; no test has been physically conducted.
+
+---
+
+## Section 48 — Tab 60 Refinement 04 four-layer registration audit — 2026-12-10
+
+### 48.1 Recovery and authority reconciliation
+
+The canonical file was retrieved at the start of Tab 60:
+- File: `LUNA_STONE_NATAL_MEDALLION_MASTER_PROJECT_CONTROL_CONTINUITY_RECORD_v1_0.md`
+- Internal revision at recovery: v0.9
+- Pre-update blob SHA: `1c10c1eeeedffac124a2c38afe6a30aceb5df373`
+
+The recovered record's Sections 1 and 47 retain the earlier Refinement 03 geometry-authority statement and the enamel-coupon next action. Those historical statements are preserved. The later 120 mm front-only digital master control record identifies Refinement 04 as the source for that distinct digital-master track. Tab 59's four-layer extracts were explicitly derived from the retrieved Refinement 04 source; this section records that work without silently rewriting the historical authority history or conflating the digital visualization track with physical enamel/fabrication work.
+
+120 mm front-only digital master control record:
+- File: `LUNA_STONE_NATAL_MEDALLION_120MM_FRONT_ONLY_3D_DIGITAL_MASTER_CONTROL_RECORD_v0_1.md`
+- Retrieved blob SHA: `b9b6f5b977287b9c35de0569178869b8b5bb0aec`
+
+### 48.2 Controlled source and branch
+
+- Source: `Luna_Stone_Natal_Medallion_Conjunction_Refinement_04.svg`
+- Source branch: `main`
+- Source Git blob SHA: `cdac165886a17d3c707dfc6e9f3bfc1a41b49484`
+- Source dimensions/viewBox: 1500 × 1500; `0 0 1500 1500`
+- Derivative branch: `luna-stone-ring-extracts`
+- The source master on `main` was not modified.
+
+### 48.3 Four controlled extracts — fetched and reverified in Tab 60
+
+1. Ring 01 — Zodiac:
+   - `research/luna-stone/ring-extracts/Luna_Stone_Natal_Medallion_Ring_01_Zodiac.svg`
+   - Blob SHA: `92a18f2c76ad054061bdb8b9c312df40549a68a9`
+2. Ring 02 — Placidus Houses:
+   - `research/luna-stone/ring-extracts/Luna_Stone_Natal_Medallion_Ring_02_Placidus_Houses.svg`
+   - Blob SHA: `ee9aa0d6a37cf41ff7fc72b87826836bbf065844`
+3. Ring 03 — Planetary Configuration:
+   - `research/luna-stone/ring-extracts/Luna_Stone_Natal_Medallion_Ring_03_Planetary_Configuration.svg`
+   - Blob SHA: `9a8cc3c878ea440edb86ef9a819bb6414ac0f494`
+4. Ring 04 — Aspect Network:
+   - `research/luna-stone/ring-extracts/Luna_Stone_Natal_Medallion_Ring_04_Aspect_Network.svg`
+   - Blob SHA: `bec462ceb3e7caaa9538e730530b37937bbefde6`
+
+All four files were fetched from the derivative branch. Each retains the common root dimensions/viewBox, source definitions, and valid SVG closing element. The source Saturn and Neptune group transforms remain intact in Ring 03; no new ring-level transforms were introduced.
+
+### 48.4 Four-layer registration overlay — structural comparison
+
+Audit recomposition:
+- `research/luna-stone/ring-extracts/Luna_Stone_Natal_Medallion_Four_Layer_Registration_Overlay_AUDIT.svg`
+- Blob SHA: `85ebc281a98610a4f5918cc88efce6df1bc17fde`
+- Manifest: `research/luna-stone/ring-extracts/README_RING_EXTRACT_MANIFEST.md`
+- Manifest blob SHA at Tab 60 recovery: `b292babdbd84412ccae6b98e55e9f62b2620d397`
+
+The overlay was fetched and compared directly with the Refinement 04 source master. Results:
+- SVG root element: exact match.
+- Shared `<defs>` block: byte-identical to source.
+- All 55 source line elements: retained in the overlay.
+- Forty analytical text elements: retained; the one omitted source text element is the master caption.
+- All ten planetary setting groups: exact source-group matches.
+- Saturn–Neptune shared station datum: exact source-group match.
+- Complete `planetary-aspect-network-v2-4` group: exact source-group match.
+- The two transforms in the overlay are the original Saturn and Neptune source transforms.
+- Overlay stacking order: zodiac, Placidus houses/axes, aspect network, planetary configuration.
+
+**Verification boundary:** Structural source fidelity and shared-coordinate registration are verified. A visual render, pixel-level comparison against the source master, and final presentation-image validation have NOT been completed. Do not claim visual fidelity from the structural audit alone. The overlay is an audit recomposition, not a replacement master or a newly authorized design revision.
+
+### 48.5 Current exact next action — 120 mm digital front-face track
+
+Perform a controlled SVG rendering and visual comparison of the Refinement 04 source master against the four-layer overlay. Inspect alignment, line/glyph placement, aspect-line layering beneath settings, and the Saturn/Neptune transformed geometry. Record renderer/version, output dimensions, and comparison method. Do not alter source geometry to correct a rendering discrepancy; investigate the derivative/recomposition first.
+
+The final 120 mm presentation composition remains the circular front face only; bail and chain are excluded. The final PNG must carry 300 dpi metadata and sufficient pixel dimensions (minimum nominal face width approximately 1417 px). This is a digital visualization requirement, not physical manufacturing approval.
+
+The separate enamel-coupon track retains its Section 47 next action: verify supplier/product/stock information and submit the coupon plan for review before purchase or physical testing. This section does not close or authorize that work.
+
+**Tab 60 continuity rule:** The four controlled extracts and audit overlay are now structurally verified against Refinement 04. The next active action on the 120 mm digital front-face track is rendered visual comparison, not re-extraction. Preserve all geometry authorities, source records, and track distinctions until an explicit user decision reconciles them.
