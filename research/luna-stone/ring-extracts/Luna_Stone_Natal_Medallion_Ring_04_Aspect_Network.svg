@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1500" viewBox="0 0 1500 1500">
+<title>Ring 04 — Aspect Configuration</title>
+<desc>Controlled layer extract derived from Luna_Stone_Natal_Medallion_Conjunction_Refinement_04.svg. Original 1500 by 1500 coordinate system and source coordinates retained. Complete source aspect-network group, preserving all source paths, colors, labels, and endpoints.</desc>
+<!-- DERIVED EXTRACT. Source Git blob SHA: cdac165886a17d3c707dfc6e9f3bfc1a41b49484. Geometry is not independently transformed or reoriented. -->
+<defs>
+ <linearGradient id="goldMetal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3bd"/><stop offset=".18" stop-color="#b98227"/><stop offset=".38" stop-color="#ffe9a0"/><stop offset=".62" stop-color="#9a6419"/><stop offset=".82" stop-color="#f9d879"/><stop offset="1" stop-color="#6e4310"/></linearGradient>
+ <linearGradient id="goldEdge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff5c9"/><stop offset=".45" stop-color="#d4a84f"/><stop offset="1" stop-color="#69400f"/></linearGradient>
+ <radialGradient id="gem0" cx="30%" cy="22%" r="82%"><stop offset="0" stop-color="#ffd0c2"/><stop offset=".22" stop-color="#ff5964"/><stop offset=".58" stop-color="#c8102e"/><stop offset="1" stop-color="#510416"/></radialGradient>
+ <radialGradient id="gem1" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#ffffff"/><stop offset=".38" stop-color="#f8f2df"/><stop offset=".78" stop-color="#d4cdbb"/><stop offset="1" stop-color="#77786f"/></radialGradient>
+ <radialGradient id="gem2" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#d0ffe1"/><stop offset=".24" stop-color="#42d88e"/><stop offset=".62" stop-color="#07834d"/><stop offset="1" stop-color="#00351f"/></radialGradient>
+ <radialGradient id="gem3" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#ffffff"/><stop offset=".32" stop-color="#f5f8ff"/><stop offset=".7" stop-color="#c4cddd"/><stop offset="1" stop-color="#5e6576"/></radialGradient>
+ <radialGradient id="gem4" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#ffd0b8"/><stop offset=".25" stop-color="#f47752"/><stop offset=".65" stop-color="#b83b25"/><stop offset="1" stop-color="#51150e"/></radialGradient>
+ <radialGradient id="gem5" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#fff6c4"/><stop offset=".25" stop-color="#f8d24d"/><stop offset=".66" stop-color="#bd8410"/><stop offset="1" stop-color="#533004"/></radialGradient>
+ <radialGradient id="gem6" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#d9e7ff"/><stop offset=".25" stop-color="#5d91ff"/><stop offset=".66" stop-color="#1746a0"/><stop offset="1" stop-color="#06152f"/></radialGradient>
+ <radialGradient id="gem7" cx="24%" cy="20%" r="90%"><stop offset="0" stop-color="#f4ffff"/><stop offset=".2" stop-color="#87b5b7"/><stop offset=".42" stop-color="#182f3b"/><stop offset=".62" stop-color="#a7a0b8"/><stop offset=".82" stop-color="#10272d"/><stop offset="1" stop-color="#03090d"/></radialGradient>
+ <radialGradient id="gem8" cx="24%" cy="20%" r="90%"><stop offset="0" stop-color="#f4ffff"/><stop offset=".2" stop-color="#87b5b7"/><stop offset=".42" stop-color="#182f3b"/><stop offset=".62" stop-color="#a7a0b8"/><stop offset=".82" stop-color="#10272d"/><stop offset="1" stop-color="#03090d"/></radialGradient>
+ <radialGradient id="gem9" cx="24%" cy="20%" r="90%"><stop offset="0" stop-color="#f4ffff"/><stop offset=".2" stop-color="#87b5b7"/><stop offset=".42" stop-color="#182f3b"/><stop offset=".62" stop-color="#a7a0b8"/><stop offset=".82" stop-color="#10272d"/><stop offset="1" stop-color="#03090d"/></radialGradient>
+ <filter id="metalShadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/><feOffset dy="4" result="o"/><feComponentTransfer><feFuncA type="linear" slope=".7"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.4"/></filter>
+<radialGradient id="velvet"><stop offset="0" stop-color="#17120b"/><stop offset="1" stop-color="#020203"/></radialGradient></defs>
+<g id="ring-04-aspect-configuration" data-source="Luna_Stone_Natal_Medallion_Conjunction_Refinement_04.svg" data-source-blob="cdac165886a17d3c707dfc6e9f3bfc1a41b49484">
+<g id="planetary-aspect-network-v2-4" aria-label="Aspect connections routed to the ten planetary gemstones on the outer ring">
+<line x1="849.04" y1="982.97" x2="540.06" y2="884.31" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Sun–Moon: Square · orb 5.07°</title></line>
+<line x1="865.48" y1="962.37" x2="623.46500" y2="511.10500" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Sun–Saturn: Opposition · orb 1.43°</title></line>
+<line x1="853.06" y1="974.39" x2="510.44" y2="756.81" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Sun–Uranus: Trine · orb 4.49°</title></line>
+<line x1="867.97" y1="961.02" x2="623.46500" y2="511.10500" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Sun–Neptune: Opposition · orb 7.17°</title></line>
+<line x1="541.70" y1="875.85" x2="920.33" y2="904.59" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Moon–Mercury: Trine · orb 1.39°</title></line>
+<line x1="541.66" y1="876.36" x2="979.13" y2="915.67" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Moon–Venus: Trine · orb 3.59°</title></line>
+<line x1="517.64" y1="838.35" x2="623.46500" y2="511.10500" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Moon–Neptune: Square · orb 2.10°</title></line>
+<line x1="971.77" y1="911.53" x2="979.50" y2="913.03" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Mercury–Venus: Conjunction · orb 4.98°</title></line>
+<line x1="920.71" y1="911.43" x2="619.18" y2="968.89" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Mercury–Mars: Square · orb 0.56°</title></line>
+<line x1="943.85" y1="880.67" x2="915.88" y2="579.34" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Mercury–Pluto: Square · orb 0.40°</title></line>
+<line x1="979.26" y1="921.51" x2="619.46" y2="970.61" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Venus–Mars: Square · orb 5.54°</title></line>
+<line x1="998.78" y1="892.75" x2="921.05" y2="578.47" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Venus–Pluto: Square · orb 5.38°</title></line>
+<line x1="573.30" y1="944.94" x2="495.16" y2="770.01" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Mars–Uranus: Sextile · orb 2.54°</title></line>
+<line x1="590.60" y1="942.29" x2="623.46500" y2="511.10500" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Mars–Neptune: Trine · orb 0.15°</title></line>
+<line x1="606.68" y1="948.76" x2="891.53" y2="572.40" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Mars–Pluto: Opposition · orb 0.16°</title></line>
+<line x1="500.61" y1="709.14" x2="623.46500" y2="511.10500" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Uranus–Neptune: Sextile · orb 2.69°</title></line>
+<line x1="512.83" y1="723.73" x2="880.71" y2="558.81" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Uranus–Pluto: Trine · orb 2.38°</title></line>
+<line x1="623.46500" y1="511.10500" x2="878.08" y2="539.01" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Neptune–Pluto: Sextile · orb 0.31°</title></line>
+<line x1="853.84" y1="973.21" x2="558.17" y2="769.09" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Sun–ASC: Trine · orb 0.17°</title></line>
+<line x1="623.46500" y1="511.10500" x2="548.87" y2="744.48" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Saturn–ASC: Sextile · orb 1.26°</title></line>
+<line x1="514.00" y1="749.39" x2="529.86" y2="754.82" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Uranus–ASC: Conjunction · orb 4.66°</title></line>
+<line x1="881.52" y1="957.33" x2="854.58" y2="598.92" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Sun–MC: Trine · orb 0.11°</title></line>
+<line x1="994.30" y1="894.31" x2="860.04" y2="597.52" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Venus–MC: Square · orb 1.38°</title></line>
+<line x1="605.32" y1="947.78" x2="844.38" y2="596.20" stroke="#4D8FD8" stroke-width="3.2" opacity="0.94"><title>Mars–MC: Opposition · orb 6.92°</title></line>
+<line x1="623.46500" y1="511.10500" x2="837.86" y2="579.08" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Saturn–MC: Sextile · orb 1.54°</title></line>
+<line x1="513.20" y1="724.60" x2="838.61" y2="589.12" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Uranus–MC: Trine · orb 4.38°</title></line>
+<line x1="883.29" y1="563.55" x2="866.80" y2="574.26" stroke="#D94B45" stroke-width="3.2" opacity="0.94"><title>Pluto–MC: Conjunction · orb 6.76°</title></line>
+
+
+
+
+
+
+
+
+
+
+<circle cx="545.00" cy="760.00" r="16" fill="#211A0B" stroke="#FFF0C2" stroke-width="2"/>
+<text x="545.00" y="760.50" text-anchor="middle" dominant-baseline="middle" fill="#FFF0C2" font-family="DejaVu Sans,Arial" font-size="11" font-weight="bold">ASC</text>
+<circle cx="853.38" cy="582.97" r="16" fill="#211A0B" stroke="#FFF0C2" stroke-width="2"/>
+<text x="853.38" y="583.47" text-anchor="middle" dominant-baseline="middle" fill="#FFF0C2" font-family="DejaVu Sans,Arial" font-size="11" font-weight="bold">MC</text>
+</g>
+</g>
+</svg>
