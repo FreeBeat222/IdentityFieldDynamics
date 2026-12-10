@@ -1871,3 +1871,48 @@ Retrieve the completed 3D workflow result and inspect the STL validation report,
 Only after reviewing those outputs should the SCAD model proceed to the sapphire-blue/ruby-red polished aspect treatment, central portrait/enamel surface, and final 300 dpi PNG export.
 
 **Tab 61 continuity rule:** The 2D four-layer registration audit is complete and passes. The v0.2 face-only SCAD presentation master is created and read-back verified. Its CGAL and visual validation remain pending. The 80 mm physical-design and enamel-coupon tracks remain separate and unchanged.
+
+
+---
+
+## Section 51 — Tab 62 approved three-dimensional relational natal-chart method — 2026-12-10
+
+Rick explicitly approved preserving the three-dimensional natal-chart depiction method: **“SAVE THAT METHOD.”**
+
+### 51.1 Durable method specification
+
+Created on `main`:
+- `research/luna-stone/3D_RELATIONAL_NATAL_CHART_VISUALIZATION_METHOD_v1_0.md`
+- Commit: a76bf46a307056c9e5c1b01c27b1ddc205e469b4
+
+The method formalizes the four coordinated visual systems:
+1. Zodiac coordinate ring.
+2. Placidus house-coordinate ring.
+3. Three-dimensional planetary configuration.
+4. Aspectarian relationship network.
+
+The resulting composition may evoke a miniature celestial mechanism or orrery. This is a spatial/aesthetic analogy only: aspect lines encode natal angular relationships, not literal planetary orbits.
+
+### 51.2 Governing controls
+
+- Preserve authorized chart geometry and source-defined coordinates.
+- Do not move planetary settings or aspect endpoints for visual balance.
+- Keep aspect relationships visually legible and behind planetary settings at intersections.
+- Separate source geometry from artistic materials, lighting, reflections, and colour.
+- The current visual direction is polished sapphire-blue/ruby-red aspectarian treatment.
+- The method applies to the 120 mm digital front-face track only; the 80 mm physical/enamel track remains separate.
+- This method does not authorize fabrication or changes to the source SVG.
+
+### 51.3 Current 3D validation status
+
+The consolidated workflow run `48661333573` was checked:
+- 2D `render-and-compare` job: completed successfully.
+- 3D `build-3d-master` job: still in progress at the last check, specifically during OpenSCAD compile/mesh export and preview rendering.
+- No completed CGAL result, mesh metrics, or 3D previews are yet verified.
+- The run's 2D registration artifact is available; it is not evidence of 3D completion.
+
+### 51.4 Exact next action
+
+Continue monitoring workflow run `48661333573`. When the 3D job completes, inspect the STL validation report and top/oblique previews. Confirm face-only composition, glyph visibility, ten settings, center bezel, source linework, aspectarian layering, and Saturn–Neptune geometry. Only after this review proceed to the sapphire/ruby polished treatment and final 300 dpi presentation export.
+
+**Continuity rule:** The three-dimensional relational natal-chart method is now formally preserved. Geometry fidelity remains the controlling constraint; the 3D validation gate remains open.
