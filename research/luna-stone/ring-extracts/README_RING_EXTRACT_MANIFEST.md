@@ -31,3 +31,14 @@ These extracts are **layer-isolated SVGs**, not four independently oriented or i
 ## Source audit notes
 
 The master control record reports 55 line elements and 41 text elements. The extraction mapping above uses the master SVG's actual top-level element sequence and identified group IDs. Existing Saturn/Neptune source-group transforms are retained. No astrological positions or aspect relationships were recalculated.
+
+## Four-layer registration overlay — audit recomposition
+
+**Artifact:** `Luna_Stone_Natal_Medallion_Four_Layer_Registration_Overlay_AUDIT.svg`  
+**Path:** `research/luna-stone/ring-extracts/Luna_Stone_Natal_Medallion_Four_Layer_Registration_Overlay_AUDIT.svg`  
+**Creation commit:** `48b538c7cb1ebed9faa331de88dbf9f3e3f989d8`  
+**Verified overlay blob SHA:** `85ebc281a98610a4f5918cc88efce6df1bc17fde`
+
+The audit recomposition places all four extracts on one 1500 × 1500 canvas at their unchanged source coordinates. The layer order is Zodiac → Placidus houses/axes → Aspect network → Planetary settings. This preserves the source relationship in which aspect lines sit beneath the planetary setting geometry. The overlay uses one shared copy of the source definitions and introduces no new geometry transforms; the two transforms present are the original Saturn and Neptune source transforms.
+
+The overlay is a **registration audit artifact only**. It is not a replacement master, not an independently approved design revision, and not a manufacturing-ready deliverable. Structural fetch-back verification passed: expected root dimensions/viewBox, shared definitions, all four layer wrappers, source-master SHA marker, and closing SVG element were confirmed. **Visual rendering, pixel-level overlay comparison, and physical/manufacturing validation remain outstanding.**
