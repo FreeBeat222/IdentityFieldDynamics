@@ -220,34 +220,56 @@ jobs:
           set -euo pipefail
           mkdir -p audit-output-3d
           MODEL="main-source/Luna_Stone_Natal_Medallion_120mm_Front_Only_3D_Digital_Master_v0.3.scad"
+          STL="audit-output-3d/luna-stone-v0.3.stl"
           test -s "$MODEL"
-          openscad --version | tee audit-output-3d/openscad-version.txt
+          openscad --version > audit-output-3d/openscad-version.txt 2>&1
           sha256sum "$MODEL" | tee audit-output-3d/model-sha256.txt
 
-          # STL export invokes OpenSCAD's CGAL geometry evaluation.
-          openscad --export-format binstl -o audit-output-3d/luna-stone-v0.2.stl "$MODEL" 2>&1 | tee audit-output-3d/cgal-build.log
-          test -s audit-output-3d/luna-stone-v0.2.stl
+          # Capture each process exit code explicitly. A diagnostic log or image
+          # may exist even when the executable returns non-zero.
+          run_logged() {
+            name="$1"; shift
+            log="audit-output-3d/$name.log"
+            if "$@" >"$log" 2>&1; then rc=0; else rc=$?; fi
+            printf '\\nprocess_exit_code=%s\\n' "$rc" >> "$log"
+            echo "$name exit code: $rc"
+            return 0
+          }
 
-          # Headless OpenGL preview renders, with face-only defaults from the SCAD source.
+          # STL export invokes OpenSCAD's CGAL geometry evaluation.
+          run_logged cgal-build openscad --export-format binstl -o "$STL" "$MODEL"
+          test -s "$STL" || { echo "CGAL export did not create a non-empty STL."; exit 1; }
+
+          # Render both views. Top camera is deliberately pulled back to include
+          # the full 120 mm face; visual framing is checked after rendering.
           export LIBGL_ALWAYS_SOFTWARE=1
-          xvfb-run -a openscad --render --imgsize=1600,1600 --camera=0,0,0,0,0,0,180 --projection=ortho --colorscheme=Metallic -o audit-output-3d/top-view.png "$MODEL" 2>&1 | tee audit-output-3d/top-render.log
-          xvfb-run -a openscad --render --imgsize=1600,1600 --camera=0,0,0,55,0,25,220 --projection=ortho --colorscheme=Metallic -o audit-output-3d/oblique-view.png "$MODEL" 2>&1 | tee audit-output-3d/oblique-render.log
+          run_logged top-render xvfb-run -a openscad --render --imgsize=1600,1600 --camera=0,0,0,0,0,0,240 --projection=ortho --colorscheme=Metallic -o audit-output-3d/top-view.png "$MODEL"
+          run_logged oblique-render xvfb-run -a openscad --render --imgsize=1600,1600 --camera=0,0,0,55,0,25,220 --projection=ortho --colorscheme=Metallic -o audit-output-3d/oblique-view.png "$MODEL"
+          test -s audit-output-3d/top-view.png
+          test -s audit-output-3d/oblique-view.png
 
           python - <<'PY'
           from pathlib import Path
           from PIL import Image
-          import trimesh, json
+          import trimesh, json, hashlib
 
           out = Path("audit-output-3d")
-          mesh = trimesh.load(out / "luna-stone-v0.2.stl", force="mesh")
+          mesh = trimesh.load(out / "luna-stone-v0.3.stl", force="mesh")
           report = {
-              "model": "Luna_Stone_Natal_Medallion_120mm_Front_Only_3D_Digital_Master_v0.2.scad",
+              "model": "Luna_Stone_Natal_Medallion_120mm_Front_Only_3D_Digital_Master_v0.3.scad",
+              "model_sha256": (out / "model-sha256.txt").read_text().split()[0],
+              "stl_sha256": hashlib.sha256((out / "luna-stone-v0.3.stl").read_bytes()).hexdigest(),
               "mesh_watertight": bool(mesh.is_watertight),
+              "mesh_winding_consistent": bool(mesh.is_winding_consistent),
               "mesh_components": int(mesh.body_count),
               "mesh_bounds_mm": mesh.bounds.tolist(),
               "mesh_volume_mm3": float(mesh.volume),
               "mesh_faces": int(len(mesh.faces)),
               "mesh_vertices": int(len(mesh.vertices)),
+              "process_exit_codes": {
+                  name: (out / f"{name}.log").read_text(errors="replace").split("process_exit_code=")[-1].strip()
+                  for name in ("cgal-build", "top-render", "oblique-render")
+              },
               "renders": {}
           }
           for name in ("top-view.png", "oblique-view.png"):
