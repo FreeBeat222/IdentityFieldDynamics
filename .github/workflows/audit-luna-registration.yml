@@ -219,7 +219,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p audit-output-3d
-          MODEL="main-source/Luna_Stone_Natal_Medallion_120mm_Front_Only_3D_Digital_Master_v0.2.scad"
+          MODEL="main-source/Luna_Stone_Natal_Medallion_120mm_Front_Only_3D_Digital_Master_v0.3.scad"
           test -s "$MODEL"
           openscad --version | tee audit-output-3d/openscad-version.txt
           sha256sum "$MODEL" | tee audit-output-3d/model-sha256.txt
