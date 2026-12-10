@@ -1824,3 +1824,50 @@ Next implementation and validation sequence:
 Do not alter the Refinement 04 SVG to compensate for a 3D renderer discrepancy. Do not treat a successful CGAL mesh as proof of final visual fidelity, or a successful image render as proof of physical manufacturability.
 
 **Tab 61 continuity rule:** Four-layer visual registration is complete and passes. The active 120 mm next action is now the SCAD face-only presentation-mode correction and controlled 3D render/inspection. No new work is authorized on the separate 80 mm physical/enamel track by this section.
+
+
+---
+
+## Section 50 — Tab 61 v0.2 face-only SCAD master created; validation pending — 2026-12-10
+
+### 50.1 New model revision
+
+Created a new versioned SCAD file on `main`, preserving v0.1:
+- File: `Luna_Stone_Natal_Medallion_120mm_Front_Only_3D_Digital_Master_v0.2.scad`
+- Creation commit: `8a6242f7becf2e0dc123582fbad480fa4812403f`
+- Verified blob SHA: `27fd09f1798d189aec3c752c8314b1f0d7904f13`
+
+The v0.2 presentation-control change is limited to:
+- `show_bail = false` by default.
+- New `show_chain = false` parameter.
+- The front assembly now calls `source_chain()` only when `show_chain` is true.
+- Bail and chain source modules remain available as optional reference geometry.
+
+The change implements the already-authorized circular-face-only final composition. It does not alter the Refinement 04 SVG, source-mapped front-face coordinates, setting centers/radii, aspect endpoints, or other analytical geometry. v0.1 remains preserved.
+
+### 50.2 Automated validation launched
+
+The existing derivative-branch audit workflow was extended with an OpenSCAD 3D build/render job:
+- Workflow path: `.github/workflows/audit-luna-registration.yml`
+- Current workflow blob SHA: `cfec36321b3a6643d8733d21f364517e0165d3f2`
+- Derivative branch: `luna-stone-ring-extracts`
+- The job checks out the current `main` SCAD source, exports an STL through OpenSCAD CGAL, and creates top and oblique 1600 × 1600 preview images. It records mesh and image metadata in JSON and preserves the outputs as a 14-day Actions artifact.
+
+Two runs were observed because the standalone 3D workflow was committed and then consolidated into the already-active registration workflow:
+- Initial 3D-only run: `48661271295`
+- Consolidated workflow run: `48661333573`
+
+At the time of this checkpoint both 3D jobs were still in the OpenSCAD compile/render step. No CGAL result, mesh watertightness result, or 3D preview has yet been verified. Do not infer success from the job having started.
+
+### 50.3 Current exact next action
+
+Retrieve the completed 3D workflow result and inspect the STL validation report, top view, and oblique view. Specifically verify:
+1. CGAL export completes and the resulting mesh metrics are recorded.
+2. The default render excludes bail and chain while preserving the complete 120 mm circular face.
+3. Zodiac and planetary glyphs render visibly in OpenSCAD.
+4. All ten settings, the center bezel, source linework, aspect layering, and Saturn–Neptune transformed pair are visually coherent.
+5. Any font/rendering issue is treated as a 3D presentation issue, not as authority to alter Refinement 04.
+
+Only after reviewing those outputs should the SCAD model proceed to the sapphire-blue/ruby-red polished aspect treatment, central portrait/enamel surface, and final 300 dpi PNG export.
+
+**Tab 61 continuity rule:** The 2D four-layer registration audit is complete and passes. The v0.2 face-only SCAD presentation master is created and read-back verified. Its CGAL and visual validation remain pending. The 80 mm physical-design and enamel-coupon tracks remain separate and unchanged.
