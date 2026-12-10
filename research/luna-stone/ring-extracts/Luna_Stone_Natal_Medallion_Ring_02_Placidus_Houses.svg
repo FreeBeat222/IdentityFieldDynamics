@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1500" viewBox="0 0 1500 1500">
+<title>Ring 02 — Placidus House Cusps</title>
+<desc>Controlled layer extract derived from Luna_Stone_Natal_Medallion_Conjunction_Refinement_04.svg. Original 1500 by 1500 coordinate system and source coordinates retained. Twelve Placidus cusp rays and endpoints, twelve house numerals, and four principal axes with labels.</desc>
+<!-- DERIVED EXTRACT. Source Git blob SHA: cdac165886a17d3c707dfc6e9f3bfc1a41b49484. Geometry is not independently transformed or reoriented. -->
+<defs>
+ <linearGradient id="goldMetal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3bd"/><stop offset=".18" stop-color="#b98227"/><stop offset=".38" stop-color="#ffe9a0"/><stop offset=".62" stop-color="#9a6419"/><stop offset=".82" stop-color="#f9d879"/><stop offset="1" stop-color="#6e4310"/></linearGradient>
+ <linearGradient id="goldEdge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff5c9"/><stop offset=".45" stop-color="#d4a84f"/><stop offset="1" stop-color="#69400f"/></linearGradient>
+ <radialGradient id="gem0" cx="30%" cy="22%" r="82%"><stop offset="0" stop-color="#ffd0c2"/><stop offset=".22" stop-color="#ff5964"/><stop offset=".58" stop-color="#c8102e"/><stop offset="1" stop-color="#510416"/></radialGradient>
+ <radialGradient id="gem1" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#ffffff"/><stop offset=".38" stop-color="#f8f2df"/><stop offset=".78" stop-color="#d4cdbb"/><stop offset="1" stop-color="#77786f"/></radialGradient>
+ <radialGradient id="gem2" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#d0ffe1"/><stop offset=".24" stop-color="#42d88e"/><stop offset=".62" stop-color="#07834d"/><stop offset="1" stop-color="#00351f"/></radialGradient>
+ <radialGradient id="gem3" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#ffffff"/><stop offset=".32" stop-color="#f5f8ff"/><stop offset=".7" stop-color="#c4cddd"/><stop offset="1" stop-color="#5e6576"/></radialGradient>
+ <radialGradient id="gem4" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#ffd0b8"/><stop offset=".25" stop-color="#f47752"/><stop offset=".65" stop-color="#b83b25"/><stop offset="1" stop-color="#51150e"/></radialGradient>
+ <radialGradient id="gem5" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#fff6c4"/><stop offset=".25" stop-color="#f8d24d"/><stop offset=".66" stop-color="#bd8410"/><stop offset="1" stop-color="#533004"/></radialGradient>
+ <radialGradient id="gem6" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#d9e7ff"/><stop offset=".25" stop-color="#5d91ff"/><stop offset=".66" stop-color="#1746a0"/><stop offset="1" stop-color="#06152f"/></radialGradient>
+ <radialGradient id="gem7" cx="24%" cy="20%" r="90%"><stop offset="0" stop-color="#f4ffff"/><stop offset=".2" stop-color="#87b5b7"/><stop offset=".42" stop-color="#182f3b"/><stop offset=".62" stop-color="#a7a0b8"/><stop offset=".82" stop-color="#10272d"/><stop offset="1" stop-color="#03090d"/></radialGradient>
+ <radialGradient id="gem8" cx="24%" cy="20%" r="90%"><stop offset="0" stop-color="#f4ffff"/><stop offset=".2" stop-color="#87b5b7"/><stop offset=".42" stop-color="#182f3b"/><stop offset=".62" stop-color="#a7a0b8"/><stop offset=".82" stop-color="#10272d"/><stop offset="1" stop-color="#03090d"/></radialGradient>
+ <radialGradient id="gem9" cx="24%" cy="20%" r="90%"><stop offset="0" stop-color="#f4ffff"/><stop offset=".2" stop-color="#87b5b7"/><stop offset=".42" stop-color="#182f3b"/><stop offset=".62" stop-color="#a7a0b8"/><stop offset=".82" stop-color="#10272d"/><stop offset="1" stop-color="#03090d"/></radialGradient>
+ <filter id="metalShadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/><feOffset dy="4" result="o"/><feComponentTransfer><feFuncA type="linear" slope=".7"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.4"/></filter>
+<radialGradient id="velvet"><stop offset="0" stop-color="#17120b"/><stop offset="1" stop-color="#020203"/></radialGradient></defs>
+<g id="ring-02-placidus-house-cusps" data-source="Luna_Stone_Natal_Medallion_Conjunction_Refinement_04.svg" data-source-blob="cdac165886a17d3c707dfc6e9f3bfc1a41b49484">
+<line x1="435.00" y1="760.00" x2="320.00" y2="760.00" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="320.00" cy="760.00" r="5" fill="#F3D995"/>
+<line x1="455.82" y1="872.63" x2="348.43" y2="913.75" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="348.43" cy="913.75" r="5" fill="#F3D995"/>
+<line x1="506.30" y1="959.59" x2="417.33" y2="1032.45" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="417.33" cy="1032.45" r="5" fill="#F3D995"/>
+<line x1="591.15" y1="1032.02" x2="533.16" y2="1131.32" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="533.16" cy="1131.32" r="5" fill="#F3D995"/>
+<line x1="734.61" y1="1074.62" x2="728.99" y2="1189.49" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="728.99" cy="1189.49" r="5" fill="#F3D995"/>
+<line x1="949.23" y1="1003.99" x2="1021.97" y2="1093.07" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="1021.97" cy="1093.07" r="5" fill="#F3D995"/>
+<line x1="1065.00" y1="760.00" x2="1180.00" y2="760.00" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="1180.00" cy="760.00" r="5" fill="#F3D995"/>
+<line x1="1044.18" y1="647.37" x2="1151.57" y2="606.25" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="1151.57" cy="606.25" r="5" fill="#F3D995"/>
+<line x1="993.70" y1="560.41" x2="1082.67" y2="487.55" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="1082.67" cy="487.55" r="5" fill="#F3D995"/>
+<line x1="908.85" y1="487.98" x2="966.84" y2="388.68" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="966.84" cy="388.68" r="5" fill="#F3D995"/>
+<line x1="765.39" y1="445.38" x2="771.01" y2="330.51" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="771.01" cy="330.51" r="5" fill="#F3D995"/>
+<line x1="550.77" y1="516.01" x2="478.03" y2="426.93" stroke="#B99149" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="478.03" cy="426.93" r="5" fill="#F3D995"/>
+<text x="384.20" y="827.63" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">1</text>
+<text x="428.27" y="946.75" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">2</text>
+<text x="508.49" y="1042.94" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">3</text>
+<text x="644.09" y="1116.60" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">4</text>
+<text x="866.29" y="1113.36" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">5</text>
+<text x="1086.09" y="919.47" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">6</text>
+<text x="1115.80" y="692.37" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">7</text>
+<text x="1071.73" y="573.25" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">8</text>
+<text x="991.51" y="477.06" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">9</text>
+<text x="855.91" y="403.40" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">10</text>
+<text x="633.71" y="406.64" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">11</text>
+<text x="413.91" y="600.53" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="27" font-weight="bold" text-anchor="middle" dominant-baseline="middle">12</text>
+<line x1="520.00" y1="760.00" x2="195.00" y2="760.00" stroke="#FFF0C2" stroke-width="4"/>
+<text x="160.00" y="760.00" fill="#FFFFFF" font-family="DejaVu Sans,Arial" font-size="22" font-weight="bold" text-anchor="middle" dominant-baseline="middle">ASC</text>
+<line x1="980.00" y1="760.00" x2="1305.00" y2="760.00" stroke="#FFF0C2" stroke-width="4"/>
+<text x="1340.00" y="760.00" fill="#FFFFFF" font-family="DejaVu Sans,Arial" font-size="22" font-weight="bold" text-anchor="middle" dominant-baseline="middle">DSC</text>
+<line x1="865.98" y1="561.39" x2="1029.87" y2="280.73" stroke="#FFF0C2" stroke-width="4"/>
+<text x="1047.52" y="250.51" fill="#FFFFFF" font-family="DejaVu Sans,Arial" font-size="22" font-weight="bold" text-anchor="middle" dominant-baseline="middle">MC</text>
+<line x1="634.02" y1="958.61" x2="470.13" y2="1239.27" stroke="#FFF0C2" stroke-width="4"/>
+<text x="452.48" y="1269.49" fill="#FFFFFF" font-family="DejaVu Sans,Arial" font-size="22" font-weight="bold" text-anchor="middle" dominant-baseline="middle">IC</text>
+</g>
+</svg>
