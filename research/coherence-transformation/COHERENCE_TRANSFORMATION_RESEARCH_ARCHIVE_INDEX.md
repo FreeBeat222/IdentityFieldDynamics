@@ -20,7 +20,7 @@ This is the research thesis under investigation. It is not yet an empirically es
 2. `COHERENCE_TRANSFORMATION_COMPREHENSIVE_TABLE_OF_CONTENTS_v1.0.md` — verbose corpus map, source inventory, conceptual architecture, research questions, and gaps.
 3. `COHERENCE_TRANSFORMATION_SOURCE_RECONCILIATION_ADDENDUM_2026-12-09.md` — current CODEX v4.0 and Master Work Map v1.1 inspection findings and source-status corrections.
 4. `CT_SEVEN_GOVERNING_QUESTIONS_AND_RESEARCH_RESOLUTION_2026-12-10.md` — approved working seven-question framework and investigative progression.
-5. `CT_CIRCUMSTANCES_AIIST_AND_COHERENCE_TRANSFORMATION_CONNECTION_2026-12-10.md` — preserved research connection among the user's Circumstances declaration, recursive AIIST, evolving circumstances, possibilities, and CT.
+5. `CT_CIRCUMSTANCES_AIIST_AND_COHERENCE_TRANSFORMATION_CONNECTION_2026-12-10.md` — preserved research connection among the user's Circumstances declaration, recursive AIIST, evolving circumstances, possibilities, and CT. Includes the corrected integrated sequence with IDENTITY explicitly present.
 6. Latest `COHERENCE_TRANSFORMATION_SESSION_CHECKPOINT_*.md` — completed work, evidence status, blockers, exact next action.
 7. Current IFD governance: retrieve the latest CODEX and Master Work Map from the Library; do not assume versions in this archive remain current.
 8. Primary research sources listed in the Table of Contents; retrieve current versions and verify source status before relying on summaries.
@@ -46,10 +46,14 @@ The GitHub repository tree was retrieved in the CT assignment. The tree containe
 
 The seven-question working framework has been explicitly adopted and recorded. It remains a working research framework, not a set of empirically established laws.
 
-A new research connection record preserves the relationship among the user's earlier Circumstances declaration, possibilities, recursive AIIST, and Coherence Transformation. It distinguishes the user's originating wording (retrieved from prior-conversation context) from the current theoretical synthesis and propositions requiring further investigation.
+A research connection record preserves the relationship among the user's earlier Circumstances declaration, possibilities, recursive AIIST, and Coherence Transformation. Following review, its integrated explanatory sequence was corrected to include IDENTITY explicitly:
+
+**CIRCUMSTANCES → POSSIBILITIES → ACTION → IDENTITY → INTERACTION → SYNERGY → TRACE → TRANSFORMED CIRCUMSTANCES → NEW POSSIBILITIES**
+
+Here IDENTITY denotes the persisting identity manifesting through successive cycles, not a newly created originating identity each time. The canonical AIIST sequence remains unchanged. The record distinguishes the user's originating wording (retrieved from prior-conversation context) from the current theoretical synthesis and propositions requiring further investigation.
 
 ## Exact next action
-Proceed with CT research organized by the seven questions in `CT_SEVEN_GOVERNING_QUESTIONS_AND_RESEARCH_RESOLUTION_2026-12-10.md`. Harvest and examine relevant source material before abstracting or canonizing conclusions. The newly preserved Circumstances–AIIST–CT connection should be examined as part of that source-grounded development. Do not start building the instrument; implementation remains subject to its separate specification, source reconciliation, and authorization.
+Proceed with CT research organized by the seven questions in `CT_SEVEN_GOVERNING_QUESTIONS_AND_RESEARCH_RESOLUTION_2026-12-10.md`. Harvest and examine relevant source material before abstracting or canonizing conclusions. The Circumstances–AIIST–CT connection, including the corrected identity-inclusive sequence, should be examined as part of that source-grounded development. Do not start building the instrument; implementation remains subject to its separate specification, source reconciliation, and authorization.
 
 ## Acceptance criteria
 - Each of the seven governing questions is developed through source-grounded inquiry.
