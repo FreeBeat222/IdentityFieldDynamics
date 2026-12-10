@@ -47,7 +47,7 @@ jobs:
           from pathlib import Path
           import re
           zodiac = "♈♉♊♋♌♍♎♏♐♑♒♓"
-          pattern = re.compile(r'<text\\b(?P<attrs>[^>]*)>(?P<glyph>[' + re.escape(zodiac) + r'])</text>')
+          pattern = re.compile(r'<text(?P<attrs>[^>]*)>(?P<glyph>[' + re.escape(zodiac) + r'])</text>')
           for source, target in [
               ("Luna_Stone_Natal_Medallion_Conjunction_Refinement_04.svg", "audit-output/render-master.svg"),
               ("research/luna-stone/ring-extracts/Luna_Stone_Natal_Medallion_Four_Layer_Registration_Overlay_AUDIT.svg", "audit-output/render-overlay.svg")
