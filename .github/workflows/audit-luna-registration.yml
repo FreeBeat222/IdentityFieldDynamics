@@ -41,8 +41,28 @@ jobs:
           test -s "$OVERLAY"
           inkscape --version | tee audit-output/renderer-version.txt
           sha256sum "$MASTER" "$OVERLAY" | tee audit-output/input-sha256.txt
-          inkscape "$MASTER" --export-type=png --export-filename=audit-output/source-master.png --export-width=1500 --export-height=1500 --export-background=#080808 --export-background-opacity=1
-          inkscape "$OVERLAY" --export-type=png --export-filename=audit-output/four-layer-overlay.png --export-width=1500 --export-height=1500 --export-background=#080808 --export-background-opacity=1
+          # Renderer-only font substitution for zodiac symbols. The SVG sources
+          # remain unchanged; Symbola is installed solely to supply U+2648–U+2653.
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          zodiac = "♈♉♊♋♌♍♎♏♐♑♒♓"
+          pattern = re.compile(r'<text\\b(?P<attrs>[^>]*)>(?P<glyph>[' + re.escape(zodiac) + r'])</text>')
+          for source, target in [
+              ("Luna_Stone_Natal_Medallion_Conjunction_Refinement_04.svg", "audit-output/render-master.svg"),
+              ("research/luna-stone/ring-extracts/Luna_Stone_Natal_Medallion_Four_Layer_Registration_Overlay_AUDIT.svg", "audit-output/render-overlay.svg")
+          ]:
+              text = Path(source).read_text(encoding="utf-8")
+              def substitute(match):
+                  attrs = re.sub(r'font-family="[^"]*"', 'font-family="Symbola"', match.group("attrs"))
+                  return "<text" + attrs + ">" + match.group("glyph") + "</text>"
+              rendered, count = pattern.subn(substitute, text)
+              if count != 12:
+                  raise SystemExit(f"{source}: expected 12 zodiac text nodes, found {count}")
+              Path(target).write_text(rendered, encoding="utf-8")
+          PY
+          inkscape audit-output/render-master.svg --export-type=png --export-filename=audit-output/source-master.png --export-width=1500 --export-height=1500 --export-background=#080808 --export-background-opacity=1
+          inkscape audit-output/render-overlay.svg --export-type=png --export-filename=audit-output/four-layer-overlay.png --export-width=1500 --export-height=1500 --export-background=#080808 --export-background-opacity=1
           python - <<'PY'
           from PIL import Image
           coords = [
