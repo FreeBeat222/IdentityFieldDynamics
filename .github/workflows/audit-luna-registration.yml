@@ -1,0 +1,108 @@
+name: Luna Stone — Four-Layer Registration Visual Audit
+
+on:
+  push:
+    branches:
+      - luna-stone-ring-extracts
+    paths:
+      - ".github/workflows/audit-luna-registration.yml"
+      - "Luna_Stone_Natal_Medallion_Conjunction_Refinement_04.svg"
+      - "research/luna-stone/ring-extracts/Luna_Stone_Natal_Medallion_Four_Layer_Registration_Overlay_AUDIT.svg"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render-and-compare:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out registration branch
+        uses: actions/checkout@v4
+
+      - name: Install renderer and image analysis
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y inkscape
+          python -m pip install --upgrade pillow
+
+      - name: Render source master and audit overlay
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p audit-output
+          MASTER="Luna_Stone_Natal_Medallion_Conjunction_Refinement_04.svg"
+          OVERLAY="research/luna-stone/ring-extracts/Luna_Stone_Natal_Medallion_Four_Layer_Registration_Overlay_AUDIT.svg"
+          test -s "$MASTER"
+          test -s "$OVERLAY"
+          inkscape --version | tee audit-output/renderer-version.txt
+          sha256sum "$MASTER" "$OVERLAY" | tee audit-output/input-sha256.txt
+          inkscape "$MASTER" --export-type=png --export-filename=audit-output/source-master.png --export-width=1500 --export-height=1500 --export-background=#ffffff --export-background-opacity=1
+          inkscape "$OVERLAY" --export-type=png --export-filename=audit-output/four-layer-overlay.png --export-width=1500 --export-height=1500 --export-background=#ffffff --export-background-opacity=1
+
+      - name: Create visual comparison and quantitative report
+        run: |
+          python - <<'PY'
+          from PIL import Image, ImageChops, ImageStat, ImageEnhance
+          from pathlib import Path
+          import json
+
+          out = Path("audit-output")
+          master = Image.open(out / "source-master.png").convert("RGB")
+          overlay = Image.open(out / "four-layer-overlay.png").convert("RGB")
+          if master.size != (1500, 1500) or overlay.size != (1500, 1500):
+              raise SystemExit(f"Unexpected image sizes: master={master.size}, overlay={overlay.size}")
+
+          # Direct side-by-side view: no scaling or geometric registration adjustment.
+          side = Image.new("RGB", (3000, 1500), "white")
+          side.paste(master, (0, 0))
+          side.paste(overlay, (1500, 0))
+          side.save(out / "side-by-side.png", optimize=True)
+
+          # Pixel difference is diagnostic only: the overlay intentionally omits
+          # framing/background/caption elements and is not expected to equal the master.
+          diff = ImageChops.difference(master, overlay)
+          diff.save(out / "absolute-difference.png", optimize=True)
+          amplified = ImageEnhance.Contrast(diff).enhance(4)
+          amplified.save(out / "absolute-difference-amplified-4x.png", optimize=True)
+
+          stat = ImageStat.Stat(diff)
+          diff_pixels = sum(1 for p in diff.getdata() if p != (0, 0, 0))
+          bbox = diff.getbbox()
+          report = {
+              "renderer": (out / "renderer-version.txt").read_text().strip(),
+              "render_dimensions_each": list(master.size),
+              "side_by_side_dimensions": list(side.size),
+              "coordinate_registration_adjustment": "none",
+              "mean_absolute_channel_difference": [round(x, 6) for x in stat.mean],
+              "pixels_with_any_channel_difference": diff_pixels,
+              "difference_bbox": list(bbox) if bbox else None,
+              "interpretation": "The source master and analytical overlay intentionally contain different layer content. Pixel differences are not a pass/fail criterion; use side-by-side and amplified difference images to inspect placement, layering, clipping, and composition."
+          }
+          (out / "audit-report.json").write_text(json.dumps(report, indent=2) + "\n")
+          lines = [
+              "# Luna Stone — Four-Layer Registration Visual Audit",
+              "",
+              f"- Renderer: {report['renderer']}",
+              "- Render dimensions: 1500 × 1500 pixels per SVG",
+              "- Side-by-side dimensions: 3000 × 1500 pixels",
+              "- Geometric registration adjustment: none",
+              f"- Mean absolute channel difference (R,G,B): {report['mean_absolute_channel_difference']}",
+              f"- Pixels with any channel difference: {diff_pixels:,}",
+              f"- Difference bounding box: {report['difference_bbox']}",
+              "",
+              "The source master and analytical overlay intentionally contain different layer content. Pixel differences are not a pass/fail criterion. Inspect the side-by-side and amplified difference images for zodiac/house alignment, aspect-network placement, planetary setting positions, Saturn–Neptune geometry, and circular-face composition.",
+              "",
+              "This audit does not modify either SVG source and does not establish manufacturing readiness."
+          ]
+          (out / "AUDIT-REPORT.md").write_text("\n".join(lines) + "\n")
+          print((out / "AUDIT-REPORT.md").read_text())
+          PY
+
+      - name: Preserve rendered audit artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: luna-stone-registration-visual-audit
+          path: audit-output/
+          if-no-files-found: error
+          retention-days: 14
