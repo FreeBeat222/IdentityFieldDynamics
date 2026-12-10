@@ -9,7 +9,7 @@
 ## Extraction contract
 
 - All extracts retain the exact source coordinate system and original element coordinates.
-- No ring is independently rotated, translated, scaled, or reoriented.
+- No new ring-level rotation, translation, scaling, or reorientation is applied. Existing transforms embedded in the source Saturn and Neptune setting groups are preserved exactly.
 - Each extract embeds the source `<defs>` block and includes only the assigned source geometry layer.
 - The extracts are intended to register by direct overlay at their common 1500 × 1500 origin.
 - The source SVG remains unchanged and authoritative.
@@ -30,4 +30,4 @@ These extracts are **layer-isolated SVGs**, not four independently oriented or i
 
 ## Source audit notes
 
-The master control record reports 55 line elements and 41 text elements. The extraction mapping above uses the master SVG's actual top-level element sequence and identified group IDs. No astrological positions or aspect relationships were recalculated.
+The master control record reports 55 line elements and 41 text elements. The extraction mapping above uses the master SVG's actual top-level element sequence and identified group IDs. Existing Saturn/Neptune source-group transforms are retained. No astrological positions or aspect relationships were recalculated.
