@@ -28,7 +28,7 @@ jobs:
           fc-match -f 'Fallback for U+2648: %{family} (%{file})\\n' 'sans:charset=2648' | tee audit-output-font-fallback.txt
           fc-list :charset=2648 | tee -a audit-output-font-fallback.txt
           grep -qi 'Symbola' audit-output-font-fallback.txt
-          python -m pip install --upgrade pillow
+          python -m pip install --upgrade pillow fonttools
 
       - name: Render source master and audit overlay
         shell: bash
@@ -46,20 +46,59 @@ jobs:
           python - <<'PY'
           from pathlib import Path
           import re
+          from fontTools.ttLib import TTFont
+          from fontTools.pens.svgPathPen import SVGPathPen
+          from fontTools.pens.boundsPen import BoundsPen
+
           zodiac = "♈♉♊♋♌♍♎♏♐♑♒♓"
           pattern = re.compile(r'<text(?P<attrs>[^>]*)>(?P<glyph>[' + re.escape(zodiac) + r'])</text>')
+          font = TTFont("/usr/share/fonts/truetype/noto/NotoSansSymbols-Regular.ttf")
+          glyph_set = font.getGlyphSet()
+          cmap = font.getBestCmap()
+          units_per_em = font["head"].unitsPerEm
+
           for source, target in [
               ("Luna_Stone_Natal_Medallion_Conjunction_Refinement_04.svg", "audit-output/render-master.svg"),
               ("research/luna-stone/ring-extracts/Luna_Stone_Natal_Medallion_Four_Layer_Registration_Overlay_AUDIT.svg", "audit-output/render-overlay.svg")
           ]:
-              text = Path(source).read_text(encoding="utf-8")
-              def substitute(match):
-                  attrs = re.sub(r'font-family="[^"]*"', 'font-family="Symbola"', match.group("attrs"))
-                  return "<text" + attrs + ">" + match.group("glyph") + "</text>"
-              rendered, count = pattern.subn(substitute, text)
+              svg = Path(source).read_text(encoding="utf-8")
+              converted = 0
+
+              def to_path(match):
+                  nonlocal_placeholder = None
+                  attrs = match.group("attrs")
+                  glyph = match.group("glyph")
+
+                  def attr(name, default=None):
+                      found = re.search(r'\\b' + name + r'="([^"]+)"', attrs)
+                      return found.group(1) if found else default
+
+                  x = float(attr("x"))
+                  y = float(attr("y"))
+                  font_size = float(attr("font-size", "40"))
+                  fill = attr("fill", "#F3D995")
+                  glyph_name = cmap[ord(glyph)]
+                  outline = glyph_set[glyph_name]
+
+                  path_pen = SVGPathPen(glyph_set)
+                  outline.draw(path_pen)
+                  bounds_pen = BoundsPen(glyph_set)
+                  outline.draw(bounds_pen)
+                  x_min, y_min, x_max, y_max = bounds_pen.bounds
+                  center_x = (x_min + x_max) / 2
+                  center_y = (y_min + y_max) / 2
+                  scale = font_size / units_per_em
+                  return (
+                      f'<path d="{path_pen.getCommands()}" '
+                      f'transform="translate({x} {y}) scale({scale} {-scale}) '
+                      f'translate({-center_x} {-center_y})" fill="{fill}"/>'
+                  )
+
+              rendered, count = pattern.subn(to_path, svg)
               if count != 12:
-                  raise SystemExit(f"{source}: expected 12 zodiac text nodes, found {count}")
+                  raise SystemExit(f"{source}: expected 12 zodiac glyphs, converted {count}")
               Path(target).write_text(rendered, encoding="utf-8")
+              print(f"{source}: converted {count} zodiac glyphs to renderer-only vector paths.")
           PY
           inkscape audit-output/render-master.svg --export-type=png --export-filename=audit-output/source-master.png --export-width=1500 --export-height=1500 --export-background=#080808 --export-background-opacity=1
           inkscape audit-output/render-overlay.svg --export-type=png --export-filename=audit-output/four-layer-overlay.png --export-width=1500 --export-height=1500 --export-background=#080808 --export-background-opacity=1
