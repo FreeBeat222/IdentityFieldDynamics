@@ -65,12 +65,11 @@ jobs:
               converted = 0
 
               def to_path(match):
-                  nonlocal_placeholder = None
                   attrs = match.group("attrs")
                   glyph = match.group("glyph")
 
                   def attr(name, default=None):
-                      found = re.search(r'\\b' + name + r'="([^"]+)"', attrs)
+                      found = re.search(name + r'="([^"]+)"', attrs)
                       return found.group(1) if found else default
 
                   x = float(attr("x"))
