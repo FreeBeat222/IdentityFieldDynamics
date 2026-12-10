@@ -14,7 +14,7 @@
 - Overlay blob SHA: `85ebc281a98610a4f5918cc88efce6df1bc17fde`
 - Both SVG inputs retain a 1500 × 1500 coordinate space and were rendered without geometric registration adjustment.
 
-The source master and audit overlay were not modified during this audit. The only repository changes in this pass were to the derivative-branch audit workflow and this report.
+The source master and audit overlay were not modified during this audit. Repository changes in Tab 61 were limited to the derivative-branch audit workflow, this report, and the main-branch project-control checkpoint.
 
 ## 2. Rendering method
 
