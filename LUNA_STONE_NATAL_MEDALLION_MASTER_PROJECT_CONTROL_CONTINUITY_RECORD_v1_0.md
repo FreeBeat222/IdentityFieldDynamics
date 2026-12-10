@@ -1750,3 +1750,77 @@ The final 120 mm presentation composition remains the circular front face only; 
 The separate enamel-coupon track retains its Section 47 next action: verify supplier/product/stock information and submit the coupon plan for review before purchase or physical testing. This section does not close or authorize that work.
 
 **Tab 60 continuity rule:** The four controlled extracts and audit overlay are now structurally verified against Refinement 04. The next active action on the 120 mm digital front-face track is rendered visual comparison, not re-extraction. Preserve all geometry authorities, source records, and track distinctions until an explicit user decision reconciles them.
+
+
+---
+
+## Section 49 — Tab 61 four-layer visual registration audit and 120 mm continuation — 2026-12-10
+
+### 49.1 Visual audit completed
+
+The Section 48 next action is complete. The Refinement 04 source master and the four-layer registration overlay were rendered and compared.
+
+Durable audit report:
+- `research/luna-stone/ring-extracts/Luna_Stone_Natal_Medallion_Four_Layer_Registration_Visual_Audit_Tab61.md`
+- Derivative branch: `luna-stone-ring-extracts`
+- Verified report blob SHA after read-back: `02e52f4406fe10ec05d86990bfc8b48f43adb4f4`
+
+Controlled inputs:
+- Refinement 04 source master, `main`, blob SHA `cdac165886a17d3c707dfc6e9f3bfc1a41b49484`.
+- Four-layer audit overlay, `luna-stone-ring-extracts`, blob SHA `85ebc281a98610a4f5918cc88efce6df1bc17fde`.
+
+Renderer and method:
+- Inkscape 1.4.3 (0d15f75042, 2025-12-25).
+- 1500 × 1500 pixels per source; 3000 × 1500 side-by-side.
+- No geometric registration adjustment.
+- Headless Inkscape did not rasterize the zodiac text glyphs reliably. Temporary renderer copies converted the twelve zodiac glyphs to vector paths using Noto Sans Symbols and fontTools. The source SVGs remain unchanged. All twelve glyph coordinate windows passed the pixel-presence check in both images.
+- Absolute and 4× amplified RGB difference images were generated. Full-canvas pixel differences are expected because the analytical overlay omits decorative and presentation content; they are not a pass/fail metric.
+
+Visual findings:
+1. All twelve zodiac glyphs and dividers align.
+2. Placidus cusp rays, dashed markers, house numerals, principal axes, and labels align.
+3. The red/blue aspect network aligns and remains beneath the planetary settings.
+4. All ten planetary settings align.
+5. The Saturn–Neptune transformed pair matches the source placement and scale; no visible displacement was found.
+6. The overlay is an analytical four-layer recomposition, not a full duplicate of the source face. Its omission of perimeter rings, central decorative ringwork, bail, chain, and source caption is intentional.
+
+**Result:** VISUAL REGISTRATION PASS. No coordinate correction, re-extraction, or source-geometry modification is indicated. Refinement 04 remains immutable.
+
+### 49.2 Workflow evidence
+
+- Workflow file: `.github/workflows/audit-luna-registration.yml`
+- Latest verified workflow blob SHA: `5be8d1593d94a2ea14c6bf0976edba468d045a81`
+- Successful run 8: https://github.com/FreeBeat222/IdentityFieldDynamics/actions/runs/48660161425
+- Run conclusion: `success`.
+- Artifact ID: `16460234411`; SHA-256: `b11c73405eb1ace8e6a308ead929905758769bd6d4148864aca30eb81da3d391`; temporary artifact retention is 14 days from 2026-12-10. The durable audit findings are preserved in the report above.
+
+### 49.3 Source and track controls
+
+- Neither Refinement 04 nor the audit overlay was changed by the visual audit.
+- The 120 mm front-face visualization remains a digital presentation project, not a physical-manufacturing release.
+- The final presentation composition remains the circular face only; bail and chain are excluded.
+- The 80 mm physical-design and enamel-coupon workstreams remain separate and unchanged.
+
+### 49.4 Current exact next action — 120 mm front-face 3D visualization
+
+Advance the existing parametric SCAD model into a controlled **front-face-only** render mode, then perform a fresh OpenSCAD render and inspect the result.
+
+Current SCAD source:
+- `Luna_Stone_Natal_Medallion_120mm_Front_Only_3D_Digital_Master_v0.1.scad`
+- `main` blob SHA: `fca045a9d6e976973ad6ceb5bb5c26e2c6e3e8db`
+
+Direct source inspection found:
+- `show_bail = true` is currently the default.
+- `source_chain()` is called unconditionally inside `front_master()`; there is no chain visibility parameter.
+- Zodiac and planetary glyphs are still OpenSCAD text objects using `DejaVu Sans:style=Bold`. Their visibility must be verified in the actual OpenSCAD render; the renderer-only SVG path conversion does not alter or validate SCAD typography.
+
+Next implementation and validation sequence:
+1. Add an explicit `show_chain` display parameter and make both bail and chain hidden by default for the final face-only composition, retaining their source modules as optional reference geometry.
+2. Run OpenSCAD 2021.01 on the updated model; perform a fresh CGAL render/mesh export and a top-view plus oblique visual render.
+3. Verify zodiac and planetary glyph visibility, all source-mapped linework and text, all ten gemstone settings, the center bezel, aspect-line layering, and the Saturn–Neptune pair. Record any rendering/font discrepancy separately from source geometry.
+4. Refine the aspect network's sapphire-blue/ruby-red polished, glistening visual treatment and complete the central portrait/enamel visual surface.
+5. Produce the final circular-face-only PNG with verified 300 dpi metadata and sufficient pixel dimensions (minimum nominal face width approximately 1417 px).
+
+Do not alter the Refinement 04 SVG to compensate for a 3D renderer discrepancy. Do not treat a successful CGAL mesh as proof of final visual fidelity, or a successful image render as proof of physical manufacturability.
+
+**Tab 61 continuity rule:** Four-layer visual registration is complete and passes. The active 120 mm next action is now the SCAD face-only presentation-mode correction and controlled 3D render/inspection. No new work is authorized on the separate 80 mm physical/enamel track by this section.
