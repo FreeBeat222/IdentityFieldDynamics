@@ -1916,3 +1916,40 @@ The consolidated workflow run `48661333573` was checked:
 Continue monitoring workflow run `48661333573`. When the 3D job completes, inspect the STL validation report and top/oblique previews. Confirm face-only composition, glyph visibility, ten settings, center bezel, source linework, aspectarian layering, and Saturn–Neptune geometry. Only after this review proceed to the sapphire/ruby polished treatment and final 300 dpi presentation export.
 
 **Continuity rule:** The three-dimensional relational natal-chart method is now formally preserved. Geometry fidelity remains the controlling constraint; the 3D validation gate remains open.
+
+
+---
+
+## Section 52 — Tab 63 v0.3 aspectarian layering correction — 2026-12-10
+
+### 52.1 Source review and correction
+
+Reviewed the actual v0.2 OpenSCAD source. Its assembly order placed planetary settings before the source linework, allowing aspect traces to render over planetary settings. This conflicted with the approved relational-chart method.
+
+Created a new versioned source on `main`:
+- `Luna_Stone_Natal_Medallion_120mm_Front_Only_3D_Digital_Master_v0.3.scad`
+- Commit: `5a258307c3f9619e03ab3bd1ae4c2b86419a0ee5`
+- Verified blob SHA: `66c5a05e34deaa43a32cbb268eb7f20cf6872ccd`
+
+New assembly order:
+1. Face substrate
+2. Decorative rings
+3. Source coordinate/aspect linework
+4. Portrait bezel
+5. Planetary settings
+6. Source typography/glyphs
+7. Optional chain/bail (both disabled by default)
+
+This is a presentation-layer order correction only. No source coordinates, aspect endpoints, setting centers/radii, chart placements, or Refinement 04 geometry were changed. v0.2 remains preserved.
+
+### 52.2 Validation workflow updated
+
+Updated `.github/workflows/audit-luna-registration.yml` on `luna-stone-ring-extracts` to build v0.3:
+- Commit: `2ea796b8e725c5860abde2dc9ace98323e133d43`
+- Verified workflow blob SHA: `bc065d954d48d881c3d298c87f10552c3589d248`
+
+The previous run `48661333573` remained in progress during checks. Its job-log retrieval returned HTTP 404 (GitHub's backing log blob unavailable); therefore no conclusion is recorded about why the build was taking time. That run validates v0.2, not v0.3.
+
+### 52.3 Exact next action
+
+Verify the new workflow run triggered by the workflow update. Monitor the OpenSCAD CGAL export and top/oblique render. Inspect the STL report and both previews. Record the actual run ID, job conclusion, artifact metadata, mesh metrics, and visual findings. Do not claim 3D validation until the outputs are retrieved and inspected.
