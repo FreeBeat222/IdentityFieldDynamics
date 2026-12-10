@@ -728,7 +728,7 @@ The 3.00 mm study remains the clean current comparison baseline, not a final sel
 
 **Status:** PARTIAL SANITATION EXECUTED; permanent Library purge and one repository-branch cleanup remain unverified/unavailable.
 
-- A complete recursive Library listing returned 474 entries across five pages during this audit.
+- A complete recursive Library listing returned 473 entries across five pages after the cleanup pass.
 - 25 retired standalone instrument/test artifacts were moved to Library Trash, including the obsolete QA report, trial records, QA engine, predecessor game builds, and a separate legacy Witness experiment report.
 - 12 superseded CODEX snapshots (v2.8 through v3.9) were moved to Library Trash because they repeated the obsolete provenance section.
 - The current CODEX v4.0 was sanitized in place: the obsolete provenance section, its open-queue instruction, and its revision-history entry were removed; an independent-method boundary for the current OBSERVOR 2.0 sources was inserted. The replacement was read back and checked for the retired labels. The status line was corrected to record read-back verification on 2026-12-10.
