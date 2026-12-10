@@ -1953,3 +1953,66 @@ The previous run `48661333573` remained in progress during checks. Its job-log r
 ### 52.3 Exact next action
 
 Verify the new workflow run triggered by the workflow update. Monitor the OpenSCAD CGAL export and top/oblique render. Inspect the STL report and both previews. Record the actual run ID, job conclusion, artifact metadata, mesh metrics, and visual findings. Do not claim 3D validation until the outputs are retrieved and inspected.
+
+
+---
+
+## Section 53 — Tab 62 Run 10 v0.3 artifact inspection and validation findings — 2026-12-10
+
+### 53.1 Canonical recovery and workflow result
+
+Recovered this master record from `main`; read-back blob SHA before this update: `f8c37d434410f44c473372e0b880bb1a1264fd52`.
+
+GitHub Actions run `48663780284` is complete:
+- `render-and-compare`: success.
+- `build-3d-master`: failure, specifically step 5, “Compile mesh and render top/oblique previews”.
+- Setup, both checkouts, tool installation, artifact preservation, and cleanup steps completed successfully.
+
+3D artifact:
+- ID: `16466497390`; name: `luna-stone-120mm-3d-master-audit`.
+- Created 2026-12-10 23:09:57Z; expires 2026-12-24 23:09:56Z.
+- Size 1,651,181 bytes; GitHub artifact digest `sha256:48b97c20922b0363db05f9efedbc96bfe956c4497580bd98fbe44db64748908e`.
+- Downloaded and unpacked in Tab 62. Artifact contains an STL, two 1600 × 1600 PNG previews, three OpenSCAD logs, and a source checksum. It does not contain the expected `3d-audit-report.json`.
+
+### 53.2 Mesh evidence
+
+The artifact's CGAL log reports a simple 3D object, 58,976 vertices, 37,601 facets, and 144 volumes. The STL was independently loaded with Trimesh in Tab 62:
+- Watertight: true.
+- Winding consistent: true.
+- Connected body count: 143.
+- Faces: 117,900; vertices: 58,976.
+- Bounds (mm): approximately X −66.1691 to +66.1220, Y −60.0000 to +60.0000, Z 0 to 2.52617.
+- Volume: approximately 9,802.894 mm³.
+- STL SHA-256: `c490f2390a368276bbb643154e83582cd12d422ee68f6e0f863586c46783a30c`.
+
+This establishes a watertight triangulated mesh with consistent winding, but it is a multi-body visual assembly (143 connected bodies), not a single continuous solid and not a fabrication-ready model. No physical-manufacturing inference is permitted.
+
+### 53.3 Visual findings
+
+- Oblique preview: the circular face, coordinate rings, glyphs, planetary settings, and aspect network are present. The image is a preliminary monochrome/washed-out render, not the approved sapphire/ruby finish. No final visual-fidelity pass is claimed.
+- Top preview: only isolated spherical setting elements are visible; the complete circular face and chart architecture are not framed. This view is invalid for the intended inspection.
+- The render logs show completed CGAL rendering summaries, but the overall workflow step failed and did not produce its expected JSON audit report. The exact process exit cause is not exposed by the available logs; do not guess.
+
+### 53.4 Workflow provenance defects identified
+
+Direct inspection of `.github/workflows/audit-luna-registration.yml` found:
+- The source model path correctly selects v0.3.
+- The STL output filename still says `luna-stone-v0.2.stl`.
+- The Python report hardcodes v0.2 in its model label.
+- The top-view camera configuration does not produce a usable complete-face view.
+- The expected JSON report is absent from the artifact, so the workflow's post-render analysis did not complete successfully.
+
+The model source v0.3 remains unchanged (blob SHA `66c5a05e34deaa43a32cbb268eb7f20cf6872ccd`). No geometry correction is justified by these workflow/presentation defects.
+
+### 53.5 Exact next action — controlled validation workflow repair
+
+Create a new versioned workflow revision on `luna-stone-ring-extracts`, preserving the current workflow commit. Repair the 3D audit harness, not the SCAD geometry:
+1. Capture and report each OpenSCAD process exit status explicitly so a generated preview and its process status are not conflated; preserve full stdout/stderr and make failures diagnosable.
+2. Correct v0.2 stale labels to v0.3 in STL filename and JSON metadata.
+3. Correct the top-view camera/framing and verify the complete circular face is visible before accepting the preview.
+4. Ensure the Trimesh JSON report is generated and includes watertightness, connected-body count, winding consistency, bounds, volume, and render dimensions.
+5. Re-run the workflow; retrieve and inspect the new artifact and both views.
+
+Keep the 143-body watertight visual assembly distinct from any single-solid or physical-manufacturing requirement. Do not begin sapphire/ruby material finishing until the corrected views and audit report pass visual review. Preserve v0.3 SCAD and Refinement 04 unchanged. The 80 mm physical/enamel track remains separate and unchanged.
+
+**Tab 62 continuity rule:** Run 10's 2D registration job passes. The v0.3 mesh artifact is available and independently verified watertight with consistent winding, but the 3D workflow is failed, the top preview is unusable, and the audit report is missing. The next action is to repair and rerun the validation harness without changing model geometry.
