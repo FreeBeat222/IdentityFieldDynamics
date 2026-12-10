@@ -2016,3 +2016,19 @@ Create a new versioned workflow revision on `luna-stone-ring-extracts`, preservi
 Keep the 143-body watertight visual assembly distinct from any single-solid or physical-manufacturing requirement. Do not begin sapphire/ruby material finishing until the corrected views and audit report pass visual review. Preserve v0.3 SCAD and Refinement 04 unchanged. The 80 mm physical/enamel track remains separate and unchanged.
 
 **Tab 62 continuity rule:** Run 10's 2D registration job passes. The v0.3 mesh artifact is available and independently verified watertight with consistent winding, but the 3D workflow is failed, the top preview is unusable, and the audit report is missing. The next action is to repair and rerun the validation harness without changing model geometry.
+
+
+### 53.6 Tab 62 controlled workflow repair launched
+
+A new workflow revision was committed on `luna-stone-ring-extracts`, preserving the v0.3 SCAD source:
+- Workflow commit: `e755a8eff08e4bfdfde8fdffcde77f909a307193`.
+- Workflow blob SHA: `47265b5360d1cd1757589e394f93433f91a0ce70`.
+
+The repair captures each OpenSCAD process exit code explicitly, requires the expected STL and preview files, corrects artifact/report model labels to v0.3, adds STL/model checksums and mesh winding to the JSON report, and increases the top-view camera distance for a new framing attempt. It does not change the SCAD model or chart geometry.
+
+New workflow run: `48672646086`.
+- 2D registration job and 3D build job both started successfully.
+- At the last check, the 3D job was installing OpenSCAD and analysis tools; compile/render and artifact preservation were pending.
+- 3D job ID: `149602457269`.
+
+**Next exact action:** monitor run `48672646086`; retrieve its 3D artifact and inspect the generated report and both views. The top-view camera adjustment is a test, not yet a verified correction. Do not proceed to material finishing until visual review passes.
