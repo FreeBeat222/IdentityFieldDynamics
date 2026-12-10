@@ -23,9 +23,11 @@ jobs:
       - name: Install renderer and image analysis
         run: |
           sudo apt-get update
-          sudo apt-get install -y inkscape fonts-noto-core fonts-noto-extra
+          sudo apt-get install -y inkscape fonts-noto-core fonts-noto-extra fonts-symbola
           sudo fc-cache -f
           fc-match -f 'Fallback for U+2648: %{family} (%{file})\\n' 'sans:charset=2648' | tee audit-output-font-fallback.txt
+          fc-list :charset=2648 | tee -a audit-output-font-fallback.txt
+          grep -qi 'Symbola' audit-output-font-fallback.txt
           python -m pip install --upgrade pillow
 
       - name: Render source master and audit overlay
