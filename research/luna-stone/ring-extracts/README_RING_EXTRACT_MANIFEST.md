@@ -1,0 +1,33 @@
+# Luna Stone Natal Medallion — Controlled Ring Extracts
+
+**Status:** Derived source-layer extracts; not original independently supplied SVGs.  
+**Repository branch:** `luna-stone-ring-extracts`  
+**Authoritative source:** `Luna_Stone_Natal_Medallion_Conjunction_Refinement_04.svg`  
+**Source Git blob SHA:** `cdac165886a17d3c707dfc6e9f3bfc1a41b49484`  
+**Source coordinate system:** `width="1500" height="1500" viewBox="0 0 1500 1500"`
+
+## Extraction contract
+
+- All extracts retain the exact source coordinate system and original element coordinates.
+- No ring is independently rotated, translated, scaled, or reoriented.
+- Each extract embeds the source `<defs>` block and includes only the assigned source geometry layer.
+- The extracts are intended to register by direct overlay at their common 1500 × 1500 origin.
+- The source SVG remains unchanged and authoritative.
+- Shared ornamental framing, background, perimeter, central bezel, bail, chain, and caption are deliberately excluded from these four analytical ring layers. They remain in the master source, not silently reassigned to a ring.
+
+## Layer mapping
+
+| Extract | Source elements | Included geometry |
+|---|---:|---|
+| Ring 01 — Zodiac | 24 | 12 zodiac divider lines + 12 zodiac glyphs |
+| Ring 02 — Placidus | 44 | 12 house cusp rays + 12 endpoint markers + 12 house numerals + 4 principal axes + 4 axis labels |
+| Ring 03 — Planetary | 11 | 10 planetary setting groups + Saturn–Neptune shared station datum |
+| Ring 04 — Aspects | 1 group | Complete `planetary-aspect-network-v2-4` group |
+
+## Important interpretation boundary
+
+These extracts are **layer-isolated SVGs**, not four independently oriented or independently movable rings. The source has one shared astronomical registration. Ring 2 includes the four principal axes because they are integral to the house/angle framework in this master. Ring 3 includes the Saturn–Neptune shared station datum because it belongs to the planetary setting geometry. Ring 4 preserves the source aspect network as a single complete group.
+
+## Source audit notes
+
+The master control record reports 55 line elements and 41 text elements. The extraction mapping above uses the master SVG's actual top-level element sequence and identified group IDs. No astrological positions or aspect relationships were recalculated.
