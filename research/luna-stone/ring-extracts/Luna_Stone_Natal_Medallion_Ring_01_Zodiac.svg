@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1500" viewBox="0 0 1500 1500">
+<title>Ring 01 — Zodiac Glyph Assembly</title>
+<desc>Controlled layer extract derived from Luna_Stone_Natal_Medallion_Conjunction_Refinement_04.svg. Original 1500 by 1500 coordinate system and source coordinates retained. Twelve zodiac divider lines and twelve zodiac glyphs.</desc>
+<!-- DERIVED EXTRACT. Source Git blob SHA: cdac165886a17d3c707dfc6e9f3bfc1a41b49484. Geometry is not independently transformed or reoriented. -->
+<defs>
+ <linearGradient id="goldMetal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3bd"/><stop offset=".18" stop-color="#b98227"/><stop offset=".38" stop-color="#ffe9a0"/><stop offset=".62" stop-color="#9a6419"/><stop offset=".82" stop-color="#f9d879"/><stop offset="1" stop-color="#6e4310"/></linearGradient>
+ <linearGradient id="goldEdge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff5c9"/><stop offset=".45" stop-color="#d4a84f"/><stop offset="1" stop-color="#69400f"/></linearGradient>
+ <radialGradient id="gem0" cx="30%" cy="22%" r="82%"><stop offset="0" stop-color="#ffd0c2"/><stop offset=".22" stop-color="#ff5964"/><stop offset=".58" stop-color="#c8102e"/><stop offset="1" stop-color="#510416"/></radialGradient>
+ <radialGradient id="gem1" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#ffffff"/><stop offset=".38" stop-color="#f8f2df"/><stop offset=".78" stop-color="#d4cdbb"/><stop offset="1" stop-color="#77786f"/></radialGradient>
+ <radialGradient id="gem2" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#d0ffe1"/><stop offset=".24" stop-color="#42d88e"/><stop offset=".62" stop-color="#07834d"/><stop offset="1" stop-color="#00351f"/></radialGradient>
+ <radialGradient id="gem3" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#ffffff"/><stop offset=".32" stop-color="#f5f8ff"/><stop offset=".7" stop-color="#c4cddd"/><stop offset="1" stop-color="#5e6576"/></radialGradient>
+ <radialGradient id="gem4" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#ffd0b8"/><stop offset=".25" stop-color="#f47752"/><stop offset=".65" stop-color="#b83b25"/><stop offset="1" stop-color="#51150e"/></radialGradient>
+ <radialGradient id="gem5" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#fff6c4"/><stop offset=".25" stop-color="#f8d24d"/><stop offset=".66" stop-color="#bd8410"/><stop offset="1" stop-color="#533004"/></radialGradient>
+ <radialGradient id="gem6" cx="28%" cy="22%" r="82%"><stop offset="0" stop-color="#d9e7ff"/><stop offset=".25" stop-color="#5d91ff"/><stop offset=".66" stop-color="#1746a0"/><stop offset="1" stop-color="#06152f"/></radialGradient>
+ <radialGradient id="gem7" cx="24%" cy="20%" r="90%"><stop offset="0" stop-color="#f4ffff"/><stop offset=".2" stop-color="#87b5b7"/><stop offset=".42" stop-color="#182f3b"/><stop offset=".62" stop-color="#a7a0b8"/><stop offset=".82" stop-color="#10272d"/><stop offset="1" stop-color="#03090d"/></radialGradient>
+ <radialGradient id="gem8" cx="24%" cy="20%" r="90%"><stop offset="0" stop-color="#f4ffff"/><stop offset=".2" stop-color="#87b5b7"/><stop offset=".42" stop-color="#182f3b"/><stop offset=".62" stop-color="#a7a0b8"/><stop offset=".82" stop-color="#10272d"/><stop offset="1" stop-color="#03090d"/></radialGradient>
+ <radialGradient id="gem9" cx="24%" cy="20%" r="90%"><stop offset="0" stop-color="#f4ffff"/><stop offset=".2" stop-color="#87b5b7"/><stop offset=".42" stop-color="#182f3b"/><stop offset=".62" stop-color="#a7a0b8"/><stop offset=".82" stop-color="#10272d"/><stop offset="1" stop-color="#03090d"/></radialGradient>
+ <filter id="metalShadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/><feOffset dy="4" result="o"/><feComponentTransfer><feFuncA type="linear" slope=".7"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.4"/></filter>
+<radialGradient id="velvet"><stop offset="0" stop-color="#17120b"/><stop offset="1" stop-color="#020203"/></radialGradient></defs>
+<g id="ring-01-zodiac-glyph-assembly" data-source="Luna_Stone_Natal_Medallion_Conjunction_Refinement_04.svg" data-source-blob="cdac165886a17d3c707dfc6e9f3bfc1a41b49484">
+<line x1="598.90" y1="341.44" x2="561.54" y2="237.98" stroke="#D7AF59" stroke-width="3"/>
+<text x="464.29" y="349.67" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♈</text>
+<line x1="409.86" y1="473.07" x2="325.78" y2="402.14" stroke="#D7AF59" stroke-width="3"/>
+<text x="297.40" y="547.51" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♉</text>
+<line x1="311.96" y1="681.58" x2="203.69" y2="662.19" stroke="#D7AF59" stroke-width="3"/>
+<text x="251.79" y="802.27" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♊</text>
+<line x1="331.44" y1="911.10" x2="227.98" y2="948.46" stroke="#D7AF59" stroke-width="3"/>
+<text x="339.67" y="1045.71" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♋</text>
+<line x1="463.07" y1="1100.14" x2="392.14" y2="1184.22" stroke="#D7AF59" stroke-width="3"/>
+<text x="537.51" y="1212.60" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♌</text>
+<line x1="671.58" y1="1198.04" x2="652.19" y2="1306.31" stroke="#D7AF59" stroke-width="3"/>
+<text x="792.27" y="1258.21" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♍</text>
+<line x1="901.10" y1="1178.56" x2="938.46" y2="1282.02" stroke="#D7AF59" stroke-width="3"/>
+<text x="1035.71" y="1170.33" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♎</text>
+<line x1="1090.14" y1="1046.93" x2="1174.22" y2="1117.86" stroke="#D7AF59" stroke-width="3"/>
+<text x="1202.60" y="972.49" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♏</text>
+<line x1="1188.04" y1="838.42" x2="1296.31" y2="857.81" stroke="#D7AF59" stroke-width="3"/>
+<text x="1248.21" y="717.73" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♐</text>
+<line x1="1168.56" y1="608.90" x2="1272.02" y2="571.54" stroke="#D7AF59" stroke-width="3"/>
+<text x="1160.33" y="474.29" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♑</text>
+<line x1="1036.93" y1="419.86" x2="1107.86" y2="335.78" stroke="#D7AF59" stroke-width="3"/>
+<text x="962.49" y="307.40" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♒</text>
+<line x1="828.42" y1="321.96" x2="847.81" y2="213.69" stroke="#D7AF59" stroke-width="3"/>
+<text x="707.73" y="261.79" fill="#F3D995" font-family="DejaVu Sans,Arial" font-size="40" font-weight="bold" text-anchor="middle" dominant-baseline="middle">♓</text>
+</g>
+</svg>
