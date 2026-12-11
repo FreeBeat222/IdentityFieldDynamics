@@ -781,9 +781,9 @@ Dr. Lunastone peered through.
 ## Spread 21 — The Walk to the Moon Garden
 
 
-**Panorama / reveal:** Miri reaches her friends; the moths celebrate and Mischief Mouse makes the cheese-queue joke.
+**Panorama / reveal:** The companions travel from the castle through the valley and arrive at the Moon Garden, just before the reunion is revealed.
 
-**Composition note:** Let the community fill the panorama; keep Miri's sore wing and careful movement consistent.
+**Composition note:** A travel-and-arrival panorama. End at the garden threshold; hold the waiting moths for the next page turn.
 
 **Read-aloud text — verbatim from v0.12:**
 
@@ -968,8 +968,6 @@ Dr. Lunastone smiled.
 And the little silver feather twinkled in the moonlight.
 
 **THE END… FOR NOW.**
-
----
 
 ---
 
