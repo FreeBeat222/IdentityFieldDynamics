@@ -39,6 +39,7 @@ This is a distinct creative project, separate from Luna Stone Natal Jewelry and 
 - [House Spatial Layout Proposal v0.1](HOUSE_SPATIAL_LAYOUT_PROPOSAL_v0_1.md) — relative sleeping, observation, workshop, entry/storage, and circulation zones for consistent future illustrations; no dimensions or final orientation approved.
 - [House Spatial Plan Diagram v0.1](HOUSE_SPATIAL_PLAN_DIAGRAM_v0_1.md) — schematic top-down planning diagram and layout rationale; proposed, dimensionless, not to scale, and not approved canon.
 - [House Environment Production Brief v0.1](HOUSE_ENVIRONMENT_PRODUCTION_BRIEF_v0_1.md) — constrained specification for the next single-perspective, unoccupied architectural reference, including camera, fixed anchors, exclusions, and an acceptance test.
+- [Book One Environment Continuity Matrix v0.1](BOOK_01_ENVIRONMENT_CONTINUITY_MATRIX_v0_1.md) — tracks home architecture, recurring props, travel-location geography, camera direction, and scene-to-scene continuity.
 - [Session Checkpoint — 2026-12-10, Tab 01](SESSION_CHECKPOINT_2026-12-10_TAB_01.md) — verified recovery and development history.
 - [Session Checkpoint — 2026-12-11, Tab 02](SESSION_CHECKPOINT_2026-12-11_TAB_02.md) — Tab (2) recovery, character-model proposal, generated-image status, and next action.
 - [Tab 02 Continuation Checkpoint — 2026-12-11 Update 01](SESSION_CHECKPOINT_2026-12-11_TAB_02_UPDATE_01.md) — Miri naming rationale, new character proposal, image-generation status, and next executable action.
