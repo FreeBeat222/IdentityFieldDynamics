@@ -243,7 +243,7 @@ jobs:
           # Render both views. Top camera is deliberately pulled back to include
           # the full 120 mm face; visual framing is checked after rendering.
           export LIBGL_ALWAYS_SOFTWARE=1
-          run_logged top-render xvfb-run -a openscad --render --imgsize=1600,1600 --camera=0,0,0,0,0,0,240 --projection=ortho --colorscheme=Metallic -o audit-output-3d/top-view.png "$MODEL"
+          run_logged top-render xvfb-run -a openscad --render --imgsize=1600,1600 --camera=0,0,0,4,0,0,240 --projection=ortho --colorscheme=Metallic -o audit-output-3d/top-view.png "$MODEL"
           run_logged oblique-render xvfb-run -a openscad --render --imgsize=1600,1600 --camera=0,0,0,55,0,25,220 --projection=ortho --colorscheme=Metallic -o audit-output-3d/oblique-view.png "$MODEL"
           test -s audit-output-3d/top-view.png
           test -s audit-output-3d/oblique-view.png
