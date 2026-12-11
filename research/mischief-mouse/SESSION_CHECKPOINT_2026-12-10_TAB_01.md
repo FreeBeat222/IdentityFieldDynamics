@@ -10,7 +10,7 @@ Repository: `FreeBeat222/IdentityFieldDynamics`
 Branch: `main`  
 Canonical project directory: `research/mischief-mouse/`
 
-In this continuation, the current manuscript, continuity index, and prior checkpoint were fetched from GitHub. The current manuscript v0.2 and existing index/checkpoint were available and read before creating new records.
+In this continuation, the current manuscript, continuity index, and prior checkpoint were fetched from GitHub before new records were created.
 
 ## Previously established work
 
@@ -39,10 +39,12 @@ In this continuation, the current manuscript, continuity index, and prior checkp
 - The ladder/ceiling gag from the Tab 1 preview is incorporated into the opening.
 - Drafts v0.1 and v0.2 remain unchanged.
 
-## Current continuity index
+## Current continuity index — fetched and verified
 
-README path: `research/mischief-mouse/README.md`  
-Previous fetched blob before this update: `46e07b3962514cc585c70e9c0212f902f69e519a`
+- Path: `research/mischief-mouse/README.md`
+- Blob SHA: `53d6c66df92ef35b2b676f572fd7b9704d469bea`
+- Commit: `7722ca4e06a90b606272d3ab21c4b00d63fee5e5`
+- Includes links to the editorial assessment and v0.3 manuscript.
 
 ## Still unavailable
 
@@ -50,4 +52,4 @@ The original generated visual images are described in the origination record but
 
 ## Next executable action
 
-Conduct a close editorial read of v0.3 for child-reader comprehension, rhythm, emotional stakes, continuity, and scene-to-scene visual clarity. After the manuscript is stable, create a page-turn and illustration plan. Do not treat the working reader range, book format, Miri, or unresolved character relationship as approved canon without user review.
+Conduct a close editorial read of v0.3 for child-reader comprehension, rhythm, emotional stakes, continuity, and scene-to-scene visual clarity. After the manuscript is stable, create a page-turn and illustration plan. Do not treat the working reader range, book format, Miri, or unresolved character relationship as user-approved canon.
