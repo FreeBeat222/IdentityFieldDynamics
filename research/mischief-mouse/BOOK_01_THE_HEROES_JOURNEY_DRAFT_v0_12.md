@@ -1,6 +1,6 @@
 # Dr. Lunastone and the Heroes Journey™
 ## A Tale of Curiosity, Courage and Cosmic Discovery
-### Book One — Read-Aloud Revision v0.11
+### Book One — Read-Aloud Revision v0.12
 
 **Series:** *Mischief Mouse in Her House™*  
 **Audience:** Four-year-old child; intended to be read aloud  
