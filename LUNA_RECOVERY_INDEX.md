@@ -34,8 +34,7 @@
 4. **CONTINUE** — Resume from the verified next action; do not restart completed work without a reason.
 5. **RECOGNITION** — Record and examine a potentially significant recognition event; distinguish the event, participants' experience, interpretation, and evidence.
 6. **LUNATION** — Capture a candidate research observation for later review without interrupting discovery. Harvest first; abstract second; canonize last.
-7. **LUNA CHECKPOINT NOW** — Consolidate meaningful session state into the session journal and continuity checkpoint, update the index when status/next action changes, then re-fetch written records to verify the save. This command triggers a save attempt; it is not a background autosave guarantee.
-8. **Event checkpoint** — After a meaningful discovery, decision, completed research pass, hypothesis change, or changed next action, preserve the result with provenance instead of waiting for the next timed reminder.
+7. **Automatic continuity capture — target, not yet operational:** Follow [LUNA Automatic Continuity Capture Specification v1.0](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_AUTOMATIC_CONTINUITY_CAPTURE_SPEC_v1.0.md). Capture only decisions, resolutions, corrections, material findings, and compact working-state summaries. Do not save full conversations or conversational debris. No user checkpoint command is required or expected. Current status: **NOT IMPLEMENTED — missing authorized live-conversation event source**.
 
 ### Explicit recovery procedure for GOOD MORNING LUNA :)
 
