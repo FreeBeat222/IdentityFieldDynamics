@@ -26,6 +26,7 @@ This is a distinct creative project, separate from Luna Stone Natal Jewelry and 
 - [Narrative Draft v0.2](BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_2.md) — eight-chapter developmental manuscript; preserved unchanged.
 - [Editorial Assessment v0.1](BOOK_01_EDITORIAL_ASSESSMENT_v0_1.md) — review of v0.2.
 - [Narrative Draft v0.3](BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_3.md) — revised eight-chapter developmental manuscript; preserved unchanged.
+- [Narrative Draft v0.4](BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_4.md) — nine-chapter developmental revision addressing physical route continuity, rescue mechanics, object consistency, and character agency; preserved as a new version.
 - [Close Editorial Review v0.1](BOOK_01_CLOSE_EDITORIAL_REVIEW_v0_1.md) — close read of v0.3; identifies remaining continuity, causality, and production-readiness issues.
 - [Session Checkpoint — 2026-12-10, Tab 01](SESSION_CHECKPOINT_2026-12-10_TAB_01.md) — verified recovery and development history.
 
@@ -41,15 +42,11 @@ This is a distinct creative project, separate from Luna Stone Natal Jewelry and 
 
 ## Current stage — 2026-12-11
 
-The close editorial review of v0.3 found that the manuscript is improved but not yet ready for page-turn or illustration planning. The main unresolved issues are:
-- the missing physical crossing from the valley to the castle;
-- under-specified ribbon rescue mechanics;
-- inconsistent distinction between the medallion, pendant, jewel, and separate chart;
-- a route that lights on the chart without a clearly demonstrated physical reconnection;
-- the mountain's musical pattern needing a clearer plot function;
-- further opportunities to strengthen character agency and reduce explanatory repetition.
+The close editorial review of v0.3 identified physical and causal continuity problems. Narrative Draft v0.4 has now been created as a new version, preserving v0.1, v0.2, and v0.3 unchanged.
 
-**Next action:** Create Narrative Draft v0.4 to resolve these issues. Preserve v0.1, v0.2, and v0.3 unchanged. Begin page-turn and illustration planning only after v0.4 passes a further continuity review.
+The v0.4 revision defines the medallion and separate chart consistently; makes the ribbon a rescue aid rather than a bridge; plants Miri's aerial observations; uses the mountain's repeating rhythm to locate a curved stepping-stone crossing behind the waterfall; shows all three characters traversing it; and makes the chart respond after the route is physically discovered and crossed. Mischief Mouse's brass gear now has a plot function and payoff, and Dr. Lunastone makes a visible choice to revise her assumptions.
+
+**Next action:** Conduct a fresh close continuity review of v0.4. Do not begin final page-turn or illustration planning until that review confirms the route, rescue, object logic, and character causality are stable. All new story mechanics remain developmental and unapproved.
 
 ## Status discipline
 
