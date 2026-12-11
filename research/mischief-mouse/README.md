@@ -41,6 +41,11 @@ This is a distinct creative project, separate from Luna Stone Natal Jewelry and 
 - [Immersive Page-Turn & Panorama Map v0.4](BOOK_01_IMMERSIVE_PAGE_TURN_PANORAMA_MAP_v0_4.md) — 24 candidate panorama destinations aligned with the provisional text-allocation dummy; not final pagination.
 - [24-Spread Text-Allocation Dummy v0.1](BOOK_01_24_SPREAD_TEXT_ALLOCATION_DUMMY_v0_1.md) — places all v0.12 narrative text verbatim across 24 candidate two-page panoramas; no story text cut or rewritten.
 - [Text-Allocation Review v0.1](BOOK_01_TEXT_ALLOCATION_REVIEW_v0_1.md) — checks allocation integrity and identifies three comparatively dense spreads for read-aloud testing.
+
+- [26-Spread Text-Allocation Dummy v0.2](BOOK_01_26_SPREAD_TEXT_ALLOCATION_DUMMY_v0_2.md) — revised candidate sequence separating the waterfall crossing from the castle reveal and the Moon Garden journey from the reunion; narrative text retained verbatim.
+- [Immersive Page-Turn & Panorama Map v0.5](BOOK_01_IMMERSIVE_PAGE_TURN_PANORAMA_MAP_v0_5.md) — 26 candidate panoramas and revised page-turn sequence; provisional, not final pagination.
+- [First-Hearing / Read-Aloud Desk Audit v0.1](BOOK_01_FIRST_HEARING_READ_ALOUD_DESK_AUDIT_v0_1.md) — complete text-based audit of the 24-spread dummy and rationale for the 26-spread revision; not a live read-aloud test.
+- [Tab 05 Continuation Checkpoint — 2026-12-11 Update 12](SESSION_CHECKPOINT_2026-12-11_TAB_05_UPDATE_12.md) — records the 26-spread revision, source correction, remaining validation, and next executable action.
 - [Immersive Page-Turn & Panorama Map v0.3](BOOK_01_IMMERSIVE_PAGE_TURN_PANORAMA_MAP_v0_3.md) — 22 candidate panorama spreads after first-hearing review; separates chart discovery from landmark alignment and the calling waterfall from Miri's reveal.
 - [First-Hearing & Panorama Sequence Audit v0.1](BOOK_01_FIRST_HEARING_PANORAMA_SEQUENCE_AUDIT_v0_1.md) — evaluates all 20 v0.2 candidate spreads; recommends 22-spread pacing hypothesis and identifies image-only candidates.
 - [Immersive Page-Turn & Panorama Map v0.2](BOOK_01_IMMERSIVE_PAGE_TURN_PANORAMA_MAP_v0_2.md) — 20 candidate panorama spreads updated to v0.12; retains unresolved production decisions and visual continuity controls.
@@ -73,7 +78,9 @@ This is a distinct creative project, separate from Luna Stone Natal Jewelry and 
 
 ## Current manuscript status
 
-Book One has progressed through narrative draft v0.7 and a shorter four-year-old read-aloud adaptation v0.8. The current revision addresses a central causal issue: the chart's dark line indicates that the route is no longer legible to the travelers, not that a physical path has been magically destroyed. Miri is a pathfinder for the Moon Garden and signals for help; the other moths need the safe crossing before dusk. Her aerial observations and the companions' testing reveal the hidden route. The castle functions as an observatory that confirms the relationships they have discovered. The author has confirmed the intended listener is four years old, with the story read aloud. v0.8 is the first substantial adaptation to that audience. The next edit must prioritize first-hearing comprehension, concrete action, rhythmic language, repetition, humor, emotional clarity, and illustration-led discovery over explanatory prose. This remains developmental material pending that edit and user approval.
+The latest developmental manuscript is v0.12. Its header label has been corrected to match the filename and revision record. The complete story was allocated first across 24 candidate panoramas, then reviewed for page-turn function. A text-based desk audit identified two competing visual events: the waterfall crossing and castle reveal, and the journey into the Moon Garden and Miri's reunion. The current provisional production basis is the 26-spread text-allocation dummy v0.2 and panorama map v0.5. All narrative text is retained in story order. The manuscript is not publication-ready or author-approved.
+
+The desk audit is not a substitute for a real spoken performance. The next required test is a complete read-aloud of the 26-spread dummy with pauses at every page turn. Concentrate on the signal distinction in Spread 10, Miri's long explanation in Spread 11, the rescue in Spread 12, and the reunion in Spread 22. After actual performance observations, make one consolidated text-and-pacing revision. Then determine physical format and build a low-fidelity visual dummy before final panorama production.
 
 ## Current creative foundation
 
@@ -87,21 +94,9 @@ Book One has progressed through narrative draft v0.7 and a shorter four-year-old
 
 ## Current stage — 2026-12-11
 
-**Audience direction updated by author:** The story is being read aloud to a four-year-old child. The new Read-Aloud Editorial Standard v0.1 governs the next manuscript pass.
+The story's current working basis is manuscript v0.12, Read-Aloud Editorial Standard v0.1, Immersive Panorama Format Standard v0.1, 26-Spread Text-Allocation Dummy v0.2, and Panorama Map v0.5. The desk audit is complete; the actual human read-aloud and live child-listener test are not. The original 24-spread dummy and map remain preserved as historical working versions.
 
-The close editorial review of v0.3 identified physical and causal continuity problems. Narrative Draft v0.4 has now been created as a new version, preserving v0.1, v0.2, and v0.3 unchanged.
-
-The v0.4 revision defines the medallion and separate chart consistently; makes the ribbon a rescue aid rather than a bridge; plants Miri's aerial observations; uses the mountain's repeating rhythm to locate a curved stepping-stone crossing behind the waterfall; shows all three characters traversing it; and makes the chart respond after the route is physically discovered and crossed. Mischief Mouse's brass gear now has a plot function and payoff, and Dr. Lunastone makes a visible choice to revise her assumptions.
-
-Narrative Draft v0.6 has now been created as a new story-craft revision. It preserves the established causal chain while strengthening character interaction, emotional stakes, scene texture, and the distinct contributions of Dr. Lunastone, Mischief Mouse, and Miri. It also removes the unestablished staff prop from the crossing sequence. The manuscript remains developmental and requires read-aloud editing, format decisions, user review, and approval before publication-ready status.
-
-The close continuity review of v0.5 records a PASS for the proposed page-turn and illustration planning stage. The rescue geography, gear function, mountain pattern rule, hidden-route explanation, gate alignment, and silver-feather clue are now coherent. The manuscript remains developmental and is not user-approved canon or publication-ready.
-
-The proposed Page-Turn & Illustration Plan v0.1 has been created. It uses a provisional 32-page interior dummy only as a pacing model; it does not decide final format or trim size.
-
-The user supplied four ChatGPT Library filenames. All four PNGs were located, materialized, and visually inspected. Visual Asset & Character-Model Brief v0.1 records their provenance and roles. Three are directly useful to Mischief Mouse visual development; the jewelry-workshop image is a cross-project reference containing Natal Jewelry and OBSERVOR material, so it is excluded from the canonical Book One image set unless a crossover is explicitly authorized. The binary PNGs have **not** yet been committed to GitHub.
-
-**Current visual-development action:** Review the character proposals, including Miri's naming rationale and observer function, and settle distinguishing features before freezing designs. Generated character/Miri studies are visible in Tab (2) but their image binaries are not yet committed to GitHub. The house environment sheet remains outstanding; the generated attempts in this session did not provide a clean, unoccupied environment model sheet. Next, produce a dedicated unoccupied root-house environment sheet. Preserve the original Library PNGs unchanged.
+**Next action:** Conduct the full 26-spread read-aloud with page-turn pauses, record observed performance, then make one consolidated pacing revision. Do not treat text analysis as a substitute for a real listener test.
 
 ## Status discipline
 
