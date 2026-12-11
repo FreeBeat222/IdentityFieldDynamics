@@ -2032,3 +2032,46 @@ New workflow run: `48672646086`.
 - 3D job ID: `149602457269`.
 
 **Next exact action:** monitor run `48672646086`; retrieve its 3D artifact and inspect the generated report and both views. The top-view camera adjustment is a test, not yet a verified correction. Do not proceed to material finishing until visual review passes.
+
+
+---
+
+## Section 54 — Tab 62 Run 11 inspection and Run 12 correction — 2026-12-10/11
+
+### 54.1 Run 11 result and artifact
+
+Run `48672646086` completed with 2D registration success and 3D job failure at step 5, “Compile mesh and render top/oblique previews”. Artifact preservation succeeded.
+- Artifact ID `16470377488`, name `luna-stone-120mm-3d-master-audit`.
+- Size 1,636,720 bytes; digest `sha256:7feb7682dc927d6f7e34d5249617cba1f884b5e387d3ad97e9d314a416077565`.
+- Artifact downloaded and inspected in Tab 62. It contains STL, top and oblique PNGs, three logs, OpenSCAD version, and model checksum. JSON report absent.
+
+### 54.2 Verified mesh evidence
+
+Independent Trimesh inspection of Run 11 STL:
+- Watertight: true; winding consistent: true.
+- Connected components: 143.
+- 117,900 faces; 58,976 vertices.
+- Bounds (mm): X −66.1691 to +66.1220; Y −60 to +60; Z 0 to 2.52617.
+- Volume: approximately 9,802.894 mm³.
+- STL SHA-256: `06649c11ffb22ceebbf852701b4705dea378db6347173de1606f990a57390b9d`.
+
+All three OpenSCAD operations (CGAL STL export, top render, oblique render) logged `process_exit_code=0`; CGAL reported 58,976 vertices, 37,601 facets, and 144 volumes. Therefore geometry generation and image rendering completed. The job's failure occurred in the subsequent Python report stage, not in OpenSCAD. The log delimiter was incorrectly double-escaped, so Python's report parser could not split the process exit-code fields; this explains the missing JSON report and failed step.
+
+### 54.3 Visual inspection
+
+- Oblique preview shows the circular medallion, zodiac ring, house ring/labels, central bezel, planetary settings and aspect traces. It is still a pale monochrome technical render; no sapphire/ruby finish or final visual pass.
+- Top preview remains unusable: it shows a large blank substrate disk with isolated spherical settings, while the chart linework and typography are not legible. The prior 240 mm camera distance did not solve the top-view inspection. A slight 4° camera tilt is being tested to reduce possible coplanar visibility/z-fighting effects; success is not yet verified.
+
+### 54.4 Workflow correction and Run 12
+
+Updated only the audit workflow on `luna-stone-ring-extracts`; SCAD v0.3 and Refinement 04 remain untouched.
+- Workflow commit: `b822e6d7b513427bc90ab869b97bdbb121ac3a98`.
+- Workflow blob SHA: `dd6011f07a0e24f66bba95f4e86422151468235d`.
+- Corrected the shell printf delimiter to emit actual newline characters before `process_exit_code`; changed top camera rotation to 4° while retaining the pulled-back distance.
+- New Run 12 ID: `48695400582`, triggered by push on 2026-12-11T02:05:36Z; latest observed status queued.
+
+### 54.5 Exact next action
+
+Poll Run 12 and retrieve its artifact. Confirm the JSON report exists and contains process exit codes, model/STL checksums, watertightness, winding consistency, component count, bounds, volume, and render dimensions. Inspect top and oblique views. The slight top camera tilt is experimental; if the top view remains blank, inspect SCAD Z-layer elevations and OpenSCAD camera/render behavior rather than changing source geometry speculatively. Keep v0.3 and Refinement 04 immutable. Do not begin sapphire/ruby material finishing until both views and the audit report are accepted.
+
+**Tab 62 continuity rule:** The v0.3 STL is independently verified watertight with consistent winding, but is a 143-component visual assembly, not a single continuous solid or fabrication-ready part. Run 11's 3D workflow failure is traced to report parsing after successful OpenSCAD operations. The top preview remains invalid. Run 12 is the active next validation attempt.
