@@ -13,59 +13,68 @@
 
 - Book One Original Draft v0.1 — preserved.
 - Story Architecture v0.1 and Scene Outline v0.1 — developmental proposals.
-- Narrative Draft v0.2 — preserved unchanged.
+- Narrative Drafts v0.2, v0.3, v0.4, and v0.5 — preserved as separate versions.
 - Editorial Assessment v0.1 — review of v0.2.
-- Narrative Draft v0.3 — preserved unchanged.
 - Close Editorial Review v0.1 — review of v0.3.
-- Narrative Draft v0.4 — preserved unchanged.
 - Close Continuity Review v0.2 — review of v0.4.
-- Narrative Draft v0.5 — focused nine-chapter developmental revision.
-- Close Continuity Review v0.3 — PASS for the proposed page-turn and illustration planning stage; not user approval of canon or final publication text.
+- Close Continuity Review v0.3 — v0.5 continuity PASS for the next production-development stage; not user approval of canon or final text.
+- Page-Turn & Illustration Plan v0.1 — proposed 32-page interior pacing model; final format remains open.
 
 ## Work completed in this continuation
+
+### Narrative Draft v0.4
+- Path: `research/mischief-mouse/BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_4.md`
+- Verified blob SHA: `217969558c05bb11db7af56946c873266c9a6fbb`
+- Nine-chapter developmental revision; superseded for current drafting by v0.5, but preserved.
+
+### Close Continuity Review v0.2
+- Path: `research/mischief-mouse/BOOK_01_CLOSE_CONTINUITY_REVIEW_v0_2.md`
+- Commit: `3d28e1687e9bd1842e6886a80c9fb4508d6f2a00`
+- Identified remaining rescue, pattern, gear, route, gate, and sequel-clue issues in v0.4.
 
 ### Narrative Draft v0.5
 - Path: `research/mischief-mouse/BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_5.md`
 - Commit: `369e0e0baeb254cba8ecaa21e80bf995bc6dd013`
 - Verified blob SHA: `7bd85b92b65ebfd422f58c93be8830ba0789a97a`
-- Status: DEVELOPMENTAL REVISION — not final or approved.
-- Clarifies Miri's rescue: adjacent ledges, a narrow crack, a ribbon used only as a balance guide, and a forked twig used to free her wing.
-- States the mountain rule: three notes mark three stones, the pause marks a space, then the pattern repeats.
-- Clarifies that the stones remain but the route is hidden by spray and changing appearances.
-- The medallion reveals the connection on the chart after the route is discovered and crossed.
-- Makes the castle gate respond to exact landmark/chart alignment and a visible beam reaching its three-circle symbol.
-- Keeps the brass gear as a resonant tapping tool; removes the unsupported mechanical-fit claim.
+- Focused nine-chapter developmental revision.
+- Clarifies rescue geometry; ribbon is only a balance guide, never a bridge.
+- States the three-note / pause / three-note rule and applies it to the hidden stepping-stone route.
+- Clarifies that stones remain but the route is concealed; the medallion reveals the connection on the chart after discovery and crossing.
+- Makes the gate respond to exact landmark/chart alignment.
+- Keeps the brass gear as a resonant tapping tool.
 - Plants the silver-feather symbol on the chart before the matching feather appears at the window.
 - Preserves v0.1 through v0.4 unchanged.
 
 ### Close Continuity Review v0.3
 - Path: `research/mischief-mouse/BOOK_01_CLOSE_CONTINUITY_REVIEW_v0_3.md`
 - Commit: `2d93e0ea54e3ecd5368f486a9c74c40d6cb152d0`
-- Status: DEVELOPMENTAL REVIEW — continuity PASS; not user-approved canon.
-- Confirms the focused v0.4 findings are resolved.
-- Authorizes moving to a proposed page-turn and illustration plan, subject to user review.
+- Verified blob SHA: `9d05adb3ebd88a0e8cdc5df99b883865b4354a78`
+- Status: DEVELOPMENTAL REVIEW — continuity PASS.
+- Confirms the focused v0.4 issues are resolved; authorizes proposed page-turn planning, not final canon.
+
+### Page-Turn & Illustration Plan v0.1
+- Path: `research/mischief-mouse/BOOK_01_PAGE_TURN_ILLUSTRATION_PLAN_v0_1.md`
+- Commit: `3cb1dc9de3fdabe4f7bf57828d401ab3ab56daf5`
+- Verified blob SHA: `6dd549c3f82e3cfe6a9dc1dab7bfd002d20ca362`
+- Status: PROPOSED.
+- Maps the nine-chapter story to a provisional 32-page interior dummy.
+- Includes page-turn beats, spread compositions, character/prop/environment continuity, read-aloud guidance, and open production decisions.
+- The 32-page model is a pacing tool only; it does not settle final trim size, format, or audience.
 
 ### Continuity index updated
 - Path: `research/mischief-mouse/README.md`
-- Commit: `bbc391790a1fb0dc631cc7eb0af18df6394fe825`
-- Blob SHA: `967a8d55cb1e93131262408a28541171e8abd10f`
-- Records v0.5, the continuity PASS, and the next action.
+- Commit: `24a5225659249cd54f66e249b3799217a6a76e61`
+- Blob SHA: `3b74971e494a94593ac99d4e6eeb2fe4b96a4023`
+- Includes v0.5 continuity pass, proposed page-turn plan, and next action.
 
 ## Next executable action
 
-Prepare a proposed page-turn and illustration plan for the nine-chapter v0.5 manuscript. Map:
-1. Page turns and spread structure.
-2. Illustration beats and focal action.
-3. Text placement and read-aloud pacing.
-4. Character, prop, costume, and environment continuity.
-5. Recurring visual motifs: medallion/chart, three-note stones, three valley landmarks, waterfall crossing, and silver-feather clue.
+Create a visual asset and character-model brief based on the page-turn plan. Specify repeatable character proportions, costume and prop turnarounds, the house environment, palette and lighting logic, and key scene references.
 
-Keep the plan provisional for user review. Do not label it approved, final, or publication-ready. Preserve all manuscript versions v0.1 through v0.5 unchanged.
+The original generated visual images are described in the origination record but have not been committed as binary repository assets. Retrieve and commit them only if the actual binary files are accessible; never claim they are archived without verifying the files.
 
-## Still unavailable
-
-The original generated visual images are described in the origination record but have not been committed as binary repository assets. No claim is made that they have been archived.
+Keep the visual brief proposed for user review. Preserve all manuscript versions v0.1 through v0.5 unchanged.
 
 ## Open decisions
 
-Reader range, book format, exact relationship between Dr. Lunastone and Mischief Mouse, Miri's status in the series, and the medallion's final mythology remain provisional and require user review.
+Reader range, book format, trim size, orientation, exact relationship between Dr. Lunastone and Mischief Mouse, Miri's status in the series, the feather's meaning, and the medallion's final mythology remain provisional.
