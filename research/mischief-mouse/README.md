@@ -45,6 +45,7 @@ This is a distinct creative project, separate from Luna Stone Natal Jewelry and 
 - [Tab 02 Continuation Checkpoint — 2026-12-11 Update 02](SESSION_CHECKPOINT_2026-12-11_TAB_02_UPDATE_02.md) — first Cozy Chaos House interior concept, verified runtime asset, binary archival limitation, and next production step.
 - [Tab 02 Continuation Checkpoint — 2026-12-11 Update 03](SESSION_CHECKPOINT_2026-12-11_TAB_02_UPDATE_03.md) — composite sheet attempts rejected as technical references, spatial layout proposal, and next action.
 - [Tab 02 Continuation Checkpoint — 2026-12-11 Update 04](SESSION_CHECKPOINT_2026-12-11_TAB_02_UPDATE_04.md) — dimensionless top-down spatial plan diagram, rejected composite image attempts, and next action.
+- [Tab 02 Continuation Checkpoint — 2026-12-11 Update 05](SESSION_CHECKPOINT_2026-12-11_TAB_02_UPDATE_05.md) — production brief for the next architectural perspective, image-credit constraint, and acceptance criteria.
 
 ## Current creative foundation
 
