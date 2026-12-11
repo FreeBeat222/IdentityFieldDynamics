@@ -32,6 +32,7 @@ This is a distinct creative project, separate from Luna Stone Natal Jewelry and 
 - [Close Continuity Review v0.2](BOOK_01_CLOSE_CONTINUITY_REVIEW_v0_2.md) — close read of v0.4; confirms major route improvements and identifies remaining rescue-geography and payoff issues.
 - [Close Continuity Review v0.3](BOOK_01_CLOSE_CONTINUITY_REVIEW_v0_3.md) — close read of v0.5; continuity PASS for proposed page-turn and illustration planning.
 - [Page-Turn & Illustration Plan v0.1](BOOK_01_PAGE_TURN_ILLUSTRATION_PLAN_v0_1.md) — proposed 32-page interior pacing model, spread map, page-turn beats, and visual continuity notes; format assumption remains provisional.
+- [Visual Asset & Character-Model Brief v0.1](VISUAL_ASSET_CHARACTER_MODEL_BRIEF_v0_1.md) — inventory and visual inspection of four ChatGPT Library PNGs; proposes character, prop, house, palette, and scene-reference standards. PNG binaries are not yet committed to GitHub.
 - [Session Checkpoint — 2026-12-10, Tab 01](SESSION_CHECKPOINT_2026-12-10_TAB_01.md) — verified recovery and development history.
 
 ## Current creative foundation
@@ -54,7 +55,9 @@ The close continuity review of v0.5 records a PASS for the proposed page-turn an
 
 The proposed Page-Turn & Illustration Plan v0.1 has been created. It uses a provisional 32-page interior dummy only as a pacing model; it does not decide final format, trim size, or age range.
 
-**Next action:** Create a visual asset and character-model brief based on the page-turn plan. Specify repeatable character proportions, costume and prop turnarounds, house environment, palette/lighting logic, and key scene references. Retrieve and commit original generated images only if their actual binary assets are accessible; do not claim they are archived otherwise.
+The user supplied four ChatGPT Library filenames. All four PNGs were located, materialized, and visually inspected. Visual Asset & Character-Model Brief v0.1 records their provenance and roles. Three are directly useful to Mischief Mouse visual development; the jewelry-workshop image is a cross-project reference containing Natal Jewelry and OBSERVOR material, so it is excluded from the canonical Book One image set unless a crossover is explicitly authorized. The binary PNGs have **not** yet been committed to GitHub.
+
+**Next action:** Establish canonical character-model sheets for Dr. Lunastone, Mischief Mouse, and Miri, then the house environment sheet. Resolve design conflicts in the existing concept art before producing sequential book illustrations. Preserve the original Library PNGs unchanged.
 
 ## Status discipline
 
