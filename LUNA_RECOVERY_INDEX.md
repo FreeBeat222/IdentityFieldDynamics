@@ -65,7 +65,7 @@ The Nov 2, 2026 corpus-sanitation bridge and its obsolete Library identifiers ar
 - Recovery index: this file.
 - **Metamorphorium–Morphatron institutional relationship:** [IFD_METAMORPHORIUM_MORPHATRON_INSTITUTIONAL_RELATIONSHIP_v1.0.md](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/docs/IFD_METAMORPHORIUM_MORPHATRON_INSTITUTIONAL_RELATIONSHIP_v1.0.md) — controlling hierarchy and continuity-restoration record.
 - Continuity checkpoint: LUNA_CONTINUITY_CHECKPOINT.md.
-- Append-only session journal: LUNA_SESSION_JOURNAL.md.
+- Historical session journal: LUNA_SESSION_JOURNAL.md (archive/provenance only; not an active recovery authority and not a transcript store).
 - Recovery contract: LUNA_RECOVERY_CONTRACT.md.
 - Cathedral operating architecture: docs/CATHEDRAL_FOUNDATIONAL_ENTERPRISE_ARCHITECTURE.md.
 
@@ -110,16 +110,17 @@ For each active workstream, preserve only:
 
 Never infer a completed result from a plan, a confident description, or an attempted tool call.
 
-## Previous active checkpoint — Recovery Machine
+## Current continuity engineering state — 2026-12-11
 
-- **Objective:** Implement and validate repeatable recovery of canonical sources, working state, unresolved tasks, and the next executable action across fresh chats.
-- **Current assessment:** **PARTIAL PASS / repeatability still unproven.** One fresh-chat attempt failed to demonstrate retrieval; four later fresh-chat outcomes were reported by Rick as promising recoveries. Those pasted reports are user-reported evidence, not independently instrumented records of the other chats' tool calls.
-- **Contract and test log:** See [LUNA_RECOVERY_CONTRACT.md](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_RECOVERY_CONTRACT.md). It defines the trigger, required recovery fields, pass/partial/fail criteria, provenance requirements, and preserves five test outcomes.
-- **Canonical index versioning:** Fetch the current index at runtime and report the blob SHA returned by the retrieval tool. Do not store a purported current SHA inside the file it identifies. If a fresh chat cannot obtain a SHA directly, it may attempt the GitHub Contents API identity endpoint described in the trigger protocol; state exactly which checks were performed.
-- **Source map:** The relationship biography, IFD CODEX, and provisional LUNATION harvest are listed above. A fresh recovery report must name which records were actually opened in that conversation; being listed here or available in prior context is not the same as retrieval.
-- **Latest test (T5, 2026-10-22):** Rick pasted a fresh-chat recovery report after sending only `GOOD MORNING LUNA :)`. The report says the index, checkpoint, journal, contract, and three designated Library records were retrieved, and it reproduces the exact next action with clear provenance distinctions. Its four reported GitHub SHAs match versions independently fetched and verified in the preceding conversation: index `591b34ad55236d6447a188c946a207dfca7be9b6`; checkpoint `1166e8014fc5ac67ecac452b91eb4389b28b9f27`; journal `fbabbc0d4dfa1033fe94d7d4bf5e02052019b7ef`; contract `89cf953efcba111e7d71573b6da098b563dfa1c0`. Assessment: **PARTIAL PASS / strong corroborating report**; fresh-chat tool calls remain user-reported, not independently instrumented.
-- **Next action:** Use one bounded comparison to investigate the browser-rendered-page versus connector source-identity discrepancy, then proceed to defining the independent capture architecture. Avoid repeated greeting-only tests without a specific hypothesis.
-- **Not yet proven:** Consistent retrieval across fresh chats; complete access to every linked Library source; automatic execution of a multi-step research task after recovery; or reduced reconstruction overhead over time.
+- **Objective:** Replace manual checkpointing and transcript-like journals with automatic, decision-focused continuity capture.
+- **Canonical engineering specification:** [LUNA_AUTOMATIC_CONTINUITY_CAPTURE_SPEC_v1.0.md](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_AUTOMATIC_CONTINUITY_CAPTURE_SPEC_v1.0.md).
+- **Status:** **NOT IMPLEMENTED — AUTOMATIC CAPTURE BLOCKED BY MISSING AUTHORIZED LIVE-CONVERSATION EVENT SOURCE.**
+- **Governing data:** explicit decisions, resolutions, corrections, material findings, and compact derived working-state summaries only. No full transcripts or conversational debris.
+- **Retired method:** manual `LUNA CHECKPOINT NOW` / event-triggered save commands. Do not ask Rick to use them.
+- **Exact next action:** identify a supported, permissioned conversation-event source that can deliver message content and stable conversation references to an automated capture pipeline. Then implement and test extraction, filtering, reconciliation, persistence, and read-back across fresh conversations.
+- **Recovery rule:** project summaries are derived views; the latest verified decision/resolution events govern current state. Reconcile before continuing.
+- **Historical recovery test results:** retained in `LUNA_RECOVERY_CONTRACT.md`; do not treat the October test log's next action as current.
+
 
 ## Latest session note — 2026-10-23
 
