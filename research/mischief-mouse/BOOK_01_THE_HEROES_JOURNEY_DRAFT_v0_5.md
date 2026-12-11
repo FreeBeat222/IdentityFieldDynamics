@@ -732,4 +732,4 @@ Not quite.
 - Makes the castle gate respond to exact landmark/chart alignment and a visible beam reaching its three-circle symbol.
 - Miri, the ribbon, the connected-path mechanics, and the feather remain developmental story choices, not approved series canon.
 - Reader range 6–9 remains provisional.
-- This is a developmental revision, not a final or publication-ready manuscript. Drafts v0.1, v0.2, and v0.3 remain unchanged.
+- This is a developmental revision, not a final or publication-ready manuscript. Drafts v0.1, v0.2, v0.3, and v0.4 remain unchanged.
