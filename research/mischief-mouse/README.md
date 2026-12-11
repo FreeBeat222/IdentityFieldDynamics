@@ -35,6 +35,7 @@ This is a distinct creative project, separate from Luna Stone Natal Jewelry and 
 - [Visual Asset & Character-Model Brief v0.1](VISUAL_ASSET_CHARACTER_MODEL_BRIEF_v0_1.md) — inventory and visual inspection of four ChatGPT Library PNGs; proposes character, prop, house, palette, and scene-reference standards. PNG binaries are not yet committed to GitHub.
 - [Character Model Sheets Proposal v0.1](CHARACTER_MODEL_SHEETS_PROPOSAL_v0_1.md) — first generated character-model study and review findings for Dr. Lunastone, Mischief Mouse, and Miri; proposal only. The generated image is not yet archived as a GitHub binary.
 - [Session Checkpoint — 2026-12-10, Tab 01](SESSION_CHECKPOINT_2026-12-10_TAB_01.md) — verified recovery and development history.
+- [Session Checkpoint — 2026-12-11, Tab 02](SESSION_CHECKPOINT_2026-12-11_TAB_02.md) — Tab (2) recovery, character-model proposal, generated-image status, and next action.
 
 ## Current creative foundation
 
