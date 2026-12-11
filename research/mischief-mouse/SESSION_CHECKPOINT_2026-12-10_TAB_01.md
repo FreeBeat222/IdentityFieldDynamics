@@ -1,58 +1,53 @@
 # MISCHIEF MOUSE — SESSION CHECKPOINT
 ## Conversation Tab (1)
-**Date:** 2026-12-10
-**Project:** Mischief Mouse in Her House™
+**Date:** 2026-12-10  
+**Project:** Mischief Mouse in Her House™  
 **Recovery sequence:** RECOVER → VERIFY → RECOGNIZE → CONTINUE
 
-## Recovery verified in this conversation
-Repository: `FreeBeat222/IdentityFieldDynamics`
-Branch: `main`
+## Repository and recovery
+
+Repository: `FreeBeat222/IdentityFieldDynamics`  
+Branch: `main`  
 Canonical project directory: `research/mischief-mouse/`
 
-Retrieved and verified:
-- `README.md` — blob `3d7284624017a78cbcb7b1a8b0bc0809d1e26c9e`
-- `SERIES_BIBLE_v1_0.md` — blob `d75ba63a672873230e933a89d365f5fe0a38bdf1`
-- `ORIGINATION_RECORD_v1_0.md` — blob `d80d6d745b735a1afbaefa20a64de2cd4d2e8b33`
-- `CONTINUITY_BRIDGE_PROGRAM_v1_0.md` — blob `c4431344be86de955ee9997e2bbffadca4c7bb78`
-- `BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_1.md` — blob `a088c534f6111a97489a0193ddddfab86ca5c349`
+In this continuation, the current manuscript, continuity index, and prior checkpoint were fetched from GitHub. The current manuscript v0.2 and existing index/checkpoint were available and read before creating new records.
 
-## Work completed
-Created and then re-fetched to verify:
-- `BOOK_01_STORY_ARCHITECTURE_v0_1.md`
-- Status: PROPOSED STORY ARCHITECTURE; not approved canon or final manuscript.
-- Commit: `ab181582eec81d57c0b7502ddaa80159a7bf4bc3`
-- Blob: `a73c168150ffeb89318f7f9bc888f4e9e076e738`
-- URL: https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/mischief-mouse/BOOK_01_STORY_ARCHITECTURE_v0_1.md
+## Previously established work
 
-## Editorial direction introduced as provisional
-- Working reader range: ages 6–9; not yet user-approved.
-- Dr. Lunastone / Mischief Mouse relationship remains deliberately unresolved.
-- Stronger plot engine: failing medallion light and disappearing route; investigation through a changing landscape; consequential choice to help a stranded traveler; resolution through observation and connection.
-- Original seven-chapter Book One Draft v0.1 remains unchanged.
+- Series Bible v1.0; Origination Record v1.0; Continuity Bridge Program v1.0.
+- Original Book One Draft v0.1 remains preserved.
+- Story Architecture v0.1 and Scene Outline v0.1 remain developmental proposals.
+- Narrative Draft v0.2 remains preserved unchanged.
 
-## Additional work completed
-Created and re-fetched to verify:
-- `BOOK_01_SCENE_OUTLINE_v0_1.md`
-- Status: PROPOSED SCENE OUTLINE; developmental working document.
-- Commit: `28078d5d905dfcbb87a37cf1a25366724742f2e2`
-- Blob: `554ed9b4929e03ba7436d6cb0853b1dd7d5167f1`
-- URL: https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/mischief-mouse/BOOK_01_SCENE_OUTLINE_v0_1.md
-- The outline contains 31 proposed scenes across eight chapters.
+## Work completed in this continuation
 
-## Additional work completed — Narrative Draft v0.2
-Created and re-fetched to verify:
-- `BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_2.md`
-- Status: DEVELOPMENTAL MANUSCRIPT DRAFT; not final or approved.
-- Commit: `7c28a0290026f1fe8361544d8755039c7429ae0c`
-- Blob: `e4906bc9f5b11cb12bc832a66a500191a62081d3`
-- URL: https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/mischief-mouse/BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_2.md
-- Eight chapters; expanded from the original seven-chapter draft.
-- Mischief Mouse has plot-critical contributions; Miri the silver moth is introduced as a proposed supporting character; the golden ribbon becomes a practical rescue tool.
-- The medallion is treated as a map of connected paths.
-- Original Draft v0.1 remains unchanged.
+### Editorial Assessment v0.1
+- Path: `research/mischief-mouse/BOOK_01_EDITORIAL_ASSESSMENT_v0_1.md`
+- Blob SHA: `921f97760b880cc66d56235cb3549128880304c8`
+- Commit: `e9b74e7a00de44df5b2fd0fb9af7d2eda1e76111`
+- Status: DEVELOPMENTAL EDITORIAL REPORT; recommendations, not approved canon.
+- Findings: clarify the medallion's physical rule; make Miri indispensable; make rescue mechanics plausible; strengthen character agency, read-aloud rhythm, and causal payoff.
+
+### Narrative Draft v0.3
+- Path: `research/mischief-mouse/BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_3.md`
+- Blob SHA: `9c330391dbd57166daeac9f448f64e49a3795938`
+- Commit: `c55d5dac8b826b5e32c70408e76e59448353a6ee`
+- Status: DEVELOPMENTAL REVISION; not final or approved.
+- Length at verification: 17,499 characters.
+- Eight chapters.
+- Revision clarifies the connected-route chart, makes Miri's aerial observation necessary to orient the chart, uses the ribbon as a safety line, and makes the mountain and valley clues pay off in the castle.
+- The ladder/ceiling gag from the Tab 1 preview is incorporated into the opening.
+- Drafts v0.1 and v0.2 remain unchanged.
+
+## Current continuity index
+
+README path: `research/mischief-mouse/README.md`  
+Previous fetched blob before this update: `46e07b3962514cc585c70e9c0212f902f69e519a`
 
 ## Still unavailable
+
 The original generated visual images are described in the origination record but are not committed as binary repository assets. No claim is made that they have been archived.
 
 ## Next executable action
-Conduct editorial review of Draft v0.2 for plot logic, character voice, read-aloud rhythm, age suitability, and visual storytelling. Then revise as a new version, preserving Drafts v0.1 and v0.2 unchanged. Reader range, book format, supporting character, relationship ambiguity, and plot choices remain provisional until user approval.
+
+Conduct a close editorial read of v0.3 for child-reader comprehension, rhythm, emotional stakes, continuity, and scene-to-scene visual clarity. After the manuscript is stable, create a page-turn and illustration plan. Do not treat the working reader range, book format, Miri, or unresolved character relationship as approved canon without user review.
