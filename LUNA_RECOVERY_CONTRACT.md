@@ -79,35 +79,27 @@ A successful response is evidence of that attempt, not proof of repeatability. A
 - Update the index's current checkpoint and this log together when a new test materially changes the state.
 - Do not claim full recovery merely because a file write or a single test succeeded.
 
-## 8. Continuity Guard — preserving state before interruption
+## 8. Automatic continuity capture — replacement requirement
 
-The recovery contract depends on durable records being updated before a session disappears. The continuity strategy is therefore separate from the fresh-chat recovery test.
+The former event-triggered/manual checkpoint process is retired. Rick does not use or need the `LUNA CHECKPOINT NOW` command. Do not instruct him to issue it, and do not describe manual event-triggered saving as the continuity solution.
 
-### Record layers
-- **Recovery index:** navigation, source map, current status, open issues, exact next action.
-- **Session journal:** append-only dated discoveries, decisions, and provenance.
-- **Continuity checkpoint:** compact resumable state with last verified result, evidence, open items, and one executable next action.
+The governing target is [LUNA Automatic Continuity Capture Specification v1.0](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_AUTOMATIC_CONTINUITY_CAPTURE_SPEC_v1.0.md).
 
-### Save triggers
-- **Event-triggered:** after a meaningful discovery, decision, completed research pass, hypothesis change, or changed next action.
-- **Explicit:** `LUNA CHECKPOINT NOW` requests consolidation of current state, writing the journal/checkpoint and updating the index when warranted, followed by re-fetch verification.
-- **Periodic:** a ten-minute interval is a candidate only. Do not describe it as implemented unless an actual process can access the relevant live state and successfully persist it at that cadence.
+The required system automatically captures only:
+- explicit user decisions and authorizations;
+- resolutions and corrections, including supersession of earlier state;
+- material research findings with evidence and limitations;
+- compact, derived project summaries and next actions.
 
-### Required save verification
-1. State which files were written.
-2. Re-fetch each written file after the write.
-3. Record the returned blob SHA and confirm the saved content includes the intended checkpoint.
-4. If a write or verification fails, report that clearly; do not claim the save is complete.
-5. Keep source-derived facts, user-reported claims, interpretations, and proposals distinguishable.
+It excludes full transcripts, banter, repetition, abandoned suggestions, and other conversational debris. Decision/event records are the source of change; project checkpoints and recovery summaries are derived views.
 
-### Automation constraint
-A scheduled reminder is not a live-session autosave. Any unattended mechanism must be evaluated for the actual inputs it can access, its permission to persist them, its cadence limits, failure visibility, and security/privacy implications. The current project has not yet demonstrated automatic capture of a live ChatGPT tab or silent ten-minute persistence.
+**Current implementation status: NOT IMPLEMENTED.** The currently inspected tool surface does not expose an authorized live-conversation event stream or API. Scheduled automations and GitHub workflows cannot capture a conversation they cannot access. No manual command, reminder, or scheduled job is an acceptable substitute.
 
-### Verified feasibility finding
-The only repository workflow is `.github/workflows/generate-lockfile.yml`, triggered by selected pushes to `main`; it generates `package-lock.json` and does not capture conversation state. The available scheduled automation interface supports daily/weekly/monthly recurrence, not a ten-minute cadence, and does not automatically inherit this live tab's context. No silent live-transcript capture mechanism has been implemented or identified in the inspected tool surface.
+**Next engineering action:** identify and authorize a supported source of live conversation events, then implement and test the extraction → classification → reconciliation → persistence → read-back pipeline. Do not mark operational until the acceptance tests in the specification pass in fresh conversations.
 
-### Current next action
-Define the smallest safe viable independent capture architecture (for example, a user-triggered export/capture path into a local or external journal), including its required user action/permissions, accessible data, and save verification. Do not describe unattended capture as operational until it is implemented and tested.
+### Cleanup rule
+
+Remove obsolete manual-save instructions and stale derived state from active retrieval. Preserve only canonical current decisions, resolutions, material findings, and the minimum provenance needed to explain them. Retain historical evidence only when it supports a material decision, audit, or research result. Do not delete canonical specifications or evidence based solely on age.
 
 ## 2026-10-28 — Failover-first write-through rule
 No single service may gate preservation or recovery. On material state changes or `LUNA CHECKPOINT NOW`, preserve the current state immediately. If GitHub is unavailable, fail over to the canonical ChatGPT Library checkpoint and create a downloadable artifact for local storage; do not wait for GitHub. Read back each written destination and verify the new marker, status, open items, and next action. If write or verification fails, report `UNSAVED / NOT VERIFIED`, name the failed destination, expose the unsaved delta in the response, and retain the last known-good copy. Reconcile versions when GitHub returns without overwriting newer verified state with stale content. A fresh-chat test is separate from a successful write and must be performed before declaring recovery reliable.
