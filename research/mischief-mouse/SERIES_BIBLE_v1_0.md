@@ -75,7 +75,7 @@ Philosophical depth should remain accessible and story-driven. A child should be
 - Warm, funny, adventurous, visually enchanting.
 - Clever without being smug.
 - Wonder-filled without becoming sentimental.
-- Suitable for a children's picture-book / illustrated chapter-book development path; exact age band remains to be selected.
+- **Confirmed audience direction:** stories are written to be read aloud to a four-year-old child. Use concrete language, clear action, expressive character voices, rhythm, repetition, humor, and visual storytelling. The child should experience the adventure rather than receive explanations or lessons.
 - Gentle peril and meaningful challenges are welcome; avoid gratuitous darkness or cruelty.
 - Humor may include Dr. Lunastone's overambitious projects and Mischief Mouse's questionable work habits.
 
@@ -114,7 +114,7 @@ The first draft is preserved separately as `BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_
 ## 10. Open decisions
 
 The following remain intentionally undecided:
-- Target age range and reading level.
+- Final reading level and format details beyond the confirmed four-year-old read-aloud audience.
 - Whether Mischief Mouse is a separate character, an alter ego, or a deliberately playful ambiguity.
 - Final series format and book length.
 - Final manuscript and illustration workflow.
