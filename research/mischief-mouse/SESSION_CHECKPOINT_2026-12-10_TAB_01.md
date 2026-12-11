@@ -9,72 +9,66 @@
 - Branch: `main`
 - Project directory: `research/mischief-mouse/`
 
-## Current manuscript and prior work
+## Current manuscript and production records
 
 - Book One Original Draft v0.1 — preserved.
 - Story Architecture v0.1 and Scene Outline v0.1 — developmental proposals.
-- Narrative Drafts v0.2, v0.3, v0.4, and v0.5 — preserved as separate versions.
-- Editorial Assessment v0.1 — review of v0.2.
-- Close Editorial Review v0.1 — review of v0.3.
+- Narrative Drafts v0.2 through v0.5 — preserved as separate versions.
+- Editorial Assessment v0.1 and Close Editorial Review v0.1 — historical reviews.
 - Close Continuity Review v0.2 — review of v0.4.
-- Close Continuity Review v0.3 — v0.5 continuity PASS for the next production-development stage; not user approval of canon or final text.
-- Page-Turn & Illustration Plan v0.1 — proposed 32-page interior pacing model; final format remains open.
+- Close Continuity Review v0.3 — v0.5 continuity PASS for proposed page-turn planning; not final canon approval.
+- Page-Turn & Illustration Plan v0.1 — proposed 32-page pacing model; final format remains open.
+- Visual Asset & Character-Model Brief v0.1 — four Library PNGs inventoried and visually inspected; proposes character/prop/environment standards.
+
+## Four original ChatGPT Library PNGs located and inspected
+
+All four files were found by exact filename, materialized into the working session, and inspected as image files:
+
+1. `Mischief Mouse’s Cosmic Quest.png` — 1312 × 1199; primary Book One cover/concept reference.
+2. `Dr. Lunastone’s Heroic Quest.png` — 1312 × 1199; secondary adventure/character reference with cross-project IFD text and a different title treatment.
+3. `Lunastone’s Whimsical Jewelry Workshop.png` — 1402 × 1122; mixed-project jewelry-workshop image including Natal Jewelry and OBSERVOR references. Keep outside canonical Book One image set unless a crossover is authorized.
+4. `Mischief Mouse’s Cozy Chaos House.png` — 1402 × 1122; primary house/environment and Mischief Mouse mood reference.
+
+**Important binary-archive status:** The original PNG bytes were retrieved from ChatGPT Library for inspection, but they have not been committed to GitHub. The visual brief records the exact filenames, dimensions, observed content, and proposed roles. No claim is made that the repository contains the image binaries.
 
 ## Work completed in this continuation
 
-### Narrative Draft v0.4
-- Path: `research/mischief-mouse/BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_4.md`
-- Verified blob SHA: `217969558c05bb11db7af56946c873266c9a6fbb`
-- Nine-chapter developmental revision; superseded for current drafting by v0.5, but preserved.
-
-### Close Continuity Review v0.2
-- Path: `research/mischief-mouse/BOOK_01_CLOSE_CONTINUITY_REVIEW_v0_2.md`
-- Commit: `3d28e1687e9bd1842e6886a80c9fb4508d6f2a00`
-- Identified remaining rescue, pattern, gear, route, gate, and sequel-clue issues in v0.4.
-
 ### Narrative Draft v0.5
 - Path: `research/mischief-mouse/BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_5.md`
-- Commit: `369e0e0baeb254cba8ecaa21e80bf995bc6dd013`
 - Verified blob SHA: `7bd85b92b65ebfd422f58c93be8830ba0789a97a`
-- Focused nine-chapter developmental revision.
-- Clarifies rescue geometry; ribbon is only a balance guide, never a bridge.
-- States the three-note / pause / three-note rule and applies it to the hidden stepping-stone route.
-- Clarifies that stones remain but the route is concealed; the medallion reveals the connection on the chart after discovery and crossing.
-- Makes the gate respond to exact landmark/chart alignment.
-- Keeps the brass gear as a resonant tapping tool.
-- Plants the silver-feather symbol on the chart before the matching feather appears at the window.
-- Preserves v0.1 through v0.4 unchanged.
+- Focused nine-chapter developmental revision; preserved with v0.1–v0.4 unchanged.
 
 ### Close Continuity Review v0.3
 - Path: `research/mischief-mouse/BOOK_01_CLOSE_CONTINUITY_REVIEW_v0_3.md`
-- Commit: `2d93e0ea54e3ecd5368f486a9c74c40d6cb152d0`
 - Verified blob SHA: `9d05adb3ebd88a0e8cdc5df99b883865b4354a78`
-- Status: DEVELOPMENTAL REVIEW — continuity PASS.
-- Confirms the focused v0.4 issues are resolved; authorizes proposed page-turn planning, not final canon.
+- Continuity PASS for proposed page-turn and illustration planning; not user approval of final canon.
 
 ### Page-Turn & Illustration Plan v0.1
 - Path: `research/mischief-mouse/BOOK_01_PAGE_TURN_ILLUSTRATION_PLAN_v0_1.md`
-- Commit: `3cb1dc9de3fdabe4f7bf57828d401ab3ab56daf5`
 - Verified blob SHA: `6dd549c3f82e3cfe6a9dc1dab7bfd002d20ca362`
+- Proposed 32-page interior dummy with page turns, spreads, text placement, and visual continuity.
+
+### Visual Asset & Character-Model Brief v0.1
+- Path: `research/mischief-mouse/VISUAL_ASSET_CHARACTER_MODEL_BRIEF_v0_1.md`
+- Commit: `3a50855793fb33c7fc069491072c0c1bfdda042e`
 - Status: PROPOSED.
-- Maps the nine-chapter story to a provisional 32-page interior dummy.
-- Includes page-turn beats, spread compositions, character/prop/environment continuity, read-aloud guidance, and open production decisions.
-- The 32-page model is a pacing tool only; it does not settle final trim size, format, or audience.
+- Inventories the four original Library PNGs and assigns appropriate roles.
+- Distinguishes the jewelry-workshop image as a cross-project reference, not canonical Book One art.
+- Defines proposed Dr. Lunastone, Mischief Mouse, and Miri character model requirements; prop model requirements; house environment; palette/lighting; and key scene references.
+- Original PNG binaries are not yet committed to GitHub.
 
 ### Continuity index updated
 - Path: `research/mischief-mouse/README.md`
-- Commit: `24a5225659249cd54f66e249b3799217a6a76e61`
-- Blob SHA: `3b74971e494a94593ac99d4e6eeb2fe4b96a4023`
-- Includes v0.5 continuity pass, proposed page-turn plan, and next action.
+- Commit: `926d2118c70cb70cc2782dd1c6cb121a79178753`
+- Blob SHA: `f43cc66eae186af008b4eb95322b69f5b1d7f9a8`
+- Includes visual brief and exact binary archive status.
 
 ## Next executable action
 
-Create a visual asset and character-model brief based on the page-turn plan. Specify repeatable character proportions, costume and prop turnarounds, the house environment, palette and lighting logic, and key scene references.
+Establish proposed canonical character-model sheets for Dr. Lunastone, Mischief Mouse, and Miri, then the house environment sheet. Use the four Library images as references, not unquestioned canon. Resolve differences in spectacles, cloak, medallion, staff, and relative character scale before generating sequential book illustrations.
 
-The original generated visual images are described in the origination record but have not been committed as binary repository assets. Retrieve and commit them only if the actual binary files are accessible; never claim they are archived without verifying the files.
-
-Keep the visual brief proposed for user review. Preserve all manuscript versions v0.1 through v0.5 unchanged.
+Preserve original Library PNGs unchanged. If a supported binary-to-GitHub route becomes available, commit the actual original PNG bytes under a clearly named visual-reference directory and verify each resulting blob. Until then, retain accurate Library provenance and do not claim GitHub binary archival.
 
 ## Open decisions
 
-Reader range, book format, trim size, orientation, exact relationship between Dr. Lunastone and Mischief Mouse, Miri's status in the series, the feather's meaning, and the medallion's final mythology remain provisional.
+Reader range, book format, trim size, orientation, exact relationship between Dr. Lunastone and Mischief Mouse, Miri's status in the series, the feather's meaning, medallion mythology, and final character designs remain provisional.
