@@ -1,0 +1,39 @@
+# MISCHIEF MOUSE IN HER HOUSE™
+## Series Continuity Index and Origination Record
+
+**Project status:** Originated; foundational continuity package established  
+**Originating conversation:** ChatGPT conversation designated by the user as the ORIGINATION PAGE  
+**Authorization:** User granted explicit authorization on 2026-12-10 to create a persistent record and supporting files establishing a continuity bridge program.  
+**Canonical repository:** `FreeBeat222/IdentityFieldDynamics`  
+**Canonical project directory:** `research/mischief-mouse/`
+
+## Purpose
+
+This directory is the durable source of truth for the children's book series **Mischief Mouse in Her House™**. It preserves the originating concept, approved character direction, visual references as described in the originating conversation, story material, and procedures for continuity across future conversations.
+
+This is a distinct creative project. It is not part of the Luna Stone Natal Jewelry engineering work, although Dr. Lunastone is a shared character concept originating in that creative exchange.
+
+## Canonical files
+
+1. [Series Bible](SERIES_BIBLE_v1_0.md) — premise, characters, setting, tone, audience, themes, and creative rules.
+2. [Origination Record](ORIGINATION_RECORD_v1_0.md) — provenance, initial visual concepts, and the user's project designation.
+3. [Book One Story Draft](BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_1.md) — initial narrative draft, explicitly marked as a draft.
+4. [Continuity Bridge Program](CONTINUITY_BRIDGE_PROGRAM_v1_0.md) — recovery, verification, versioning, and continuation protocol.
+
+## Current creative foundation
+
+- **Series title:** Mischief Mouse in Her House™
+- **Principal character:** Dr. Lunastone
+- **Playful character aspect / companion:** Mischief Mouse
+- **Home base:** A cozy, magical mouse-sized house that also functions as a laboratory and launch point for adventures.
+- **First major story concept:** *Dr. Lunastone and the Heroes Journey™*
+- **Creative promise:** Imaginative adventures with humor, curiosity, discovery, transformation, friendship, and accessible philosophical depth.
+- **Reader-first rule:** Children should enjoy the adventure first; deeper ideas should emerge naturally through the story rather than becoming lectures.
+
+## Status discipline
+
+The files in this directory are persistent project records. They do not imply that a manuscript is publication-ready, that illustrations are final production art, or that any trademark has been registered. Drafts, approvals, and completed deliverables must be labeled accurately.
+
+## Next action
+
+Continue development from the Series Bible and Book One draft. Preserve the originating character identity and visual direction. Record substantive decisions here before treating them as canonical.
