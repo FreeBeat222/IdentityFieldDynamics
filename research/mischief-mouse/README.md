@@ -30,6 +30,7 @@ This is a distinct creative project, separate from Luna Stone Natal Jewelry and 
 - [Narrative Draft v0.5](BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_5.md) — focused nine-chapter revision resolving the remaining rescue, pattern, gate, and sequel-clue continuity findings; preserved as a new version.
 - [Narrative Draft v0.6](BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_6.md) — story-craft revision strengthening character voice, emotional causality, sensory scene work, Mischief Mouse's agency, Miri's indispensable observation, and the earned resolution; developmental, not approved or publication-ready.
 - [Narrative Draft v0.7](BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_7.md) — clarifies the medallion/chart rules, connects the opening signal to Miri's pathfinder mission, gives the hidden crossing a practical purpose for the Moon Garden moths, and makes the castle an observatory that reveals rather than creates the route; developmental, not approved or publication-ready.
+- [Read-Aloud Editorial Standard v0.1](BOOK_01_READ_ALOUD_EDITORIAL_STANDARD_v0_1.md) — author-directed standard for writing to a four-year-old listener; action, concrete language, rhythm, repetition, emotional clarity, and discovery over explanation.
 - [Close Editorial Review v0.1](BOOK_01_CLOSE_EDITORIAL_REVIEW_v0_1.md) — close read of v0.3; identifies remaining continuity, causality, and production-readiness issues.
 - [Close Continuity Review v0.2](BOOK_01_CLOSE_CONTINUITY_REVIEW_v0_2.md) — close read of v0.4; confirms major route improvements and identifies remaining rescue-geography and payoff issues.
 - [Close Continuity Review v0.3](BOOK_01_CLOSE_CONTINUITY_REVIEW_v0_3.md) — close read of v0.5; continuity PASS for proposed page-turn and illustration planning.
@@ -55,7 +56,7 @@ This is a distinct creative project, separate from Luna Stone Natal Jewelry and 
 
 ## Current manuscript status
 
-Book One has progressed through narrative draft v0.7. The current revision addresses a central causal issue: the chart's dark line indicates that the route is no longer legible to the travelers, not that a physical path has been magically destroyed. Miri is a pathfinder for the Moon Garden and signals for help; the other moths need the safe crossing before dusk. Her aerial observations and the companions' testing reveal the hidden route. The castle functions as an observatory that confirms the relationships they have discovered. This remains developmental material pending a full read-aloud edit and user approval.
+Book One has progressed through narrative draft v0.7. The current revision addresses a central causal issue: the chart's dark line indicates that the route is no longer legible to the travelers, not that a physical path has been magically destroyed. Miri is a pathfinder for the Moon Garden and signals for help; the other moths need the safe crossing before dusk. Her aerial observations and the companions' testing reveal the hidden route. The castle functions as an observatory that confirms the relationships they have discovered. The author has confirmed the intended listener is four years old, with the story read aloud. The next edit must prioritize first-hearing comprehension, concrete action, rhythmic language, repetition, humor, emotional clarity, and illustration-led discovery over explanatory prose. This remains developmental material pending that edit and user approval.
 
 ## Current creative foundation
 
@@ -69,6 +70,8 @@ Book One has progressed through narrative draft v0.7. The current revision addre
 
 ## Current stage — 2026-12-11
 
+**Audience direction updated by author:** The story is being read aloud to a four-year-old child. The new Read-Aloud Editorial Standard v0.1 governs the next manuscript pass.
+
 The close editorial review of v0.3 identified physical and causal continuity problems. Narrative Draft v0.4 has now been created as a new version, preserving v0.1, v0.2, and v0.3 unchanged.
 
 The v0.4 revision defines the medallion and separate chart consistently; makes the ribbon a rescue aid rather than a bridge; plants Miri's aerial observations; uses the mountain's repeating rhythm to locate a curved stepping-stone crossing behind the waterfall; shows all three characters traversing it; and makes the chart respond after the route is physically discovered and crossed. Mischief Mouse's brass gear now has a plot function and payoff, and Dr. Lunastone makes a visible choice to revise her assumptions.
@@ -77,7 +80,7 @@ Narrative Draft v0.6 has now been created as a new story-craft revision. It pres
 
 The close continuity review of v0.5 records a PASS for the proposed page-turn and illustration planning stage. The rescue geography, gear function, mountain pattern rule, hidden-route explanation, gate alignment, and silver-feather clue are now coherent. The manuscript remains developmental and is not user-approved canon or publication-ready.
 
-The proposed Page-Turn & Illustration Plan v0.1 has been created. It uses a provisional 32-page interior dummy only as a pacing model; it does not decide final format, trim size, or age range.
+The proposed Page-Turn & Illustration Plan v0.1 has been created. It uses a provisional 32-page interior dummy only as a pacing model; it does not decide final format or trim size.
 
 The user supplied four ChatGPT Library filenames. All four PNGs were located, materialized, and visually inspected. Visual Asset & Character-Model Brief v0.1 records their provenance and roles. Three are directly useful to Mischief Mouse visual development; the jewelry-workshop image is a cross-project reference containing Natal Jewelry and OBSERVOR material, so it is excluded from the canonical Book One image set unless a crossover is explicitly authorized. The binary PNGs have **not** yet been committed to GitHub.
 
@@ -85,7 +88,7 @@ The user supplied four ChatGPT Library filenames. All four PNGs were located, ma
 
 ## Status discipline
 
-All drafts and proposals must be labeled accurately. No manuscript is publication-ready or approved unless explicitly reviewed and accepted by the user. The reader range (ages 6–9), book format, exact character relationship, Miri's series status, and medallion mythology remain provisional.
+All drafts and proposals must be labeled accurately. No manuscript is publication-ready or approved unless explicitly reviewed and accepted by the user. The four-year-old read-aloud audience is confirmed. Book format, exact character relationship, Miri's series status, and medallion mythology remain provisional.
 
 ## Visual asset status
 
