@@ -39,8 +39,20 @@ Created and re-fetched to verify:
 - URL: https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/mischief-mouse/BOOK_01_SCENE_OUTLINE_v0_1.md
 - The outline contains 31 proposed scenes across eight chapters.
 
+## Additional work completed — Narrative Draft v0.2
+Created and re-fetched to verify:
+- `BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_2.md`
+- Status: DEVELOPMENTAL MANUSCRIPT DRAFT; not final or approved.
+- Commit: `7c28a0290026f1fe8361544d8755039c7429ae0c`
+- Blob: `e4906bc9f5b11cb12bc832a66a500191a62081d3`
+- URL: https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/mischief-mouse/BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_2.md
+- Eight chapters; expanded from the original seven-chapter draft.
+- Mischief Mouse has plot-critical contributions; Miri the silver moth is introduced as a proposed supporting character; the golden ribbon becomes a practical rescue tool.
+- The medallion is treated as a map of connected paths.
+- Original Draft v0.1 remains unchanged.
+
 ## Still unavailable
 The original generated visual images are described in the origination record but are not committed as binary repository assets. No claim is made that they have been archived.
 
 ## Next executable action
-Obtain the user's review of the proposed story architecture and scene outline. Then prepare a new manuscript draft version, preserving Draft v0.1 unchanged. Provisional reader range, book format, relationship ambiguity, and proposed plot choices are not approved canon yet.
+Conduct editorial review of Draft v0.2 for plot logic, character voice, read-aloud rhythm, age suitability, and visual storytelling. Then revise as a new version, preserving Drafts v0.1 and v0.2 unchanged. Reader range, book format, supporting character, relationship ambiguity, and plot choices remain provisional until user approval.
