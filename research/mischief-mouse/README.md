@@ -23,7 +23,7 @@ This is a distinct creative project. It is not part of the Luna Stone Natal Jewe
 ## Book One development files
 
 - [Story Architecture v0.1](BOOK_01_STORY_ARCHITECTURE_v0_1.md) — proposed dramatic structure; not approved canon.
-- [Scene-by-Scene Outline v0.1](BOOK_01_STORY_SCENE_OUTLINE_v0_1.md) — proposed scene structure; see the actual file name in the repository listing.
+- [Scene-by-Scene Outline v0.1](BOOK_01_SCENE_OUTLINE_v0_1.md) — proposed scene structure; developmental working document.
 - [Narrative Draft v0.2](BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_2.md) — eight-chapter developmental manuscript; preserved unchanged.
 - [Editorial Assessment v0.1](BOOK_01_EDITORIAL_ASSESSMENT_v0_1.md) — review of v0.2, identifying plot-logic, character-agency, and read-aloud revisions.
 - [Narrative Draft v0.3](BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_3.md) — revised eight-chapter developmental manuscript; not final or approved.
@@ -45,7 +45,7 @@ The files in this directory are persistent project records. They do not imply th
 
 ## Current stage — 2026-12-10
 
-Draft v0.3 revises v0.2 after a documented editorial assessment. The medallion's rule is clearer: its golden lines represent routes joining places; the team restores a broken route by combining observation, Miri's aerial perspective, and the clues gathered on the mountain and in the valley. The golden ribbon is a safety line in the rescue, not a magical reward.
+Draft v0.3 revises v0.2 after a documented editorial assessment. The medallion's golden lines represent routes joining places; the team restores a broken route by combining observation, Miri's aerial perspective, and the clues gathered on the mountain and in the valley. The golden ribbon is a safety line in the rescue, not a magical reward.
 
 Drafts v0.1 and v0.2 remain unchanged. Miri, the ribbon, and the connected-path mechanics remain developmental story choices, not approved series canon. The provisional reader range (ages 6–9), format, and relationship ambiguity remain subject to user review.
 
