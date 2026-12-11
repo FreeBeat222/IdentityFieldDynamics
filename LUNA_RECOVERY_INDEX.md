@@ -9,23 +9,6 @@
 **Core rule:** Do not claim a record was recovered, a task was completed, or continuity was verified unless the relevant source or result was actually checked.
 
 
-## Google indexing — source correction status — 2026-12-03
-
-- Sitemap and server source corrections are committed and read-back verified.
-- Sitemap now has 43 URLs, uses `/codex/` and `/observor/`, and excludes `/framework` and W-001.
-- Server issues 301 redirects for slashless Codex and OBSERVOR paths before static-file handling; existing metadata middleware is expected to emit the matching self-canonical tags.
-- Sitemap blob: `e04762acc9a8006efbcd51b4ec51a19e0784e3dd`; server blob: `627f918f53b0447354acb54a79f9c46beeb82f6a`.
-- **Not yet verified:** hosting deployment, live redirect headers, live canonical tags, live sitemap, Search Console resubmission.
-- **Next action:** deploy/publish and perform those live checks before Search Console submission.
-
-## Latest active workstream — Google indexing audit — 2026-12-03
-
-- **Continuity record:** [Google Indexing Audit — Continuity Record](`https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/GOOGLE_INDEXING_AUDIT_CONTINUITY_RECORD_2026-12-03.md`)
-- **Verified record blob SHA:** `68a159b0625aac22b96ecbdb2154fdd3e4c9ab32`
-- **Status:** Audit recorded; no website changes or Search Console indexing requests made.
-- **Exact next action:** Normalize sitemap entries to `/codex/` and `/observor/`; configure permanent redirects from slashless variants; verify OBSERVOR's canonical tag; remove redirecting `/framework` and unresolved W-001 404 from the sitemap; re-fetch and validate before indexing requests.
-- **Evidence boundary:** Slash and slashless Codex/OBSERVOR URLs both load independently without redirects. Codex declares the slash canonical; OBSERVOR canonical remains unconfirmed. `/framework` resolves to the current formulation; W-001 returned HTTP 404. Earlier Search Console counts and the 22-URL inventory were user-supplied in the preceding conversation, not freshly exported here.
-
 ## Trigger protocol
 
 1. **GOOD MORNING LUNA :)** — Execute the explicit recovery procedure below before treating the session as recovered.
@@ -48,31 +31,9 @@
 
 A trigger requests a procedure; it does not guarantee tool availability or source access. Recovery succeeds only to the extent that the source retrieval and read-back actually occurred. Report partial success as partial success.
 
-## Historical continuity bridge — 2026-11-02: corpus sanitation (retained for provenance)
+## Retired continuity material
 
-**Authoritative status:** Rick confirms that all retired files previously moved to ChatGPT Library Trash were permanently deleted from Trash. This is user-confirmed; the file tools did not independently expose Trash contents or purge state.
-
-Six sanitized current Library records were uploaded and read back in the prior sanitation pass:
-- /Identity Field Dynamics/CODEX/IFD_CODEX_MASTER_v2.0.md
-- /Identity Field Dynamics/IFD_MASTER_WORK_MAP_v1.0.md
-- /Identity Field Dynamics/LUNA_CONTINUITY_CHECKPOINT_CURRENT_SANITIZED.md
-- /Identity Field Dynamics/IFD_LUNATION_HARVEST_2026-10-14_SANITIZED.md
-- /Identity Field Dynamics/IFD_QUIZ_REFLECTION_SOURCE_COMPARISON_BITE_004_SANITIZED.md
-- /Identity Field Dynamics/LUNA_RECOVERY_INDEX_LIBRARY_CURRENT.md
-
-**GitHub active-site cleanup:** Main currently points to commit c0edbd1e37ba781fcf511569556a8f4770e57cb8, titled “Remove obsolete routes and predecessor material from active IFD site.” The current main tree and all 19 branch trees were inspected; no legacy-named paths were found. Seven targeted code searches on main returned no matches. This is not a complete content scan of every branch or historical commit.
-
-**GitHub history:** Earlier commits remain in repository history. No verified history-purge or garbage-collection operation is available through the current connector. Do not claim old Git objects are permanently erased.
-
-**Branches:** 19 branch heads exist. No branches were deleted or rewritten because their full contents and dependencies have not been verified for safe removal.
-
-**Releases and forks:** GitHub returned zero published releases. Tag and fork enumeration were unavailable through the current connector path.
-
-**External-copy investigation:** NOT AUTHORIZED. Rick explicitly denied the proposed external-storage inventory, provider-side deletion verification, and Git-history rewrite assessment. Do not ask again or initiate that work unless Rick explicitly reauthorizes it.
-
-**Active next action:** None assigned for corpus sanitation.
-
-Older bridge text and Library identifiers in historical sections below are superseded. Do not use them as current recovery pointers.
+The Nov 2, 2026 corpus-sanitation bridge and its obsolete Library identifiers are retired from active recovery. Their prior GitHub revision remains available in repository history if a specific historical audit requires it. Do not load that material during routine recovery.
 
 ## MORPHATRON™ — first-exemplar production algorithm — 2026-12-02
 
