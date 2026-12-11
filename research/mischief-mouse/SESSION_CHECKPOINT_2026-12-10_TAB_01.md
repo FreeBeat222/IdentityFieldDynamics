@@ -17,48 +17,50 @@
 - Editorial Assessment v0.1 — review of v0.2.
 - Narrative Draft v0.3 — preserved unchanged.
 - Close Editorial Review v0.1 — review of v0.3.
-- Narrative Draft v0.4 — preserved unchanged; nine-chapter developmental revision.
-- Close Continuity Review v0.2 — review of v0.4; identifies remaining precision work.
+- Narrative Draft v0.4 — preserved unchanged.
+- Close Continuity Review v0.2 — review of v0.4.
+- Narrative Draft v0.5 — focused nine-chapter developmental revision.
+- Close Continuity Review v0.3 — PASS for the proposed page-turn and illustration planning stage; not user approval of canon or final publication text.
 
 ## Work completed in this continuation
 
-### Narrative Draft v0.4
-- Path: `research/mischief-mouse/BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_4.md`
-- Commit: `2086b4538898b965649dff04504b602524bda990`
-- Verified blob SHA: `217969558c05bb11db7af56946c873266c9a6fbb`
+### Narrative Draft v0.5
+- Path: `research/mischief-mouse/BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_5.md`
+- Commit: `369e0e0baeb254cba8ecaa21e80bf995bc6dd013`
+- Verified blob SHA: `7bd85b92b65ebfd422f58c93be8830ba0789a97a`
 - Status: DEVELOPMENTAL REVISION — not final or approved.
-- Establishes a separate wearable medallion and fold-out chart.
-- Shows a curved stepping-stone route behind the waterfall and the travelers crossing it.
-- Uses the mountain rhythm, valley landmarks, Miri's aerial observations, and Mischief Mouse's gear experiment.
-- Gives Dr. Lunastone a visible choice to revise her assumptions.
-- Preserves the ribbon as a rescue aid, not a bridge.
-- Adds a silver-feather sequel clue.
-- All new story mechanics remain developmental choices, not approved canon.
+- Clarifies Miri's rescue: adjacent ledges, a narrow crack, a ribbon used only as a balance guide, and a forked twig used to free her wing.
+- States the mountain rule: three notes mark three stones, the pause marks a space, then the pattern repeats.
+- Clarifies that the stones remain but the route is hidden by spray and changing appearances.
+- The medallion reveals the connection on the chart after the route is discovered and crossed.
+- Makes the castle gate respond to exact landmark/chart alignment and a visible beam reaching its three-circle symbol.
+- Keeps the brass gear as a resonant tapping tool; removes the unsupported mechanical-fit claim.
+- Plants the silver-feather symbol on the chart before the matching feather appears at the window.
+- Preserves v0.1 through v0.4 unchanged.
 
-### Close Continuity Review v0.2
-- Path: `research/mischief-mouse/BOOK_01_CLOSE_CONTINUITY_REVIEW_v0_2.md`
-- Commit: `3d28e1687e9bd1842e6886a80c9fb4508d6f2a00`
-- Status: DEVELOPMENTAL REVIEW — not approved canon.
-- Confirms the main route continuity defect is substantially resolved.
-- Requires clearer rescue geography, a simpler and consistently applied mountain pattern rule, a decision on the gear's payoff, clarity that the route is hidden rather than physically rebuilt, a more explicit gate-opening cause, and a prepared or replaced silver-feather clue.
+### Close Continuity Review v0.3
+- Path: `research/mischief-mouse/BOOK_01_CLOSE_CONTINUITY_REVIEW_v0_3.md`
+- Commit: `2d93e0ea54e3ecd5368f486a9c74c40d6cb152d0`
+- Status: DEVELOPMENTAL REVIEW — continuity PASS; not user-approved canon.
+- Confirms the focused v0.4 findings are resolved.
+- Authorizes moving to a proposed page-turn and illustration plan, subject to user review.
 
 ### Continuity index updated
 - Path: `research/mischief-mouse/README.md`
-- Commit: `313e984de67c129dbf4abe379d4854adf370ad1c`
-- Blob SHA: `f4362b2bb26095053ab89f9a9c57f4134cd493bb`
-- Includes the v0.4 review and next revision action.
+- Commit: `bbc391790a1fb0dc631cc7eb0af18df6394fe825`
+- Blob SHA: `967a8d55cb1e93131262408a28541171e8abd10f`
+- Records v0.5, the continuity PASS, and the next action.
 
 ## Next executable action
 
-Create Narrative Draft v0.5 to resolve the focused findings in Close Continuity Review v0.2:
-1. Make Miri's rescue location and movement spatially explicit and drawable.
-2. Keep the brass gear as a resonant tapping tool unless a mechanical fit is planted and demonstrated; remove the unearned fit claim.
-3. State the mountain rule simply: three notes mark three stones, the pause marks a space, then the pattern repeats.
-4. Clarify that the physical stones remain but the route is hidden from ordinary view; the medallion reveals the connection on the chart after discovery.
-5. Make the castle gate respond to exact alignment of the three landmarks and the chart, not merely to turning the chart.
-6. Seed the silver-feather clue earlier or replace it with a clue naturally belonging to the established world.
+Prepare a proposed page-turn and illustration plan for the nine-chapter v0.5 manuscript. Map:
+1. Page turns and spread structure.
+2. Illustration beats and focal action.
+3. Text placement and read-aloud pacing.
+4. Character, prop, costume, and environment continuity.
+5. Recurring visual motifs: medallion/chart, three-note stones, three valley landmarks, waterfall crossing, and silver-feather clue.
 
-Preserve v0.1 through v0.4 unchanged. Do not begin final page-turn or illustration planning until v0.5 passes another continuity review.
+Keep the plan provisional for user review. Do not label it approved, final, or publication-ready. Preserve all manuscript versions v0.1 through v0.5 unchanged.
 
 ## Still unavailable
 
