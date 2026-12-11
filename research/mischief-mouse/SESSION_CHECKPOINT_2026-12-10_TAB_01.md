@@ -1,55 +1,46 @@
 # MISCHIEF MOUSE — SESSION CHECKPOINT
 ## Conversation Tab (1)
-**Date:** 2026-12-10  
+**Date:** 2026-12-11  
 **Project:** Mischief Mouse in Her House™  
 **Recovery sequence:** RECOVER → VERIFY → RECOGNIZE → CONTINUE
 
-## Repository and recovery
+## Repository
+- Repository: `FreeBeat222/IdentityFieldDynamics`
+- Branch: `main`
+- Project directory: `research/mischief-mouse/`
 
-Repository: `FreeBeat222/IdentityFieldDynamics`  
-Branch: `main`  
-Canonical project directory: `research/mischief-mouse/`
+## Current manuscript and prior work
 
-In this continuation, the current manuscript, continuity index, and prior checkpoint were fetched from GitHub before new records were created.
-
-## Previously established work
-
-- Series Bible v1.0; Origination Record v1.0; Continuity Bridge Program v1.0.
-- Original Book One Draft v0.1 remains preserved.
-- Story Architecture v0.1 and Scene Outline v0.1 remain developmental proposals.
-- Narrative Draft v0.2 remains preserved unchanged.
+- Book One Original Draft v0.1 — preserved.
+- Story Architecture v0.1 and Scene Outline v0.1 — developmental proposals.
+- Narrative Draft v0.2 — preserved unchanged.
+- Editorial Assessment v0.1 — review of v0.2.
+- Narrative Draft v0.3 — preserved unchanged; eight chapters, developmental revision.
 
 ## Work completed in this continuation
 
-### Editorial Assessment v0.1
-- Path: `research/mischief-mouse/BOOK_01_EDITORIAL_ASSESSMENT_v0_1.md`
-- Blob SHA: `921f97760b880cc66d56235cb3549128880304c8`
-- Commit: `e9b74e7a00de44df5b2fd0fb9af7d2eda1e76111`
-- Status: DEVELOPMENTAL EDITORIAL REPORT; recommendations, not approved canon.
-- Findings: clarify the medallion's physical rule; make Miri indispensable; make rescue mechanics plausible; strengthen character agency, read-aloud rhythm, and causal payoff.
+### Close Editorial Review v0.1
+- Path: `research/mischief-mouse/BOOK_01_CLOSE_EDITORIAL_REVIEW_v0_1.md`
+- Commit: `e2fa3dfdf19e9247d0d2f95204faad5f06025607`
+- Status: DEVELOPMENTAL REVIEW; not approved canon.
+- It identifies unresolved story continuity: the missing physical crossing to the castle; under-specified ribbon rescue; inconsistent medallion/chart terminology; chart illumination without demonstrated physical reconnection; weak integration of the mountain's musical pattern; and opportunities to improve character agency and reduce exposition.
 
-### Narrative Draft v0.3
-- Path: `research/mischief-mouse/BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_3.md`
-- Blob SHA: `9c330391dbd57166daeac9f448f64e49a3795938`
-- Commit: `c55d5dac8b826b5e32c70408e76e59448353a6ee`
-- Status: DEVELOPMENTAL REVISION; not final or approved.
-- Length at verification: 17,499 characters.
-- Eight chapters.
-- Revision clarifies the connected-route chart, makes Miri's aerial observation necessary to orient the chart, uses the ribbon as a safety line, and makes the mountain and valley clues pay off in the castle.
-- The ladder/ceiling gag from the Tab 1 preview is incorporated into the opening.
-- Drafts v0.1 and v0.2 remain unchanged.
-
-## Current continuity index — fetched and verified
-
+### Continuity index updated
 - Path: `research/mischief-mouse/README.md`
-- Blob SHA: `53d6c66df92ef35b2b676f572fd7b9704d469bea`
-- Commit: `7722ca4e06a90b606272d3ab21c4b00d63fee5e5`
-- Includes links to the editorial assessment and v0.3 manuscript.
-
-## Still unavailable
-
-The original generated visual images are described in the origination record but are not committed as binary repository assets. No claim is made that they have been archived.
+- Commit: `316d833c8faa259b6126edeb5b931e29ebe84a71`
+- Content/blob SHA: `723477ab477c80ab545c92811bca1d2475a889d6`
+- Includes close editorial review and the next executable action.
 
 ## Next executable action
 
-Conduct a close editorial read of v0.3 for child-reader comprehension, rhythm, emotional stakes, continuity, and scene-to-scene visual clarity. After the manuscript is stable, create a page-turn and illustration plan. Do not treat the working reader range, book format, Miri, or unresolved character relationship as user-approved canon.
+Create Narrative Draft v0.4 to resolve the close-review findings. Define the medallion and separate chart consistently; show the actual traversable route from valley to castle; clarify the ribbon rescue spatially; make the mountain's pattern materially useful; plant Miri's aerial perspective before her explanation; strengthen Dr. Lunastone's changed judgment and Mischief Mouse's consequential observations; remove redundant explanation; resolve the brass gear's purpose.
+
+Preserve v0.1, v0.2, and v0.3 unchanged. Do not start final page-turn or illustration planning until v0.4 passes another continuity review.
+
+## Still unavailable
+
+The original generated visual images are described in the origination record but have not been committed as binary repository assets. No claim is made that they have been archived.
+
+## Open decisions
+
+Reader range, book format, exact relationship between Dr. Lunastone and Mischief Mouse, Miri's status in the series, and the medallion's final mythology remain provisional and require user review.
