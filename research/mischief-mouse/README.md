@@ -28,6 +28,7 @@ This is a distinct creative project, separate from Luna Stone Natal Jewelry and 
 - [Narrative Draft v0.3](BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_3.md) — revised eight-chapter developmental manuscript; preserved unchanged.
 - [Narrative Draft v0.4](BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_4.md) — nine-chapter developmental revision addressing physical route continuity, rescue mechanics, object consistency, and character agency; preserved as a new version.
 - [Narrative Draft v0.5](BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_5.md) — focused nine-chapter revision resolving the remaining rescue, pattern, gate, and sequel-clue continuity findings; preserved as a new version.
+- [Narrative Draft v0.6](BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_6.md) — story-craft revision strengthening character voice, emotional causality, sensory scene work, Mischief Mouse's agency, Miri's indispensable observation, and the earned resolution; developmental, not approved or publication-ready.
 - [Close Editorial Review v0.1](BOOK_01_CLOSE_EDITORIAL_REVIEW_v0_1.md) — close read of v0.3; identifies remaining continuity, causality, and production-readiness issues.
 - [Close Continuity Review v0.2](BOOK_01_CLOSE_CONTINUITY_REVIEW_v0_2.md) — close read of v0.4; confirms major route improvements and identifies remaining rescue-geography and payoff issues.
 - [Close Continuity Review v0.3](BOOK_01_CLOSE_CONTINUITY_REVIEW_v0_3.md) — close read of v0.5; continuity PASS for proposed page-turn and illustration planning.
@@ -64,6 +65,8 @@ This is a distinct creative project, separate from Luna Stone Natal Jewelry and 
 The close editorial review of v0.3 identified physical and causal continuity problems. Narrative Draft v0.4 has now been created as a new version, preserving v0.1, v0.2, and v0.3 unchanged.
 
 The v0.4 revision defines the medallion and separate chart consistently; makes the ribbon a rescue aid rather than a bridge; plants Miri's aerial observations; uses the mountain's repeating rhythm to locate a curved stepping-stone crossing behind the waterfall; shows all three characters traversing it; and makes the chart respond after the route is physically discovered and crossed. Mischief Mouse's brass gear now has a plot function and payoff, and Dr. Lunastone makes a visible choice to revise her assumptions.
+
+Narrative Draft v0.6 has now been created as a new story-craft revision. It preserves the established causal chain while strengthening character interaction, emotional stakes, scene texture, and the distinct contributions of Dr. Lunastone, Mischief Mouse, and Miri. It also removes the unestablished staff prop from the crossing sequence. The manuscript remains developmental and requires read-aloud editing, format decisions, user review, and approval before publication-ready status.
 
 The close continuity review of v0.5 records a PASS for the proposed page-turn and illustration planning stage. The rescue geography, gear function, mountain pattern rule, hidden-route explanation, gate alignment, and silver-feather clue are now coherent. The manuscript remains developmental and is not user-approved canon or publication-ready.
 
