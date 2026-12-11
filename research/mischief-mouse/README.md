@@ -41,8 +41,9 @@ Continue development from the Series Bible and Book One draft. Preserve the orig
 
 ## Current development stage — 2026-12-10
 
-The proposed Book One story architecture is now available:
-- [Book One Story Architecture v0.1](BOOK_01_STORY_ARCHITECTURE_v0_1.md) — a proposed dramatic structure; not yet approved canon or final manuscript.
+The proposed Book One development documents are now available:
+- [Book One Story Architecture v0.1](BOOK_01_STORY_ARCHITECTURE_v0_1.md) — proposed dramatic structure; not approved canon or final manuscript.
+- [Book One Scene-by-Scene Outline v0.1](BOOK_01_SCENE_OUTLINE_v0_1.md) — 31 proposed scenes across eight chapters; developmental working document.
 - [Session Checkpoint — 2026-12-10, Tab 01](SESSION_CHECKPOINT_2026-12-10_TAB_01.md) — recovery verification, work completed, and next executable action.
 
-The original [Book One Draft v0.1](BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_1.md) remains unchanged. The next action is to develop a scene-by-scene outline, then prepare a new manuscript version. The provisional reader range and plot architecture remain subject to user review.
+The original [Book One Draft v0.1](BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_1.md) remains unchanged. The next action is user review of the proposed architecture and scene outline, followed by a new manuscript version. The provisional reader range and plot architecture remain subject to user review.
