@@ -30,8 +30,17 @@ Created and then re-fetched to verify:
 - Stronger plot engine: failing medallion light and disappearing route; investigation through a changing landscape; consequential choice to help a stranded traveler; resolution through observation and connection.
 - Original seven-chapter Book One Draft v0.1 remains unchanged.
 
+## Additional work completed
+Created and re-fetched to verify:
+- `BOOK_01_SCENE_OUTLINE_v0_1.md`
+- Status: PROPOSED SCENE OUTLINE; developmental working document.
+- Commit: `28078d5d905dfcbb87a37cf1a25366724742f2e2`
+- Blob: `554ed9b4929e03ba7436d6cb0853b1dd7d5167f1`
+- URL: https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/mischief-mouse/BOOK_01_SCENE_OUTLINE_v0_1.md
+- The outline contains 31 proposed scenes across eight chapters.
+
 ## Still unavailable
 The original generated visual images are described in the origination record but are not committed as binary repository assets. No claim is made that they have been archived.
 
 ## Next executable action
-Develop a scene-by-scene outline from the proposed architecture, then prepare a new manuscript draft version. Preserve Draft v0.1 unchanged. Before treating editorial assumptions or new plot decisions as canon, obtain the user's review.
+Obtain the user's review of the proposed story architecture and scene outline. Then prepare a new manuscript draft version, preserving Draft v0.1 unchanged. Provisional reader range, book format, relationship ambiguity, and proposed plot choices are not approved canon yet.
