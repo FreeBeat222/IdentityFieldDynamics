@@ -37,6 +37,7 @@ This is a distinct creative project, separate from Luna Stone Natal Jewelry and 
 - [Miri Character Model Proposal v0.1](MIRI_CHARACTER_MODEL_PROPOSAL_v0_1.md) — records the author's Miri / mira / mirar / mirilla naming rationale, observation-based story function, and provisional moth design. Not approved canon.
 - [Session Checkpoint — 2026-12-10, Tab 01](SESSION_CHECKPOINT_2026-12-10_TAB_01.md) — verified recovery and development history.
 - [Session Checkpoint — 2026-12-11, Tab 02](SESSION_CHECKPOINT_2026-12-11_TAB_02.md) — Tab (2) recovery, character-model proposal, generated-image status, and next action.
+- [Tab 02 Continuation Checkpoint — 2026-12-11 Update 01](SESSION_CHECKPOINT_2026-12-11_TAB_02_UPDATE_01.md) — Miri naming rationale, new character proposal, image-generation status, and next executable action.
 
 ## Current creative foundation
 
