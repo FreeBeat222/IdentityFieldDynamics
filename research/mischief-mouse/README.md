@@ -29,6 +29,7 @@ This is a distinct creative project, separate from Luna Stone Natal Jewelry and 
 - [Narrative Draft v0.4](BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_4.md) — nine-chapter developmental revision addressing physical route continuity, rescue mechanics, object consistency, and character agency; preserved as a new version.
 - [Narrative Draft v0.5](BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_5.md) — focused nine-chapter revision resolving the remaining rescue, pattern, gate, and sequel-clue continuity findings; preserved as a new version.
 - [Narrative Draft v0.6](BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_6.md) — story-craft revision strengthening character voice, emotional causality, sensory scene work, Mischief Mouse's agency, Miri's indispensable observation, and the earned resolution; developmental, not approved or publication-ready.
+- [Narrative Draft v0.7](BOOK_01_THE_HEROES_JOURNEY_DRAFT_v0_7.md) — clarifies the medallion/chart rules, connects the opening signal to Miri's pathfinder mission, gives the hidden crossing a practical purpose for the Moon Garden moths, and makes the castle an observatory that reveals rather than creates the route; developmental, not approved or publication-ready.
 - [Close Editorial Review v0.1](BOOK_01_CLOSE_EDITORIAL_REVIEW_v0_1.md) — close read of v0.3; identifies remaining continuity, causality, and production-readiness issues.
 - [Close Continuity Review v0.2](BOOK_01_CLOSE_CONTINUITY_REVIEW_v0_2.md) — close read of v0.4; confirms major route improvements and identifies remaining rescue-geography and payoff issues.
 - [Close Continuity Review v0.3](BOOK_01_CLOSE_CONTINUITY_REVIEW_v0_3.md) — close read of v0.5; continuity PASS for proposed page-turn and illustration planning.
@@ -48,7 +49,13 @@ This is a distinct creative project, separate from Luna Stone Natal Jewelry and 
 - [Tab 02 Continuation Checkpoint — 2026-12-11 Update 03](SESSION_CHECKPOINT_2026-12-11_TAB_02_UPDATE_03.md) — composite sheet attempts rejected as technical references, spatial layout proposal, and next action.
 - [Tab 02 Continuation Checkpoint — 2026-12-11 Update 04](SESSION_CHECKPOINT_2026-12-11_TAB_02_UPDATE_04.md) — dimensionless top-down spatial plan diagram, rejected composite image attempts, and next action.
 - [Tab 02 Continuation Checkpoint — 2026-12-11 Update 05](SESSION_CHECKPOINT_2026-12-11_TAB_02_UPDATE_05.md) — production brief for the next architectural perspective, image-credit constraint, and acceptance criteria.
-- [Tab 02 Continuation Checkpoint — 2026-12-11 Update 06](SESSION_CHECKPOINT_2026-12-11_TAB_02_UPDATE_06.md) — Book One environment continuity matrix and next visual-production action.
+- [Tab 02 Continuation Checkpoint — 2026-12-11 Update 06](SESSION_CHECKPOINT_2026-12-11_TAB_02_UPDATE_06.md) — Book One environment continuity matrix and prior visual-production action.
+- [Tab 03 Continuation Checkpoint — 2026-12-11 Update 01](SESSION_CHECKPOINT_2026-12-11_TAB_03_UPDATE_01.md) — recovery and v0.6 story-craft revision.
+- [Tab 03 Continuation Checkpoint — 2026-12-11 Update 02](SESSION_CHECKPOINT_2026-12-11_TAB_03_UPDATE_02.md) — v0.7 story-logic revision, repository verification, and next editorial pass.
+
+## Current manuscript status
+
+Book One has progressed through narrative draft v0.7. The current revision addresses a central causal issue: the chart's dark line indicates that the route is no longer legible to the travelers, not that a physical path has been magically destroyed. Miri is a pathfinder for the Moon Garden and signals for help; the other moths need the safe crossing before dusk. Her aerial observations and the companions' testing reveal the hidden route. The castle functions as an observatory that confirms the relationships they have discovered. This remains developmental material pending a full read-aloud edit and user approval.
 
 ## Current creative foundation
 
