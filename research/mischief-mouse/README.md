@@ -34,6 +34,7 @@ This is a distinct creative project, separate from Luna Stone Natal Jewelry and 
 - [Page-Turn & Illustration Plan v0.1](BOOK_01_PAGE_TURN_ILLUSTRATION_PLAN_v0_1.md) — proposed 32-page interior pacing model, spread map, page-turn beats, and visual continuity notes; format assumption remains provisional.
 - [Visual Asset & Character-Model Brief v0.1](VISUAL_ASSET_CHARACTER_MODEL_BRIEF_v0_1.md) — inventory and visual inspection of four ChatGPT Library PNGs; proposes character, prop, house, palette, and scene-reference standards. PNG binaries are not yet committed to GitHub.
 - [Character Model Sheets Proposal v0.1](CHARACTER_MODEL_SHEETS_PROPOSAL_v0_1.md) — first generated character-model study and review findings for Dr. Lunastone, Mischief Mouse, and Miri; proposal only. The generated image is not yet archived as a GitHub binary.
+- [Miri Character Model Proposal v0.1](MIRI_CHARACTER_MODEL_PROPOSAL_v0_1.md) — records the author's Miri / mira / mirar / mirilla naming rationale, observation-based story function, and provisional moth design. Not approved canon.
 - [Session Checkpoint — 2026-12-10, Tab 01](SESSION_CHECKPOINT_2026-12-10_TAB_01.md) — verified recovery and development history.
 - [Session Checkpoint — 2026-12-11, Tab 02](SESSION_CHECKPOINT_2026-12-11_TAB_02.md) — Tab (2) recovery, character-model proposal, generated-image status, and next action.
 
@@ -59,7 +60,7 @@ The proposed Page-Turn & Illustration Plan v0.1 has been created. It uses a prov
 
 The user supplied four ChatGPT Library filenames. All four PNGs were located, materialized, and visually inspected. Visual Asset & Character-Model Brief v0.1 records their provenance and roles. Three are directly useful to Mischief Mouse visual development; the jewelry-workshop image is a cross-project reference containing Natal Jewelry and OBSERVOR material, so it is excluded from the canonical Book One image set unless a crossover is explicitly authorized. The binary PNGs have **not** yet been committed to GitHub.
 
-**Current visual-development action:** Review Character Model Sheets Proposal v0.1 and settle distinguishing features before freezing character designs. A generated character-model study is visible in the Tab (2) conversation but its image binary is not yet committed to GitHub. The house environment sheet remains outstanding; previous generated attempts drifted into character/adventure compositions and are not valid house sheets. Next, produce a dedicated unoccupied root-house environment sheet. Preserve the original Library PNGs unchanged.
+**Current visual-development action:** Review the character proposals, including Miri's naming rationale and observer function, and settle distinguishing features before freezing designs. Generated character/Miri studies are visible in Tab (2) but their image binaries are not yet committed to GitHub. The house environment sheet remains outstanding; the generated attempts in this session did not provide a clean, unoccupied environment model sheet. Next, produce a dedicated unoccupied root-house environment sheet. Preserve the original Library PNGs unchanged.
 
 ## Status discipline
 
