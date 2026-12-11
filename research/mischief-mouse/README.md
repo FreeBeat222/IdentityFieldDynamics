@@ -41,6 +41,7 @@ This is a distinct creative project, separate from Luna Stone Natal Jewelry and 
 - [Session Checkpoint — 2026-12-11, Tab 02](SESSION_CHECKPOINT_2026-12-11_TAB_02.md) — Tab (2) recovery, character-model proposal, generated-image status, and next action.
 - [Tab 02 Continuation Checkpoint — 2026-12-11 Update 01](SESSION_CHECKPOINT_2026-12-11_TAB_02_UPDATE_01.md) — Miri naming rationale, new character proposal, image-generation status, and next executable action.
 - [Tab 02 Continuation Checkpoint — 2026-12-11 Update 02](SESSION_CHECKPOINT_2026-12-11_TAB_02_UPDATE_02.md) — first Cozy Chaos House interior concept, verified runtime asset, binary archival limitation, and next production step.
+- [Tab 02 Continuation Checkpoint — 2026-12-11 Update 03](SESSION_CHECKPOINT_2026-12-11_TAB_02_UPDATE_03.md) — composite sheet attempts rejected as technical references, spatial layout proposal, and next action.
 
 ## Current creative foundation
 
