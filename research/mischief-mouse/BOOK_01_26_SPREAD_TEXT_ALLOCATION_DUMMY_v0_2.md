@@ -976,7 +976,7 @@ And the little silver feather twinkled in the moonlight.
 - All 336 narrative paragraph units from manuscript v0.12 are allocated exactly once and in original story order.
 - No narrative text has been cut or rewritten in this dummy.
 - Revision records and manuscript metadata are excluded from the child-facing story allocation.
-- Current candidate count: 26 two-page panoramas. This is not final page count or a commitment to 48 interior pages.
+- Current candidate count: 26 two-page panoramas. This is not final page count or a commitment to 52 interior pages.
 
 ## Open production observations
 
