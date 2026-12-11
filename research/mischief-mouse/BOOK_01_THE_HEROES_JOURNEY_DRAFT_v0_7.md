@@ -450,7 +450,7 @@ A faint flutter came from the far side of a low rocky shelf.
 
 A little silver moth clung to a narrow ledge beside theirs. A crack separated the two shelves. One of her wings was caught beneath a thorny twig.
 
-“Please!” she called. “I can see the stones from here, but I cannot get back across!”
+“Please!” she called. “I can see the stones from here, but I cannot get back across! Did you see my signal?”
 
 Dr. Lunastone looked toward the distant castle. Its blue-white light shone through the valley.
 
@@ -472,7 +472,7 @@ Mischief Mouse already had the golden ribbon in her paws.
 
 ## Chapter Five: Miri and the Golden Ribbon
 
-“My name is Miri,” said the little moth. “I am a pathfinder for the Moon Garden,” Miri said. “The other moths are waiting beyond the waterfall. I flew ahead to find a safe crossing before they travel at dusk. Then a gust pushed me onto this ledge, and the thorn caught my wing.”
+“My name is Miri,” said the little moth. “I am a pathfinder for the Moon Garden,” Miri said. “The other moths are waiting beyond the waterfall. I flew ahead to find a safe crossing before they travel at dusk. When I became trapped, I flashed my wings three times, paused, then flashed three times again. It is our pathfinder signal. Then a gust pushed me onto this ledge, and the thorn caught my wing.”
 
 “I'm Dr. Lunastone,” said the doctor. “Can you reach the thorn?”
 
@@ -935,11 +935,11 @@ This revision addresses the most important narrative-logic weakness identified a
 
 Miri is now established as a pathfinder for the Moon Garden. The other moths are waiting beyond the waterfall, and she is scouting a safe crossing before their dusk journey. Her rescue therefore matters beyond the immediate kindness of helping one stranded traveler: her aerial observation and the companions' discovery give her a route to carry back to the others.
 
-The distant three-part signal in Chapter One is connected to the mountain/valley pattern and foreshadows the signal Miri has been trying to follow. The castle is clarified as an observatory whose instrument confirms the relationships the travelers have discovered. The route is revealed, not magically rebuilt.
+The distant three-part signal in Chapter One is now explicitly Miri's wing-flash pathfinder signal, making the opening mystery and later rescue one causal thread. The castle is clarified as an observatory whose instrument confirms the relationships the travelers have discovered. The route is revealed, not magically rebuilt.
 
 ## Remaining editorial work after v0.7
 
-- Check that the three-part signal's source is visually and causally clear; decide whether Miri herself produces it or whether it is the valley's landmark signal.
+- Ensure the three-part wing-flash signal is visually established in the illustration sequence and remains distinct from the mountain's stone-note pattern.
 - Ensure the Moon Garden is introduced clearly enough for a child to understand its location and purpose without adding a distracting subplot.
 - Strengthen the dusk deadline through natural light and travel cues, without artificial countdown language.
 - Check the castle voice and observatory mechanics for simplicity and emotional resonance.
