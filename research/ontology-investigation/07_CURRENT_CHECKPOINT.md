@@ -62,16 +62,25 @@ All eight files were fetched back from GitHub after creation. The connector retu
 
 The read-back returned the expected file lengths for all eight files. This verifies file creation and retrieval; the checkpoint and verification register are now being updated to record the audit. It does not yet verify fresh-tab recovery.
 
+## LUNA recovery-index integration
+
+The canonical `LUNA_RECOVERY_INDEX.md` was updated without replacing its existing content. A dedicated active-workstream section now points to this investigation's master index, foundation, checkpoint, recovery contract, TRACE register, verification register, comparative matrix, and dossier template.
+
+- **Updated LUNA index blob SHA:** `bf2cee50c6d05a606e3c71b7a58207c34244b897`
+- **Read-back:** successful; the updated file was fetched from GitHub and the new active-workstream section was confirmed present.
+- **Checkpoint read-back before this update:** `6c5d21bf851171d3942c51e27483e1b6a94096c1`
+- **Verification register read-back:** `3c903b9d6544309161edd18d3096a038434ad6a6`
+- **Master index read-back:** `a6caa2f1367348971dc9a402aaed8152390c3370`
+
 ## Open items
 
-1. Integrate this investigation into the canonical `LUNA_RECOVERY_INDEX.md`, preserving its existing content and recovery authorities.
-2. Fetch the updated checkpoint, verification register, and LUNA index back to verify the integration.
-3. Perform a fresh-tab recovery test. This cannot be claimed complete in the same tab merely because files are readable here.
-4. Begin the first substantive ontology dossier after the fresh-tab recovery test.
+1. Update this checkpoint and the verification register to record the completed LUNA-index integration and its read-back SHA.
+2. Perform a fresh-tab recovery test. This cannot be claimed complete in the same tab merely because files are readable here.
+3. Begin the first substantive ontology dossier after the fresh-tab recovery test.
 
 ## Exact next action
 
-**Complete the LUNA recovery-index integration and read-back audit; then conduct a fresh-tab recovery test from the new master index and checkpoint.**
+**Finalize the checkpoint and verification ledger with the LUNA index read-back evidence; then conduct a fresh-tab recovery test from the new master index and checkpoint.**
 
 ## Recovery limits
 
