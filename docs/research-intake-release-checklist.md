@@ -12,6 +12,7 @@ The Research Intake changes in PR #9 require database changes before deploying t
 - [ ] Inspect the existing `research_intake` table definition and indexes. Confirm the `independent_trace` column and check whether `submission_key` or `uq_research_intake_submission_key` already exists. These migrations are **not idempotent**; do not blindly rerun them.
 - [ ] Confirm the database engine supports the statements and index definition as written, and that the migration account has the required privileges.
 - [ ] Review the actual SQL and record the migration outcome before deploying application code.
+- [ ] Reconcile the currently published Terms & Conditions and Statement of Privacy with the proposed working-draft versions in this PR; do not assume the public pages are drafts or unpublished.
 
 ## Migration order
 
@@ -39,6 +40,17 @@ Use controlled test submissions with synthetic data. Verify:
 - Logs and responses do not expose submitted research content unnecessarily.
 
 Do not use real participant data for release tests. Do not declare the Privacy Policy effective until actual deployed routes, hosting, database/mail providers, logging, backups, retention, and browser data flows have been verified and the policy has received the intended review.
+
+## Public-site verification snapshot — 12 December 2026
+
+A live fetch of the public site was performed on 12 December 2026. This verifies the content served at the public URLs at the time of the fetch; it does not identify the deployed commit or prove the underlying hosting/database configuration.
+
+- `https://identityfielddynamics.com/terms` currently serves Terms & Conditions stating that they are effective **28 October 2026**. The page contains operative terms, not the PR branch's `WORKING DRAFT · NOT YET EFFECTIVE` banner.
+- `https://identityfielddynamics.com/privacy` currently serves a Statement of Privacy stating that it is effective **28 October 2026**. It openly identifies several unverified hosting, retention, and data-flow facts, but it is not the PR branch's current working-draft page.
+- `https://identityfielddynamics.com/research/intake` serves the public research-intake form.
+- `https://identityfielddynamics.com/api/research-intake/IFD-RELEASE-CHECK` returned HTTP 410, consistent with the source route that disables unauthenticated public record lookup. This synthetic path test does not inspect or retrieve any participant record.
+
+**Required reconciliation:** compare the currently effective public policy wording with the revised PR versions, determine whether the public effective-date statements were authorized, and decide whether the PR should preserve, supersede, or explicitly amend those published terms. Do not overwrite effective public policies or change their status implicitly through a merge.
 
 ## Recovery / rollback
 
