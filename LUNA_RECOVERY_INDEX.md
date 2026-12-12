@@ -23,11 +23,10 @@
 
 1. Attempt to open and read this index from its canonical GitHub URL: https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_RECOVERY_INDEX.md
 2. Report the actual source accessed, its URL/path and blob SHA when available. Prefer a GitHub connector/file tool that returns the blob SHA. If the human-readable page does not expose a SHA, attempt the GitHub Contents API endpoint https://api.github.com/repos/FreeBeat222/IdentityFieldDynamics/contents/LUNA_RECOVERY_INDEX.md?ref=main and read its `sha` field; use the returned API content only as a source-identity check unless its file content is actually decoded/read. If that endpoint or field is unavailable, report SHA verification as unavailable. Never invent a SHA or claim the page and API contents match unless both were actually checked. Do not claim retrieval based only on remembered details, a prior summary, or an attempted tool call.
-3. Read back the **Current checkpoint — Recovery Machine** section, including the exact recorded next action.
-4. Attempt to retrieve the linked Library source records listed below when the relevant tools are available and needed for the requested recovery. Name each source actually opened; distinguish sources merely listed here from sources actually read.
-5. Separate the report into: **Retrieved in this conversation**, **Available from prior context**, and **Not accessed / not verified**.
-6. If the index or a linked source is inaccessible, state that plainly. Never fill the gap with reconstructed content presented as source retrieval.
-7. Only then report recovery status and proceed. Project recognition, a greeting, or an accurate answer from memory does not by itself count as verified recovery.
+3. Attempt to retrieve the linked Library source records listed below when the relevant tools are available and needed for the requested recovery. Name each source actually opened; distinguish sources merely listed here from sources actually read.
+4. Separate the report into: **Retrieved in this conversation**, **Available from prior context**, and **Not accessed / not verified**.
+5. If the index or a linked source is inaccessible, state that plainly. Never fill the gap with reconstructed content presented as source retrieval.
+6. Only then report recovery status and proceed. Project recognition, a greeting, or an accurate answer from memory does not by itself count as verified recovery.
 
 A trigger requests a procedure; it does not guarantee tool availability or source access. Recovery succeeds only to the extent that the source retrieval and read-back actually occurred. Report partial success as partial success.
 
