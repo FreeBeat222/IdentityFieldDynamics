@@ -39,3 +39,18 @@ This register preserves the development history of the investigation. Add dated 
 - **Working relationship:** Ontology investigation asks what the individual is; CT investigates how continuity may be organized through transformation.
 - **Status:** WORKING RESEARCH RELATIONSHIP; not canonized.
 - **Evidence boundary:** Coherence's definition and its relationship to numerical identity remain unresolved.
+
+
+## Entry OI-TRACE-005 — First comparative source harvest and Substance Dossier 001
+
+- **Date:** 2026-12-12
+- **Origin:** User instruction to begin substantive investigation of the identity-bearing individual; assistant research and source retrieval.
+- **User direction:** Investigate Substance, Organism, Process, and Field to determine what an individual actually is.
+- **Research distinction established:** (A) What kind of entity is an individual? (B) What makes this individual numerically this individual? These questions must be kept distinct.
+- **Substance source harvest:** Aristotle, *Categories*, Chapter 5, consulted as primary source; Stanford Encyclopedia of Philosophy entries “Substance” and “Aristotle’s Metaphysics”; Wedin, *Aristotle’s Theory of Substance* (2002) identified as a scholarly interpretation.
+- **Initial result:** Aristotle’s *Categories* distinguishes primary individual substances from secondary substances (species/genera) and properties. *Metaphysics* Zeta complicates the analysis through matter, form, and composite. The subject account is a strong starting point but does not by itself complete the account of individuation or radical persistence.
+- **Comparative harvest:** SEP “Biological Individuals” (2024), SEP “Process Philosophy” (2022 revision), and scholarly discussion of Simondon’s individuation were consulted to map the other candidates.
+- **Field clarification:** “Field” is not one settled ontology. The investigation must distinguish physical field ontology from relational/individuation approaches (including Simondon) and define the proposed IFD sense before evaluation.
+- **Durable artifact:** Preliminary Substance Ontology Dossier 001 created at `research/ontology-investigation/02_DOSSIERS/01_SUBSTANCE_ONTOLOGY.md`.
+- **Status:** SOURCE HARVESTED; PRELIMINARY INTERPRETATION; NOT A FINAL THEORY ASSESSMENT.
+- **Evidence boundary:** Secondary-source summaries do not replace close reading of primary texts. Organism, Process, and Field remain candidates, not adopted accounts. No IFD ontology is concluded.
