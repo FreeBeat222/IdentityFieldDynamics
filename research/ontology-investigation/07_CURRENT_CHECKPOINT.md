@@ -2,7 +2,7 @@
 
 **Document ID:** IFD-OI-007 | **Version:** 1.1  
 **Checkpoint date:** 2026-12-12  
-**Status:** INITIAL OPENING CHECKPOINT — EIGHT FILES CREATED AND READ-BACK VERIFIED; FRESH-TAB RECOVERY TEST PASSED
+**Status:** ACTIVE RESEARCH — SUBSTANCE DOSSIER 001 OPENED; FRESH-TAB RECOVERY TEST PASSED
 
 ## Objective
 
@@ -79,15 +79,22 @@ This recovery was performed in a separate conversational context from the openin
 
 The recovery correctly identified the investigation's purpose, candidate ontologies, unresolved CT relationship, and pending first substantive dossier. This satisfies the cross-tab test specified by the Recovery Contract. It verifies retrieval and orientation from this separate conversational context; it does not establish automatic continuity capture.
 
+## First substantive research result
+
+A preliminary Substance Ontology Dossier 001 has been created at `02_DOSSIERS/01_SUBSTANCE_ONTOLOGY.md`. The first source harvest includes Aristotle's `Categories`, Chapter 5, the SEP entries on Substance and Aristotle's Metaphysics, and an identified scholarly study of the relation between `Categories` and `Metaphysics` Zeta. The dossier distinguishes the primary individual subject from its kind and properties, and records the unresolved matter/form/composite and individuation questions.
+
+A comparative source harvest also consulted the SEP entries on Biological Individuals and Process Philosophy, plus scholarly work on Simondon's individuation. These sources map candidate questions; they do not constitute completed dossiers or an IFD conclusion.
+
 ## Open items
 
-1. **Completed:** Retrieve the canonical master index, recovery contract, checkpoint, and linked control records in a separate conversational context.
-2. Begin the first substantive ontology dossier.
-3. Continue to update TRACE, verification, comparative matrix, and checkpoint as substantive research proceeds.
+1. Deepen Substance Dossier 001 through close examination of Aristotle's `Categories` Chapter 5 and `Metaphysics` Zeta, including the subject, matter, form, composite, and essence arguments.
+2. Distinguish Aristotelian hylomorphism from substratum and bundle theories.
+3. After the substance account is properly tested, develop the Organism, Process, and Field dossiers against the shared questions.
+4. Continue updating TRACE, verification, comparative matrix, and checkpoint as research proceeds.
 
 ## Exact next action
 
-**Begin the first substantive comparative ontology dossier. Start with Substance Ontology: retrieve and examine primary philosophical sources, identify its strongest defensible account of the identity-bearing individual, individuation, and persistence, then test it against the shared transformation cases. Do not treat the dossier as a verdict or canonize an ontology.**
+**Continue Substance Dossier 001: close-read Aristotle's `Categories` Chapter 5 and `Metaphysics` Zeta 3, 7–9, 10–11, and 17; compare the primary-substance and hylomorphic accounts; then test their individuation and persistence criteria against the shared transformation cases.**
 
 ## Recovery limits
 
