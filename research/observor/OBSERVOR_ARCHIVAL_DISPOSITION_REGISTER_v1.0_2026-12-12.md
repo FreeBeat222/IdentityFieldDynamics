@@ -2,7 +2,7 @@
 
 **Record date:** 2026-12-12  
 **Version:** 1.0  
-**Status:** PHASE 2 AUDIT SNAPSHOT — PARTIAL; one user-held source remains uninspected  
+**Status:** PHASE 2 CONTENT AUDIT COMPLETE; Library Trash reconciliation BLOCKED BY TOOL VISIBILITY  
 **Purpose:** Preserve the complete OBSERVOR historical TRACE while distinguishing independent research assets from the closed application/instrument.
 
 ## 1. Governing disposition
@@ -32,13 +32,13 @@ The authoritative project disposition is the OBSERVOR DECIMATION and Closure Rec
 
 This register does not claim that the assistant independently inspected every archived ChatGPT conversation. The archive status is recorded from Rick's explicit confirmation.
 
-## 3. User-held primary source awaiting inspection
+## 3. Research Questions primary source — inspection complete
 
-| Source | Known location / evidence | Disposition |
+| Source | Library location / evidence | Disposition |
 |---|---|---|
-| `OBSERVOR — THE RESEARCH QUESTIONS.odt` | Rick confirmed it is preserved on his local machine. The file was not uploaded to this session and its contents, version, and local integrity were not independently inspected. | PRESERVE — PRIMARY SOURCE. INSPECTION PENDING. |
+| `OBSERVOR Research Questions.odt` | Library file ID `file_00000000b55882a7af05cb1cdff1f18d`; Library version 1; 30,401 bytes; retrieved and read in full on 2026-12-12; 17 pages and 610 extracted lines; Library read did not expose a source hash. | PRESERVE — PRIMARY SOURCE; CONTENT REVIEW COMPLETE. |
 
-This is the sole specifically identified primary source still requiring direct content inspection for this Phase 2 pass. Its preservation is user-confirmed; its contents are not represented here.
+The content-level review is recorded in `OBSERVOR_RESEARCH_QUESTIONS_ODT_CONTENT_INSPECTION_ADDENDUM_2026-12-12.md` in this repository. It identifies ten research territories and 45 numbered sections. Independent research questions are preserved/released; instrument-specific design material remains historical TRACE; IPA-000 through IPA-166 remain a separate intact corpus. The addendum is a review of this Library copy and does not certify separate local or external copies.
 
 ## 4. IFD Library source records
 
@@ -157,11 +157,11 @@ The earlier implementation audit records source-level defects and test-harness f
 
 ## 11. Outstanding audit limits
 
-1. The locally held `OBSERVOR — THE RESEARCH QUESTIONS.odt` has not been directly inspected in this session. Its preservation is user-confirmed. Content-level reconciliation awaits the source file.
-2. The Library Trash count discrepancy remains unresolved: prior records reported 24 and 25. Neither count is accepted as a verified final inventory.
-3. No Library Trash purge, permanent deletion, repository archival, branch deletion, history rewrite, or file cleanup was performed.
-4. The full source conversations are retained in ChatGPT archives; selected GitHub records are explicitly summaries, transcriptions, specifications, or reconstructions and must not be misrepresented as complete verbatim transcripts.
-5. This register inventories the located and verified source sets above. It is not a claim that every external copy, local backup, fork, or third-party export has been inspected.
+1. The Library copy of `OBSERVOR Research Questions.odt` has been retrieved and read in full; content-level reconciliation is complete. The Library operation did not expose a cryptographic source hash and does not certify separate local copies.
+2. The historical Library Trash count discrepancy remains unresolved: prior records reported 24 and 25. A fresh recursive Library listing in this session returned 512 items across six pages (pagination exhausted; no warnings), but the listing exposed only ordinary Library folders/files and no Trash collection or deleted-item view. No Trash items or count were returned. Therefore 512 is the current visible Library catalog count, **not** a Trash count and not directly comparable to the historical 24/25 Trash figures.
+3. No Library Trash purge, permanent deletion, repository archival, branch deletion, history rewrite, or Library mutation was performed. No Trash-management/read endpoint was available among the connected Files operations inspected for this task.
+4. The full source conversations are retained in ChatGPT archives, as confirmed by Rick; selected GitHub records are distillations and must not be misrepresented as complete verbatim transcripts.
+5. This register inventories the located and verified source sets above. It is not a claim that every external copy, local backup, fork, third-party export, or Trash item has been inspected.
 
 ## 12. Actions performed in this audit
 
@@ -170,6 +170,8 @@ The earlier implementation audit records source-level defects and test-harness f
 - Enumerated the OBSERVOR development-branch documentation, application source, test source, configuration files, oscilloscope laboratory asset, and visual reference.
 - Retrieved the Coherence Map specification and confirmed its separate branch and project tree.
 - Inspected the relevant Library inventory entries and the OBSERVOR implementation audit.
-- The only write in this audit was this new disposition-register file on `FreeBeat222/IdentityFieldDynamics` `main`. No existing source file was overwritten; no OBSERVOR branch, application code, test, Coherence Map file or branch, live IFD site, GoDaddy, MySQL, SSH, or production system was changed.
+- Retrieved and read `OBSERVOR Research Questions.odt` in full; created the separate content-inspection addendum.
+- Completed a fresh recursive Library catalog listing: 512 visible items returned over six pages, with no further cursor and no warnings. The listing did not expose a Trash collection or deleted-item count.
+- No Library files were moved, renamed, overwritten, or deleted. No repository branch, application code, test, Coherence Map file or branch, live IFD site, GoDaddy, MySQL, SSH, or production system was changed by this inventory pass.
 
-**Audit result:** Phase 2 disposition register established from directly retrieved sources, with the user-held Research Questions ODT and Library Trash discrepancy explicitly left open. All identified OBSERVOR conversations, research sources, specifications, historical code, evidence, and independent research are retained. No destructive action occurred.
+**Audit result:** Research Questions source inspection is complete. The ordinary Library catalog is freshly inventoried at 512 visible items. The historical Trash discrepancy remains **BLOCKED / NOT VERIFIED** because the connected Library listing exposes no Trash/deleted-items view. No destructive action occurred.
