@@ -717,3 +717,14 @@ The 3.00 mm study remains the clean current comparison baseline, not a final sel
 - **Candidate ontologies:** Substance, organism, process, field, and hybrid/alternative accounts. None selected or canonized.
 - **Relationship to CT:** Ontology investigation asks what the identity-bearing individual is; Coherence Transformation investigates how continuity may be organized through change. Coherence's status as a necessary or sufficient condition of numerical identity remains unresolved.
 - **Exact next action:** Continue Substance Ontology Dossier 001: close-read Aristotle's *Categories* Chapter 5 and *Metaphysics* Zeta 3, 7–9, 10–11, and 17; compare primary-substance and hylomorphic accounts; test individuation and persistence against the shared transformation cases. See Checkpoint 001. Fresh-tab recovery passed on 2026-12-12.
+
+
+## 2026-12-12 — CHIMPBOT™ concept captured
+
+- **Record:** [CHIMPBOT™ — Human–Electronic Intelligence Collaboration Concept Record v0.1](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/CHIMPBOT_HUMAN_ELECTRONIC_INTELLIGENCE_COLLABORATION_CONCEPT_RECORD_v0.1.md)
+- **Path:** `research/CHIMPBOT_HUMAN_ELECTRONIC_INTELLIGENCE_COLLABORATION_CONCEPT_RECORD_v0.1.md`
+- **Document ID:** IFD-CONCEPT-CHIMPBOT-001.
+- **Status:** EMERGING CONCEPT — CAPTURED; NOT YET FORMALLY DEVELOPED OR CANONIZED.
+- **Scope:** Human–electronic intelligence collaboration; CHIMPBOT™ — “THE HUMAN SIDE OF AI”; BIOL + ELEC. The record preserves originating language, conceptual framing, provenance, boundaries, and open development questions.
+- **Verification:** Created and fetched back from GitHub on 2026-12-12. Blob SHA: `ea070e89d7514f27af6e65b27380039f3488a0f1`. Creation commit: `137ceb9c79153ea4b1a0f932f53a3ea56735607e`.
+- **Next action:** Review and develop intended identity and scope with Rick before treating CHIMPBOT as an adopted project, formal specification, or canonical IFD construct.
