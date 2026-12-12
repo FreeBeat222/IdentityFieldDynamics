@@ -700,3 +700,20 @@ The 3.00 mm study remains the clean current comparison baseline, not a final sel
 - **Purge boundary:** the Library delete operation moved files to Trash. Permanent deletion from Trash was not available to this operation and must not be claimed. External-copy inventory and Git-history rewrite remain outside the authorized scope.
 
 **Next executable actions:** Rick must permanently empty Library Trash; the residual repository branch requires deletion through GitHub controls; decide whether the separate noncanonical forensic corpus should be sanitized or retained as historical research.
+
+
+## IFD ONTOLOGY INVESTIGATION™ — active workstream — 2026-12-12
+
+- **Master index:** [IFD Ontology Investigation Master Index](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/ontology-investigation/00_IFD_ONTOLOGY_INVESTIGATION_MASTER_INDEX.md)
+- **Research foundation:** [Research Foundation](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/ontology-investigation/01_RESEARCH_FOUNDATION.md)
+- **Current checkpoint:** [Checkpoint 001](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/ontology-investigation/07_CURRENT_CHECKPOINT.md)
+- **Recovery contract:** [Recovery Contract](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/ontology-investigation/06_RECOVERY_CONTRACT.md)
+- **TRACE register:** [TRACE Register](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/ontology-investigation/04_TRACE_REGISTER.md)
+- **Verification register:** [Verification Register](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/ontology-investigation/05_VERIFICATION_REGISTER.md)
+- **Comparative matrix:** [Comparative Matrix](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/ontology-investigation/03_COMPARATIVE_MATRIX.md)
+- **Dossier template:** [Ontology Dossier Template](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/ontology-investigation/08_ONTOLOGY_DOSSIER_TEMPLATE.md)
+- **Status:** Formally opened under Rick's explicit authorization on 2026-12-12. Eight continuity files created and fetched back successfully. Fresh-tab recovery remains untested and must not be claimed.
+- **Central question:** What makes an individual this individual, and what makes that individual remain that individual through time and transformation?
+- **Candidate ontologies:** Substance, organism, process, field, and hybrid/alternative accounts. None selected or canonized.
+- **Relationship to CT:** Ontology investigation asks what the identity-bearing individual is; Coherence Transformation investigates how continuity may be organized through change. Coherence's status as a necessary or sufficient condition of numerical identity remains unresolved.
+- **Exact next action:** Conduct a fresh-tab recovery test by retrieving the master index, recovery contract, and current checkpoint from GitHub; verify the exact next action; then begin the first substantive comparative dossier.
