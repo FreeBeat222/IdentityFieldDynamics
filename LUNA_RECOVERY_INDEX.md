@@ -712,8 +712,8 @@ The 3.00 mm study remains the clean current comparison baseline, not a final sel
 - **Verification register:** [Verification Register](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/ontology-investigation/05_VERIFICATION_REGISTER.md)
 - **Comparative matrix:** [Comparative Matrix](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/ontology-investigation/03_COMPARATIVE_MATRIX.md)
 - **Dossier template:** [Ontology Dossier Template](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/ontology-investigation/08_ONTOLOGY_DOSSIER_TEMPLATE.md)
-- **Status:** Formally opened under Rick's explicit authorization on 2026-12-12. Eight continuity files created and fetched back successfully. Fresh-tab recovery remains untested and must not be claimed.
+- **Status:** Formally opened under Rick's explicit authorization on 2026-12-12. Eight continuity files created and fetched back successfully. Fresh-tab recovery test passed in a separate conversational context on 2026-12-12; see Checkpoint 001 and Verification Register.
 - **Central question:** What makes an individual this individual, and what makes that individual remain that individual through time and transformation?
 - **Candidate ontologies:** Substance, organism, process, field, and hybrid/alternative accounts. None selected or canonized.
 - **Relationship to CT:** Ontology investigation asks what the identity-bearing individual is; Coherence Transformation investigates how continuity may be organized through change. Coherence's status as a necessary or sufficient condition of numerical identity remains unresolved.
-- **Exact next action:** Conduct a fresh-tab recovery test by retrieving the master index, recovery contract, and current checkpoint from GitHub; verify the exact next action; then begin the first substantive comparative dossier.
+- **Exact next action:** Begin the first substantive comparative ontology dossier. Start with Substance Ontology, using primary sources and the shared transformation tests. The fresh-tab recovery test passed on 2026-12-12; see Checkpoint 001 and the Verification Register.
