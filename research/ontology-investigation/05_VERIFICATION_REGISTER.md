@@ -1,6 +1,6 @@
 # IFD ONTOLOGY INVESTIGATION™ — Verification Register
 
-**Document ID:** IFD-OI-005 | **Version:** 1.0 | **Status:** ACTIVE
+**Document ID:** IFD-OI-005 | **Version:** 1.1 | **Status:** ACTIVE
 
 ## Status vocabulary
 
@@ -18,9 +18,9 @@
 
 | ID | Item | Status | Basis / limitation |
 |---|---|---|---|
-| V-001 | User authorized continuity architecture and formal opening | USER-AUTHORIZED | Explicit authorization in current conversation, 2026-12-12 |
-| V-002 | Eight continuity architecture files created and fetched back; investigation registered in canonical LUNA recovery index | SOURCE-VERIFIED | All eight files fetched back on 2026-12-12. LUNA_RECOVERY_INDEX.md updated and fetched back; blob SHA bf2cee50c6d05a606e3c71b7a58207c34244b897. Architecture file SHAs are recorded in the current checkpoint. |
-| V-003 | Cross-tab recovery works from a fresh conversational context | UNRESOLVED | Requires a separate recovery test in a fresh tab |
+| V-001 | User authorized continuity architecture and formal opening | USER-AUTHORIZED | Explicit authorization in conversation, 2026-12-12 |
+| V-002 | Eight continuity architecture files created and fetched back; investigation registered in canonical LUNA recovery index | SOURCE-VERIFIED | Eight files fetched back on 2026-12-12. LUNA_RECOVERY_INDEX.md was retrieved in the fresh-tab recovery; current blob SHA bf2cee50c6d05a606e3c71b7a58207c34244b897. |
+| V-003 | Cross-tab recovery works from a fresh conversational context | SOURCE-VERIFIED — TEST PASSED | In a separate conversational context on 2026-12-12, retrieved and read the master index, recovery contract, current checkpoint, research foundation, verification register, comparative matrix, TRACE register, dossier template, and LUNA recovery index. Correctly identified research status and next action. This verifies this investigation's GitHub-based recovery path, not automatic event capture. |
 | V-004 | Substance/organism/process/field are adequate exhaustive ontology categories | UNRESOLVED | Initial comparison taxonomy only; may be revised |
 | V-005 | IFD has a distinct ontology of personal identity | UNRESOLVED | No conclusion established |
 | V-006 | Coherence is necessary or sufficient for numerical identity | UNRESOLVED | Requires independent definition and argument |
@@ -38,6 +38,6 @@ For every source-derived claim, record:
 
 A citation establishes source support for a statement, not necessarily the truth of the statement. Distinguish source existence, source content, inference, and independent verification.
 
-## Current audit
+## Current audit — 2026-12-12
 
-Eight architecture files were created and fetched back successfully on 2026-12-12. Their blob SHAs are recorded in the current checkpoint. This verifies persistence and retrieval through GitHub, not recovery in a fresh conversational tab. Cross-tab recovery remains UNRESOLVED until tested in a genuinely fresh conversation.
+The eight architecture files were created and fetched back in the opening session. In a separate conversational context, the canonical records were retrieved again. The cross-tab recovery test passed as defined by the Recovery Contract. The current LUNA index blob SHA was independently returned as bf2cee50c6d05a606e3c71b7a58207c34244b897. Automatic continuity capture remains unimplemented and outside the scope of this recovery test.
