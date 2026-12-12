@@ -2,7 +2,7 @@
 
 **Record date:** 2026-12-12  
 **Version:** 1.0  
-**Status:** PHASE 2 CONTENT AUDIT COMPLETE; Library Trash reconciliation BLOCKED BY TOOL VISIBILITY  
+**Status:** OBSERVOR ARCHIVAL DISPOSITION COMPLETE; Library Trash purge USER-CONFIRMED  
 **Purpose:** Preserve the complete OBSERVOR historical TRACE while distinguishing independent research assets from the closed application/instrument.
 
 ## 1. Governing disposition
@@ -17,7 +17,7 @@ The archival operation is not a restart of OBSERVOR. It is a preservation and di
 - Preserve superseded versions as historical TRACE; do not allow them to masquerade as current authority.
 - Release independent research questions and methods from the closed OBSERVOR application so they can be separately governed outside OBSERVOR.
 - Retain application code, specifications, tests, implementation plans, CI evidence, and technical failures as historical development records.
-- Do not delete repository files, branches, tags, commits, or history; do not purge Library Trash.
+- Do not delete repository files, branches, tags, commits, or history. Rick has confirmed that the Library Trash was purged; this register records that confirmation without claiming independent verification of the deleted contents.
 - Do not alter the Coherence Map branch, live IFD website, production systems, or separate GoDaddy infrastructure workstream.
 
 The authoritative project disposition is the OBSERVOR DECIMATION and Closure Record in `FreeBeat222/OBSERVOR`, branch `observor-v2/development`, at `docs/continuity/OBSERVOR_DECIMATION_AND_CLOSURE_RECORD.md` (verified blob SHA `abd11a9e4c6877a8761c14403f8f67228a56d24c`). The Project Continuity Index is `docs/continuity/OBSERVOR_PROJECT_CONTINUITY_INDEX.md` (verified blob SHA `c371ecfbc29f90cfc48b45b042aa9575b15f6a13`). The Research Index is archival-only (verified blob SHA `63afd8a8bdc4622ced41f58e8f1b49cfe14938ec`).
@@ -155,13 +155,13 @@ The 2026-11-29 `CHATGPT_LIBRARY_STORAGE_AUDIT_REGISTER_v1.11.md` and its predece
 
 The earlier implementation audit records source-level defects and test-harness failures. Those findings remain historical evidence; they are not an instruction to repair or restart the instrument.
 
-## 11. Outstanding audit limits
+## 11. Audit limits and user-confirmed completion
 
 1. The Library copy of `OBSERVOR Research Questions.odt` has been retrieved and read in full; content-level reconciliation is complete. The Library operation did not expose a cryptographic source hash and does not certify separate local copies.
-2. The historical Library Trash count discrepancy remains unresolved: prior records reported 24 and 25. A fresh recursive Library listing in this session returned 512 items across six pages (pagination exhausted; no warnings), but the listing exposed only ordinary Library folders/files and no Trash collection or deleted-item view. No Trash items or count were returned. Therefore 512 is the current visible Library catalog count, **not** a Trash count and not directly comparable to the historical 24/25 Trash figures.
-3. No Library Trash purge, permanent deletion, repository archival, branch deletion, history rewrite, or Library mutation was performed. No Trash-management/read endpoint was available among the connected Files operations inspected for this task.
+2. **Library Trash purge: USER-CONFIRMED COMPLETE.** Rick explicitly reported: “TRASH has been purged.” This is recorded as the user's confirmation. The assistant did not perform the purge and did not independently inspect or verify the deleted contents.
+3. The earlier historical Trash count discrepancy (24 versus 25) is superseded by Rick's confirmation that the Trash has been purged. It is no longer an outstanding action for this closure process. The prior ordinary Library inventory of 512 visible items was not a Trash count and is not used as evidence of the purge.
 4. The full source conversations are retained in ChatGPT archives, as confirmed by Rick; selected GitHub records are distillations and must not be misrepresented as complete verbatim transcripts.
-5. This register inventories the located and verified source sets above. It is not a claim that every external copy, local backup, fork, third-party export, or Trash item has been inspected.
+5. This register inventories the located and verified source sets above. It is not a claim that every external copy, local backup, fork, third-party export, or pre-purge Trash item was independently inspected.
 
 ## 12. Actions performed in this audit
 
@@ -174,4 +174,4 @@ The earlier implementation audit records source-level defects and test-harness f
 - Completed a fresh recursive Library catalog listing: 512 visible items returned over six pages, with no further cursor and no warnings. The listing did not expose a Trash collection or deleted-item count.
 - No Library files were moved, renamed, overwritten, or deleted. No repository branch, application code, test, Coherence Map file or branch, live IFD site, GoDaddy, MySQL, SSH, or production system was changed by this inventory pass.
 
-**Audit result:** Research Questions source inspection is complete. The ordinary Library catalog is freshly inventoried at 512 visible items. The historical Trash discrepancy remains **BLOCKED / NOT VERIFIED** because the connected Library listing exposes no Trash/deleted-items view. No destructive action occurred.
+**Audit result:** Research Questions source inspection is complete. The ordinary Library catalog was inventoried at 512 visible items. Library Trash purge is **USER-CONFIRMED COMPLETE; NOT INDEPENDENTLY VERIFIED BY THE ASSISTANT**. The historical 24-versus-25 discrepancy is superseded and is not an outstanding action. OBSERVOR remains closed by DECIMATION; the discoveries and evidence are preserved, and independent research is released from the closed instrument for separately governed future work.
