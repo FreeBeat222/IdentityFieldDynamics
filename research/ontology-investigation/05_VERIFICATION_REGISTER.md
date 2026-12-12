@@ -19,7 +19,7 @@
 | ID | Item | Status | Basis / limitation |
 |---|---|---|---|
 | V-001 | User authorized continuity architecture and formal opening | USER-AUTHORIZED | Explicit authorization in current conversation, 2026-12-12 |
-| V-002 | Eight continuity architecture files created and fetched back | SOURCE-VERIFIED | GitHub read-back completed 2026-12-12; blob SHAs recorded in the current checkpoint. The checkpoint and verification register are being updated to record the completed audit. |
+| V-002 | Eight continuity architecture files created and fetched back; investigation registered in canonical LUNA recovery index | SOURCE-VERIFIED | All eight files fetched back on 2026-12-12. LUNA_RECOVERY_INDEX.md updated and fetched back; blob SHA bf2cee50c6d05a606e3c71b7a58207c34244b897. Architecture file SHAs are recorded in the current checkpoint. |
 | V-003 | Cross-tab recovery works from a fresh conversational context | UNRESOLVED | Requires a separate recovery test in a fresh tab |
 | V-004 | Substance/organism/process/field are adequate exhaustive ontology categories | UNRESOLVED | Initial comparison taxonomy only; may be revised |
 | V-005 | IFD has a distinct ontology of personal identity | UNRESOLVED | No conclusion established |
