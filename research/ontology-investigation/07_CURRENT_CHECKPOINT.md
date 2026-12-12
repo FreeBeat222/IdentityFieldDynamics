@@ -2,7 +2,7 @@
 
 **Document ID:** IFD-OI-007 | **Version:** 1.0  
 **Checkpoint date:** 2026-12-12  
-**Status:** INITIAL OPENING CHECKPOINT — ARCHITECTURE CREATED; READ-BACK / CROSS-TAB TEST PENDING
+**Status:** INITIAL OPENING CHECKPOINT — EIGHT FILES CREATED AND READ-BACK VERIFIED; CROSS-TAB TEST PENDING
 
 ## Objective
 
@@ -33,7 +33,7 @@ The following files are being established under `research/ontology-investigation
 - Current checkpoint.
 - Ontology dossier template.
 
-The repository write/read-back state must be completed and recorded before claiming these files verified.
+All eight architecture files were created on the default branch and fetched back successfully. Their returned blob SHAs are recorded below.
 
 ## Research opening
 
@@ -45,17 +45,33 @@ The repository write/read-back state must be completed and recorded before claim
 
 **Relationship to CT:** Ontology investigation asks what the individual is; Coherence Transformation investigates how continuity may be organized through change. Coherence is not yet defined as a necessary or sufficient condition of numerical identity.
 
+## Read-back verification
+
+All eight files were fetched back from GitHub after creation. The connector returned the following blob SHAs:
+
+| File | Verified blob SHA |
+|---|---|
+| 00 Master Index | `a6caa2f1367348971dc9a402aaed8152390c3370` |
+| 01 Research Foundation | `950574663ea36f0d1a544143f2133a1b909bad05` |
+| 03 Comparative Matrix | `0b39fced93c156296f89ff2c88ef3121f8d95596` |
+| 04 TRACE Register | `53d1abd79e6db4c24e2b5df80118d0bf0a7bb0ee` |
+| 05 Verification Register | `fa9284f69690bd48ac3c21e140276dc9a968c726` |
+| 06 Recovery Contract | `7c5cec75d0a3fb6223d9652ae4ff2c96a4d13125` |
+| 07 Current Checkpoint (pre-audit revision) | `2788bc4362b47e0e4387cb076850da3354b5d4a6` |
+| 08 Dossier Template | `82bc01af2e303ebb4a367325ada00add90f31ffe` |
+
+The read-back returned the expected file lengths for all eight files. This verifies file creation and retrieval; the checkpoint and verification register are now being updated to record the audit. It does not yet verify fresh-tab recovery.
+
 ## Open items
 
-1. Complete GitHub writes for all architecture files.
-2. Fetch every created file back and compare its contents with the intended record; record blob SHAs.
-3. Add the investigation to the canonical LUNA recovery index, preserving its existing content and updating the active-work source map.
-4. Perform a fresh-tab recovery test. This cannot be claimed complete in the same tab merely because files are readable here.
-5. Begin the first substantive dossier only after continuity files are verified.
+1. Integrate this investigation into the canonical `LUNA_RECOVERY_INDEX.md`, preserving its existing content and recovery authorities.
+2. Fetch the updated checkpoint, verification register, and LUNA index back to verify the integration.
+3. Perform a fresh-tab recovery test. This cannot be claimed complete in the same tab merely because files are readable here.
+4. Begin the first substantive ontology dossier after the fresh-tab recovery test.
 
 ## Exact next action
 
-**Complete the repository write/read-back audit for all eight architecture files, then integrate the master index and current checkpoint into `LUNA_RECOVERY_INDEX.md` without disturbing its existing recovery authorities.**
+**Complete the LUNA recovery-index integration and read-back audit; then conduct a fresh-tab recovery test from the new master index and checkpoint.**
 
 ## Recovery limits
 
