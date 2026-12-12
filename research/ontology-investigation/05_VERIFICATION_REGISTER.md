@@ -19,7 +19,7 @@
 | ID | Item | Status | Basis / limitation |
 |---|---|---|---|
 | V-001 | User authorized continuity architecture and formal opening | USER-AUTHORIZED | Explicit authorization in current conversation, 2026-12-12 |
-| V-002 | Master index, foundation, matrix, TRACE, verification, recovery, checkpoint, and template files created | NOT-VERIFIED | To be updated after GitHub read-back |
+| V-002 | Eight continuity architecture files created and fetched back | SOURCE-VERIFIED | GitHub read-back completed 2026-12-12; blob SHAs recorded in the current checkpoint. The checkpoint and verification register are being updated to record the completed audit. |
 | V-003 | Cross-tab recovery works from a fresh conversational context | UNRESOLVED | Requires a separate recovery test in a fresh tab |
 | V-004 | Substance/organism/process/field are adequate exhaustive ontology categories | UNRESOLVED | Initial comparison taxonomy only; may be revised |
 | V-005 | IFD has a distinct ontology of personal identity | UNRESOLVED | No conclusion established |
@@ -40,4 +40,4 @@ A citation establishes source support for a statement, not necessarily the truth
 
 ## Current audit
 
-The repository write and read-back results must be entered after each file is fetched back. Cross-tab recovery must remain marked UNRESOLVED until performed in a genuinely fresh conversation.
+Eight architecture files were created and fetched back successfully on 2026-12-12. Their blob SHAs are recorded in the current checkpoint. This verifies persistence and retrieval through GitHub, not recovery in a fresh conversational tab. Cross-tab recovery remains UNRESOLVED until tested in a genuinely fresh conversation.
