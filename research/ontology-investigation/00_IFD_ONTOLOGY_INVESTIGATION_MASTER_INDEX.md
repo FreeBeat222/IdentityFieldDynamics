@@ -42,7 +42,7 @@ Related CT question: **How can you be you AND change?**
 
 ## Current research status
 
-- **Stage:** Investigation formally opened; eight-file continuity architecture established; fresh-tab recovery test passed in a separate conversational context on 2026-12-12. See Checkpoint 001 and Verification Register.
+- **Stage:** Active research; Substance Ontology Dossier 001 opened as a preliminary source-grounded dossier. Fresh-tab recovery test passed in a separate conversational context on 2026-12-12. See Checkpoint 001 and Verification Register.
 - **Ontology selection:** NONE. Substance, organism, process, field, and hybrid accounts are comparative candidates, not adopted IFD doctrine.
 - **CT relationship:** CT is a complementary investigation of continuity through transformation. It is not presumed to settle the ontology of the identity-bearing individual.
 - **IFD status:** IFD's own ontology and individuation criterion remain open questions.
@@ -72,7 +72,8 @@ Every ontology must address the same questions:
 - [Recovery Contract](06_RECOVERY_CONTRACT.md)
 - [Current Checkpoint](07_CURRENT_CHECKPOINT.md)
 - [Dossier Template](08_ONTOLOGY_DOSSIER_TEMPLATE.md)
-- Ontology dossiers: `02_DOSSIERS/` (to be populated as each dossier is researched)
+- [Substance Ontology Dossier 001](02_DOSSIERS/01_SUBSTANCE_ONTOLOGY.md) — preliminary, active research.
+- Additional ontology dossiers: `02_DOSSIERS/` (to be populated as each dossier is researched)
 
 ## Change control
 
