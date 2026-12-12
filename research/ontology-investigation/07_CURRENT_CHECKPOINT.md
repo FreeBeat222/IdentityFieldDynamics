@@ -1,8 +1,8 @@
 # IFD ONTOLOGY INVESTIGATION™ — Current Checkpoint 001
 
-**Document ID:** IFD-OI-007 | **Version:** 1.0  
+**Document ID:** IFD-OI-007 | **Version:** 1.1  
 **Checkpoint date:** 2026-12-12  
-**Status:** INITIAL OPENING CHECKPOINT — EIGHT FILES CREATED AND READ-BACK VERIFIED; CROSS-TAB TEST PENDING
+**Status:** INITIAL OPENING CHECKPOINT — EIGHT FILES CREATED AND READ-BACK VERIFIED; FRESH-TAB RECOVERY TEST PASSED
 
 ## Objective
 
@@ -10,20 +10,21 @@ Establish a durable, version-controlled continuity architecture and formally ope
 
 ## Last verified result
 
-The canonical LUNA recovery index was retrieved from GitHub during this conversation:
+The canonical LUNA recovery index was retrieved from GitHub in the opening conversation and retrieved again in this fresh conversational context:
 - Path: `LUNA_RECOVERY_INDEX.md`
 - URL: https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_RECOVERY_INDEX.md
-- Blob SHA returned by fetch: `5d1f57d6b9656e389608671ad4ef050ba7bc867b`
-- Its current recovery control, checkpoint schema, provenance firewall, and repository conventions were reviewed.
+- **Current blob SHA retrieved in this recovery:** `bf2cee50c6d05a606e3c71b7a58207c34244b897`
+- The current recovery control, checkpoint schema, provenance firewall, and active-workstream registration were reviewed.
 
-The Cathedral Foundational Enterprise Architecture was also retrieved:
+The Cathedral Foundational Enterprise Architecture was recorded in the opening-session audit:
 - Path: `docs/CATHEDRAL_FOUNDATIONAL_ENTERPRISE_ARCHITECTURE.md`
-- Blob SHA: `79b324b609cfba34fe6a8b115efa16ba6883af37`
+- Previously returned blob SHA: `79b324b609cfba34fe6a8b115efa16ba6883af37`
 - Relevant constraints: HOME-BASED, BOOTSTRAPPED, NECESSITY-DRIVEN CONSTRUCTION; **DESIGN FOR THE WHOLE. BUILD FOR THE NEED.**
+- This source was not re-fetched during the present recovery.
 
 ## Architecture deliverables
 
-The following files are being established under `research/ontology-investigation/`:
+The following eight files were created under `research/ontology-investigation/` and fetched back:
 - Master index.
 - Research foundation.
 - Comparative matrix.
@@ -32,8 +33,6 @@ The following files are being established under `research/ontology-investigation
 - Recovery contract.
 - Current checkpoint.
 - Ontology dossier template.
-
-All eight architecture files were created on the default branch and fetched back successfully. Their returned blob SHAs are recorded below.
 
 ## Research opening
 
@@ -45,46 +44,54 @@ All eight architecture files were created on the default branch and fetched back
 
 **Relationship to CT:** Ontology investigation asks what the individual is; Coherence Transformation investigates how continuity may be organized through change. Coherence is not yet defined as a necessary or sufficient condition of numerical identity.
 
-## Read-back verification
+## Architecture file blob SHAs
 
-All eight files were fetched back from GitHub after creation. The connector returned the following blob SHAs:
-
-| File | Verified blob SHA |
+| File | Blob SHA |
 |---|---|
 | 00 Master Index | `a6caa2f1367348971dc9a402aaed8152390c3370` |
 | 01 Research Foundation | `950574663ea36f0d1a544143f2133a1b909bad05` |
 | 03 Comparative Matrix | `0b39fced93c156296f89ff2c88ef3121f8d95596` |
 | 04 TRACE Register | `53d1abd79e6db4c24e2b5df80118d0bf0a7bb0ee` |
-| 05 Verification Register | `fa9284f69690bd48ac3c21e140276dc9a968c726` |
+| 05 Verification Register | `f523de7588b624d61259117cb3e0786a876be21a` |
 | 06 Recovery Contract | `7c5cec75d0a3fb6223d9652ae4ff2c96a4d13125` |
-| 07 Current Checkpoint (pre-audit revision) | `2788bc4362b47e0e4387cb076850da3354b5d4a6` |
+| 07 Current Checkpoint (this record, before this update) | `ede366b8d11c62d7c847e1d3f5c801e66ad77c29` |
 | 08 Dossier Template | `82bc01af2e303ebb4a367325ada00add90f31ffe` |
-
-The read-back returned the expected file lengths for all eight files. This verifies file creation and retrieval; the checkpoint and verification register are now being updated to record the audit. It does not yet verify fresh-tab recovery.
 
 ## LUNA recovery-index integration
 
-The canonical `LUNA_RECOVERY_INDEX.md` was updated without replacing its existing content. A dedicated active-workstream section now points to this investigation's master index, foundation, checkpoint, recovery contract, TRACE register, verification register, comparative matrix, and dossier template.
+The canonical `LUNA_RECOVERY_INDEX.md` was updated to register this investigation and its source files.
+- **Current blob SHA independently retrieved in this recovery:** `bf2cee50c6d05a606e3c71b7a58207c34244b897`.
+- The active-workstream section was present in the retrieved content.
+- An earlier SHA recorded in the opening-session checkpoint was superseded by this current source retrieval; use the SHA above as the current verified identity.
 
-- **Updated LUNA index blob SHA:** `bf2cee50c6d05a606e3c71b7a58207c34244b897`
-- **Read-back:** successful; the updated file was fetched from GitHub and the new active-workstream section was confirmed present.
-- **Checkpoint read-back before this update:** `6c5d21bf851171d3942c51e27483e1b6a94096c1`
-- **Verification register read-back:** `3c903b9d6544309161edd18d3096a038434ad6a6`
-- **Master index read-back:** `a6caa2f1367348971dc9a402aaed8152390c3370`
+## Fresh-tab recovery test — 2026-12-12
+
+This recovery was performed in a separate conversational context from the opening session. The following canonical GitHub records were retrieved and read in this conversation:
+- Master Index — `a6caa2f1367348971dc9a402aaed8152390c3370`.
+- Recovery Contract — `7c5cec75d0a3fb6223d9652ae4ff2c96a4d13125`.
+- Current Checkpoint, pre-update — `ede366b8d11c62d7c847e1d3f5c801e66ad77c29`.
+- Research Foundation — `950574663ea36f0d1a544143f2133a1b909bad05`.
+- Verification Register — `f523de7588b624d61259117cb3e0786a876be21a`.
+- Comparative Matrix — `0b39fced93c156296f89ff2c88ef3121f8d95596`.
+- TRACE Register — `53d1abd79e6db4c24e2b5df80118d0bf0a7bb0ee`.
+- Dossier Template — `82bc01af2e303ebb4a367325ada00add90f31ffe`.
+- LUNA Recovery Index — `bf2cee50c6d05a606e3c71b7a58207c34244b897`.
+
+The recovery correctly identified the investigation's purpose, candidate ontologies, unresolved CT relationship, and pending first substantive dossier. This satisfies the cross-tab test specified by the Recovery Contract. It verifies retrieval and orientation from this separate conversational context; it does not establish automatic continuity capture.
 
 ## Open items
 
-1. Update this checkpoint and the verification register to record the completed LUNA-index integration and its read-back SHA.
-2. Perform a fresh-tab recovery test. This cannot be claimed complete in the same tab merely because files are readable here.
-3. Begin the first substantive ontology dossier after the fresh-tab recovery test.
+1. **Completed:** Retrieve the canonical master index, recovery contract, checkpoint, and linked control records in a separate conversational context.
+2. Begin the first substantive ontology dossier.
+3. Continue to update TRACE, verification, comparative matrix, and checkpoint as substantive research proceeds.
 
 ## Exact next action
 
-**Finalize the checkpoint and verification ledger with the LUNA index read-back evidence; then conduct a fresh-tab recovery test from the new master index and checkpoint.**
+**Begin the first substantive comparative ontology dossier. Start with Substance Ontology: retrieve and examine primary philosophical sources, identify its strongest defensible account of the identity-bearing individual, individuation, and persistence, then test it against the shared transformation cases. Do not treat the dossier as a verdict or canonize an ontology.**
 
 ## Recovery limits
 
-- This checkpoint records what was actually retrieved in the current conversation and what remains pending.
+- Cross-tab recovery passed for this investigation's GitHub continuity architecture.
+- Automatic continuity capture remains a separate, unimplemented system-level objective because an authorized live-conversation event source is unavailable.
 - No ontology dossier has yet been substantively researched.
-- No cross-tab recovery test has yet been performed.
 - No conclusion about the identity-bearing individual's ontology has been established.
