@@ -42,7 +42,7 @@ Related CT question: **How can you be you AND change?**
 
 ## Current research status
 
-- **Stage:** Investigation formally opened; architecture and initial checkpoint established.
+- **Stage:** Investigation formally opened; eight-file continuity architecture established; fresh-tab recovery test passed in a separate conversational context on 2026-12-12. See Checkpoint 001 and Verification Register.
 - **Ontology selection:** NONE. Substance, organism, process, field, and hybrid accounts are comparative candidates, not adopted IFD doctrine.
 - **CT relationship:** CT is a complementary investigation of continuity through transformation. It is not presumed to settle the ontology of the identity-bearing individual.
 - **IFD status:** IFD's own ontology and individuation criterion remain open questions.
