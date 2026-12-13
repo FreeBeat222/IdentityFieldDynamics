@@ -1,6 +1,6 @@
 # LUNA Automatic Continuity Capture — Engineering Specification v1.0
 
-**Status:** TARGET ARCHITECTURE APPROVED FOR ENGINEERING; NOT YET IMPLEMENTED.
+**Status:** PAUSED INDEFINITELY BY USER DECISION — 2026-12-13. Retained as historical target architecture; no active implementation is authorized while the required live-conversation event source is unavailable.
 **Purpose:** Preserve useful conversational continuity automatically without storing full conversations or allowing conversational debris into the active knowledge base.
 
 ## 1. Governing requirement
@@ -99,6 +99,8 @@ The system is operational only after it passes all of the following:
 - stores no full transcript in the continuity repository;
 - demonstrates repeatability across multiple fresh conversations.
 
-## 10. Current next action
+## 10. Disposition and resumption condition
 
-Identify a supported, permissioned source of live conversation events and prove it can deliver message content and stable conversation references to the capture pipeline. Until that source exists, report the system as **NOT IMPLEMENTED — AUTOMATIC CAPTURE BLOCKED BY MISSING EVENT SOURCE**.
+HARD SHARK™, as specified around automatic live-conversation capture, was paused indefinitely by Rick on 2026-12-13. This specification is retained as historical architecture and is not the active CHIMPBOT™ operating specification.
+
+Do not resume implementation merely because a possible event source is discovered. Resumption requires both (a) an authorized, supported source that demonstrably delivers message content and stable conversation references, and (b) Rick's renewed authorization to resume HARD SHARK. Until then, the architecture remains paused. CHIMPBOT continues as the in-house conversational continuity system using currently available capabilities; do not represent it as automatic capture or as having implemented this specification.
