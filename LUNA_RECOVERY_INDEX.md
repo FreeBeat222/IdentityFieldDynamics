@@ -109,17 +109,19 @@ For each active workstream, preserve only:
 
 Never infer a completed result from a plan, a confident description, or an attempted tool call.
 
-## Current continuity engineering state — 2026-12-11
+## CHIMPBOT™ — current operational identity and continuity controls — 2026-12-13
 
-- **Objective:** Replace manual checkpointing and transcript-like journals with automatic, decision-focused continuity capture.
-- **Canonical engineering specification:** [LUNA_AUTOMATIC_CONTINUITY_CAPTURE_SPEC_v1.0.md](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/LUNA_AUTOMATIC_CONTINUITY_CAPTURE_SPEC_v1.0.md).
-- **Status:** **NOT IMPLEMENTED — AUTOMATIC CAPTURE BLOCKED BY MISSING AUTHORIZED LIVE-CONVERSATION EVENT SOURCE.**
-- **Governing data:** explicit decisions, resolutions, corrections, material findings, and compact derived working-state summaries only. No full transcripts or conversational debris.
-- **Retired method:** manual `LUNA CHECKPOINT NOW` / event-triggered save commands. Do not ask Rick to use them.
-- **Exact next action:** identify a supported, permissioned conversation-event source that can deliver message content and stable conversation references to an automated capture pipeline. Then implement and test extraction, filtering, reconciliation, persistence, and read-back across fresh conversations.
-- **Recovery rule:** project summaries are derived views; the latest verified decision/resolution events govern current state. Reconcile before continuing.
-- **Historical recovery test results:** retained in `LUNA_RECOVERY_CONTRACT.md`; do not treat the October test log's next action as current.
-
+- **Authorized system name:** CHIMPBOT™.
+- **Operational identity:** CHIMPBOT™ — the in-house human–electronic intelligence collaboration system, currently expressed through an evolving conversational continuity capability.
+- **Operating principle:** Let the operational identity emerge from demonstrated capabilities. Record improvements as they become real. Do not build a large specification prematurely.
+- **User-authorized recovery triggers:**
+  - **RESTORE CHIMPBOT** — on a new conversational tab, retrieve this recovery index and the current CHIMPBOT operational record; verify the source versions; restore the relevant established context and current working state. Distinguish retrieved evidence from prior context and unresolved items.
+  - **INSTALL CHIMPBOT** — on a new conversation, retrieve this recovery index and the current CHIMPBOT operational record; establish CHIMPBOT's working identity, operating principles, recovery discipline, and current capability boundaries in that conversation. Do not imply that a software package or autonomous background service has been installed.
+- **Current continuity practice:** Use available conversation context, persistent records, source retrieval, reconciliation of decisions and corrections, and verified read-back to support continuity and efficient resumption. Capture durable improvements in canonical records when they become real and are verified.
+- **Capability boundary:** No authorized live-conversation event source is currently available to support automatic capture of every conversation. Do not claim autonomous background capture, independent self-modification, or complete conversation coverage.
+- **HARD SHARK™ disposition:** The larger HARD SHARK architecture, as specified around automatic live-conversation capture, is **PAUSED INDEFINITELY** at Rick's direction until an authorized live-conversation event source becomes available. Preserve its specifications and historical work; do not continue implementation or treat its former engineering next action as active.
+- **Governing discipline:** HARVEST FIRST. ABSTRACT SECOND. CANONIZE LAST. LOW CYCLES. HIGH RESULTS.
+- **Current next action:** Operate CHIMPBOT through demonstrated continuity work. Record concrete improvements and verified capability changes as they occur; do not invent a roadmap in advance.
 
 ## Latest session note — 2026-10-23
 
@@ -718,12 +720,15 @@ The 3.00 mm study remains the clean current comparison baseline, not a final sel
 - **Exact next action:** Continue Substance Ontology Dossier 001: close-read Aristotle's *Categories* Chapter 5 and *Metaphysics* Zeta 3, 7–9, 10–11, and 17; compare primary-substance and hylomorphic accounts; test individuation and persistence against the shared transformation cases. See Checkpoint 001. Fresh-tab recovery passed on 2026-12-12.
 
 
-## 2026-12-12 — CHIMPBOT™ concept captured
+## 2026-12-13 — CHIMPBOT™ operational identity authorized
 
-- **Record:** [CHIMPBOT™ — Human–Electronic Intelligence Collaboration Concept Record v0.1](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/CHIMPBOT_HUMAN_ELECTRONIC_INTELLIGENCE_COLLABORATION_CONCEPT_RECORD_v0.1.md)
-- **Path:** `research/CHIMPBOT_HUMAN_ELECTRONIC_INTELLIGENCE_COLLABORATION_CONCEPT_RECORD_v0.1.md`
-- **Document ID:** IFD-CONCEPT-CHIMPBOT-001.
-- **Status:** EMERGING CONCEPT — CAPTURED; NOT YET FORMALLY DEVELOPED OR CANONIZED.
-- **Scope:** Human–electronic intelligence collaboration; CHIMPBOT™ — “THE HUMAN SIDE OF AI”; BIOL + ELEC. The record preserves originating language, conceptual framing, provenance, boundaries, and open development questions.
-- **Verification:** Created and fetched back from GitHub on 2026-12-12. Blob SHA: `ea070e89d7514f27af6e65b27380039f3488a0f1`. Creation commit: `137ceb9c79153ea4b1a0f932f53a3ea56735607e`.
-- **Next action:** Review and develop intended identity and scope with Rick before treating CHIMPBOT as an adopted project, formal specification, or canonical IFD construct.
+- **Record:** [CHIMPBOT™ — Human–Electronic Intelligence Collaboration Concept and Operational Identity Record v0.2](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/CHIMPBOT_HUMAN_ELECTRONIC_INTELLIGENCE_COLLABORATION_CONCEPT_RECORD_v0.1.md)
+- **Path:** `research/CHIMPBOT_HUMAN_ELECTRONIC_INTELLIGENCE_COLLABORATION_CONCEPT_RECORD_v0.1.md`.
+- **Document ID:** IFD-CONCEPT-CHIMPBOT-001; current record revision v0.2.
+- **Status:** CHIMPBOT™ NAME AND IN-HOUSE CONVERSATIONAL CONTINUITY SYSTEM IDENTITY — AUTHORIZED BY RICK, 2026-12-13. Operational capabilities remain evidence-led and evolving.
+- **Scope:** CHIMPBOT remains the broader human–electronic intelligence collaboration identity (“THE HUMAN SIDE OF AI”). Its current in-house operational expression is conversational continuity.
+- **User-authorized recovery triggers:** RESTORE CHIMPBOT (new conversational tab); INSTALL CHIMPBOT (new conversation). See the operational record for exact procedures.
+- **Development rule:** Do not rush a large specification. Let operational identity emerge from demonstrated capabilities. Record improvements as they become real.
+- **HARD SHARK™:** The larger architecture as specified is paused indefinitely pending an authorized live-conversation event source. Its historical specifications are retained; its former implementation next action is inactive.
+- **Capability boundary:** The current in-house continuity practice uses available ChatGPT context, persistent records, retrieval, reconciliation, and read-back. It is not represented as an autonomous background capture service and does not automatically capture every conversation.
+- **Verification:** Updated from the prior concept record after explicit user authorization in the 2026-12-13 conversation. The current revision is intended to be fetched back and verified after commit.
