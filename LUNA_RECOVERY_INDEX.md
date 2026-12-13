@@ -722,8 +722,8 @@ The 3.00 mm study remains the clean current comparison baseline, not a final sel
 
 ## 2026-12-13 — CHIMPBOT™ operational identity authorized
 
-- **Record:** [CHIMPBOT™ — Human–Electronic Intelligence Collaboration Concept and Operational Identity Record v0.2](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/CHIMPBOT_HUMAN_ELECTRONIC_INTELLIGENCE_COLLABORATION_CONCEPT_RECORD_v0.1.md)
-- **Path:** `research/CHIMPBOT_HUMAN_ELECTRONIC_INTELLIGENCE_COLLABORATION_CONCEPT_RECORD_v0.1.md`.
+- **Record:** [CHIMPBOT™ — Human–Electronic Intelligence Collaboration Concept and Operational Identity Record v0.2](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/CHIMPBOT_HUMAN_ELECTRONIC_INTELLIGENCE_COLLABORATION_CONCEPT_RECORD_v0.2.md)
+- **Path:** `research/CHIMPBOT_HUMAN_ELECTRONIC_INTELLIGENCE_COLLABORATION_CONCEPT_RECORD_v0.2.md`.
 - **Document ID:** IFD-CONCEPT-CHIMPBOT-001; current record revision v0.2.
 - **Status:** CHIMPBOT™ NAME AND IN-HOUSE CONVERSATIONAL CONTINUITY SYSTEM IDENTITY — AUTHORIZED BY RICK, 2026-12-13. Operational capabilities remain evidence-led and evolving.
 - **Scope:** CHIMPBOT remains the broader human–electronic intelligence collaboration identity (“THE HUMAN SIDE OF AI”). Its current in-house operational expression is conversational continuity.
