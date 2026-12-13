@@ -1,10 +1,11 @@
 # CHIMPBOT™ — Human–Electronic Intelligence Collaboration Concept Record
 
 **Record ID:** IFD-CONCEPT-CHIMPBOT-001  
-**Version:** v0.1  
-**Captured:** 2026-12-12  
-**Status:** EMERGING CONCEPT — CAPTURED; NOT YET FORMALLY DEVELOPED OR CANONIZED  
-**Workstream:** HARD SHARK / IFD concept capture
+**Version:** v0.2  
+**Origin captured:** 2026-12-12  
+**Operational identity authorized:** 2026-12-13  
+**Status:** CHIMPBOT™ NAME AND IN-HOUSE CONVERSATIONAL CONTINUITY SYSTEM IDENTITY — AUTHORIZED; OPERATIONAL CAPABILITIES EVOLVE THROUGH DEMONSTRATION  
+**Workstream:** CHIMPBOT™ — Human–Electronic Intelligence Collaboration / Conversational Continuity
 
 ## 1. Originating recognition
 
@@ -16,7 +17,7 @@ The concept emerged in conversation on 2026-12-12 through the user's formulation
 
 The user characterized the positioning as **“A Bernay's level PR coup”** and identified its emergence as the work of the **Archi-Experiential Brain**.
 
-This record preserves the concept and its provenance. It does not claim trademark registration or legal clearance.
+This record preserves the originating concept and its provenance. On 2026-12-13, Rick explicitly authorized CHIMPBOT™ as the name of the in-house conversational continuity system. This record does not claim trademark registration or legal clearance.
 
 ## 2. Core concept
 
@@ -62,30 +63,57 @@ A candidate relationship is:
 
 Human and electronic contributions interact; consequences emerge; useful results may be retained as TRACE. This is a proposed conceptual connection to AIIST, not a new canonical definition or a claim that the CHIMPBOT concept exhausts AIIST.
 
-## 6. Scope and boundaries
+## 6. Authorized operational identity and scope
 
-- CHIMPBOT is an emerging concept, not yet a formally approved IFD project, product specification, or implemented system.
+- **CHIMPBOT™** is the authorized name of the in-house human–electronic intelligence collaboration system.
+- Its current operational expression is a conversational continuity system: using available conversation context, persistent records, retrieval, decision/correction reconciliation, and source read-back to support accurate recovery and resumption.
+- This authorization establishes the name and operating direction; it does not certify every capability or imply a completed software product.
+- The broader positioning remains **CHIMPBOT™ — THE HUMAN SIDE OF AI**. The BIOL + ELEC collaboration concept is retained as the umbrella identity.
+- **HARD SHARK™**, as specified around automatic live-conversation capture, is paused indefinitely until an authorized live-conversation event source becomes available. Its specifications and historical work are retained, not deleted.
+- The current continuity practice is not an autonomous background service, does not independently modify its underlying software, and does not automatically capture every conversation.
 - “THE HUMAN SIDE OF AI” is the central positioning phrase recorded from the originating conversation.
 - BIOL and ELEC are working labels used in the conversation; their formal definitions and boundaries remain open for development.
 - The concept does not establish that an AI system possesses human experience, emotion, or biological intelligence.
 - The concept does not imply that human and electronic contributions are identical; complementarity is the point.
 - No trademark search, legal clearance, market validation, or product feasibility study is recorded here.
 
-## 7. Open development questions
+## 7. Recovery triggers and operating principles
 
-1. Is CHIMPBOT primarily a public-facing name, a collaboration philosophy, a product concept, or a combination?
-2. What principles govern agency, authorship, attribution, correction, and decision authority in the collaboration?
-3. Which capabilities belong to the human participant, which to the electronic system, and which arise only through interaction?
-4. How should useful synergistic outcomes be evaluated rather than merely celebrated?
-5. What makes a CHIMPBOT interaction meaningfully different from ordinary human use of an AI tool?
-6. What evidence would support claims about improved creativity, discovery, learning, or problem-solving?
+### RESTORE CHIMPBOT — new conversational tab
 
-## 8. Provenance and next action
+1. Retrieve the canonical recovery index and this CHIMPBOT record.
+2. Verify the source versions actually accessed; report retrieval failures or unavailable sources.
+3. Restore the relevant established context, active decisions, corrections, and current working state.
+4. Separate source-verified information from prior context, interpretation, and unresolved items.
+5. Resume from the latest verified state without restarting completed work unnecessarily.
+
+### INSTALL CHIMPBOT — new conversation
+
+1. Retrieve the canonical recovery index and this CHIMPBOT record.
+2. Establish CHIMPBOT's authorized identity, current operating principles, recovery discipline, and capability boundaries in the new conversation.
+3. Load only the project context relevant to the user's immediate work; retrieve project-specific source records before treating their contents as verified.
+4. Do not imply that a software package, autonomous agent, or background capture service has been installed.
+
+### Development discipline
+
+1. Record improvements as they become real and are verified.
+2. Let the operational identity emerge from demonstrated capabilities.
+3. Do not rush to build a large CHIMPBOT specification.
+
+Governing sequence: **HARVEST FIRST. ABSTRACT SECOND. CANONIZE LAST.**
+
+## 8. Open development questions
+
+The system's detailed architecture, capability inventory, evaluation criteria, and future integrations remain open. Develop them only when demonstrated work creates a concrete need. Preserve the distinction between human and electronic contributions, authorship, decision authority, correction, provenance, and evidence. Do not turn speculative capabilities into operational claims.
+
+## 9. Provenance and next action
 
 **Source:** Conversation dated 2026-12-12, in which the user introduced CHIMPBOT™ as “THE HUMAN SIDE OF AI,” described it as the combination of BIOL+ELEC, and characterized the positioning as a Bernays-level PR coup.
 
 **Capture rationale:** Preserve a significant emerging concept so that it remains retrievable beyond the originating conversation.
 
-**Next action:** Review and develop the concept's intended identity and scope with the user before promoting it to an adopted project, formal specification, or canonical IFD construct.
+**Authorization event:** On 2026-12-13, Rick explicitly authorized CHIMPBOT™ as the continuity system name and approved the three operating principles and two recovery triggers recorded above.
+
+**Next action:** Continue using CHIMPBOT's demonstrated continuity capabilities. Add verified improvements to this record as they become real; avoid speculative specification growth.
 
 **Governing research discipline:** HARVEST FIRST. ABSTRACT SECOND. CANONIZE LAST.
