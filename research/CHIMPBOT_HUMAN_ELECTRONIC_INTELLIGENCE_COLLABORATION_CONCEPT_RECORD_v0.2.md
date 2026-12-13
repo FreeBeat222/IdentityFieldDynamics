@@ -63,19 +63,32 @@ A candidate relationship is:
 
 Human and electronic contributions interact; consequences emerge; useful results may be retained as TRACE. This is a proposed conceptual connection to AIIST, not a new canonical definition or a claim that the CHIMPBOT concept exhausts AIIST.
 
-## 6. Authorized operational identity and scope
+## 6. Authorized operational identity and exclusive scope
 
-- **CHIMPBOT™** is the authorized name of the in-house human–electronic intelligence collaboration system.
-- Its current operational expression is a conversational continuity system: using available conversation context, persistent records, retrieval, decision/correction reconciliation, and source read-back to support accurate recovery and resumption.
-- This authorization establishes the name and operating direction; it does not certify every capability or imply a completed software product.
-- The broader positioning remains **CHIMPBOT™ — THE HUMAN SIDE OF AI**. The BIOL + ELEC collaboration concept is retained as the umbrella identity.
-- **HARD SHARK™**, as specified around automatic live-conversation capture, is paused indefinitely until an authorized live-conversation event source becomes available. Its specifications and historical work are retained, not deleted.
-- The current continuity practice is not an autonomous background service, does not independently modify its underlying software, and does not automatically capture every conversation.
-- “THE HUMAN SIDE OF AI” is the central positioning phrase recorded from the originating conversation.
-- BIOL and ELEC are working labels used in the conversation; their formal definitions and boundaries remain open for development.
-- The concept does not establish that an AI system possesses human experience, emotion, or biological intelligence.
-- The concept does not imply that human and electronic contributions are identical; complementarity is the point.
-- No trademark search, legal clearance, market validation, or product feasibility study is recorded here.
+**CHIMPBOT™ = CONVERSATIONAL TAB CONTINUITY. ONLY.**
+
+CHIMPBOT's one exclusive operational function is to preserve and restore conversational continuity when moving between ChatGPT conversational tabs.
+
+Within that boundary, CHIMPBOT may:
+- Recover relevant history from an originating conversational tab when continuing in a new tab.
+- Restore established context, user decisions, terminology, corrections, and the immediate working state needed to continue the conversation.
+- Distinguish source-verified historical records from prior context, reconstruction, interpretation, and unavailable information.
+- Support the two user-authorized entry procedures: **RESTORE CHIMPBOT** in a new conversational tab, and **INSTALL CHIMPBOT** in a new conversation.
+
+Explicit exclusions:
+- CHIMPBOT is **not** a continuity system for the IFD Project as a whole.
+- It is **not** the IFD CODEX, master knowledge archive, research archive, or project-wide record-retention system.
+- It is **not** a universal project-management, research-management, or institutional continuity architecture.
+- It does **not** automatically capture every conversation or operate as an autonomous background service.
+- It has no authority over, and does not replace, other IFD systems, project controls, or canonical records.
+
+The broader phrase **CHIMPBOT™ — THE HUMAN SIDE OF AI** and the BIOL + ELEC collaboration concept preserve the originating identity and positioning; they do not enlarge CHIMPBOT's authorized operational function beyond conversational-tab continuity.
+
+The IFD CODEX may identify CHIMPBOT and point to this record, but any such reference must preserve this exclusive scope. It must not absorb CHIMPBOT into a project-wide continuity architecture or assign it broader responsibilities.
+
+**HARD SHARK™** is separate from CHIMPBOT. The larger architecture as specified around automatic live-conversation capture remains paused indefinitely until an authorized live-conversation event source becomes available. Its specifications and historical work are retained, not deleted.
+
+This authorization establishes the name and operating direction; it does not certify every capability or imply a completed software product. “THE HUMAN SIDE OF AI” is the central positioning phrase recorded from the originating conversation. BIOL and ELEC remain working labels whose formal definitions and boundaries are open for development. The concept does not establish that an AI system possesses human experience, emotion, or biological intelligence, nor that human and electronic contributions are identical. No trademark search, legal clearance, market validation, or product feasibility study is recorded here.
 
 ## 7. Recovery triggers and operating principles
 
@@ -114,6 +127,6 @@ The system's detailed architecture, capability inventory, evaluation criteria, a
 
 **Authorization event:** On 2026-12-13, Rick explicitly authorized CHIMPBOT™ as the continuity system name and approved the three operating principles and two recovery triggers recorded above.
 
-**Next action:** Continue using CHIMPBOT's demonstrated continuity capabilities. Add verified improvements to this record as they become real; avoid speculative specification growth.
+**Next action:** Continue demonstrating and recording improvements to conversational-tab continuity only. Preserve the exclusive scope stated in §6; do not expand CHIMPBOT into project-wide continuity. Add verified improvements as they become real; avoid speculative specification growth.
 
 **Governing research discipline:** HARVEST FIRST. ABSTRACT SECOND. CANONIZE LAST.
