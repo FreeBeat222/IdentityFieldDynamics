@@ -62,3 +62,67 @@ test("accepts the existing SMTP_PASS environment variable", () => {
     user: "sender@example.com", pass: "secret"
   });
 });
+
+test("uses the GoDaddy Node.js Hosting email gateway without SMTP credentials", async () => {
+  let request;
+  const transport = createMailTransport({
+    env: { EMAIL_TRANSPORT: "godaddy-gateway" },
+    fetchImpl: async (url, options) => {
+      request = { url, options };
+      return { ok: true, status: 200, json: async () => ({ success: true, messageId: "gateway-123" }) };
+    }
+  });
+  const result = await transport.sendMail({
+    to: "participant@example.com",
+    subject: "Verify account",
+    text: "Verification link",
+    html: "<p>Verification link</p>"
+  });
+  assert.equal(request.url, "http://127.0.0.1:2525/api/email/send");
+  assert.deepEqual(JSON.parse(request.options.body), {
+    to: ["participant@example.com"],
+    subject: "Verify account",
+    text: "Verification link",
+    html: "<p>Verification link</p>"
+  });
+  assert.equal(result.messageId, "gateway-123");
+});
+
+test("includes sender and reply-to fields when provided to the gateway", async () => {
+  let payload;
+  const transport = createMailTransport({
+    env: { GODADDY_EMAIL_GATEWAY: "true" },
+    fetchImpl: async (_url, options) => {
+      payload = JSON.parse(options.body);
+      return { ok: true, status: 200, json: async () => ({ success: true }) };
+    }
+  });
+  await transport.sendMail({
+    from: "noreply@example.com",
+    to: ["one@example.com", "two@example.com"],
+    replyTo: "reply@example.com",
+    subject: "Subject",
+    text: "Text"
+  });
+  assert.deepEqual(payload, {
+    to: ["one@example.com", "two@example.com"],
+    subject: "Subject",
+    text: "Text",
+    html: undefined,
+    from: "noreply@example.com",
+    replyTo: "reply@example.com"
+  });
+});
+
+test("rejects unsuccessful GoDaddy gateway responses", async () => {
+  const transport = createMailTransport({
+    env: { EMAIL_TRANSPORT: "godaddy-gateway" },
+    fetchImpl: async () => ({
+      ok: false, status: 422, json: async () => ({ success: false, error: "invalid sender" })
+    })
+  });
+  await assert.rejects(
+    transport.sendMail({ to: "person@example.com", subject: "Test", text: "Test" }),
+    /invalid sender/
+  );
+});
