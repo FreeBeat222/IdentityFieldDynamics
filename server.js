@@ -231,6 +231,29 @@ app.post("/api/confessional/register", sameOrigin, async (req, res) => {
     res.status(503).json({ error: "Registration could not be completed. Please try again later." });
   }
 });
+app.post("/api/confessional/resend-verification", sameOrigin, async (req, res) => {
+  const ip = req.ip || req.socket.remoteAddress || "unknown";
+  if (!rateLimit("resend-verification:" + ip, 5, 60 * 60 * 1000)) return res.status(429).json({ error: "Verification requests are temporarily limited. Try again later." });
+  const sender = process.env.CONFESSIONAL_EMAIL_FROM || process.env.SMTP_FROM;
+  if (!sender) return res.status(503).json({ error: "Verification email is not configured on the server." });
+  try {
+    const pending = await confessionalAuth.resendVerification(authInput(req).email);
+    if (pending) {
+      const baseUrl = (process.env.CONFESSIONAL_PUBLIC_URL || "https://identityfielddynamics.com").replace(/\/+$/, "");
+      const verifyUrl = baseUrl + "/confessional?verify=" + encodeURIComponent(pending.verificationToken);
+      await mailTransport().sendMail({
+        from: sender, to: pending.email, subject: "THE CONFESSIONAL · Verify your email",
+        text: "Verify your participant account: " + verifyUrl,
+        html: "<p>Confirm your email address to activate your THE CONFESSIONAL participant account.</p><p><a href=\"" + verifyUrl.replace(/&/g, "&amp;").replace(/\"/g, "&quot;") + "\">Verify email address</a></p><p>This link expires in 24 hours.</p>"
+      });
+    }
+    res.set("Cache-Control", "no-store").status(202).json({ ok: true, message: "If the address belongs to a pending account, a verification link has been sent." });
+  } catch (error) {
+    if (error instanceof TypeError) return res.status(400).json({ error: error.message });
+    console.error("Confessional verification resend failed:", error);
+    res.status(503).json({ error: "A verification email could not be sent. Please try again later." });
+  }
+});
 app.post("/api/confessional/verify", sameOrigin, async (req, res) => {
   const token = authInput(req).token;
   try {
