@@ -2,7 +2,7 @@ const express = require("express");
 const mysql = require("mysql2/promise");
 const { createDatabase } = require("./lib/database");
 const { createConfessionalRepository } = require("./lib/confessional-repository");
-const { createMailTransport } = require("./lib/confessional-mailer");
+const { createMailTransport, isGoDaddyGatewayEnabled } = require("./lib/confessional-mailer");
 
 const app = express();
 const port = process.env.PORT || 3000;
@@ -225,7 +225,7 @@ app.post("/api/confessional/register", sameOrigin, async (req, res) => {
   if (!rateLimit("register:" + ip, 5, 60 * 60 * 1000)) return res.status(429).json({ error: "Registration attempts are temporarily limited. Try again later." });
   const sender = process.env.CONFESSIONAL_EMAIL_FROM || process.env.SMTP_FROM;
   const baseUrl = (process.env.CONFESSIONAL_PUBLIC_URL || "https://identityfielddynamics.com").replace(/\/+$/, "");
-  if (!sender) return res.status(503).json({ error: "Registration is not open yet: participant verification email is not configured." });
+  if (!sender && !isGoDaddyGatewayEnabled(process.env)) return res.status(503).json({ error: "Registration is not open yet: participant verification email is not configured." });
   const body = authInput(req);
   try {
     const created = await confessionalAuth.register({ email: body.email, password: body.password, displayName: body.displayName });
@@ -244,7 +244,7 @@ app.post("/api/confessional/resend-verification", sameOrigin, async (req, res) =
   const ip = req.ip || req.socket.remoteAddress || "unknown";
   if (!rateLimit("resend-verification:" + ip, 5, 60 * 60 * 1000)) return res.status(429).json({ error: "Verification requests are temporarily limited. Try again later." });
   const sender = process.env.CONFESSIONAL_EMAIL_FROM || process.env.SMTP_FROM;
-  if (!sender) return res.status(503).json({ error: "Verification email is not configured on the server." });
+  if (!sender && !isGoDaddyGatewayEnabled(process.env)) return res.status(503).json({ error: "Verification email is not configured on the server." });
   try {
     const pending = await confessionalAuth.resendVerification(authInput(req).email);
     if (pending) {
