@@ -15,12 +15,12 @@ const page = fs.readFileSync("public/homepage-cathedral.html", "utf8");
 app.use(express.json({ limit: "2mb" }));
 app.use(express.urlencoded({ extended: false }));
 
-// Normalize the public Codex and OBSERVOR routes before static-file handling.
-// The slashless /codex and /observor paths otherwise collide with extensionless
-// files in /public and can bypass the page routes and canonical metadata layer.
+// Normalize the public Codex route before static-file handling.
+// The slashless /codex path otherwise collides with its extensionless file in
+// /public and can bypass the page route and canonical metadata layer.
 app.use((req, res, next) => {
-  if (req.path === "/codex" || req.path === "/observor") {
-    return res.redirect(301, req.path + "/");
+  if (req.path === "/codex") {
+    return res.redirect(301, "/codex/");
   }
   next();
 });
@@ -138,7 +138,7 @@ const dbConfig = () => ({
 
 // Keep the existing IFD/research-intake database connection unchanged.
 // THE CONFESSIONAL uses its own database and credentials so its schema can be
-// isolated from the existing OBSERVOR/research database.
+// isolated from the existing IFD/research-intake database.
 const database = createDatabase({
   mysql,
   config: dbConfig(),
@@ -567,7 +567,6 @@ app.get("/discipline", (_req,res)=>res.type("html").send(deepPage("The Disciplin
 app.get("/framework", (_req,res)=>res.redirect(301,"/current-ifd-formulation.html"));
 app.get("/research", (_req,res)=>res.type("html").send(deepPage("The Research Program","03 / Research",`<p>IFD moves from proposition to test through a deliberate chain: <strong>Operationalize → Observe → Perturb → Compare → Falsify → Revise.</strong></p><p>The deeper research layer will house H1–H8, preregistration, protocols, model comparisons, results, failures, revisions, and the evidentiary status of individual claims.</p><p>Research artifacts will remain linked to their provenance so that the history of a claim is visible rather than rewritten after the fact.</p>`)));
 app.get("/lab", (_req,res)=>res.type("html").send(deepPage("The LAB","03A / Active Experimental Chamber",`<p><strong>Do something before you read what it means.</strong> The first LAB prototype is deliberately small: a sequence appears, you choose what comes next, and the system records the choice. There is no canonical score and no correct answer being assigned to you.</p><div class="panel"><div class="k">LAB 001 · Pattern &amp; Prediction</div><h2>What do you expect next?</h2><p>Observe the sequence. Choose the symbol that you think follows the rule you noticed.</p><div id="lab-seq" style="font-size:clamp(34px,7vw,64px);letter-spacing:.22em;margin:28px 0;color:#f3da8c;font-family:ui-monospace,SFMono-Regular,Menlo,monospace">B B A A</div><div style="display:flex;gap:14px;flex-wrap:wrap"><button class="button" onclick="choose('A')">A</button><button class="button" onclick="choose('B')">B</button></div><p id="lab-msg" style="min-height:32px;margin-top:24px"></p></div><div class="panel"><div class="k">What was just observed?</div><p>You made an action under a simple, ambiguous pattern-recognition task. The prototype records the sequence shown, your response, and the time of the response. It does <em>not</em> turn that action into a validated identity score or infer a fixed set of identity dimensions.</p></div><div class="panel"><div class="k">Why begin here?</div><p>The IFD research program is interested in what can be learned from behavior rather than merely what a person says about themselves. A tiny experiment lets us start with an observable action, then ask what information that action can legitimately support.</p></div><div class="panel"><div class="k">Research status</div><p>This is a public research prototype, not a validated psychological instrument. Its purpose is to develop the measurement architecture and expose the logic of the investigation.</p></div><script>const started=performance.now();function choose(choice){const elapsed=Math.round(performance.now()-started);document.getElementById('lab-msg').textContent='Recorded: '+choice+' · response time '+elapsed+' ms';document.querySelectorAll('.button').forEach(b=>b.disabled=true);}</script>`)));
-app.get("/observor", (_req,res)=>res.type("html").sendFile(require("path").join(__dirname,"public","observor")));
 app.get("/codex", (_req,res)=>res.type("html").send(deepPage("The Codex","04 / Canonical Knowledge Architecture",`<p>The Codex is the canonical knowledge architecture of IFD: definitions, notation, claims, constructs, variables, equations, experiments, evidence status, and historical provenance.</p><p>It is intended to make the evolving discipline inspectable without pretending that unfinished material is already canonical.</p>`)));
 app.get("/confessional", (_req,res)=>res.sendFile(require("path").join(__dirname,"public","confessional.html")));
 app.get("/about", (_req,res)=>res.type("html").send(deepPage("About Us","ABOUT US / The research behind the discipline",`<p><strong>Identity Field Dynamics is the discipline. Identity Research is the work.</strong></p><div class="panel"><div class="k">The Identity Researcher</div><h2 style="font-size:38px">What is an Identity Researcher?</h2><p>An Identity Researcher investigates identity as a phenomenon.</p><p>Rather than beginning with an assumption about what identity must be, an Identity Researcher asks what identity is, how it forms, how it persists, how it changes, and what can actually be observed about its dynamics.</p><p><strong>The mission of the researcher is to investigate the nature, structure, dynamics, and observability of identity—and to discover what is actually true about it.</strong></p><div class="cta"><a class="button primary" href="/about/identity-researcher">Read The Identity Researcher</a></div></div><div class="panel"><div class="k">The IFD Mission</div><h2 style="font-size:38px">What does Identity Field Dynamics exist to do?</h2><p>Identity Field Dynamics exists to investigate the nature, structure, dynamics, and observability of identity—and to develop the theoretical and empirical means necessary to determine what is actually true about it.</p><p><strong>IFD must be capable of being wrong.</strong></p><p>The work moves forward either way.</p><div class="cta"><a class="button primary" href="/about/mission">Read The IFD Mission</a></div></div><div class="panel"><div class="k">Orientation</div><p>The researcher serves the research. The research serves the discovery of what is true.</p></div>`)));
