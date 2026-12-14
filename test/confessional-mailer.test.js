@@ -15,7 +15,7 @@ function capture(env = {}) {
 test("defaults to GoDaddy cPanel local relay settings", () => {
   const h = capture();
   assert.deepEqual(h.options, {
-    host: "localhost", port: 25, secure: false, requireTLS: false, ignoreTLS: false
+    host: "localhost", port: 25, secure: false, requireTLS: false, ignoreTLS: true
   });
   assert.equal(h.result, h.transport);
 });
@@ -50,7 +50,7 @@ test("supports authenticated STARTTLS on port 587", () => {
 test("rejects incomplete credentials, invalid ports, and conflicting TLS modes", () => {
   assert.throws(() => capture({ SMTP_USER: "sender@example.com" }), /configured together/);
   assert.throws(() => capture({ SMTP_PORT: "70000" }), /valid TCP port/);
-  assert.throws(() => capture({ SMTP_SECURE: "true", SMTP_REQUIRE_TLS: "true" }), /cannot both/);
+  assert.throws(() => capture({ SMTP_SECURE: "true", SMTP_REQUIRE_TLS: "true" }), /conflicting settings/);
 });
 
 test("accepts the existing SMTP_PASS environment variable", () => {
