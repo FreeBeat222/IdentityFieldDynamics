@@ -1,6 +1,7 @@
 const express = require("express");
 const mysql = require("mysql2/promise");
 const { createDatabase } = require("./lib/database");
+const { createConfessionalRepository } = require("./lib/confessional-repository");
 
 const app = express();
 const port = process.env.PORT || 3000;
@@ -41,6 +42,44 @@ app.get(/^\/research\/$/, (_req, res) => res.redirect(301, "/research"));
 app.get("/research", (_req, res) => res.sendFile(require("path").join(__dirname, "public", "research-deep.html")));
 // Serve the canonical extensionless Taxonomy of Identity URL.
 app.get("/taxonomy-of-identity", (_req, res) => res.sendFile(require("path").join(__dirname, "public", "taxonomy-of-identity.html")));
+// THE CONFESSIONAL: public reading routes. Posting remains unavailable until
+// participant authentication and session protections are implemented.
+const parseBoundedInteger = (value, fallback, minimum, maximum) => {
+  if (value === undefined) return fallback;
+  if (!/^\\d+$/.test(String(value))) return null;
+  const parsed = Number(value);
+  return Number.isSafeInteger(parsed) && parsed >= minimum && parsed <= maximum ? parsed : null;
+};
+app.get("/api/confessional/threads", async (req, res) => {
+  const limit = parseBoundedInteger(req.query.limit, 20, 1, 50);
+  const offset = parseBoundedInteger(req.query.offset, 0, 0, 1000000);
+  if (limit === null || offset === null) {
+    return res.status(400).json({ error: "limit must be 1–50 and offset must be 0–1000000." });
+  }
+  try {
+    const threads = await confessional.listThreads({ limit, offset });
+    res.set("Cache-Control", "no-store").json({ threads, limit, offset });
+  } catch (error) {
+    console.error("Confessional listing failed:", error);
+    res.status(503).json({ error: "The Confessional is temporarily unavailable." });
+  }
+});
+app.get("/api/confessional/threads/:id", async (req, res) => {
+  if (!/^[1-9]\\d*$/.test(req.params.id) || !Number.isSafeInteger(Number(req.params.id))) {
+    return res.status(400).json({ error: "A valid discussion ID is required." });
+  }
+  try {
+    const thread = await confessional.getThread(Number(req.params.id));
+    if (!thread) return res.status(404).json({ error: "Discussion not found." });
+    res.set("Cache-Control", "no-store").json({ thread });
+  } catch (error) {
+    console.error("Confessional discussion retrieval failed:", error);
+    res.status(503).json({ error: "The discussion is temporarily unavailable." });
+  }
+});
+app.get("/confessional", (_req, res) =>
+  res.sendFile(require("path").join(__dirname, "public", "confessional.html"))
+);
 app.use(express.static("public", { extensions: ["svg"] }));
 // Add consistent search and social metadata to server-rendered Cathedral pages.
 // Static HTML files keep their page-authored metadata; this middleware covers
@@ -100,6 +139,7 @@ const database = createDatabase({
   connectionLimit: Number(process.env.DB_CONNECTION_LIMIT || 10)
 });
 const withDb = database.withDb;
+const confessional = createConfessionalRepository({ withDb });
 
 const initDatabase = async () => {
   await withDb(connection => connection.query(`
