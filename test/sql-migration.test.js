@@ -41,7 +41,7 @@ test("stops immediately when a migration statement fails", async () => {
   assert.equal(calls.length, 2);
 });
 
-test("rejects invalid migration inputs", () => {
+test("rejects invalid migration inputs", async () => {
   assert.throws(() => splitSqlStatements(null), /must be a string/);
-  assert.throws(() => applySqlMigration({ sql: "SELECT 1;" }), /query function/);
+  await assert.rejects(applySqlMigration({ sql: "SELECT 1;" }), /query function/);
 });
