@@ -52,3 +52,13 @@ test("rejects incomplete credentials, invalid ports, and conflicting TLS modes",
   assert.throws(() => capture({ SMTP_PORT: "70000" }), /valid TCP port/);
   assert.throws(() => capture({ SMTP_SECURE: "true", SMTP_REQUIRE_TLS: "true" }), /cannot both/);
 });
+
+test("accepts the existing SMTP_PASS environment variable", () => {
+  const h = capture({
+    SMTP_USER: "sender@example.com",
+    SMTP_PASS: "secret"
+  });
+  assert.deepEqual(h.options.auth, {
+    user: "sender@example.com", pass: "secret"
+  });
+});
