@@ -177,7 +177,7 @@ function setSessionCookie(res, token) {
     "; Path=/api/confessional; HttpOnly; SameSite=Strict; Max-Age=" + Math.floor(SESSION_TTL_MS / 1000) + secure);
 }
 function clearSessionCookie(res) {
-  const secure = process.env.NODE_ENV === "production" ? "; Secure" : "";
+  const secure = process.env.NODE_ENV === "development" || process.env.NODE_ENV === "test" ? "" : "; Secure";
   res.setHeader("Set-Cookie", SESSION_COOKIE + "=; Path=/api/confessional; HttpOnly; SameSite=Strict; Max-Age=0" + secure);
 }
 function sameOrigin(req, res, next) {
