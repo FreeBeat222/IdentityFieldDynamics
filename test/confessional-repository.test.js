@@ -1,0 +1,104 @@
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const { createConfessionalRepository } = require("../lib/confessional-repository");
+
+function harness({ insertResult = { affectedRows: 1, insertId: 41 }, rows = [] } = {}) {
+  const calls = [];
+  const tx = { begun: 0, committed: 0, rolledBack: 0 };
+  const db = {
+    async execute(sql, params) {
+      calls.push({ sql, params });
+      if (/INSERT INTO confessional_threads/.test(sql) || /INSERT INTO confessional_replies/.test(sql)) {
+        return [insertResult];
+      }
+      if (/SELECT t\.thread_id/.test(sql)) return [rows];
+      if (/SELECT r\.reply_id/.test(sql)) return [[]];
+      return [{ affectedRows: 1 }];
+    },
+    async beginTransaction() { tx.begun += 1; },
+    async commit() { tx.committed += 1; },
+    async rollback() { tx.rolledBack += 1; }
+  };
+  return {
+    calls, tx,
+    repository: createConfessionalRepository({ withDb: callback => callback(db) })
+  };
+}
+
+test("lists only published public discussions with bounded cursor pagination", async () => {
+  const h = harness({ rows: [{ thread_id: 8, title: "A discussion" }] });
+  const rows = await h.repository.listThreads({ limit: 10, beforeThreadId: 20 });
+  assert.equal(rows.length, 1);
+  assert.match(h.calls[0].sql, /visibility = 'public' AND t\.status = 'published'/);
+  assert.match(h.calls[0].sql, /t\.thread_id < \?/);
+  assert.deepEqual(h.calls[0].params, [20, 10]);
+  await assert.rejects(h.repository.listThreads({ limit: 51 }), /between 1 and 50/);
+});
+
+test("returns a discussion with its published replies", async () => {
+  const h = harness({ rows: [{ thread_id: 7, title: "Question" }] });
+  const thread = await h.repository.getThread(7);
+  assert.equal(thread.thread_id, 7);
+  assert.deepEqual(thread.replies, []);
+  assert.equal(h.calls.length, 2);
+  assert.match(h.calls[1].sql, /r\.status = 'published'/);
+});
+
+test("creates a thread and records a separate TRACE event in one transaction", async () => {
+  const h = harness();
+  const result = await h.repository.createThread({
+    participantId: 3,
+    title: "  First encounter  ",
+    body: "  What happened?  "
+  });
+  assert.deepEqual(result, { threadId: 41 });
+  assert.equal(h.tx.begun, 1);
+  assert.equal(h.tx.committed, 1);
+  assert.equal(h.tx.rolledBack, 0);
+  assert.equal(h.calls.length, 2);
+  assert.match(h.calls[0].sql, /account_status = 'active'/);
+  assert.match(h.calls[1].sql, /thread\.created/);
+});
+
+test("rolls back a thread when its author is not an active participant", async () => {
+  const h = harness({ insertResult: { affectedRows: 0, insertId: 0 } });
+  await assert.rejects(
+    h.repository.createThread({ participantId: 3, title: "Test", body: "Body" }),
+    error => error.code === "PARTICIPANT_NOT_ACTIVE"
+  );
+  assert.equal(h.tx.rolledBack, 1);
+  assert.equal(h.tx.committed, 0);
+});
+
+test("creates a nested reply, updates its thread, and records TRACE", async () => {
+  const h = harness();
+  const result = await h.repository.createReply({
+    threadId: 12, participantId: 3, parentReplyId: 41, body: "A response"
+  });
+  assert.deepEqual(result, { replyId: 41 });
+  assert.equal(h.tx.committed, 1);
+  assert.equal(h.calls.length, 3);
+  assert.match(h.calls[0].sql, /parent\.thread_id = t\.thread_id/);
+  assert.match(h.calls[1].sql, /UPDATE confessional_threads/);
+  assert.match(h.calls[2].sql, /reply\.created/);
+});
+
+test("rolls back replies when the thread, parent, or account is unavailable", async () => {
+  const h = harness({ insertResult: { affectedRows: 0, insertId: 0 } });
+  await assert.rejects(
+    h.repository.createReply({ threadId: 12, participantId: 3, body: "Reply" }),
+    error => error.code === "REPLY_NOT_ALLOWED"
+  );
+  assert.equal(h.tx.rolledBack, 1);
+});
+
+test("rejects malformed identifiers and overlong discussion content", async () => {
+  const h = harness();
+  await assert.rejects(h.repository.getThread(0), /positive safe integer/);
+  await assert.rejects(h.repository.createThread({
+    participantId: 3, title: " ", body: "Body"
+  }), /title must contain/);
+  await assert.rejects(h.repository.createReply({
+    threadId: 1, participantId: 3, body: "x".repeat(20001)
+  }), /body must contain/);
+});
