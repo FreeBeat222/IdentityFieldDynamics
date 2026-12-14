@@ -103,3 +103,24 @@ CREATE TABLE IF NOT EXISTS ifd_trace_events (
     FOREIGN KEY (actor_participant_id) REFERENCES ifd_participants (participant_id)
     ON DELETE SET NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+ 
+-- Reports create a review queue; a report never automatically suppresses speech.
+CREATE TABLE IF NOT EXISTS confessional_reports (
+  report_id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  reporter_participant_id BIGINT UNSIGNED NOT NULL,
+  subject_type ENUM('thread', 'reply') NOT NULL,
+  subject_id BIGINT UNSIGNED NOT NULL,
+  reason ENUM('spam', 'threat', 'harassment', 'privacy', 'other') NOT NULL,
+  details VARCHAR(2000) NULL,
+  review_status ENUM('pending', 'reviewed', 'dismissed') NOT NULL DEFAULT 'pending',
+  created_at DATETIME(3) NOT NULL,
+  reviewed_at DATETIME(3) NULL,
+  PRIMARY KEY (report_id),
+  UNIQUE KEY uq_confessional_report_once (reporter_participant_id, subject_type, subject_id),
+  KEY ix_confessional_reports_review (review_status, created_at),
+  KEY ix_confessional_reports_subject (subject_type, subject_id),
+  CONSTRAINT fk_confessional_reports_reporter
+    FOREIGN KEY (reporter_participant_id) REFERENCES ifd_participants (participant_id)
+    ON DELETE RESTRICT
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
