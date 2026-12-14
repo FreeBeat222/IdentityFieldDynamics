@@ -2,6 +2,7 @@ const express = require("express");
 const mysql = require("mysql2/promise");
 const { createDatabase } = require("./lib/database");
 const { createConfessionalRepository } = require("./lib/confessional-repository");
+const { createMailTransport } = require("./lib/confessional-mailer");
 
 const app = express();
 const port = process.env.PORT || 3000;
@@ -217,7 +218,7 @@ function authInput(req) {
   return req.body && typeof req.body === "object" && !Array.isArray(req.body) ? req.body : {};
 }
 function mailTransport() {
-  return require("nodemailer").createTransport({ host: process.env.SMTP_HOST || "localhost", port: Number(process.env.SMTP_PORT || 25), secure: false, ignoreTLS: true });
+  return createMailTransport({ nodemailer: require("nodemailer") });
 }
 app.post("/api/confessional/register", sameOrigin, async (req, res) => {
   const ip = req.ip || req.socket.remoteAddress || "unknown";
