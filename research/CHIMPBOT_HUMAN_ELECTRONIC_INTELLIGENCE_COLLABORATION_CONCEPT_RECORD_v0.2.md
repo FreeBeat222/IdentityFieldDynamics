@@ -99,13 +99,15 @@ This authorization establishes the name and operating direction; it does not cer
 3. Restore the relevant established context, active decisions, corrections, and current working state.
 4. Separate source-verified information from prior context, interpretation, and unresolved items.
 5. Resume from the latest verified state without restarting completed work unnecessarily.
+6. Retrieve and apply the active CHIMPBOT Tool Exclusion Register before using tools.
 
 ### INSTALL CHIMPBOT — new conversation
 
 1. Retrieve the canonical recovery index and this CHIMPBOT record.
 2. Establish CHIMPBOT's authorized identity, current operating principles, recovery discipline, and capability boundaries in the new conversation.
 3. Load only the project context relevant to the user's immediate work; retrieve project-specific source records before treating their contents as verified.
-4. Do not imply that a software package, autonomous agent, or background capture service has been installed.
+4. Retrieve and apply the active CHIMPBOT Tool Exclusion Register before using tools.
+5. Do not imply that a software package, autonomous agent, or background capture service has been installed.
 
 ### Development discipline
 
@@ -115,11 +117,29 @@ This authorization establishes the name and operating direction; it does not cer
 
 Governing sequence: **HARVEST FIRST. ABSTRACT SECOND. CANONIZE LAST.**
 
-## 8. Open development questions
+## 8. User-authorized tool exclusion — TinyFish
+
+**STATUS: PERMANENTLY EXCLUDED UNLESS RICK EXPLICITLY REVISES THIS INSTRUCTION.**
+
+Rick's explicit instruction, issued in **“The Confessional (2)”** on 2026-12-13:
+
+> “Never again attempt to utilize TinyFish again.”
+
+CHIMPBOT and any assistant operating under its continuity instructions must **never invoke, attempt to invoke, or otherwise use TinyFish in any capacity**. This prohibition includes browser automation, interactive navigation, web search, page fetching, scraping, extraction, monitoring, login, form interaction, and every other TinyFish capability.
+
+Do not retry TinyFish after a failure, request wallet funding to enable it, or propose it as a fallback. Use other available methods where appropriate. If no permitted method can verify the requested information, state that verification is unavailable rather than using TinyFish.
+
+This is a standing user-authorized operational constraint across all future conversations and conversational tabs. It must be restored during both **INSTALL CHIMPBOT** and **RESTORE CHIMPBOT**. It applies regardless of task, urgency, or tool availability. Only Rick may explicitly revise or revoke it.
+
+**Canonical detail:** [CHIMPBOT™ — User-Authorized Tool Exclusion Register v1.0](CHIMPBOT_TOOL_EXCLUSION_REGISTER_v1.0.md)  
+**Path:** `research/CHIMPBOT_TOOL_EXCLUSION_REGISTER_v1.0.md`  
+**Record ID:** IFD-CHIMPBOT-TOOL-EXCLUSION-001.
+
+## 9. Open development questions
 
 The system's detailed architecture, capability inventory, evaluation criteria, and future integrations remain open. Develop them only when demonstrated work creates a concrete need. Preserve the distinction between human and electronic contributions, authorship, decision authority, correction, provenance, and evidence. Do not turn speculative capabilities into operational claims.
 
-## 9. Provenance and next action
+## 10. Provenance and next action
 
 **Source:** Conversation dated 2026-12-12, in which the user introduced CHIMPBOT™ as “THE HUMAN SIDE OF AI,” described it as the combination of BIOL+ELEC, and characterized the positioning as a Bernays-level PR coup.
 
@@ -127,6 +147,8 @@ The system's detailed architecture, capability inventory, evaluation criteria, a
 
 **Authorization event:** On 2026-12-13, Rick explicitly authorized CHIMPBOT™ as the continuity system name and approved the three operating principles and two recovery triggers recorded above.
 
-**Next action:** Continue demonstrating and recording improvements to conversational-tab continuity only. Preserve the exclusive scope stated in §6; do not expand CHIMPBOT into project-wide continuity. Add verified improvements as they become real; avoid speculative specification growth.
+**Additional authorization:** On 2026-12-13, in “The Confessional (2),” Rick explicitly prohibited any further use of TinyFish. The prohibition is recorded in §8 and in the linked Tool Exclusion Register.
+
+**Next action:** Continue demonstrating and recording improvements to conversational-tab continuity only. Preserve the exclusive scope stated in §6 and the standing tool exclusion in §8; do not expand CHIMPBOT into project-wide continuity. Add verified improvements as they become real; avoid speculative specification growth.
 
 **Governing research discipline:** HARVEST FIRST. ABSTRACT SECOND. CANONIZE LAST.
