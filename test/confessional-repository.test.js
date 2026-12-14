@@ -2,7 +2,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const { createConfessionalRepository } = require("../lib/confessional-repository");
 
-function harness({ insertResult = { affectedRows: 1, insertId: 41 }, rows = [] } = {}) {
+function harness({ insertResult = { affectedRows: 1, insertId: 41 }, rows = [], reportStatus = "pending" } = {}) {
   const calls = [];
   const tx = { begun: 0, committed: 0, rolledBack: 0 };
   const db = {
@@ -13,7 +13,7 @@ function harness({ insertResult = { affectedRows: 1, insertId: 41 }, rows = [] }
       }
       if (/SELECT r\.report_id/.test(sql)) return [[]];
       if (/SELECT participant_id FROM ifd_participant_roles/.test(sql)) return [[{ participant_id: 3 }]];
-      if (/SELECT report_id,subject_type,subject_id,review_status FROM confessional_reports/.test(sql)) return [[{ report_id: 19, subject_type: "thread", subject_id: 12, review_status: "pending" }]];
+      if (/SELECT report_id,subject_type,subject_id,review_status FROM confessional_reports/.test(sql)) return [[{ report_id: 19, subject_type: "thread", subject_id: 12, review_status: reportStatus }]];
       if (/SELECT t\.thread_id/.test(sql)) return [rows];
       if (/SELECT r\.reply_id/.test(sql)) return [[]];
       return [{ affectedRows: 1 }];
@@ -136,6 +136,16 @@ test("moderator review records audited hide action and updates report state tran
   assert.ok(h.calls.some(call => /moderation\.hide/.test(call.sql)));
   assert.equal(h.tx.committed, 1);
   assert.equal(h.tx.rolledBack, 0);
+});
+
+test("restores previously reviewed hidden content without reopening its report", async () => {
+  const h = harness({ reportStatus: "reviewed" });
+  const result = await h.repository.reviewReport({ moderatorId: 3, reportId: 19, decision: "restore" });
+  assert.equal(result.reportStatus, "reviewed");
+  assert.equal(result.contentStatus, "published");
+  assert.ok(h.calls.some(call => /UPDATE confessional_threads SET status=/.test(call.sql)));
+  assert.equal(h.calls.some(call => /UPDATE confessional_reports SET review_status=/.test(call.sql)), false);
+  assert.ok(h.calls.some(call => /moderation\\.restore/.test(call.sql)));
 });
 
 test("moderation rejects non-thread lock actions and invalid decisions", async () => {
