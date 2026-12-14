@@ -136,17 +136,45 @@ const dbConfig = () => ({
   password: process.env.DB_PASSWORD
 });
 
+// Keep the existing IFD/research-intake database connection unchanged.
+// THE CONFESSIONAL uses its own database and credentials so its schema can be
+// isolated from the existing OBSERVOR/research database.
 const database = createDatabase({
   mysql,
   config: dbConfig(),
   connectionLimit: Number(process.env.DB_CONNECTION_LIMIT || 10)
 });
 const withDb = database.withDb;
-const confessional = createConfessionalRepository({ withDb });
+
+const confessionalDbConfig = () => ({
+  host: process.env.CONFESSIONAL_DB_HOST || process.env.DB_HOST,
+  port: Number(process.env.CONFESSIONAL_DB_PORT || process.env.DB_PORT || 3306),
+  database: process.env.CONFESSIONAL_DB_NAME,
+  user: process.env.CONFESSIONAL_DB_USER,
+  password: process.env.CONFESSIONAL_DB_PASSWORD
+});
+const hasConfessionalDbConfig = () =>
+  Boolean(process.env.CONFESSIONAL_DB_NAME &&
+    process.env.CONFESSIONAL_DB_USER &&
+    process.env.CONFESSIONAL_DB_PASSWORD);
+const confessionalDatabase = hasConfessionalDbConfig()
+  ? createDatabase({
+      mysql,
+      config: confessionalDbConfig(),
+      connectionLimit: Number(process.env.CONFESSIONAL_DB_CONNECTION_LIMIT || 5)
+    })
+  : null;
+const confessionalWithDb = async callback => {
+  if (!confessionalDatabase) {
+    throw new Error("THE CONFESSIONAL database is not configured.");
+  }
+  return confessionalDatabase.withDb(callback);
+};
+const confessional = createConfessionalRepository({ withDb: confessionalWithDb });
 
 const { createConfessionalAuth, SESSION_TTL_MS } = require("./lib/confessional-auth");
 const crypto = require("node:crypto");
-const confessionalAuth = createConfessionalAuth({ withDb });
+const confessionalAuth = createConfessionalAuth({ withDb: confessionalWithDb });
 const SESSION_COOKIE = "ifd_confessional_session";
 const authRate = new Map();
 function rateLimit(key, max, windowMs) {
@@ -567,6 +595,7 @@ async function startServer() {
     server.close(async () => {
       try {
         await database.close();
+        if (confessionalDatabase) await confessionalDatabase.close();
         process.exit(0);
       } catch (err) {
         console.error("Database pool shutdown failed:", err);
@@ -581,5 +610,8 @@ async function startServer() {
 
 startServer().catch(err => {
   console.error("Hosted database initialization failed:", err);
-  database.close().finally(() => process.exit(1));
+  Promise.all([
+    database.close(),
+    confessionalDatabase ? confessionalDatabase.close() : Promise.resolve()
+  ]).finally(() => process.exit(1));
 });
