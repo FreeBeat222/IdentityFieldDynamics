@@ -1,5 +1,6 @@
 const express = require("express");
 const mysql = require("mysql2/promise");
+const { createDatabase } = require("./lib/database");
 
 const app = express();
 const port = process.env.PORT || 3000;
@@ -93,14 +94,12 @@ const dbConfig = () => ({
   password: process.env.DB_PASSWORD
 });
 
-const withDb = async fn => {
-  const connection = await mysql.createConnection(dbConfig());
-  try {
-    return await fn(connection);
-  } finally {
-    await connection.end();
-  }
-};
+const database = createDatabase({
+  mysql,
+  config: dbConfig(),
+  connectionLimit: Number(process.env.DB_CONNECTION_LIMIT || 10)
+});
+const withDb = database.withDb;
 
 const initDatabase = async () => {
   await withDb(connection => connection.query(`
@@ -255,9 +254,30 @@ app.get("/about/mission", (_req,res)=>res.type("html").send(deepPage("The IFD Mi
 <div class="panel"><div class="k">The mission in one sentence</div><p style="font-size:22px;color:#f3da8c"><strong>Humanity has been producing the TRACE. IFD seeks to discover what that TRACE reveals about Identity.</strong></p></div>`)));
 
 app.get("/", (_req, res) => res.type("html").send(page));
-initDatabase().then(()=>{
-  app.listen(port, () => console.log(`Identity Field Dynamics listening on port ${port}`));
-}).catch(err=>{
-  console.error("Hosted database initialization failed:",err);
-  process.exit(1);
+async function startServer() {
+  await initDatabase();
+  const server = app.listen(port, () => {
+    console.log(`Identity Field Dynamics listening on port ${port}`);
+  });
+
+  const shutdown = signal => {
+    console.log(`Received ${signal}; closing HTTP and database connections.`);
+    server.close(async () => {
+      try {
+        await database.close();
+        process.exit(0);
+      } catch (err) {
+        console.error("Database pool shutdown failed:", err);
+        process.exit(1);
+      }
+    });
+  };
+
+  process.once("SIGTERM", () => shutdown("SIGTERM"));
+  process.once("SIGINT", () => shutdown("SIGINT"));
+}
+
+startServer().catch(err => {
+  console.error("Hosted database initialization failed:", err);
+  database.close().finally(() => process.exit(1));
 });
