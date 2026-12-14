@@ -47,6 +47,7 @@ test("returns a discussion with its published replies", async () => {
   assert.equal(thread.thread_id, 7);
   assert.deepEqual(thread.replies, []);
   assert.equal(h.calls.length, 2);
+  assert.match(h.calls[0].sql, /t\.status/);
   assert.match(h.calls[1].sql, /r\.status = 'published'/);
 });
 
