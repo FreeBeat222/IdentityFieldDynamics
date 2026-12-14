@@ -148,11 +148,13 @@ const database = createDatabase({
   connectionLimit: Number(process.env.DB_CONNECTION_LIMIT || 10)
 });
 const withDb = database.withDb;
-const confessional = createConfessionalRepository({ withDb });
+// Explicit alias documents that Confessional persistence shares this exact pool.
+const confessionalWithDb = withDb;
+const confessional = createConfessionalRepository({ withDb: confessionalWithDb });
 
 const { createConfessionalAuth, SESSION_TTL_MS } = require("./lib/confessional-auth");
 const crypto = require("node:crypto");
-const confessionalAuth = createConfessionalAuth({ withDb });
+const confessionalAuth = createConfessionalAuth({ withDb: confessionalWithDb });
 const SESSION_COOKIE = "ifd_confessional_session";
 const authRate = new Map();
 function rateLimit(key, max, windowMs) {
