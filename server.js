@@ -152,6 +152,49 @@ const withDb = database.withDb;
 const confessionalWithDb = withDb;
 const confessional = createConfessionalRepository({ withDb: confessionalWithDb });
 
+// Non-sensitive operational probe: verifies the live application's actual DB
+// connection and the complete Confessional schema without exposing credentials,
+// hostnames, usernames, or SQL error messages.
+app.get("/api/confessional/health", async (_req, res) => {
+  const requiredTables = [
+    "ifd_participants",
+    "ifd_participant_roles",
+    "ifd_auth_sessions",
+    "ifd_email_tokens",
+    "confessional_threads",
+    "confessional_replies",
+    "ifd_trace_events",
+    "confessional_reports"
+  ];
+  try {
+    const result = await withDb(async db => {
+      await db.query("SELECT 1");
+      const [rows] = await db.execute(
+        "SELECT TABLE_NAME FROM information_schema.TABLES WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME IN (" +
+          requiredTables.map(() => "?").join(",") + ")",
+        requiredTables
+      );
+      const present = new Set(rows.map(row => row.TABLE_NAME));
+      return requiredTables.filter(table => !present.has(table));
+    });
+    const healthy = result.length === 0;
+    res.set("Cache-Control", "no-store").status(healthy ? 200 : 503).json({
+      database_connection: "ok",
+      confessional_schema: healthy ? "complete" : "incomplete",
+      missing_tables: result
+    });
+  } catch (error) {
+    const code = typeof error.code === "string" && /^[A-Z0-9_]+$/.test(error.code)
+      ? error.code : "DATABASE_PROBE_FAILED";
+    console.error("Confessional health probe failed:", code, error.message);
+    res.set("Cache-Control", "no-store").status(503).json({
+      database_connection: "failed",
+      error_code: code
+    });
+  }
+});
+
+
 const { createConfessionalAuth, SESSION_TTL_MS } = require("./lib/confessional-auth");
 const crypto = require("node:crypto");
 const confessionalAuth = createConfessionalAuth({ withDb: confessionalWithDb });
