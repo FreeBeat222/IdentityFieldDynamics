@@ -18,7 +18,7 @@ function harness() {
         return [[{ participant_id: 17, display_name: "Researcher", password_hash: harness.passwordHash, account_status: "active" }]];
       }
       if (/SELECT p\.participant_id,p\.display_name FROM ifd_auth_sessions/.test(sql)) {
-        return [[{ participant_id: 17, display_name: "Researcher" }]];
+        return [[{ participant_id: 17, display_name: "Researcher", is_moderator: 1 }]];
       }
       return [{ affectedRows: 1 }];
     },
@@ -92,7 +92,7 @@ test("authentication requires an active account and session tokens are hashed at
   const sessionInsert = h.calls.find(call => /INSERT INTO ifd_auth_sessions/.test(call.sql));
   assert.equal(sessionInsert.params[0], sha256(session.token));
   assert.notEqual(sessionInsert.params[0], session.token);
-  assert.deepEqual(await h.auth.getSession(session.token), { participant_id: 17, display_name: "Researcher" });
+  assert.deepEqual(await h.auth.getSession(session.token), { participant_id: 17, display_name: "Researcher", is_moderator: 1 });
   await h.auth.revokeSession(session.token);
   assert.ok(h.calls.some(call => /revoked_at=NOW/.test(call.sql)));
 });
