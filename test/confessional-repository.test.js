@@ -145,7 +145,7 @@ test("restores previously reviewed hidden content without reopening its report",
   assert.equal(result.contentStatus, "published");
   assert.ok(h.calls.some(call => /UPDATE confessional_threads SET status=/.test(call.sql)));
   assert.equal(h.calls.some(call => /UPDATE confessional_reports SET review_status=/.test(call.sql)), false);
-  assert.ok(h.calls.some(call => /moderation\\.restore/.test(call.sql)));
+  assert.ok(h.calls.some(call => call.sql.includes("moderation.restore")));
 });
 
 test("moderation rejects non-thread lock actions and invalid decisions", async () => {
