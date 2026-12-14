@@ -14,8 +14,8 @@ Set these variables in the hosted application environment:
 - `SMTP_HOST`: optional; defaults to the GoDaddy cPanel local relay
   `localhost`.
 - `SMTP_PORT`: optional; defaults to `25`.
-- `SMTP_USER` and `SMTP_PASSWORD`: optional SMTP credentials; set both or
-  neither.
+- `SMTP_USER` and `SMTP_PASS`: optional SMTP credentials; set both or
+  neither. `SMTP_PASSWORD` is also accepted as a password-variable alias.
 - `SMTP_SECURE`: set to `true` for implicit TLS (normally port `465`).
   It defaults to true when the port is 465.
 - `SMTP_REQUIRE_TLS`: set to `true` to require STARTTLS (normally port `587`).
