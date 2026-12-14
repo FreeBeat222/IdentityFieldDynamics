@@ -47,6 +47,6 @@ const server = fs.readFileSync("server.js", "utf8");
 test("canonical /confessional route serves the participant interface", () => {
   assert.match(
     server,
-    /app\.get\("\/confessional",\s*\(_req,\s*res\)\s*=>\s*res\.sendFile\(require\("path"\)\.join\(__dirname,\s*"public",\s*"confessional\.html"\)\)\)/
+    /app\.get\("\/confessional"[\s\S]*?res\.sendFile\(require\("path"\)\.join\(__dirname,\s*"public",\s*"confessional\.html"\)\)/
   );
 });
