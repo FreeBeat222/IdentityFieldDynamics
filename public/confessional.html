@@ -66,6 +66,11 @@ footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#
 <button class="action" type="submit">Create account</button>
 </form>
 </div>
+<form id="resend-form" class="principle">
+<label class="small" for="resend-email">Need another verification link? Email address</label>
+<input id="resend-email" name="email" type="email" autocomplete="email" required maxlength="320">
+<button class="action" type="submit">Resend verification</button>
+</form>
 <div id="signed-in" hidden class="principle"></div>
 <form id="spark-form" class="principle" hidden>
 <strong>ADD A SPARK</strong>
@@ -212,6 +217,14 @@ footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#
     try {
       const data = await request("/api/confessional/login", {email:form.get("email"),password:form.get("password")});
       showParticipant(data.participant);
+    } catch (error) { message(error.message); }
+  });
+  document.getElementById("resend-form").addEventListener("submit", async event => {
+    event.preventDefault();
+    const email = new FormData(event.currentTarget).get("email");
+    try {
+      const data = await request("/api/confessional/resend-verification", {email});
+      message(data.message);
     } catch (error) { message(error.message); }
   });
   document.getElementById("register-form").addEventListener("submit", async event => {
