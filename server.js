@@ -42,8 +42,8 @@ app.get(/^\/research\/$/, (_req, res) => res.redirect(301, "/research"));
 app.get("/research", (_req, res) => res.sendFile(require("path").join(__dirname, "public", "research-deep.html")));
 // Serve the canonical extensionless Taxonomy of Identity URL.
 app.get("/taxonomy-of-identity", (_req, res) => res.sendFile(require("path").join(__dirname, "public", "taxonomy-of-identity.html")));
-// THE CONFESSIONAL: public reading routes. Posting remains unavailable until
-// participant authentication and session protections are implemented.
+// THE CONFESSIONAL: public reading, participant contribution, and
+// moderator-only review routes share the same persistent discussion model.
 const parseBoundedInteger = (value, fallback, minimum, maximum) => {
   if (value === undefined) return fallback;
   if (!/^\d+$/.test(String(value))) return null;
