@@ -57,12 +57,12 @@ h2{font-size:24px;font-weight:400;margin:12px 0}
   }catch(error){identity.textContent=error.message;status.textContent="Moderator sign-in is required.";}
  }
  function actions(report){
-  if(report.review_status!=="pending")return "";
-  const buttons=[["review","Mark reviewed"],["dismiss","Dismiss report"]];
-  if(report.content_status==="published")buttons.push(["hide","Hide content"]);
-  if(report.subject_type==="thread"&&report.content_status==="published")buttons.push(["lock","Lock discussion"]);
-  if(report.content_status==="hidden")buttons.push(["restore","Restore content"]);
-  if(report.subject_type==="thread"&&report.content_status==="locked")buttons.push(["unlock","Unlock discussion"]);
+  if(!["pending","reviewed"].includes(report.review_status))return "";
+  const buttons=report.review_status==="pending"?[["review","Mark reviewed"],["dismiss","Dismiss report"]]:[];
+  if(report.review_status==="pending"&&report.content_status==="published")buttons.push(["hide","Hide content"]);
+  if(report.review_status==="pending"&&report.subject_type==="thread"&&report.content_status==="published")buttons.push(["lock","Lock discussion"]);
+  if(report.review_status==="reviewed"&&report.content_status==="hidden")buttons.push(["restore","Restore content"]);
+  if(report.review_status==="reviewed"&&report.subject_type==="thread"&&report.content_status==="locked")buttons.push(["unlock","Unlock discussion"]);
   return '<div class="actions">'+buttons.map(([decision,label])=>'<button type="button" data-report="'+esc(report.report_id)+'" data-decision="'+decision+'"'+(["hide","dismiss"].includes(decision)?' class="danger"':"")+'>'+label+'</button>').join("")+'</div>';
  }
  async function load(){
