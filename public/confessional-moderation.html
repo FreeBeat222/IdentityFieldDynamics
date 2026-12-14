@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#080808">
+<title>THE CONFESSIONAL · Moderation</title>
+<link rel="stylesheet" href="/copyright.css">
+<style>
+:root{color-scheme:dark;--bg:#080808;--ink:#eeeae1;--muted:#aaa49a;--gold:#d6b15a;--line:#34302a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,serif}
+main{width:min(1040px,calc(100% - 40px));margin:auto;padding:36px 0 100px}
+a{color:var(--gold);text-decoration:none}.eyebrow,.meta,.action,button,select{font:11px/1.5 system-ui,sans-serif;letter-spacing:.1em}
+h1{font-size:clamp(42px,8vw,76px);font-weight:400;line-height:.95;margin:18px 0}
+.intro,.muted{color:var(--muted);line-height:1.6}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:20px 0;border-bottom:1px solid var(--line)}
+button,select{background:#111;color:var(--gold);border:1px solid #74613a;padding:10px 13px;cursor:pointer}
+button:disabled{opacity:.5;cursor:wait}
+.card{padding:24px 0;border-bottom:1px solid var(--line)}
+.meta{color:#9d968a;text-transform:uppercase;letter-spacing:.08em}
+h2{font-size:24px;font-weight:400;margin:12px 0}
+.body{white-space:pre-wrap;line-height:1.7;color:#d5cfc5}
+.details{white-space:pre-wrap;padding:14px;background:#111;border-left:2px solid var(--gold);color:#c9c2b7}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+#status{padding:22px 0;color:var(--muted);font:13px system-ui}
+.danger{border-color:#8d5145;color:#e2a397}
+</style>
+</head>
+<body>
+<main>
+<a href="/confessional">← THE CONFESSIONAL</a>
+<div class="eyebrow" style="margin-top:48px">Participant Operations</div>
+<h1>MODERATION<br>REVIEW</h1>
+<p class="intro">Review reported conduct, preserve the record, and take proportionate action. A report is an allegation for review—not a verdict. Disagreement and unpopular ideas are not, by themselves, violations.</p>
+<div id="identity" class="details">Checking moderator authorization…</div>
+<div class="toolbar">
+<label for="filter">Queue</label>
+<select id="filter"><option value="pending">Pending</option><option value="reviewed">Reviewed</option><option value="dismissed">Dismissed</option><option value="all">All reports</option></select>
+<button id="refresh" type="button">Refresh queue</button>
+</div>
+<div id="reports"></div>
+<div id="status" role="status">Loading moderation queue…</div>
+</main>
+<script>
+(() => {
+ const identity=document.getElementById("identity"), reports=document.getElementById("reports"), status=document.getElementById("status"), filter=document.getElementById("filter");
+ const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+ const date=value=>{const d=new Date(value);return Number.isNaN(d.getTime())?"":d.toLocaleString();};
+ const api=async(url,options={})=>{const response=await fetch(url,{credentials:"same-origin",headers:{"Accept":"application/json","Content-Type":"application/json"},...options});const data=await response.json().catch(()=>({}));if(!response.ok)throw new Error(data.error||"Request failed.");return data;};
+ let authorized=false;
+ async function initialize(){
+  try{
+   const me=await api("/api/confessional/me");
+   if(Number(me.participant.is_moderator)!==1){identity.textContent="This account does not have moderator privileges.";status.textContent="Access denied.";return;}
+   authorized=true;identity.textContent="Authorized moderator: "+(me.participant.display_name||"");await load();
+  }catch(error){identity.textContent=error.message;status.textContent="Moderator sign-in is required.";}
+ }
+ function actions(report){
+  if(report.review_status!=="pending")return "";
+  const buttons=[["review","Mark reviewed"],["dismiss","Dismiss report"]];
+  if(report.content_status==="published")buttons.push(["hide","Hide content"]);
+  if(report.subject_type==="thread"&&report.content_status==="published")buttons.push(["lock","Lock discussion"]);
+  if(report.content_status==="hidden")buttons.push(["restore","Restore content"]);
+  if(report.subject_type==="thread"&&report.content_status==="locked")buttons.push(["unlock","Unlock discussion"]);
+  return '<div class="actions">'+buttons.map(([decision,label])=>'<button type="button" data-report="'+esc(report.report_id)+'" data-decision="'+decision+'"'+(["hide","dismiss"].includes(decision)?' class="danger"':"")+'>'+label+'</button>').join("")+'</div>';
+ }
+ async function load(){
+  if(!authorized)return;
+  reports.textContent="";status.textContent="Loading reports…";
+  try{
+   const data=await api("/api/confessional/moderation/reports?status="+encodeURIComponent(filter.value));
+   if(!data.reports.length){status.textContent="No reports in this queue.";return;}
+   data.reports.forEach(report=>{
+    const article=document.createElement("article");article.className="card";
+    article.innerHTML='<div class="meta">Report #'+esc(report.report_id)+' · '+esc(report.subject_type)+' #'+esc(report.subject_id)+' · '+esc(report.created_at?date(report.created_at):"")+'</div>'+
+     '<h2>'+esc(report.reason.toUpperCase())+' · '+esc(report.review_status.toUpperCase())+'</h2>'+
+     '<div class="meta">Reported by '+esc(report.reporter_name)+' · Content author '+esc(report.subject_author)+' · Current content status '+esc(report.content_status)+'</div>'+
+     (report.thread_title?'<h2>'+esc(report.thread_title)+'</h2>':"")+
+     '<p class="body">'+esc(report.subject_body)+'</p>'+
+     (report.details?'<div class="details"><strong>Reporter details</strong><br>'+esc(report.details)+'</div>':"")+
+     actions(report);
+    reports.appendChild(article);
+   });
+   status.textContent=data.reports.length+" report(s) shown.";
+  }catch(error){status.textContent=error.message;}
+ }
+ reports.addEventListener("click",async event=>{
+  const button=event.target.closest("[data-report][data-decision]");if(!button)return;
+  const decision=button.dataset.decision;
+  const confirmText=decision==="hide"?"Hide this content from the public conversation?":decision==="lock"?"Lock this discussion against new replies?":decision==="restore"?"Restore this content to the public conversation?":decision==="unlock"?"Unlock this discussion for replies?":"Record this report decision?";
+  if(!window.confirm(confirmText))return;
+  button.disabled=true;
+  try{await api("/api/confessional/moderation/reports/"+encodeURIComponent(button.dataset.report),{method:"POST",body:JSON.stringify({decision})});await load();}
+  catch(error){status.textContent=error.message;button.disabled=false;}
+ });
+ document.getElementById("refresh").addEventListener("click",load);
+ filter.addEventListener("change",load);
+ initialize();
+})();
+</script>
+</body>
+</html>
