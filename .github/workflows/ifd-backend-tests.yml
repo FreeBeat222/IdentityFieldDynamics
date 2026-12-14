@@ -48,6 +48,11 @@ jobs:
       DB_USER: root
       DB_PASSWORD: ci-root-password
       DB_NAME: ifd_confessional_test
+      CONFESSIONAL_DB_HOST: 127.0.0.1
+      CONFESSIONAL_DB_PORT: 3306
+      CONFESSIONAL_DB_USER: root
+      CONFESSIONAL_DB_PASSWORD: ci-root-password
+      CONFESSIONAL_DB_NAME: ifd_confessional_test
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
