@@ -11,6 +11,7 @@ function harness() {
       calls.push({ sql, params });
       if (/INSERT INTO ifd_participants/.test(sql)) return [{ insertId: 17, affectedRows: 1 }];
       if (/SELECT participant_id FROM ifd_email_tokens/.test(sql)) return [[{ participant_id: 17 }]];
+      if (/SELECT participant_id,email FROM ifd_participants/.test(sql)) return [[{ participant_id: 17, email: "Person@example.com" }]];
       if (/SELECT participant_id,display_name,password_hash,account_status/.test(sql)) {
         return [[{ participant_id: 17, display_name: "Researcher", password_hash: harness.passwordHash, account_status: "active" }]];
       }
