@@ -17,7 +17,7 @@ function harness() {
       if (/SELECT participant_id,display_name,password_hash,account_status/.test(sql)) {
         return [[{ participant_id: 17, display_name: "Researcher", password_hash: harness.passwordHash, account_status: "active" }]];
       }
-      if (/SELECT p\.participant_id,p\.display_name FROM ifd_auth_sessions/.test(sql)) {
+      if (/SELECT p\.participant_id,p\.display_name,EXISTS/.test(sql)) {
         return [[{ participant_id: 17, display_name: "Researcher", is_moderator: 1 }]];
       }
       return [{ affectedRows: 1 }];
