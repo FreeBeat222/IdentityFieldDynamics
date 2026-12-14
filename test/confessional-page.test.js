@@ -26,6 +26,9 @@ test("Confessional page exposes verified participation and contribution controls
   assert.match(page, /id="spark-form"/);
   assert.match(page, /data-reply-thread/);
   assert.match(page, /data-reply-to/);
+  assert.match(page, /data-report-type/);
+  assert.match(page, /resend-verification/);
+  assert.match(page, /\/api\/confessional\/reports/);
   assert.match(page, /\/api\/confessional\/register/);
   assert.match(page, /\/api\/confessional\/verify/);
   assert.match(page, /\/api\/confessional\/threads/);
