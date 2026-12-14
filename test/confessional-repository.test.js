@@ -95,6 +95,25 @@ test("rolls back replies when the thread, parent, or account is unavailable", as
   assert.equal(h.tx.rolledBack, 1);
 });
 
+test("records participant reports for review and writes TRACE without suppressing content", async () => {
+  const h = harness();
+  const result = await h.repository.createReport({
+    participantId: 3, subjectType: "thread", subjectId: 12,
+    reason: "harassment", details: "A report for review."
+  });
+  assert.ok(h.calls.some(call => /INSERT INTO confessional_reports/.test(call.sql)));
+  assert.ok(h.calls.some(call => /report\.created/.test(call.sql)));
+  assert.match(h.calls.find(call => /INSERT INTO confessional_reports/.test(call.sql)).sql, /review_status/);
+  assert.equal(h.tx.committed, 1);
+  assert.equal(h.tx.rolledBack, 0);
+  await assert.rejects(h.repository.createReport({
+    participantId: 3, subjectType: "other", subjectId: 12, reason: "spam"
+  }), /subjectType must be/);
+  await assert.rejects(h.repository.createReport({
+    participantId: 3, subjectType: "reply", subjectId: 12, reason: "invalid"
+  }), /valid report reason/);
+});
+
 test("rejects malformed identifiers and overlong discussion content", async () => {
   const h = harness();
   await assert.rejects(h.repository.getThread(0), /positive safe integer/);
