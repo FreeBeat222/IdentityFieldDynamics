@@ -33,7 +33,7 @@ header{padding:76px 0 36px;border-bottom:1px solid var(--line)}
 .reply{padding:14px 0;border-bottom:1px solid #25221d}
 .reply p{white-space:pre-wrap;color:#d0c9bd;font-size:15px;line-height:1.7;margin:8px 0}
 #more{display:block;margin:30px auto 0;padding:12px 20px;border:1px solid #71603a;background:transparent;color:var(--gold);font:11px system-ui;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
-input,textarea{display:block;width:100%;margin:7px 0 14px;padding:11px;background:#090909;border:1px solid #49402e;color:var(--ink);font:15px/1.5 system-ui}textarea{resize:vertical}.reply-action{margin-top:5px}
+input,textarea,select{display:block;width:100%;margin:7px 0 14px;padding:11px;background:#090909;border:1px solid #49402e;color:var(--ink);font:15px/1.5 system-ui}textarea{resize:vertical}.reply-action{margin-top:5px}
 #status{padding:24px 0;color:var(--muted);font:13px/1.6 system-ui}
 footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#777;font:10px system-ui;letter-spacing:.12em;text-transform:uppercase}
 @media(max-width:600px){.thread-head{display:block}.count{display:block;margin-top:10px}.replies{margin-left:4px;padding-left:14px}}
@@ -121,7 +121,7 @@ footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#
         article.innerHTML =
           '<div class="thread-head"><div><h3>'+escapeHtml(thread.title)+'</h3><div class="meta">SPARK #'+escapeHtml(thread.thread_id)+' · '+escapeHtml(thread.author_name)+' · '+escapeHtml(dateText(thread.created_at))+'</div></div><div class="count">'+Number(thread.reply_count || 0)+' replies</div></div>'+
           '<p class="thread-body">'+escapeHtml(thread.body)+'</p>'+
-          '<div class="actions"><button class="action" type="button" data-open="'+escapeHtml(thread.thread_id)+'">Open conversation</button><button class="action" type="button" data-reply-thread="'+escapeHtml(thread.thread_id)+'">Reply to SPARK</button></div>'+
+          '<div class="actions"><button class="action" type="button" data-open="'+escapeHtml(thread.thread_id)+'">Open conversation</button><button class="action" type="button" data-reply-thread="'+escapeHtml(thread.thread_id)+'">Reply to SPARK</button><button class="action" type="button" data-report-type="thread" data-report-id="'+escapeHtml(thread.thread_id)+'">Report</button></div>'+
           '<div class="replies" hidden></div>';
         feed.appendChild(article);
       });
@@ -166,7 +166,7 @@ footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#
           children.get(parent).push(reply);
         });
         const render = (parent,depth) => (children.get(parent)||[]).map(reply =>
-          '<div class="reply" data-reply-id="'+escapeHtml(reply.reply_id)+'" style="margin-left:'+Math.min(depth,5)*14+'px"><div class="meta">'+escapeHtml(reply.author_name)+' · '+escapeHtml(dateText(reply.created_at))+'</div><p>'+escapeHtml(reply.body)+'</p><button class="action reply-action" type="button" data-reply-to="'+escapeHtml(reply.reply_id)+'">Reply</button>'+render(Number(reply.reply_id),depth+1)+'</div>'
+          '<div class="reply" data-reply-id="'+escapeHtml(reply.reply_id)+'" style="margin-left:'+Math.min(depth,5)*14+'px"><div class="meta">'+escapeHtml(reply.author_name)+' · '+escapeHtml(dateText(reply.created_at))+'</div><p>'+escapeHtml(reply.body)+'</p><button class="action reply-action" type="button" data-reply-to="'+escapeHtml(reply.reply_id)+'">Reply</button> <button class="action reply-action" type="button" data-report-type="reply" data-report-id="'+escapeHtml(reply.reply_id)+'">Report</button>'+render(Number(reply.reply_id),depth+1)+'</div>'
         ).join("");
         panel.innerHTML = render(0,0) || '<p class="meta">Replies are available, but their thread structure could not be displayed.</p>';
       }
@@ -248,6 +248,30 @@ footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#
     if (event.target.id !== "logout-button") return;
     try { await request("/api/confessional/logout", {}); window.location.reload(); }
     catch (error) { message(error.message); }
+  });
+  document.getElementById("feed").addEventListener("click", event => {
+    const button = event.target.closest("[data-report-type]");
+    if (!button) return;
+    if (authForms.hidden === false) { message("Sign in with a verified participant account before reporting content."); return; }
+    const target = button.closest(".reply") || button.closest(".thread");
+    if (target.querySelector(":scope > .report-form")) return;
+    const form = document.createElement("form");
+    form.className = "principle report-form";
+    form.innerHTML = '<label class="small">Reason</label><select name="reason" required><option value="spam">Spam</option><option value="threat">Threat</option><option value="harassment">Harassment</option><option value="privacy">Privacy concern</option><option value="other">Other</option></select><label class="small">Details (optional)</label><textarea name="details" rows="2" maxlength="2000"></textarea><button class="action" type="submit">Submit report</button>';
+    target.appendChild(form);
+    form.addEventListener("submit", async submitEvent => {
+      submitEvent.preventDefault();
+      const values = new FormData(form);
+      try {
+        const result = await request("/api/confessional/reports", {
+          subjectType:button.dataset.reportType,
+          subjectId:Number(button.dataset.reportId),
+          reason:values.get("reason"),
+          details:values.get("details")
+        });
+        form.textContent = result.message || "Report recorded for review.";
+      } catch (error) { message(error.message); }
+    });
   });
   document.getElementById("feed").addEventListener("click", async event => {
     const button = event.target.closest("[data-reply-to], [data-reply-thread]");
