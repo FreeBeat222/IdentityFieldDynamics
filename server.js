@@ -167,21 +167,36 @@ app.get("/api/confessional/health", async (_req, res) => {
     "confessional_reports"
   ];
   try {
-    const result = await withDb(async db => {
+    const diagnostic = await withDb(async db => {
       await db.query("SELECT 1");
+      const [[identity]] = await db.execute(
+        "SELECT DATABASE() AS selected_database, " +
+          "SUBSTRING_INDEX(CURRENT_USER(), '@', 1) AS authenticated_user"
+      );
+      const [[tableCount]] = await db.execute(
+        "SELECT COUNT(*) AS visible_table_count FROM information_schema.TABLES WHERE TABLE_SCHEMA = DATABASE()"
+      );
       const [rows] = await db.execute(
         "SELECT TABLE_NAME FROM information_schema.TABLES WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME IN (" +
           requiredTables.map(() => "?").join(",") + ")",
         requiredTables
       );
       const present = new Set(rows.map(row => row.TABLE_NAME));
-      return requiredTables.filter(table => !present.has(table));
+      return {
+        missingTables: requiredTables.filter(table => !present.has(table)),
+        databaseNameMatchesConfig: Boolean(process.env.DB_NAME) && identity.selected_database === process.env.DB_NAME,
+        databaseUserMatchesConfig: Boolean(process.env.DB_USER) && identity.authenticated_user === process.env.DB_USER,
+        visibleTableCount: Number(tableCount.visible_table_count)
+      };
     });
-    const healthy = result.length === 0;
+    const healthy = diagnostic.missingTables.length === 0;
     res.set("Cache-Control", "no-store").status(healthy ? 200 : 503).json({
       database_connection: "ok",
+      database_name_matches_config: diagnostic.databaseNameMatchesConfig,
+      database_user_matches_config: diagnostic.databaseUserMatchesConfig,
+      visible_table_count: diagnostic.visibleTableCount,
       confessional_schema: healthy ? "complete" : "incomplete",
-      missing_tables: result
+      missing_tables: diagnostic.missingTables
     });
   } catch (error) {
     const code = typeof error.code === "string" && /^[A-Z0-9_]+$/.test(error.code)
