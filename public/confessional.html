@@ -116,7 +116,7 @@ footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#
         article.innerHTML =
           '<div class="thread-head"><div><h3>'+escapeHtml(thread.title)+'</h3><div class="meta">SPARK #'+escapeHtml(thread.thread_id)+' · '+escapeHtml(thread.author_name)+' · '+escapeHtml(dateText(thread.created_at))+'</div></div><div class="count">'+Number(thread.reply_count || 0)+' replies</div></div>'+
           '<p class="thread-body">'+escapeHtml(thread.body)+'</p>'+
-          '<div class="actions"><button class="action" type="button" data-open="'+escapeHtml(thread.thread_id)+'">Open conversation</button></div>'+
+          '<div class="actions"><button class="action" type="button" data-open="'+escapeHtml(thread.thread_id)+'">Open conversation</button><button class="action" type="button" data-reply-thread="'+escapeHtml(thread.thread_id)+'">Reply to SPARK</button></div>'+
           '<div class="replies" hidden></div>';
         feed.appendChild(article);
       });
@@ -237,21 +237,23 @@ footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#
     catch (error) { message(error.message); }
   });
   document.getElementById("feed").addEventListener("click", async event => {
-    const button = event.target.closest("[data-reply-to]");
+    const button = event.target.closest("[data-reply-to], [data-reply-thread]");
     if (!button) return;
     if (authForms.hidden === false) { message("Sign in with a verified participant account before replying."); return; }
-    const reply = button.closest(".reply");
-    if (reply.querySelector("form")) return;
+    const target = button.closest(".reply") || button.closest(".thread");
+    if (target.querySelector(":scope > form")) return;
     const form = document.createElement("form");
     form.className = "principle";
     form.innerHTML = '<label class="small">Your reply</label><textarea name="body" rows="3" maxlength="20000" required></textarea><button class="action" type="submit">Publish reply</button>';
-    reply.appendChild(form);
+    target.appendChild(form);
     form.addEventListener("submit", async submitEvent => {
       submitEvent.preventDefault();
       const body = new FormData(form).get("body");
       const threadId = button.closest(".thread").dataset.threadId;
+      const payload = { body };
+      if (button.dataset.replyTo) payload.parentReplyId = Number(button.dataset.replyTo);
       try {
-        await request("/api/confessional/threads/"+encodeURIComponent(threadId)+"/replies", {body,parentReplyId:Number(button.dataset.replyTo)});
+        await request("/api/confessional/threads/"+encodeURIComponent(threadId)+"/replies", payload);
         window.location.reload();
       } catch (error) { message(error.message); }
     });
