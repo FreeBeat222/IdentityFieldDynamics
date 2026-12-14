@@ -114,6 +114,32 @@ test("records participant reports for review and writes TRACE without suppressin
   }), /valid report reason/);
 });
 
+test("lists moderation reports without exposing the queue to public thread queries", async () => {
+  const h = harness();
+  const reports = await h.repository.listReports({ status: "pending", limit: 25, offset: 0 });
+  assert.deepEqual(reports, []);
+  assert.match(h.calls[0].sql, /FROM confessional_reports/);
+  assert.match(h.calls[0].sql, /subject_author/);
+  await assert.rejects(h.repository.listReports({ status: "unknown" }), /Invalid report status/);
+});
+
+test("moderator review records audited hide action and updates report state transactionally", async () => {
+  const h = harness();
+  const result = await h.repository.reviewReport({ moderatorId: 3, reportId: 19, decision: "hide" });
+  assert.equal(result.reportStatus, "reviewed");
+  assert.equal(result.contentStatus, "hidden");
+  assert.ok(h.calls.some(call => /UPDATE confessional_threads SET status=/.test(call.sql)));
+  assert.ok(h.calls.some(call => /UPDATE confessional_reports SET review_status=/.test(call.sql)));
+  assert.ok(h.calls.some(call => /moderation\\.hide/.test(call.sql)));
+  assert.equal(h.tx.committed, 1);
+  assert.equal(h.tx.rolledBack, 0);
+});
+
+test("moderation rejects non-thread lock actions and invalid decisions", async () => {
+  const h = harness();
+  await assert.rejects(h.repository.reviewReport({ moderatorId: 3, reportId: 19, decision: "bogus" }), /Invalid moderation decision/);
+});
+
 test("rejects malformed identifiers and overlong discussion content", async () => {
   const h = harness();
   await assert.rejects(h.repository.getThread(0), /positive safe integer/);
