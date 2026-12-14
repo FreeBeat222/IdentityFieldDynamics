@@ -5,6 +5,18 @@ This document describes the participant-authentication and contribution layer on
 
 ## Runtime configuration
 
+Select the email transport that matches the actual GoDaddy hosting product:
+
+- For **GoDaddy Node.js Hosting**, set `EMAIL_TRANSPORT=godaddy-gateway`.
+  The application posts transactional email to the platform-local gateway at
+  `http://127.0.0.1:2525/api/email/send`. SMTP host, port, username, and
+  password are not required. `GODADDY_EMAIL_GATEWAY=true` is an equivalent
+  switch; `GODADDY_EMAIL_GATEWAY_URL` can override the endpoint when needed.
+  The sender address is optional because the gateway supplies a default, but a
+  domain-matched sender is recommended for delivery reliability.
+- For **traditional GoDaddy Web Hosting (cPanel)**, leave the gateway switch
+  unset and use the SMTP settings below.
+
 Set these variables in the hosted application environment:
 
 - `CONFESSIONAL_PUBLIC_URL`: canonical public origin, normally
@@ -22,18 +34,18 @@ Set these variables in the hosted application environment:
 - `SMTP_IGNORE_TLS`: defaults to `true` for the local cPanel relay on port 25;
   set explicitly for other relays only when their provider requires TLS disabled.
 
-The default configuration matches GoDaddy Web Hosting (cPanel)'s documented
+The default SMTP configuration matches GoDaddy Web Hosting (cPanel)'s documented
 form-mail relay: `localhost:25`, no SMTP authentication, and TLS disabled.
 For a mailbox-authenticated cPanel connection, configure the exact outgoing host,
 port, username, and password supplied by cPanel; use port 465 with
 `SMTP_SECURE=true`, or port 587 with `SMTP_REQUIRE_TLS=true`. Credentials belong
 only in the hosted environment, never in source control.
 
-GoDaddy requires the sender address to be an address on a domain whose DNS you
-manage, and its cPanel relay documentation specifies the SPF include
-`include:secureserver.net`. Merge that value into the domain's existing SPF
-record rather than creating a second SPF record. The sender mailbox and SPF/DNS
-configuration must be verified before public registration is enabled.
+For the cPanel SMTP relay, GoDaddy requires the sender address to be an address
+on a domain whose DNS you manage, and its relay documentation specifies the SPF
+include `include:secureserver.net`. Merge that value into the domain's existing
+SPF record rather than creating a second SPF record. Verify sender and SPF/DNS
+configuration before enabling public registration.
 
 Registration is disabled when no sender address is configured. If delivery fails
 after account creation, the participant can request another verification email.
@@ -130,8 +142,9 @@ report grounds. A report is an allegation for review, not proof of a violation.
 - Rate limits are in-memory and reset when the process restarts. They are suitable
   only as a basic single-process guard; a multi-instance deployment needs shared
   rate-limit storage.
-- Email transport supports the cPanel local relay or configured authenticated
-  SMTP, but actual hosted delivery and inbox placement remain untested.
+- Email transport supports the cPanel SMTP relay, authenticated SMTP, and the
+  GoDaddy Node.js Hosting local email gateway. Actual hosted delivery and inbox
+  placement remain untested.
 - The migration has not been applied to production.
 - No live database, browser acceptance, or end-to-end email test has been run.
 - A moderator dashboard and moderator role are included; password-reset
