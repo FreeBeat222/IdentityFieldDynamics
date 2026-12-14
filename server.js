@@ -574,7 +574,6 @@ async function startServer() {
     server.close(async () => {
       try {
         await database.close();
-        if (confessionalDatabase) await confessionalDatabase.close();
         process.exit(0);
       } catch (err) {
         console.error("Database pool shutdown failed:", err);
@@ -591,6 +590,5 @@ startServer().catch(err => {
   console.error("Hosted database initialization failed:", err);
   Promise.all([
     database.close(),
-    confessionalDatabase ? confessionalDatabase.close() : Promise.resolve()
   ]).finally(() => process.exit(1));
 });
