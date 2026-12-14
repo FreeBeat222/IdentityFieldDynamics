@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>THE CONFESSIONAL · Identity Field Dynamics</title>
+<meta name="description" content="A public space for questions, disagreement, and open conversation in Identity Field Dynamics.">
+<link rel="canonical" href="https://identityfielddynamics.com/confessional">
+<link rel="stylesheet" href="/copyright.css">
+<style>
+:root{color-scheme:dark;--bg:#080808;--panel:#111;--ink:#eeeae1;--muted:#aaa49a;--gold:#d6b15a;--line:#34302a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,serif}
+.wrap{width:min(1040px,calc(100% - 40px));margin:auto;padding:28px 0 100px}
+.back,.eyebrow,.meta,.action,.small{font:10px/1.5 system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+a{color:var(--gold);text-decoration:none}.back{color:#c9b98f}
+header{padding:76px 0 36px;border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--gold)}h1{font-size:clamp(54px,10vw,104px);line-height:.88;letter-spacing:-.065em;font-weight:400;margin:22px 0}
+.intro{max-width:720px;color:#c3bdb3;font-size:19px;line-height:1.7}
+.principle{margin:30px 0 0;padding:18px 22px;border-left:2px solid var(--gold);background:#111;font-size:17px;line-height:1.6}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:28px 0 16px}
+.bar h2{font-size:25px;font-weight:400;margin:0}.sort{color:var(--muted);font:11px system-ui;letter-spacing:.08em}
+#feed{border-top:1px solid var(--line)}
+.thread{padding:26px 0 30px;border-bottom:1px solid var(--line)}
+.thread-head{display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+.thread h3{font-size:clamp(23px,4vw,34px);font-weight:400;line-height:1.15;margin:0 0 12px}
+.thread-body{white-space:pre-wrap;color:#d4cec3;font-size:17px;line-height:1.75;margin:12px 0}
+.meta{color:#918b81;letter-spacing:.09em}
+.count{white-space:nowrap;color:var(--gold);font:11px system-ui}
+.actions{display:flex;gap:18px;align-items:center;margin-top:16px}
+.action{background:none;border:0;border-bottom:1px solid #74613a;color:var(--gold);padding:5px 0;cursor:pointer}
+.replies{margin:20px 0 0 18px;padding-left:22px;border-left:1px solid #49402e}
+.reply{padding:14px 0;border-bottom:1px solid #25221d}
+.reply p{white-space:pre-wrap;color:#d0c9bd;font-size:15px;line-height:1.7;margin:8px 0}
+#more{display:block;margin:30px auto 0;padding:12px 20px;border:1px solid #71603a;background:transparent;color:var(--gold);font:11px system-ui;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+input,textarea,select{display:block;width:100%;margin:7px 0 14px;padding:11px;background:#090909;border:1px solid #49402e;color:var(--ink);font:15px/1.5 system-ui}textarea{resize:vertical}.reply-action{margin-top:5px}
+#status{padding:24px 0;color:var(--muted);font:13px/1.6 system-ui}
+footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#777;font:10px system-ui;letter-spacing:.12em;text-transform:uppercase}
+@media(max-width:600px){.thread-head{display:block}.count{display:block;margin-top:10px}.replies{margin-left:4px;padding-left:14px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<a class="back" href="/participate">← PARTICIPATE</a>
+<header>
+<div class="eyebrow">Discussion &amp; Question · IFD</div>
+<h1>THE<br>CONFESSIONAL</h1>
+<p class="intro">A place to put an idea into circulation. Ask a question. Challenge an answer. Disagree. Follow the conversation wherever it goes.</p>
+<div class="principle"><strong>Speak freely. Think openly. Disagree vigorously.</strong><br>Agreement is not a condition of participation. The conversation is allowed to develop its own character.</div>
+</header>
+<section id="participant-area" aria-labelledby="participant-title">
+<div class="bar"><h2 id="participant-title">Join the Conversation</h2><span class="sort">Verified participant account</span></div>
+<div id="participant-status" role="status" class="principle">Sign in to contribute, or create an account and verify your email address.</div>
+<div id="auth-forms" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px">
+<form id="login-form" class="principle">
+<strong>Sign in</strong>
+<label class="small" for="login-email">Email</label><input id="login-email" name="email" type="email" autocomplete="email" required maxlength="320">
+<label class="small" for="login-password">Password</label><input id="login-password" name="password" type="password" autocomplete="current-password" required>
+<button class="action" type="submit">Sign in</button>
+</form>
+<form id="register-form" class="principle">
+<strong>Create participant account</strong>
+<label class="small" for="register-name">Display name</label><input id="register-name" name="displayName" autocomplete="nickname" required maxlength="80">
+<label class="small" for="register-email">Email</label><input id="register-email" name="email" type="email" autocomplete="email" required maxlength="320">
+<label class="small" for="register-password">Password (12 characters minimum)</label><input id="register-password" name="password" type="password" autocomplete="new-password" required minlength="12" maxlength="256">
+<button class="action" type="submit">Create account</button>
+</form>
+</div>
+<form id="resend-form" class="principle">
+<label class="small" for="resend-email">Need another verification link? Email address</label>
+<input id="resend-email" name="email" type="email" autocomplete="email" required maxlength="320">
+<button class="action" type="submit">Resend verification</button>
+</form>
+<div id="signed-in" hidden class="principle"></div>
+<form id="spark-form" class="principle" hidden>
+<strong>ADD A SPARK</strong>
+<label class="small" for="spark-title">Conversation title</label><input id="spark-title" name="title" required maxlength="180">
+<label class="small" for="spark-body">Your opening thought</label><textarea id="spark-body" name="body" required maxlength="20000" rows="5"></textarea>
+<button class="action" type="submit">Publish SPARK</button>
+</form>
+</section>
+<section aria-labelledby="feed-title">
+<div class="bar"><h2 id="feed-title">The Conversation</h2><span class="sort">Most discussed first · All published history</span></div>
+<div id="feed" aria-live="polite"></div>
+<div id="status">Loading the conversation…</div>
+<button id="more" type="button" hidden>Load more history</button>
+</section>
+<footer>Identity Field Dynamics · THE CONFESSIONAL</footer>
+</main>
+<script>
+(() => {
+  const feed = document.getElementById("feed");
+  const status = document.getElementById("status");
+  const more = document.getElementById("more");
+  const limit = 20;
+  let offset = 0;
+  let loading = false;
+  let exhausted = false;
+  const escapeHtml = value => String(value ?? "").replace(/[&<>"']/g, char => ({
+    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+  })[char]);
+  const dateText = value => {
+    if (!value) return "";
+    const date = new Date(value);
+    return Number.isNaN(date.getTime()) ? "" : date.toLocaleString(undefined,{dateStyle:"medium",timeStyle:"short"});
+  };
+  async function loadThreads() {
+    if (loading || exhausted) return;
+    loading = true;
+    more.disabled = true;
+    status.textContent = "Loading…";
+    try {
+      const response = await fetch("/api/confessional/threads?limit="+limit+"&offset="+offset,{headers:{Accept:"application/json"}});
+      if (!response.ok) throw new Error("HTTP "+response.status);
+      const data = await response.json();
+      const threads = data.threads || [];
+      threads.forEach(thread => {
+        const article = document.createElement("article");
+        article.className = "thread";
+        article.dataset.threadId = thread.thread_id;
+        article.innerHTML =
+          '<div class="thread-head"><div><h3>'+escapeHtml(thread.title)+'</h3><div class="meta">SPARK #'+escapeHtml(thread.thread_id)+' · '+escapeHtml(thread.author_name)+' · '+escapeHtml(dateText(thread.created_at))+'</div></div><div class="count">'+Number(thread.reply_count || 0)+' replies</div></div>'+
+          '<p class="thread-body">'+escapeHtml(thread.body)+'</p>'+
+          '<div class="actions"><button class="action" type="button" data-open="'+escapeHtml(thread.thread_id)+'">Open conversation</button>'+(thread.status==="locked"?'<span class="meta">Discussion locked · read only</span>':'<button class="action" type="button" data-reply-thread="'+escapeHtml(thread.thread_id)+'">Reply to SPARK</button>')+'<button class="action" type="button" data-report-type="thread" data-report-id="'+escapeHtml(thread.thread_id)+'">Report</button></div>'+
+          '<div class="replies" hidden></div>';
+        feed.appendChild(article);
+      });
+      offset += threads.length;
+      exhausted = threads.length < limit;
+      more.hidden = exhausted;
+      status.textContent = offset ? "Showing "+offset+" discussions. Ranked by published reply count; ties favor the newer SPARK." : "No SPARKS have been published yet. The first conversation is waiting.";
+    } catch (error) {
+      status.textContent = "The conversation could not be loaded. Please try again.";
+      console.error("Confessional feed error:",error);
+    } finally {
+      loading = false;
+      more.disabled = false;
+    }
+  }
+  feed.addEventListener("click", async event => {
+    const button = event.target.closest("[data-open]");
+    if (!button) return;
+    const article = button.closest(".thread");
+    const panel = article.querySelector(".replies");
+    if (!panel.hidden) {
+      panel.hidden = true;
+      button.textContent = "Open conversation";
+      return;
+    }
+    button.disabled = true;
+    button.textContent = "Loading…";
+    try {
+      const response = await fetch("/api/confessional/threads/"+encodeURIComponent(button.dataset.open),{headers:{Accept:"application/json"}});
+      if (!response.ok) throw new Error("HTTP "+response.status);
+      const data = await response.json();
+      const replies = data.thread.replies || [];
+      const locked = data.thread.status === "locked";
+      if (!replies.length) {
+        panel.innerHTML = '<p class="meta">No replies yet.</p>';
+      } else {
+        const byId = new Map();
+        replies.forEach(reply => byId.set(Number(reply.reply_id),reply));
+        const children = new Map();
+        replies.forEach(reply => {
+          const parent = Number(reply.parent_reply_id || 0);
+          if (!children.has(parent)) children.set(parent,[]);
+          children.get(parent).push(reply);
+        });
+        const render = (parent,depth) => (children.get(parent)||[]).map(reply =>
+          '<div class="reply" data-reply-id="'+escapeHtml(reply.reply_id)+'" style="margin-left:'+Math.min(depth,5)*14+'px"><div class="meta">'+escapeHtml(reply.author_name)+' · '+escapeHtml(dateText(reply.created_at))+'</div><p>'+escapeHtml(reply.body)+'</p>'+(locked?'':'<button class="action reply-action" type="button" data-reply-to="'+escapeHtml(reply.reply_id)+'">Reply</button>')+' <button class="action reply-action" type="button" data-report-type="reply" data-report-id="'+escapeHtml(reply.reply_id)+'">Report</button>'+render(Number(reply.reply_id),depth+1)+'</div>'
+        ).join("");
+        panel.innerHTML = render(0,0) || '<p class="meta">Replies are available, but their thread structure could not be displayed.</p>';
+      }
+      panel.hidden = false;
+      button.textContent = "Close conversation";
+    } catch (error) {
+      button.textContent = "Could not load · retry";
+      console.error("Confessional thread error:",error);
+    } finally {
+      button.disabled = false;
+    }
+  });
+  more.addEventListener("click",loadThreads);
+  loadThreads();
+})();
+</script>
+
+<script>
+(() => {
+  const status = document.getElementById("participant-status");
+  const authForms = document.getElementById("auth-forms");
+  const signedIn = document.getElementById("signed-in");
+  const sparkForm = document.getElementById("spark-form");
+  const message = value => { status.textContent = value; };
+  const request = async (url, data) => {
+    const response = await fetch(url, { method:"POST", credentials:"same-origin", headers:{"Content-Type":"application/json","Accept":"application/json"}, body:JSON.stringify(data) });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(result.error || "The request could not be completed.");
+    return result;
+  };
+  const showParticipant = participant => {
+    authForms.hidden = true;
+    signedIn.hidden = false;
+    signedIn.innerHTML = "Signed in as <strong></strong> <button id=\"logout-button\" class=\"action\" type=\"button\">Sign out</button>";
+    signedIn.querySelector("strong").textContent = participant.display_name || participant.displayName || "participant";
+    sparkForm.hidden = false;
+    message("You are signed in. Add a SPARK or reply within a conversation.");
+  };
+  const checkSession = async () => {
+    try {
+      const response = await fetch("/api/confessional/me", {credentials:"same-origin",headers:{Accept:"application/json"}});
+      if (response.ok) { const data = await response.json(); showParticipant(data.participant); }
+    } catch (_) { /* A public reader does not need a session. */ }
+  };
+  document.getElementById("login-form").addEventListener("submit", async event => {
+    event.preventDefault();
+    const form = new FormData(event.currentTarget);
+    try {
+      const data = await request("/api/confessional/login", {email:form.get("email"),password:form.get("password")});
+      showParticipant(data.participant);
+    } catch (error) { message(error.message); }
+  });
+  document.getElementById("resend-form").addEventListener("submit", async event => {
+    event.preventDefault();
+    const email = new FormData(event.currentTarget).get("email");
+    try {
+      const data = await request("/api/confessional/resend-verification", {email});
+      message(data.message);
+    } catch (error) { message(error.message); }
+  });
+  document.getElementById("register-form").addEventListener("submit", async event => {
+    event.preventDefault();
+    const form = new FormData(event.currentTarget);
+    try {
+      const data = await request("/api/confessional/register", {displayName:form.get("displayName"),email:form.get("email"),password:form.get("password")});
+      message(data.message || "Check your email to verify your account.");
+      event.currentTarget.reset();
+    } catch (error) { message(error.message); }
+  });
+  sparkForm.addEventListener("submit", async event => {
+    event.preventDefault();
+    const form = new FormData(sparkForm);
+    try {
+      await request("/api/confessional/threads", {title:form.get("title"),body:form.get("body")});
+      window.location.reload();
+    } catch (error) { message(error.message); }
+  });
+  document.getElementById("participant-area").addEventListener("click", async event => {
+    if (event.target.id !== "logout-button") return;
+    try { await request("/api/confessional/logout", {}); window.location.reload(); }
+    catch (error) { message(error.message); }
+  });
+  document.getElementById("feed").addEventListener("click", event => {
+    const button = event.target.closest("[data-report-type]");
+    if (!button) return;
+    if (authForms.hidden === false) { message("Sign in with a verified participant account before reporting content."); return; }
+    const target = button.closest(".reply") || button.closest(".thread");
+    if (target.querySelector(":scope > .report-form")) return;
+    const form = document.createElement("form");
+    form.className = "principle report-form";
+    form.innerHTML = '<label class="small">Reason</label><select name="reason" required><option value="spam">Spam</option><option value="threat">Threat</option><option value="harassment">Harassment</option><option value="privacy">Privacy concern</option><option value="other">Other</option></select><label class="small">Details (optional)</label><textarea name="details" rows="2" maxlength="2000"></textarea><button class="action" type="submit">Submit report</button>';
+    target.appendChild(form);
+    form.addEventListener("submit", async submitEvent => {
+      submitEvent.preventDefault();
+      const values = new FormData(form);
+      try {
+        const result = await request("/api/confessional/reports", {
+          subjectType:button.dataset.reportType,
+          subjectId:Number(button.dataset.reportId),
+          reason:values.get("reason"),
+          details:values.get("details")
+        });
+        form.textContent = result.message || "Report recorded for review.";
+      } catch (error) { message(error.message); }
+    });
+  });
+  document.getElementById("feed").addEventListener("click", async event => {
+    const button = event.target.closest("[data-reply-to], [data-reply-thread]");
+    if (!button) return;
+    if (authForms.hidden === false) { message("Sign in with a verified participant account before replying."); return; }
+    const target = button.closest(".reply") || button.closest(".thread");
+    if (target.querySelector(":scope > form")) return;
+    const form = document.createElement("form");
+    form.className = "principle";
+    form.innerHTML = '<label class="small">Your reply</label><textarea name="body" rows="3" maxlength="20000" required></textarea><button class="action" type="submit">Publish reply</button>';
+    target.appendChild(form);
+    form.addEventListener("submit", async submitEvent => {
+      submitEvent.preventDefault();
+      const body = new FormData(form).get("body");
+      const threadId = button.closest(".thread").dataset.threadId;
+      const payload = { body };
+      if (button.dataset.replyTo) payload.parentReplyId = Number(button.dataset.replyTo);
+      try {
+        await request("/api/confessional/threads/"+encodeURIComponent(threadId)+"/replies", payload);
+        window.location.reload();
+      } catch (error) { message(error.message); }
+    });
+  });
+  const params = new URLSearchParams(window.location.search);
+  const verificationToken = params.get("verify");
+  if (verificationToken) {
+    request("/api/confessional/verify", {token:verificationToken}).then(result => {
+      message(result.message);
+      params.delete("verify");
+      const query = params.toString();
+      history.replaceState(null, "", window.location.pathname + (query ? "?"+query : "") + window.location.hash);
+    }).catch(error => message(error.message));
+  }
+  checkSession();
+})();
+</script>
+</body>
+</html>

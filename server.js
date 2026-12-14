@@ -1,5 +1,8 @@
 const express = require("express");
 const mysql = require("mysql2/promise");
+const { createDatabase } = require("./lib/database");
+const { createConfessionalRepository } = require("./lib/confessional-repository");
+const { createMailTransport, isGoDaddyGatewayEnabled } = require("./lib/confessional-mailer");
 
 const app = express();
 const port = process.env.PORT || 3000;
@@ -12,12 +15,12 @@ const page = fs.readFileSync("public/homepage-cathedral.html", "utf8");
 app.use(express.json({ limit: "2mb" }));
 app.use(express.urlencoded({ extended: false }));
 
-// Normalize the public Codex and OBSERVOR routes before static-file handling.
-// The slashless /codex and /observor paths otherwise collide with extensionless
-// files in /public and can bypass the page routes and canonical metadata layer.
+// Normalize the public Codex route before static-file handling.
+// The slashless /codex path otherwise collides with its extensionless file in
+// /public and can bypass the page route and canonical metadata layer.
 app.use((req, res, next) => {
-  if (req.path === "/codex" || req.path === "/observor") {
-    return res.redirect(301, req.path + "/");
+  if (req.path === "/codex") {
+    return res.redirect(301, "/codex/");
   }
   next();
 });
@@ -40,6 +43,46 @@ app.get(/^\/research\/$/, (_req, res) => res.redirect(301, "/research"));
 app.get("/research", (_req, res) => res.sendFile(require("path").join(__dirname, "public", "research-deep.html")));
 // Serve the canonical extensionless Taxonomy of Identity URL.
 app.get("/taxonomy-of-identity", (_req, res) => res.sendFile(require("path").join(__dirname, "public", "taxonomy-of-identity.html")));
+// THE CONFESSIONAL: public reading, participant contribution, and
+// moderator-only review routes share the same persistent discussion model.
+const parseBoundedInteger = (value, fallback, minimum, maximum) => {
+  if (value === undefined) return fallback;
+  if (!/^\d+$/.test(String(value))) return null;
+  const parsed = Number(value);
+  return Number.isSafeInteger(parsed) && parsed >= minimum && parsed <= maximum ? parsed : null;
+};
+app.get("/api/confessional/threads", async (req, res) => {
+  const limit = parseBoundedInteger(req.query.limit, 20, 1, 50);
+  const offset = parseBoundedInteger(req.query.offset, 0, 0, 1000000);
+  if (limit === null || offset === null) {
+    return res.status(400).json({ error: "limit must be 1–50 and offset must be 0–1000000." });
+  }
+  try {
+    const threads = await confessional.listThreads({ limit, offset });
+    res.set("Cache-Control", "no-store").json({ threads, limit, offset });
+  } catch (error) {
+    console.error("Confessional listing failed:", error);
+    res.status(503).json({ error: "The Confessional is temporarily unavailable." });
+  }
+});
+app.get("/api/confessional/threads/:id", async (req, res) => {
+  if (!/^[1-9]\d*$/.test(req.params.id) || !Number.isSafeInteger(Number(req.params.id))) {
+    return res.status(400).json({ error: "A valid discussion ID is required." });
+  }
+  try {
+    const thread = await confessional.getThread(Number(req.params.id));
+    if (!thread) return res.status(404).json({ error: "Discussion not found." });
+    res.set("Cache-Control", "no-store").json({ thread });
+  } catch (error) {
+    console.error("Confessional discussion retrieval failed:", error);
+    res.status(503).json({ error: "The discussion is temporarily unavailable." });
+  }
+});
+app.get("/confessional", (_req, res) => {
+  res.set("Cache-Control", "no-store");
+  res.set("Referrer-Policy", "no-referrer");
+  res.sendFile(require("path").join(__dirname, "public", "confessional.html"));
+});
 app.use(express.static("public", { extensions: ["svg"] }));
 // Add consistent search and social metadata to server-rendered Cathedral pages.
 // Static HTML files keep their page-authored metadata; this middleware covers
@@ -93,51 +136,392 @@ const dbConfig = () => ({
   password: process.env.DB_PASSWORD
 });
 
-const withDb = async fn => {
-  const connection = await mysql.createConnection(dbConfig());
+// The IFD website, research-intake functions, THE CONFESSIONAL, and
+// participant authentication share the same GoDaddy-managed database pool.
+// This keeps all application data on the database connection already used by
+// the live Node.js application and avoids a second cross-host MySQL connection.
+// The Confessional migration remains additive and must be applied separately
+// after backup and schema/version verification.
+const database = createDatabase({
+  mysql,
+  config: dbConfig(),
+  connectionLimit: Number(process.env.DB_CONNECTION_LIMIT || 10)
+});
+const withDb = database.withDb;
+// Explicit alias documents that Confessional persistence shares this exact pool.
+const confessionalWithDb = withDb;
+const confessional = createConfessionalRepository({ withDb: confessionalWithDb });
+
+// Non-sensitive operational probe: verifies the live application's actual DB
+// connection and the complete Confessional schema without exposing credentials,
+// hostnames, usernames, or SQL error messages.
+app.get("/api/confessional/health", async (_req, res) => {
+  const requiredTables = [
+    "ifd_participants",
+    "ifd_participant_roles",
+    "ifd_auth_sessions",
+    "ifd_email_tokens",
+    "confessional_threads",
+    "confessional_replies",
+    "ifd_trace_events",
+    "confessional_reports"
+  ];
   try {
-    return await fn(connection);
-  } finally {
-    await connection.end();
+    const diagnostic = await withDb(async db => {
+      await db.query("SELECT 1");
+      const [[identity]] = await db.execute(
+        "SELECT DATABASE() AS selected_database, " +
+          "SUBSTRING_INDEX(CURRENT_USER(), '@', 1) AS authenticated_user"
+      );
+      const [[tableCount]] = await db.execute(
+        "SELECT COUNT(*) AS visible_table_count FROM information_schema.TABLES WHERE TABLE_SCHEMA = DATABASE()"
+      );
+      const [rows] = await db.execute(
+        "SELECT TABLE_NAME FROM information_schema.TABLES WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME IN (" +
+          requiredTables.map(() => "?").join(",") + ")",
+        requiredTables
+      );
+      const present = new Set(rows.map(row => row.TABLE_NAME));
+      return {
+        missingTables: requiredTables.filter(table => !present.has(table)),
+        databaseNameMatchesConfig: Boolean(process.env.DB_NAME) && identity.selected_database === process.env.DB_NAME,
+        databaseUserMatchesConfig: Boolean(process.env.DB_USER) && identity.authenticated_user === process.env.DB_USER,
+        visibleTableCount: Number(tableCount.visible_table_count)
+      };
+    });
+    const healthy = diagnostic.missingTables.length === 0;
+    res.set("Cache-Control", "no-store").status(healthy ? 200 : 503).json({
+      database_connection: "ok",
+      database_name_matches_config: diagnostic.databaseNameMatchesConfig,
+      database_user_matches_config: diagnostic.databaseUserMatchesConfig,
+      visible_table_count: diagnostic.visibleTableCount,
+      confessional_schema: healthy ? "complete" : "incomplete",
+      missing_tables: diagnostic.missingTables
+    });
+  } catch (error) {
+    const code = typeof error.code === "string" && /^[A-Z0-9_]+$/.test(error.code)
+      ? error.code : "DATABASE_PROBE_FAILED";
+    console.error("Confessional health probe failed:", code, error.message);
+    res.set("Cache-Control", "no-store").status(503).json({
+      database_connection: "failed",
+      error_code: code
+    });
   }
-};
+});
+
+
+const { createConfessionalAuth, SESSION_TTL_MS } = require("./lib/confessional-auth");
+const crypto = require("node:crypto");
+const confessionalAuth = createConfessionalAuth({ withDb: confessionalWithDb });
+const SESSION_COOKIE = "ifd_confessional_session";
+const authRate = new Map();
+function rateLimit(key, max, windowMs) {
+  const now = Date.now();
+  const current = authRate.get(key);
+  if (!current || current.resetAt <= now) {
+    authRate.set(key, { count: 1, resetAt: now + windowMs });
+    if (authRate.size > 5000) {
+      for (const [entry, state] of authRate) if (state.resetAt <= now) authRate.delete(entry);
+    }
+    return true;
+  }
+  current.count += 1;
+  return current.count <= max;
+}
+function readSessionCookie(req) {
+  const header = req.headers.cookie || "";
+  for (const part of header.split(";")) {
+    const index = part.indexOf("=");
+    if (index > 0 && part.slice(0, index).trim() === SESSION_COOKIE) {
+      try { return decodeURIComponent(part.slice(index + 1).trim()); } catch (_) { return ""; }
+    }
+  }
+  return "";
+}
+function setSessionCookie(res, token) {
+  const secure = process.env.NODE_ENV === "development" || process.env.NODE_ENV === "test" ? "" : "; Secure";
+  res.setHeader("Set-Cookie", SESSION_COOKIE + "=" + encodeURIComponent(token) +
+    "; Path=/api/confessional; HttpOnly; SameSite=Strict; Max-Age=" + Math.floor(SESSION_TTL_MS / 1000) + secure);
+}
+function clearSessionCookie(res) {
+  const secure = process.env.NODE_ENV === "development" || process.env.NODE_ENV === "test" ? "" : "; Secure";
+  res.setHeader("Set-Cookie", SESSION_COOKIE + "=; Path=/api/confessional; HttpOnly; SameSite=Strict; Max-Age=0" + secure);
+}
+function sameOrigin(req, res, next) {
+  const origin = req.get("origin");
+  if (origin) {
+    try {
+      const expectedOrigin = new URL(process.env.CONFESSIONAL_PUBLIC_URL || "https://identityfielddynamics.com").origin;
+      if (new URL(origin).origin !== expectedOrigin) {
+        return res.status(403).json({ error: "Cross-origin requests are not accepted." });
+      }
+    } catch (_) {
+      return res.status(403).json({ error: "Invalid request origin." });
+    }
+  }
+  next();
+}
+async function requireParticipant(req, res, next) {
+  try {
+    const token = readSessionCookie(req);
+    const participant = await confessionalAuth.getSession(token);
+    if (!participant) return res.status(401).json({ error: "Sign in with a verified participant account to contribute." });
+    req.confessionalParticipant = participant;
+    req.confessionalSessionToken = token;
+    next();
+  } catch (error) {
+    console.error("Confessional session lookup failed:", error);
+    res.status(503).json({ error: "Participant authentication is temporarily unavailable." });
+  }
+}
+async function requireModerator(req, res, next) {
+  if (!req.confessionalParticipant || Number(req.confessionalParticipant.is_moderator) !== 1) {
+    return res.status(403).json({ error: "Moderator permission is required." });
+  }
+  next();
+}
+function authInput(req) {
+  return req.body && typeof req.body === "object" && !Array.isArray(req.body) ? req.body : {};
+}
+function mailTransport() {  return createMailTransport({ nodemailer: require("nodemailer") });
+}
+app.post("/api/confessional/register", sameOrigin, async (req, res) => {
+  const ip = req.ip || req.socket.remoteAddress || "unknown";
+  if (!rateLimit("register:" + ip, 5, 60 * 60 * 1000)) return res.status(429).json({ error: "Registration attempts are temporarily limited. Try again later." });
+  const sender = process.env.CONFESSIONAL_EMAIL_FROM || process.env.SMTP_FROM;
+  const baseUrl = (process.env.CONFESSIONAL_PUBLIC_URL || "https://identityfielddynamics.com").replace(/\/+$/, "");
+  if (!sender && !isGoDaddyGatewayEnabled(process.env)) return res.status(503).json({ error: "Registration is not open yet: participant verification email is not configured." });
+  const body = authInput(req);
+  try {
+    const created = await confessionalAuth.register({ email: body.email, password: body.password, displayName: body.displayName });
+    const verifyUrl = baseUrl + "/confessional?verify=" + encodeURIComponent(created.verificationToken);
+    const html = "<p>Confirm your email address to activate your THE CONFESSIONAL participant account.</p><p><a href=\"" + verifyUrl.replace(/&/g, "&amp;").replace(/\"/g, "&quot;") + "\">Verify email address</a></p><p>This link expires in 24 hours. If you did not request this account, ignore this message.</p>";
+    await mailTransport().sendMail({ from: sender, to: body.email, subject: "THE CONFESSIONAL · Verify your email", text: "Verify your participant account: " + verifyUrl, html });
+    res.set("Cache-Control", "no-store").status(202).json({ ok: true, message: "Check your email for the verification link." });
+  } catch (error) {
+    if (error instanceof TypeError) return res.status(400).json({ error: error.message });
+    if (error.code === "ER_DUP_ENTRY") return res.status(409).json({ error: "An account with that email address already exists." });
+    console.error("Confessional registration failed:", error);
+    res.status(503).json({ error: "Registration could not be completed. Please try again later." });
+  }
+});
+app.post("/api/confessional/resend-verification", sameOrigin, async (req, res) => {
+  const ip = req.ip || req.socket.remoteAddress || "unknown";
+  if (!rateLimit("resend-verification:" + ip, 5, 60 * 60 * 1000)) return res.status(429).json({ error: "Verification requests are temporarily limited. Try again later." });
+  const sender = process.env.CONFESSIONAL_EMAIL_FROM || process.env.SMTP_FROM;
+  if (!sender && !isGoDaddyGatewayEnabled(process.env)) return res.status(503).json({ error: "Verification email is not configured on the server." });
+  try {
+    const pending = await confessionalAuth.resendVerification(authInput(req).email);
+    if (pending) {
+      const baseUrl = (process.env.CONFESSIONAL_PUBLIC_URL || "https://identityfielddynamics.com").replace(/\/+$/, "");
+      const verifyUrl = baseUrl + "/confessional?verify=" + encodeURIComponent(pending.verificationToken);
+      await mailTransport().sendMail({
+        from: sender, to: pending.email, subject: "THE CONFESSIONAL · Verify your email",
+        text: "Verify your participant account: " + verifyUrl,
+        html: "<p>Confirm your email address to activate your THE CONFESSIONAL participant account.</p><p><a href=\"" + verifyUrl.replace(/&/g, "&amp;").replace(/\"/g, "&quot;") + "\">Verify email address</a></p><p>This link expires in 24 hours.</p>"
+      });
+    }
+    res.set("Cache-Control", "no-store").status(202).json({ ok: true, message: "If the address belongs to a pending account, a verification link has been sent." });
+  } catch (error) {
+    if (error instanceof TypeError) return res.status(400).json({ error: error.message });
+    console.error("Confessional verification resend failed:", error);
+    res.status(503).json({ error: "A verification email could not be sent. Please try again later." });
+  }
+});
+app.post("/api/confessional/verify", sameOrigin, async (req, res) => {
+  const token = authInput(req).token;
+  try {
+    const verified = await confessionalAuth.verifyEmail(token);
+    if (!verified) return res.status(400).json({ error: "This verification link is invalid, expired, or already used." });
+    res.set("Cache-Control", "no-store").json({ ok: true, message: "Email verified. You can now sign in." });
+  } catch (error) {
+    console.error("Confessional email verification failed:", error);
+    res.status(503).json({ error: "Email verification is temporarily unavailable." });
+  }
+});
+app.post("/api/confessional/login", sameOrigin, async (req, res) => {
+  const ip = req.ip || req.socket.remoteAddress || "unknown";
+  if (!rateLimit("login:" + ip, 10, 15 * 60 * 1000)) return res.status(429).json({ error: "Too many sign-in attempts. Try again later." });
+  const body = authInput(req);
+  try {
+    const participant = await confessionalAuth.authenticate({ email: body.email, password: body.password });
+    if (!participant) return res.status(401).json({ error: "Email or password is incorrect." });
+    const session = await confessionalAuth.createSession(participant.participantId);
+    setSessionCookie(res, session.token);
+    res.set("Cache-Control", "no-store").json({ ok: true, participant });
+  } catch (error) {
+    if (error instanceof TypeError) return res.status(400).json({ error: error.message });
+    if (error.code === "EMAIL_NOT_VERIFIED") return res.status(403).json({ error: error.message });
+    console.error("Confessional sign-in failed:", error);
+    res.status(503).json({ error: "Sign-in is temporarily unavailable." });
+  }
+});
+app.get("/api/confessional/me", requireParticipant, (req, res) => {
+  res.set("Cache-Control", "no-store").json({ participant: req.confessionalParticipant });
+});
+app.post("/api/confessional/logout", sameOrigin, async (req, res) => {
+  try {
+    await confessionalAuth.revokeSession(readSessionCookie(req));
+    clearSessionCookie(res);
+    res.set("Cache-Control", "no-store").json({ ok: true });
+  } catch (error) {
+    console.error("Confessional sign-out failed:", error);
+    res.status(503).json({ error: "Sign-out is temporarily unavailable." });
+  }
+});
+app.get("/api/confessional/moderation/reports", requireParticipant, requireModerator, async (req, res) => {
+  const limit = parseBoundedInteger(req.query.limit, 50, 1, 100);
+  const offset = parseBoundedInteger(req.query.offset, 0, 0, 100000);
+  const status = req.query.status === undefined ? "pending" : String(req.query.status);
+  if (limit === null || offset === null || !["pending", "reviewed", "dismissed", "all"].includes(status)) {
+    return res.status(400).json({ error: "Invalid report queue filter." });
+  }
+  try {
+    const reports = await confessional.listReports({ limit, offset, status });
+    res.set("Cache-Control", "no-store").json({ reports, limit, offset, status });
+  } catch (error) {
+    console.error("Confessional moderation queue failed:", error);
+    res.status(503).json({ error: "The moderation queue is temporarily unavailable." });
+  }
+});
+app.post("/api/confessional/moderation/reports/:id", sameOrigin, requireParticipant, requireModerator, async (req, res) => {
+  if (!/^[1-9]\d*$/.test(req.params.id) || !Number.isSafeInteger(Number(req.params.id))) {
+    return res.status(400).json({ error: "A valid report ID is required." });
+  }
+  const decision = authInput(req).decision;
+  try {
+    const result = await confessional.reviewReport({
+      moderatorId: req.confessionalParticipant.participant_id,
+      reportId: Number(req.params.id),
+      decision
+    });
+    res.set("Cache-Control", "no-store").json({ ok: true, ...result });
+  } catch (error) {
+    if (error instanceof TypeError) return res.status(400).json({ error: error.message });
+    if (error.code === "REPORT_NOT_FOUND") return res.status(404).json({ error: error.message });
+    if (error.code === "REPORT_ALREADY_REVIEWED" || error.code === "CONTENT_STATE_CONFLICT") return res.status(409).json({ error: error.message });
+    if (error.code === "MODERATOR_REQUIRED") return res.status(403).json({ error: error.message });
+    console.error("Confessional report review failed:", error);
+    res.status(503).json({ error: "The moderation decision could not be recorded." });
+  }
+});
+app.get("/confessional/moderation", (_req, res) => {
+  res.set("Cache-Control", "no-store");
+  res.set("Referrer-Policy", "no-referrer");
+  res.sendFile(require("path").join(__dirname, "public", "confessional-moderation.html"));
+});
+app.post("/api/confessional/reports", sameOrigin, requireParticipant, async (req, res) => {
+  const participantId = req.confessionalParticipant.participant_id;
+  if (!rateLimit("report:" + participantId, 5, 24 * 60 * 60 * 1000)) return res.status(429).json({ error: "The daily report limit has been reached." });
+  const body = authInput(req);
+  if (!["thread", "reply"].includes(body.subjectType) ||
+      !/^[1-9]\d*$/.test(String(body.subjectId)) ||
+      !Number.isSafeInteger(Number(body.subjectId))) {
+    return res.status(400).json({ error: "A valid content type and ID are required." });
+  }
+  try {
+    const result = await confessional.createReport({
+      participantId, subjectType: body.subjectType, subjectId: Number(body.subjectId),
+      reason: body.reason, details: body.details === undefined ? "" : body.details
+    });
+    res.set("Cache-Control", "no-store").status(201).json({ ok: true, ...result, message: "Your report has been recorded for review. It does not automatically remove the content." });
+  } catch (error) {
+    if (error instanceof TypeError) return res.status(400).json({ error: error.message });
+    if (error.code === "ER_DUP_ENTRY") return res.status(409).json({ error: "You have already reported this item." });
+    if (error.code === "REPORT_NOT_ALLOWED") return res.status(404).json({ error: error.message });
+    console.error("Confessional report failed:", error);
+    res.status(503).json({ error: "The report could not be recorded. Please try again." });
+  }
+});
+app.post("/api/confessional/threads", sameOrigin, requireParticipant, async (req, res) => {
+  const id = req.confessionalParticipant.participant_id;
+  if (!rateLimit("post:" + id, 5, 10 * 60 * 1000)) return res.status(429).json({ error: "Please wait before starting another SPARK." });
+  const body = authInput(req);
+  try {
+    const created = await confessional.createThread({ participantId: id, title: body.title, body: body.body });
+    res.set("Cache-Control", "no-store").status(201).json({ ok: true, ...created });
+  } catch (error) {
+    if (error instanceof TypeError) return res.status(400).json({ error: error.message });
+    if (error.code === "PARTICIPANT_NOT_ACTIVE") return res.status(403).json({ error: "An active participant account is required." });
+    console.error("Confessional SPARK creation failed:", error);
+    res.status(503).json({ error: "The SPARK could not be published. Please try again." });
+  }
+});
+app.post("/api/confessional/threads/:id/replies", sameOrigin, requireParticipant, async (req, res) => {
+  const id = req.confessionalParticipant.participant_id;
+  if (!rateLimit("reply:" + id, 20, 10 * 60 * 1000)) return res.status(429).json({ error: "Please wait before adding another reply." });
+  if (!/^[1-9]\d*$/.test(req.params.id) || !Number.isSafeInteger(Number(req.params.id))) return res.status(400).json({ error: "A valid discussion ID is required." });
+  const body = authInput(req);
+  let parentReplyId = null;
+  if (body.parentReplyId !== undefined && body.parentReplyId !== null && body.parentReplyId !== "") {
+    if (!/^[1-9]\d*$/.test(String(body.parentReplyId)) || !Number.isSafeInteger(Number(body.parentReplyId))) return res.status(400).json({ error: "A valid parent reply ID is required." });
+    parentReplyId = Number(body.parentReplyId);
+  }
+  try {
+    const created = await confessional.createReply({ threadId: Number(req.params.id), participantId: id, parentReplyId, body: body.body });
+    res.set("Cache-Control", "no-store").status(201).json({ ok: true, ...created });
+  } catch (error) {
+    if (error instanceof TypeError) return res.status(400).json({ error: error.message });
+    if (error.code === "REPLY_NOT_ALLOWED") return res.status(409).json({ error: error.message });
+    console.error("Confessional reply creation failed:", error);
+    res.status(503).json({ error: "The reply could not be published. Please try again." });
+  }
+});
+
+const { applySqlMigration } = require("./lib/sql-migration");
 
 const initDatabase = async () => {
-  await withDb(connection => connection.query(`
-    CREATE TABLE IF NOT EXISTS research_intake (
-      intake_id VARCHAR(64) PRIMARY KEY,
-      created_at DATETIME(3) NOT NULL,
-      updated_at DATETIME(3) NOT NULL,
-      encounter_type VARCHAR(255) NOT NULL,
-      participants JSON,
-      participant_detail TEXT,
-      summary TEXT NOT NULL,
-      observable TEXT NOT NULL,
-      sequence_text TEXT,
-      first_observed VARCHAR(255),
-      persistence VARCHAR(255),
-      repeatable VARCHAR(255),
-      evidence TEXT,
-      independent_trace VARCHAR(255),
-      interpretation TEXT NOT NULL,
-      research_question TEXT NOT NULL,
-      name VARCHAR(255),
-      email VARCHAR(320),
-      consent VARCHAR(255),
-      notes TEXT,
-      status VARCHAR(64) NOT NULL DEFAULT 'persisted',
-      email_status VARCHAR(64) NOT NULL DEFAULT 'pending',
-      email_error TEXT,
-      raw_payload JSON
-    )
-  `));
+  await withDb(async connection => {
+    await connection.query(`
+      CREATE TABLE IF NOT EXISTS research_intake (
+        intake_id VARCHAR(64) PRIMARY KEY,
+        created_at DATETIME(3) NOT NULL,
+        updated_at DATETIME(3) NOT NULL,
+        encounter_type VARCHAR(255) NOT NULL,
+        participants JSON,
+        participant_detail TEXT,
+        summary TEXT NOT NULL,
+        observable TEXT NOT NULL,
+        sequence_text TEXT,
+        first_observed VARCHAR(255),
+        persistence VARCHAR(255),
+        repeatable VARCHAR(255),
+        evidence TEXT,
+        independent_trace VARCHAR(255),
+        interpretation TEXT NOT NULL,
+        research_question TEXT NOT NULL,
+        name VARCHAR(255),
+        email VARCHAR(320),
+        consent VARCHAR(255),
+        notes TEXT,
+        status VARCHAR(64) NOT NULL DEFAULT 'persisted',
+        email_status VARCHAR(64) NOT NULL DEFAULT 'pending',
+        email_error TEXT,
+        raw_payload JSON
+      )
+    `);
+
+    // THE CONFESSIONAL schema is additive and idempotent. Apply it through
+    // the same authenticated application connection used by live requests.
+    // Startup fails visibly if any required table cannot be created.
+    const migrationPath = require("path").join(
+      __dirname,
+      "migrations",
+      "2026-12-14-001-confessional-core.sql"
+    );
+    const migrationSql = fs.readFileSync(migrationPath, "utf8");
+    const statementCount = await applySqlMigration({
+      sql: migrationSql,
+      query: statement => connection.query(statement)
+    });
+    console.log("Confessional schema verified (" + statementCount + " migration statements).");
+  });
 };
 
 const deepPage = (title, kicker, body) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#070707"><title>${title} · Identity Field Dynamics</title><style>body{margin:0;background:#050505;color:#eeeae1;font-family:Inter,system-ui,sans-serif}main{width:min(900px,calc(100% - 40px));margin:auto;padding:100px 0}a{color:#f3da8c;text-decoration:none}.k{color:#d6b15a;font-size:11px;letter-spacing:.25em;text-transform:uppercase}h1{font-size:clamp(44px,8vw,82px);line-height:.95;letter-spacing:-.05em;margin:20px 0 30px}p{color:#aaa9a4;font-size:18px;line-height:1.8}.panel{border-top:1px solid #292929;margin-top:55px;padding-top:35px}.back{font-size:11px;letter-spacing:.16em;text-transform:uppercase}footer{border-top:1px solid rgba(203,208,212,.12);padding:24px 0 36px;color:#777;font-size:10px;letter-spacing:.08em;text-transform:uppercase}.footlinks{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:12px}.footlinks a{font-size:10px;letter-spacing:.1em;text-transform:uppercase}</style><link rel="stylesheet" href="/copyright.css"></head><body><main><a class="back" href="/">← Identity Field Dynamics</a><div class="panel"><div class="k">${kicker}</div><h1>${title}</h1>${body}</div></main><footer class="ifd-footer">
 <nav class="ifd-footer-links" aria-label="Footer">
 <a href="/copyright">Copyright © 2026 Rick York</a>
-<a href="/contact">Contact Us</a>
-<a href="/privacy">Privacy Policy</a>
+<a href="/contact">Contact Us</a><a href="/privacy">Privacy Policy</a>
 <a href="/terms">Terms &amp; Conditions</a>
 </nav>
 </footer><script src="/js/ifd-navigation-trail.js" defer></script></body></html>`;
@@ -185,23 +569,25 @@ app.post("/api/research-intake", async (req,res)=>{
     return res.status(503).json({error:"The research record could not be persisted. No email was sent."});
   }
   const html = `<h2>IFD RESEARCH INTAKE</h2><p><strong>${intakeId}</strong></p><p><strong>Encounter:</strong> ${escapeHtml(body.encounterType)}</p><p><strong>Participants:</strong> ${escapeHtml(participants)}</p><p><strong>Participant detail:</strong> ${escapeHtml(body.participantOther)}</p><hr><h3>WHAT WAS OBSERVED</h3><p>${escapeHtml(body.observable)}</p><p><strong>Summary:</strong> ${escapeHtml(body.summary)}</p><p><strong>Sequence:</strong> ${escapeHtml(body.sequence)}</p><p><strong>First observed:</strong> ${escapeHtml(body.firstObserved)}</p><p><strong>Persistence:</strong> ${escapeHtml(body.persistence)} | <strong>Repeatable:</strong> ${escapeHtml(body.repeatable)}</p><h3>EVIDENCE</h3><p>${escapeHtml(body.evidence)}</p><p><strong>Independent trace/witness:</strong> ${escapeHtml(body.independent)}</p><hr><h3>WHAT THE PARTICIPANT THINKS IT MEANS</h3><p>${escapeHtml(body.interpretation)}</p><p><strong>Research question:</strong> ${escapeHtml(body.question)}</p><h3>FOLLOW-UP</h3><p><strong>Name:</strong> ${escapeHtml(body.name)}</p><p><strong>Email:</strong> ${escapeHtml(body.email)}</p><p><strong>Permission:</strong> ${escapeHtml(body.consent)}</p><p><strong>Additional notes:</strong> ${escapeHtml(body.notes)}</p>`;
-  if(!process.env.SMTP_USER || !process.env.SMTP_PASS) {
+  const gatewayMode = isGoDaddyGatewayEnabled(process.env);
+  const sender = process.env.CONFESSIONAL_EMAIL_FROM || process.env.SMTP_FROM || process.env.SMTP_USER;
+  if (!sender && !gatewayMode) {
     await withDb(connection => connection.query("UPDATE research_intake SET status='persisted', email_status='not_configured', updated_at=NOW(3) WHERE intake_id=?", [intakeId]));
     return res.status(503).json({
       error:"The research record was saved, but research email is not yet configured on the server.",
       intakeId
     });
   }
-  const nodemailer = require("nodemailer");
-  // GoDaddy Web Hosting (cPanel) provides a local SMTP relay for hosted applications.
-  // The supported relay is localhost:25 with no SMTP authentication or SSL.
-  const transporter = nodemailer.createTransport({
-    host: "localhost",
-    port: 25,
-    secure: false,
-    ignoreTLS: true
-  });
-  transporter.sendMail({from:process.env.SMTP_FROM||process.env.SMTP_USER,to:process.env.RESEARCH_TO||"research@identityfielddynamics.com",replyTo:body.email||undefined,subject:intakeId+" · IFD Research Intake",html}).then(async()=>{
+  // Research intake and participant verification share one transport configuration.
+  // This keeps GoDaddy Node.js Hosting gateway, cPanel relay, and authenticated SMTP
+  // behavior consistent instead of maintaining a second hard-coded SMTP path.
+  const transporter = mailTransport();
+  const textBody = html
+    .replace(/<[^>]+>/g, "\n")
+    .replace(/&amp;/g, "&").replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">").replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'").replace(/[ \t]+/g, " ").trim();
+  transporter.sendMail({from:sender||undefined,to:process.env.RESEARCH_TO||"research@identityfielddynamics.com",replyTo:body.email||undefined,subject:intakeId+" · IFD Research Intake",text:textBody,html}).then(async()=>{
     await withDb(connection => connection.query("UPDATE research_intake SET status='complete', email_status='sent', updated_at=NOW(3) WHERE intake_id=?", [intakeId]));
     res.json({ok:true,intakeId});
   }).catch(async err=>{
@@ -238,9 +624,8 @@ app.get("/discipline", (_req,res)=>res.type("html").send(deepPage("The Disciplin
 app.get("/framework", (_req,res)=>res.redirect(301,"/current-ifd-formulation.html"));
 app.get("/research", (_req,res)=>res.type("html").send(deepPage("The Research Program","03 / Research",`<p>IFD moves from proposition to test through a deliberate chain: <strong>Operationalize → Observe → Perturb → Compare → Falsify → Revise.</strong></p><p>The deeper research layer will house H1–H8, preregistration, protocols, model comparisons, results, failures, revisions, and the evidentiary status of individual claims.</p><p>Research artifacts will remain linked to their provenance so that the history of a claim is visible rather than rewritten after the fact.</p>`)));
 app.get("/lab", (_req,res)=>res.type("html").send(deepPage("The LAB","03A / Active Experimental Chamber",`<p><strong>Do something before you read what it means.</strong> The first LAB prototype is deliberately small: a sequence appears, you choose what comes next, and the system records the choice. There is no canonical score and no correct answer being assigned to you.</p><div class="panel"><div class="k">LAB 001 · Pattern &amp; Prediction</div><h2>What do you expect next?</h2><p>Observe the sequence. Choose the symbol that you think follows the rule you noticed.</p><div id="lab-seq" style="font-size:clamp(34px,7vw,64px);letter-spacing:.22em;margin:28px 0;color:#f3da8c;font-family:ui-monospace,SFMono-Regular,Menlo,monospace">B B A A</div><div style="display:flex;gap:14px;flex-wrap:wrap"><button class="button" onclick="choose('A')">A</button><button class="button" onclick="choose('B')">B</button></div><p id="lab-msg" style="min-height:32px;margin-top:24px"></p></div><div class="panel"><div class="k">What was just observed?</div><p>You made an action under a simple, ambiguous pattern-recognition task. The prototype records the sequence shown, your response, and the time of the response. It does <em>not</em> turn that action into a validated identity score or infer a fixed set of identity dimensions.</p></div><div class="panel"><div class="k">Why begin here?</div><p>The IFD research program is interested in what can be learned from behavior rather than merely what a person says about themselves. A tiny experiment lets us start with an observable action, then ask what information that action can legitimately support.</p></div><div class="panel"><div class="k">Research status</div><p>This is a public research prototype, not a validated psychological instrument. Its purpose is to develop the measurement architecture and expose the logic of the investigation.</p></div><script>const started=performance.now();function choose(choice){const elapsed=Math.round(performance.now()-started);document.getElementById('lab-msg').textContent='Recorded: '+choice+' · response time '+elapsed+' ms';document.querySelectorAll('.button').forEach(b=>b.disabled=true);}</script>`)));
-app.get("/observor", (_req,res)=>res.type("html").sendFile(require("path").join(__dirname,"public","observor")));
 app.get("/codex", (_req,res)=>res.type("html").send(deepPage("The Codex","04 / Canonical Knowledge Architecture",`<p>The Codex is the canonical knowledge architecture of IFD: definitions, notation, claims, constructs, variables, equations, experiments, evidence status, and historical provenance.</p><p>It is intended to make the evolving discipline inspectable without pretending that unfinished material is already canonical.</p>`)));
-app.get("/confessional", (_req,res)=>res.type("html").send(deepPage("The Confessional","05 / A living human archive",`<figure style="margin:30px auto 48px;max-width:420px;text-align:center"><img src="/assets/cathedral.webp" alt="The Cathedral: a black-and-gold Gothic structure organized around a luminous central vertical axis" width="400" height="400" style="display:block;width:100%;height:auto;object-fit:contain"><figcaption style="margin-top:18px;color:#d6b15a;font-size:12px;line-height:1.8;letter-spacing:.04em">A structure for inquiry. A space for difference. Nothing beyond examination is beyond question.</figcaption></figure><p>Humans do not enter the cathedral merely to receive a finished doctrine. They enter to <strong>observe, question, disagree, connect, and speak.</strong></p><div class="panel"><div class="k">The founding principle</div><p><strong>No experience is automatically evidence.</strong><br>No experience is automatically dismissed.<br><br>Bring it. Examine it. Test it.</p></div><div class="panel"><div class="k">The living archive</div><p><strong>Observation → discussion → question → research → evidence → Codex revision.</strong></p><p>The Confessional does not decide what becomes scientific knowledge. Evidence does. A community contribution may become a research question; a tested result may later change the Codex. The original conversation remains part of the record.</p></div><div class="panel"><div class="k">Founding entries</div><p><strong>001 · Who better than humans to speak to identity?</strong><br>A place for lived observation, experience, and questions about identity.</p><p><strong>002 · Tell us when you think we're wrong.</strong><br>Serious disagreement, alternative explanations, and uncomfortable questions remain visible rather than being edited out.</p></div><div class="panel"><div class="k">Community layer</div><p>Threaded discussion and public posting will be added as the next infrastructure layer. Before permanent submissions enter the archive, the system will establish durable provenance, moderation, anti-spam, and abuse protections.</p></div><div class="panel"><div class="k">The standard</div><p><strong>Bring your certainty. Bring your doubt. Bring your disagreement. Just bring your reasons.</strong></p></div>`)));
+app.get("/confessional", (_req,res)=>res.sendFile(require("path").join(__dirname,"public","confessional.html")));
 app.get("/about", (_req,res)=>res.type("html").send(deepPage("About Us","ABOUT US / The research behind the discipline",`<p><strong>Identity Field Dynamics is the discipline. Identity Research is the work.</strong></p><div class="panel"><div class="k">The Identity Researcher</div><h2 style="font-size:38px">What is an Identity Researcher?</h2><p>An Identity Researcher investigates identity as a phenomenon.</p><p>Rather than beginning with an assumption about what identity must be, an Identity Researcher asks what identity is, how it forms, how it persists, how it changes, and what can actually be observed about its dynamics.</p><p><strong>The mission of the researcher is to investigate the nature, structure, dynamics, and observability of identity—and to discover what is actually true about it.</strong></p><div class="cta"><a class="button primary" href="/about/identity-researcher">Read The Identity Researcher</a></div></div><div class="panel"><div class="k">The IFD Mission</div><h2 style="font-size:38px">What does Identity Field Dynamics exist to do?</h2><p>Identity Field Dynamics exists to investigate the nature, structure, dynamics, and observability of identity—and to develop the theoretical and empirical means necessary to determine what is actually true about it.</p><p><strong>IFD must be capable of being wrong.</strong></p><p>The work moves forward either way.</p><div class="cta"><a class="button primary" href="/about/mission">Read The IFD Mission</a></div></div><div class="panel"><div class="k">Orientation</div><p>The researcher serves the research. The research serves the discovery of what is true.</p></div>`)));
 app.get("/about/identity-researcher", (_req,res)=>res.type("html").send(deepPage("The Identity Researcher","ABOUT US / Personal vocational mission",`<p>An Identity Researcher investigates identity as a phenomenon.</p><p>Rather than beginning with an assumption about what identity must be, an Identity Researcher asks what identity is, how it forms, how it persists, how it changes, and what can actually be observed about its dynamics.</p><p>The work may draw upon philosophy, science, psychology, systems theory, behavioral observation, mathematics, and other fields of inquiry—but it is not confined to any one of them.</p><div class="panel"><div class="k">What does an Identity Researcher do?</div><p>An Identity Researcher develops questions into testable propositions: identifying constructs, defining relationships, developing methods of observation and measurement, examining evidence, and revising or rejecting propositions when the evidence requires it.</p><p><strong>The objective is not to prove a preferred theory. The objective is to discover whether the theory survives investigation.</strong></p></div><div class="panel"><div class="k">The Researcher's Mission</div><p><strong>To investigate the nature, structure, dynamics, and observability of identity—and to discover what is actually true about it.</strong></p></div><div class="panel" id="primordial-witness"><div class="k">Autobiographical Research Record · September 1971</div><h2 style="font-size:38px">THE PRIMORDIAL WITNESS™</h2><figure style="margin:28px 0 34px"><img src="/The%20Primordial%20Witness%20(Sep-1971).png" alt="The Primordial Witness — a later visual interpretation of a September 1971 experience of egoless apprehension and Presence." loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid #292929"><figcaption style="margin-top:12px;color:#aaa9a4;font-size:13px;line-height:1.6">A retrospective visual interpretation of the September 1971 experience; not a contemporaneous photograph or scientific record.</figcaption></figure><p>In September 1971, I underwent an experience that profoundly altered my understanding of identity, observation, and the nature of existence.</p><p>The experience involved the absence of my ordinary sense of personal identity. The familiar ego, its boundaries, and the customary feeling of being a separate individual were not present in the usual way. Yet what I experienced was not simply emptiness or absence.</p><p>I perceived <strong>PRESENCE as GOD: the eternal LOVE that binds creation together.</strong></p><p>I was not an ego observing the disappearance of an ego. I describe my position in the experience as that of the <strong>Primordial Witness</strong>: an egoless witness, unaware that he was unaware that he had no identity.</p><p>I describe the mode of knowing as <strong>PURE ACT OF EGOLESS APPREHENSION</strong>. Apprehension does not imply an ordinary knower standing apart from what was known. It describes the immediate, egoless mode of knowing through which the Presence was experienced.</p><div class="panel"><div class="k">The question that remained</div><p>What is the relationship between personal identity, the act of witnessing, and the Presence apprehended when ordinary ego identity is absent?</p><p>This is an account of a personal experience and its interpretation. It does not, by itself, settle the metaphysical or scientific explanation.</p></div><div class="panel"><div class="k">Relevance to the research</div><p>The September 1971 experience became an autobiographical point of departure for investigating identity, observation, Presence, and the conditions under which witnessing occurs.</p><p><strong>Is personal identity necessary for witnessing, or can apprehension occur without the ordinary identity of an individual observer?</strong></p><p>Identity Field Dynamics emerged much later as a discipline through which questions of identity and its dynamics could be investigated systematically.</p></div></div><div class="panel"><div class="k">Relationship to IFD</div><p>Identity Field Dynamics is the discipline that emerged from pursuing this inquiry.</p></div>`)));
 app.get("/about/mission", (_req,res)=>res.type("html").send(deepPage("The IFD Mission","ABOUT US / Mission of Identity Field Dynamics",`
@@ -255,9 +640,32 @@ app.get("/about/mission", (_req,res)=>res.type("html").send(deepPage("The IFD Mi
 <div class="panel"><div class="k">The mission in one sentence</div><p style="font-size:22px;color:#f3da8c"><strong>Humanity has been producing the TRACE. IFD seeks to discover what that TRACE reveals about Identity.</strong></p></div>`)));
 
 app.get("/", (_req, res) => res.type("html").send(page));
-initDatabase().then(()=>{
-  app.listen(port, () => console.log(`Identity Field Dynamics listening on port ${port}`));
-}).catch(err=>{
-  console.error("Hosted database initialization failed:",err);
-  process.exit(1);
+async function startServer() {
+  await initDatabase();
+  const server = app.listen(port, () => {
+    console.log(`Identity Field Dynamics listening on port ${port}`);
+  });
+
+  const shutdown = signal => {
+    console.log(`Received ${signal}; closing HTTP and database connections.`);
+    server.close(async () => {
+      try {
+        await database.close();
+        process.exit(0);
+      } catch (err) {
+        console.error("Database pool shutdown failed:", err);
+        process.exit(1);
+      }
+    });
+  };
+
+  process.once("SIGTERM", () => shutdown("SIGTERM"));
+  process.once("SIGINT", () => shutdown("SIGINT"));
+}
+
+startServer().catch(err => {
+  console.error("Hosted database initialization failed:", err);
+  Promise.all([
+    database.close(),
+  ]).finally(() => process.exit(1));
 });
