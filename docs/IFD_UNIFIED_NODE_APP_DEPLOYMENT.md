@@ -14,7 +14,7 @@
 
 ## 2. Hosted application configuration
 
-Preserve the existing database settings already used by the live website. Do not copy credentials into source control or chat.
+Preserve the existing database settings already used by the live website. They continue to serve the existing IFD/research-intake data. THE CONFESSIONAL now uses a separate connection pool and dedicated `CONFESSIONAL_DB_*` settings; do not repoint the existing `DB_*` variables at the new database. Do not copy credentials into source control or chat.
 
 Set or verify:
 
@@ -25,8 +25,13 @@ Set or verify:
 | `EMAIL_TRANSPORT` | `godaddy-gateway` |
 | `GODADDY_EMAIL_GATEWAY_URL` | Optional; default is `http://127.0.0.1:2525/api/email/send` |
 | `CONFESSIONAL_EMAIL_FROM` | Optional in gateway mode; recommended verified, domain-matched sender |
-| `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD` | Retain the current live application's working database values |
+| `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD` | Retain the current live application's working database values for existing IFD/research-intake storage |
 | `DB_CONNECTION_LIMIT` | Optional; defaults to `10` |
+| `CONFESSIONAL_DB_NAME` | `ifd_test` for isolated testing; use a separately provisioned Confessional database for production |
+| `CONFESSIONAL_DB_USER` | Dedicated database user with privileges only on the Confessional database |
+| `CONFESSIONAL_DB_PASSWORD` | Password for that dedicated user; configure only in the hosting environment |
+| `CONFESSIONAL_DB_HOST`, `CONFESSIONAL_DB_PORT` | Optional; default to the existing `DB_HOST` and `DB_PORT` |
+| `CONFESSIONAL_DB_CONNECTION_LIMIT` | Optional; defaults to `5` |
 
 The GoDaddy gateway mode does not require SMTP host or mailbox credentials. If the gateway is unavailable and SMTP is selected instead, configure the provider's exact host, port, TLS mode, and credentials; do not guess them.
 
