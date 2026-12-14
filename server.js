@@ -486,23 +486,30 @@ app.post("/api/research-intake", async (req,res)=>{
     return res.status(503).json({error:"The research record could not be persisted. No email was sent."});
   }
   const html = `<h2>IFD RESEARCH INTAKE</h2><p><strong>${intakeId}</strong></p><p><strong>Encounter:</strong> ${escapeHtml(body.encounterType)}</p><p><strong>Participants:</strong> ${escapeHtml(participants)}</p><p><strong>Participant detail:</strong> ${escapeHtml(body.participantOther)}</p><hr><h3>WHAT WAS OBSERVED</h3><p>${escapeHtml(body.observable)}</p><p><strong>Summary:</strong> ${escapeHtml(body.summary)}</p><p><strong>Sequence:</strong> ${escapeHtml(body.sequence)}</p><p><strong>First observed:</strong> ${escapeHtml(body.firstObserved)}</p><p><strong>Persistence:</strong> ${escapeHtml(body.persistence)} | <strong>Repeatable:</strong> ${escapeHtml(body.repeatable)}</p><h3>EVIDENCE</h3><p>${escapeHtml(body.evidence)}</p><p><strong>Independent trace/witness:</strong> ${escapeHtml(body.independent)}</p><hr><h3>WHAT THE PARTICIPANT THINKS IT MEANS</h3><p>${escapeHtml(body.interpretation)}</p><p><strong>Research question:</strong> ${escapeHtml(body.question)}</p><h3>FOLLOW-UP</h3><p><strong>Name:</strong> ${escapeHtml(body.name)}</p><p><strong>Email:</strong> ${escapeHtml(body.email)}</p><p><strong>Permission:</strong> ${escapeHtml(body.consent)}</p><p><strong>Additional notes:</strong> ${escapeHtml(body.notes)}</p>`;
-  if(!process.env.SMTP_USER || !process.env.SMTP_PASS) {
+  const gatewayMode = isGoDaddyGatewayEnabled(process.env);
+  if(!gatewayMode && (!process.env.SMTP_USER || !process.env.SMTP_PASS)) {
     await withDb(connection => connection.query("UPDATE research_intake SET status='persisted', email_status='not_configured', updated_at=NOW(3) WHERE intake_id=?", [intakeId]));
     return res.status(503).json({
       error:"The research record was saved, but research email is not yet configured on the server.",
       intakeId
     });
   }
-  const nodemailer = require("nodemailer");
-  // GoDaddy Web Hosting (cPanel) provides a local SMTP relay for hosted applications.
-  // The supported relay is localhost:25 with no SMTP authentication or SSL.
-  const transporter = nodemailer.createTransport({
-    host: "localhost",
-    port: 25,
-    secure: false,
-    ignoreTLS: true
-  });
-  transporter.sendMail({from:process.env.SMTP_FROM||process.env.SMTP_USER,to:process.env.RESEARCH_TO||"research@identityfielddynamics.com",replyTo:body.email||undefined,subject:intakeId+" · IFD Research Intake",html}).then(async()=>{
+  let transporter;
+  if (gatewayMode) {
+    transporter = mailTransport();
+  } else {
+    // GoDaddy Web Hosting (cPanel) provides a local SMTP relay on localhost:25.
+    transporter = require("nodemailer").createTransport({
+      host: "localhost", port: 25, secure: false, ignoreTLS: true
+    });
+  }
+  const textBody = html
+    .replace(/<\\/(p|h[1-6]|hr)>/gi, "\\n")
+    .replace(/<[^>]*>/g, " ")
+    .replace(/&amp;/g, "&").replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">").replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'").replace(/[ \\t]+/g, " ").trim();
+  transporter.sendMail({from:process.env.SMTP_FROM||process.env.SMTP_USER||undefined,to:process.env.RESEARCH_TO||"research@identityfielddynamics.com",replyTo:body.email||undefined,subject:intakeId+" · IFD Research Intake",text:textBody,html}).then(async()=>{
     await withDb(connection => connection.query("UPDATE research_intake SET status='complete', email_status='sent', updated_at=NOW(3) WHERE intake_id=?", [intakeId]));
     res.json({ok:true,intakeId});
   }).catch(async err=>{
