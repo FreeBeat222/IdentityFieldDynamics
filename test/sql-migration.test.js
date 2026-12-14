@@ -2,7 +2,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const { splitSqlStatements, applySqlMigration } = require("../lib/sql-migration");
 
-test("splits the Confessional migration into eight executable statements", () => {
+test("splits CREATE statements while preserving SQL after comment lines", () => {
   const sql = [
     "-- migration header",
     "CREATE TABLE one (id INT);",
