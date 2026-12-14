@@ -147,14 +147,17 @@ const database = createDatabase({
 const withDb = database.withDb;
 
 const confessionalDbConfig = () => ({
-  host: process.env.CONFESSIONAL_DB_HOST || process.env.DB_HOST,
-  port: Number(process.env.CONFESSIONAL_DB_PORT || process.env.DB_PORT || 3306),
+  // The Confessional database is independently hosted; never inherit the
+  // GoDaddy-managed IFD/research-intake DB_HOST or DB_PORT values.
+  host: process.env.CONFESSIONAL_DB_HOST,
+  port: Number(process.env.CONFESSIONAL_DB_PORT || 3306),
   database: process.env.CONFESSIONAL_DB_NAME,
   user: process.env.CONFESSIONAL_DB_USER,
   password: process.env.CONFESSIONAL_DB_PASSWORD
 });
 const hasConfessionalDbConfig = () =>
-  Boolean(process.env.CONFESSIONAL_DB_NAME &&
+  Boolean(process.env.CONFESSIONAL_DB_HOST &&
+    process.env.CONFESSIONAL_DB_NAME &&
     process.env.CONFESSIONAL_DB_USER &&
     process.env.CONFESSIONAL_DB_PASSWORD);
 const confessionalDatabase = hasConfessionalDbConfig()
