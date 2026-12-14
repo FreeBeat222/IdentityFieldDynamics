@@ -8,7 +8,8 @@ This document describes the participant-authentication and contribution layer on
 Select the email transport that matches the actual GoDaddy hosting product:
 
 - For **GoDaddy Node.js Hosting**, set `EMAIL_TRANSPORT=godaddy-gateway`.
-  The application posts transactional email to the platform-local gateway at
+  The application posts transactional email for participant verification and
+  research-intake notifications to the platform-local gateway at
   `http://127.0.0.1:2525/api/email/send`. SMTP host, port, username, and
   password are not required. `GODADDY_EMAIL_GATEWAY=true` is an equivalent
   switch; `GODADDY_EMAIL_GATEWAY_URL` can override the endpoint when needed.
