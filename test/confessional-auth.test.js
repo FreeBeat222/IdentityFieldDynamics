@@ -60,6 +60,15 @@ test("registration stores only a hash of its one-time verification token", async
   assert.ok(h.calls.some(call => /participant\.registered/.test(call.sql)));
 });
 
+test("resends verification only for pending accounts and hashes the new token", async () => {
+  const h = harness();
+  const pending = await h.auth.resendVerification("Person@example.com");
+  assert.equal(pending.email, "Person@example.com");
+  const tokenInsert = h.calls.find(call => /INSERT INTO ifd_email_tokens/.test(call.sql));
+  assert.equal(tokenInsert.params[0], sha256(pending.verificationToken));
+  assert.equal(await h.auth.resendVerification("missing@example.com"), null);
+});
+
 test("email verification consumes the token and activates the participant", async () => {
   const h = harness();
   assert.equal(await h.auth.verifyEmail("v".repeat(48)), true);
