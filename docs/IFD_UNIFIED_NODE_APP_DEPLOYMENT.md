@@ -46,7 +46,7 @@ Before production application:
 2. Take a database backup and verify that it can be restored.
 3. Review the migration against that server version and the existing schema.
 4. Apply the migration once, deliberately, to the intended database.
-5. Verify all seven new tables and their indexes/foreign keys.
+5. Verify all eight new tables and their indexes/foreign keys.
 6. Only then enable public registration.
 
 Do not use the GoDaddy preview application as though it had an isolated database. The current operations guidance treats preview and published app variants as sharing the managed database. Do not run the production migration or uncontrolled participant tests from preview.
