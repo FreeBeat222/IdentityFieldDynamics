@@ -141,6 +141,171 @@ const database = createDatabase({
 const withDb = database.withDb;
 const confessional = createConfessionalRepository({ withDb });
 
+const { createConfessionalAuth, SESSION_TTL_MS } = require("./lib/confessional-auth");
+const crypto = require("node:crypto");
+const confessionalAuth = createConfessionalAuth({ withDb });
+const SESSION_COOKIE = "ifd_confessional_session";
+const authRate = new Map();
+function rateLimit(key, max, windowMs) {
+  const now = Date.now();
+  const current = authRate.get(key);
+  if (!current || current.resetAt <= now) {
+    authRate.set(key, { count: 1, resetAt: now + windowMs });
+    if (authRate.size > 5000) {
+      for (const [entry, state] of authRate) if (state.resetAt <= now) authRate.delete(entry);
+    }
+    return true;
+  }
+  current.count += 1;
+  return current.count <= max;
+}
+function readSessionCookie(req) {
+  const header = req.headers.cookie || "";
+  for (const part of header.split(";")) {
+    const index = part.indexOf("=");
+    if (index > 0 && part.slice(0, index).trim() === SESSION_COOKIE) {
+      try { return decodeURIComponent(part.slice(index + 1).trim()); } catch (_) { return ""; }
+    }
+  }
+  return "";
+}
+function setSessionCookie(res, token) {
+  const secure = process.env.NODE_ENV === "production" ? "; Secure" : "";
+  res.setHeader("Set-Cookie", SESSION_COOKIE + "=" + encodeURIComponent(token) +
+    "; Path=/api/confessional; HttpOnly; SameSite=Strict; Max-Age=" + Math.floor(SESSION_TTL_MS / 1000) + secure);
+}
+function clearSessionCookie(res) {
+  const secure = process.env.NODE_ENV === "production" ? "; Secure" : "";
+  res.setHeader("Set-Cookie", SESSION_COOKIE + "=; Path=/api/confessional; HttpOnly; SameSite=Strict; Max-Age=0" + secure);
+}
+function sameOrigin(req, res, next) {
+  const origin = req.get("origin");
+  if (origin) {
+    try {
+      if (new URL(origin).origin !== new URL(req.protocol + "://" + req.get("host")).origin) {
+        return res.status(403).json({ error: "Cross-origin requests are not accepted." });
+      }
+    } catch (_) {
+      return res.status(403).json({ error: "Invalid request origin." });
+    }
+  }
+  next();
+}
+async function requireParticipant(req, res, next) {
+  try {
+    const token = readSessionCookie(req);
+    const participant = await confessionalAuth.getSession(token);
+    if (!participant) return res.status(401).json({ error: "Sign in with a verified participant account to contribute." });
+    req.confessionalParticipant = participant;
+    req.confessionalSessionToken = token;
+    next();
+  } catch (error) {
+    console.error("Confessional session lookup failed:", error);
+    res.status(503).json({ error: "Participant authentication is temporarily unavailable." });
+  }
+}
+function authInput(req) {
+  return req.body && typeof req.body === "object" && !Array.isArray(req.body) ? req.body : {};
+}
+function mailTransport() {
+  return require("nodemailer").createTransport({ host: process.env.SMTP_HOST || "localhost", port: Number(process.env.SMTP_PORT || 25), secure: false, ignoreTLS: true });
+}
+app.post("/api/confessional/register", sameOrigin, async (req, res) => {
+  const ip = req.ip || req.socket.remoteAddress || "unknown";
+  if (!rateLimit("register:" + ip, 5, 60 * 60 * 1000)) return res.status(429).json({ error: "Registration attempts are temporarily limited. Try again later." });
+  const sender = process.env.CONFESSIONAL_EMAIL_FROM || process.env.SMTP_FROM;
+  const baseUrl = (process.env.CONFESSIONAL_PUBLIC_URL || "https://identityfielddynamics.com").replace(/\/+$/, "");
+  if (!sender) return res.status(503).json({ error: "Registration is not open yet: participant verification email is not configured." });
+  const body = authInput(req);
+  try {
+    const created = await confessionalAuth.register({ email: body.email, password: body.password, displayName: body.displayName });
+    const verifyUrl = baseUrl + "/confessional?verify=" + encodeURIComponent(created.verificationToken);
+    const html = "<p>Confirm your email address to activate your THE CONFESSIONAL participant account.</p><p><a href=\"" + verifyUrl.replace(/&/g, "&amp;").replace(/\"/g, "&quot;") + "\">Verify email address</a></p><p>This link expires in 24 hours. If you did not request this account, ignore this message.</p>";
+    await mailTransport().sendMail({ from: sender, to: body.email, subject: "THE CONFESSIONAL · Verify your email", text: "Verify your participant account: " + verifyUrl, html });
+    res.set("Cache-Control", "no-store").status(202).json({ ok: true, message: "Check your email for the verification link." });
+  } catch (error) {
+    if (error instanceof TypeError) return res.status(400).json({ error: error.message });
+    if (error.code === "ER_DUP_ENTRY") return res.status(409).json({ error: "An account with that email address already exists." });
+    console.error("Confessional registration failed:", error);
+    res.status(503).json({ error: "Registration could not be completed. Please try again later." });
+  }
+});
+app.post("/api/confessional/verify", sameOrigin, async (req, res) => {
+  const token = authInput(req).token;
+  try {
+    const verified = await confessionalAuth.verifyEmail(token);
+    if (!verified) return res.status(400).json({ error: "This verification link is invalid, expired, or already used." });
+    res.set("Cache-Control", "no-store").json({ ok: true, message: "Email verified. You can now sign in." });
+  } catch (error) {
+    console.error("Confessional email verification failed:", error);
+    res.status(503).json({ error: "Email verification is temporarily unavailable." });
+  }
+});
+app.post("/api/confessional/login", sameOrigin, async (req, res) => {
+  const ip = req.ip || req.socket.remoteAddress || "unknown";
+  if (!rateLimit("login:" + ip, 10, 15 * 60 * 1000)) return res.status(429).json({ error: "Too many sign-in attempts. Try again later." });
+  const body = authInput(req);
+  try {
+    const participant = await confessionalAuth.authenticate({ email: body.email, password: body.password });
+    if (!participant) return res.status(401).json({ error: "Email or password is incorrect." });
+    const session = await confessionalAuth.createSession(participant.participantId);
+    setSessionCookie(res, session.token);
+    res.set("Cache-Control", "no-store").json({ ok: true, participant });
+  } catch (error) {
+    if (error instanceof TypeError) return res.status(400).json({ error: error.message });
+    if (error.code === "EMAIL_NOT_VERIFIED") return res.status(403).json({ error: error.message });
+    console.error("Confessional sign-in failed:", error);
+    res.status(503).json({ error: "Sign-in is temporarily unavailable." });
+  }
+});
+app.get("/api/confessional/me", requireParticipant, (req, res) => {
+  res.set("Cache-Control", "no-store").json({ participant: req.confessionalParticipant });
+});
+app.post("/api/confessional/logout", sameOrigin, async (req, res) => {
+  try {
+    await confessionalAuth.revokeSession(readSessionCookie(req));
+    clearSessionCookie(res);
+    res.set("Cache-Control", "no-store").json({ ok: true });
+  } catch (error) {
+    console.error("Confessional sign-out failed:", error);
+    res.status(503).json({ error: "Sign-out is temporarily unavailable." });
+  }
+});
+app.post("/api/confessional/threads", sameOrigin, requireParticipant, async (req, res) => {
+  const id = req.confessionalParticipant.participant_id;
+  if (!rateLimit("post:" + id, 5, 10 * 60 * 1000)) return res.status(429).json({ error: "Please wait before starting another SPARK." });
+  const body = authInput(req);
+  try {
+    const created = await confessional.createThread({ participantId: id, title: body.title, body: body.body });
+    res.set("Cache-Control", "no-store").status(201).json({ ok: true, ...created });
+  } catch (error) {
+    if (error instanceof TypeError) return res.status(400).json({ error: error.message });
+    if (error.code === "PARTICIPANT_NOT_ACTIVE") return res.status(403).json({ error: "An active participant account is required." });
+    console.error("Confessional SPARK creation failed:", error);
+    res.status(503).json({ error: "The SPARK could not be published. Please try again." });
+  }
+});
+app.post("/api/confessional/threads/:id/replies", sameOrigin, requireParticipant, async (req, res) => {
+  const id = req.confessionalParticipant.participant_id;
+  if (!rateLimit("reply:" + id, 20, 10 * 60 * 1000)) return res.status(429).json({ error: "Please wait before adding another reply." });
+  if (!/^[1-9]\d*$/.test(req.params.id) || !Number.isSafeInteger(Number(req.params.id))) return res.status(400).json({ error: "A valid discussion ID is required." });
+  const body = authInput(req);
+  let parentReplyId = null;
+  if (body.parentReplyId !== undefined && body.parentReplyId !== null && body.parentReplyId !== "") {
+    if (!/^[1-9]\d*$/.test(String(body.parentReplyId)) || !Number.isSafeInteger(Number(body.parentReplyId))) return res.status(400).json({ error: "A valid parent reply ID is required." });
+    parentReplyId = Number(body.parentReplyId);
+  }
+  try {
+    const created = await confessional.createReply({ threadId: Number(req.params.id), participantId: id, parentReplyId, body: body.body });
+    res.set("Cache-Control", "no-store").status(201).json({ ok: true, ...created });
+  } catch (error) {
+    if (error instanceof TypeError) return res.status(400).json({ error: error.message });
+    if (error.code === "REPLY_NOT_ALLOWED") return res.status(409).json({ error: error.message });
+    console.error("Confessional reply creation failed:", error);
+    res.status(503).json({ error: "The reply could not be published. Please try again." });
+  }
+});
+
 const initDatabase = async () => {
   await withDb(connection => connection.query(`
     CREATE TABLE IF NOT EXISTS research_intake (
