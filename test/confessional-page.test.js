@@ -20,8 +20,19 @@ test("Confessional page calls the public listing and in-place discussion APIs", 
   assert.match(page, /escapeHtml/);
 });
 
-test("Confessional browser script parses as JavaScript", () => {
-  const match = page.match(/<script>([\s\S]*?)<\/script>/);
-  assert.ok(match, "inline application script must exist");
-  assert.doesNotThrow(() => new vm.Script(match[1]));
+test("Confessional page exposes verified participation and contribution controls", () => {
+  assert.match(page, /id="register-form"/);
+  assert.match(page, /id="login-form"/);
+  assert.match(page, /id="spark-form"/);
+  assert.match(page, /data-reply-thread/);
+  assert.match(page, /data-reply-to/);
+  assert.match(page, /\/api\/confessional\/register/);
+  assert.match(page, /\/api\/confessional\/verify/);
+  assert.match(page, /\/api\/confessional\/threads/);
+});
+
+test("all Confessional browser scripts parse as JavaScript", () => {
+  const scripts = [...page.matchAll(/<script>([\s\S]*?)<\/script>/g)];
+  assert.ok(scripts.length >= 2, "feed and participant scripts must exist");
+  for (const match of scripts) assert.doesNotThrow(() => new vm.Script(match[1]));
 });
