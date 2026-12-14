@@ -121,7 +121,7 @@ footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#
         article.innerHTML =
           '<div class="thread-head"><div><h3>'+escapeHtml(thread.title)+'</h3><div class="meta">SPARK #'+escapeHtml(thread.thread_id)+' · '+escapeHtml(thread.author_name)+' · '+escapeHtml(dateText(thread.created_at))+'</div></div><div class="count">'+Number(thread.reply_count || 0)+' replies</div></div>'+
           '<p class="thread-body">'+escapeHtml(thread.body)+'</p>'+
-          '<div class="actions"><button class="action" type="button" data-open="'+escapeHtml(thread.thread_id)+'">Open conversation</button><button class="action" type="button" data-reply-thread="'+escapeHtml(thread.thread_id)+'">Reply to SPARK</button><button class="action" type="button" data-report-type="thread" data-report-id="'+escapeHtml(thread.thread_id)+'">Report</button></div>'+
+          '<div class="actions"><button class="action" type="button" data-open="'+escapeHtml(thread.thread_id)+'">Open conversation</button>'+(thread.status==="locked"?'<span class="meta">Discussion locked · read only</span>':'<button class="action" type="button" data-reply-thread="'+escapeHtml(thread.thread_id)+'">Reply to SPARK</button>')+'<button class="action" type="button" data-report-type="thread" data-report-id="'+escapeHtml(thread.thread_id)+'">Report</button></div>'+
           '<div class="replies" hidden></div>';
         feed.appendChild(article);
       });
@@ -154,6 +154,7 @@ footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#
       if (!response.ok) throw new Error("HTTP "+response.status);
       const data = await response.json();
       const replies = data.thread.replies || [];
+      const locked = data.thread.status === "locked";
       if (!replies.length) {
         panel.innerHTML = '<p class="meta">No replies yet.</p>';
       } else {
@@ -166,7 +167,7 @@ footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#
           children.get(parent).push(reply);
         });
         const render = (parent,depth) => (children.get(parent)||[]).map(reply =>
-          '<div class="reply" data-reply-id="'+escapeHtml(reply.reply_id)+'" style="margin-left:'+Math.min(depth,5)*14+'px"><div class="meta">'+escapeHtml(reply.author_name)+' · '+escapeHtml(dateText(reply.created_at))+'</div><p>'+escapeHtml(reply.body)+'</p><button class="action reply-action" type="button" data-reply-to="'+escapeHtml(reply.reply_id)+'">Reply</button> <button class="action reply-action" type="button" data-report-type="reply" data-report-id="'+escapeHtml(reply.reply_id)+'">Report</button>'+render(Number(reply.reply_id),depth+1)+'</div>'
+          '<div class="reply" data-reply-id="'+escapeHtml(reply.reply_id)+'" style="margin-left:'+Math.min(depth,5)*14+'px"><div class="meta">'+escapeHtml(reply.author_name)+' · '+escapeHtml(dateText(reply.created_at))+'</div><p>'+escapeHtml(reply.body)+'</p>'+(locked?'':'<button class="action reply-action" type="button" data-reply-to="'+escapeHtml(reply.reply_id)+'">Reply</button>')+' <button class="action reply-action" type="button" data-report-type="reply" data-report-id="'+escapeHtml(reply.reply_id)+'">Report</button>'+render(Number(reply.reply_id),depth+1)+'</div>'
         ).join("");
         panel.innerHTML = render(0,0) || '<p class="meta">Replies are available, but their thread structure could not be displayed.</p>';
       }
