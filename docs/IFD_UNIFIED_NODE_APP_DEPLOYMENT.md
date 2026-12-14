@@ -30,7 +30,8 @@ Set or verify:
 | `CONFESSIONAL_DB_NAME` | `ifd_test` for isolated testing; use a separately provisioned Confessional database for production |
 | `CONFESSIONAL_DB_USER` | Dedicated database user with privileges only on the Confessional database |
 | `CONFESSIONAL_DB_PASSWORD` | Password for that dedicated user; configure only in the hosting environment |
-| `CONFESSIONAL_DB_HOST`, `CONFESSIONAL_DB_PORT` | Optional; default to the existing `DB_HOST` and `DB_PORT` |
+| `CONFESSIONAL_DB_HOST` | Required; exact hostname supplied for the separate cPanel database. Never reuse the GoDaddy-managed `DB_HOST`. |
+| `CONFESSIONAL_DB_PORT` | Optional; defaults to MySQL port `3306`. |
 | `CONFESSIONAL_DB_CONNECTION_LIMIT` | Optional; defaults to `5` |
 
 The GoDaddy gateway mode does not require SMTP host or mailbox credentials. If the gateway is unavailable and SMTP is selected instead, configure the provider's exact host, port, TLS mode, and credentials; do not guess them.
