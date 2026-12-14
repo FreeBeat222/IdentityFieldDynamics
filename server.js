@@ -46,7 +46,7 @@ app.get("/taxonomy-of-identity", (_req, res) => res.sendFile(require("path").joi
 // participant authentication and session protections are implemented.
 const parseBoundedInteger = (value, fallback, minimum, maximum) => {
   if (value === undefined) return fallback;
-  if (!/^\\d+$/.test(String(value))) return null;
+  if (!/^\d+$/.test(String(value))) return null;
   const parsed = Number(value);
   return Number.isSafeInteger(parsed) && parsed >= minimum && parsed <= maximum ? parsed : null;
 };
@@ -65,7 +65,7 @@ app.get("/api/confessional/threads", async (req, res) => {
   }
 });
 app.get("/api/confessional/threads/:id", async (req, res) => {
-  if (!/^[1-9]\\d*$/.test(req.params.id) || !Number.isSafeInteger(Number(req.params.id))) {
+  if (!/^[1-9]\d*$/.test(req.params.id) || !Number.isSafeInteger(Number(req.params.id))) {
     return res.status(400).json({ error: "A valid discussion ID is required." });
   }
   try {
