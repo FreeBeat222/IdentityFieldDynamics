@@ -20,6 +20,13 @@ Select the email transport that matches the actual GoDaddy hosting product:
 
 Set these variables in the hosted application environment:
 
+- `CONFESSIONAL_DB_NAME`: dedicated Confessional database name (the isolated test database is `ifd_test`).
+- `CONFESSIONAL_DB_USER`: dedicated database user with access only to that database.
+- `CONFESSIONAL_DB_PASSWORD`: that user's password. Store it only in the hosting environment.
+- `CONFESSIONAL_DB_HOST` and `CONFESSIONAL_DB_PORT`: optional; default to the existing `DB_HOST` and `DB_PORT`.
+- `CONFESSIONAL_DB_CONNECTION_LIMIT`: optional; defaults to 5.
+- Keep the existing `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, and `DB_PASSWORD` unchanged. They continue to serve existing IFD/research-intake storage.
+
 - `CONFESSIONAL_PUBLIC_URL`: canonical public origin, normally
   `https://identityfielddynamics.com`. The Origin check uses this value.
 - `CONFESSIONAL_EMAIL_FROM`: verified sender address for participant
