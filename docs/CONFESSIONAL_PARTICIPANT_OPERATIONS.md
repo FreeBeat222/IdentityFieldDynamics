@@ -56,6 +56,13 @@ not available. The session cookie is Secure by default outside development/test.
 
 ## Database migration
 
+For GoDaddy Node.js Hosting, treat preview and published app variants as
+sharing the same managed database. Preview is therefore not a disposable
+database environment: do not run the schema migration from preview, and do not
+use preview for uncontrolled registration or contribution tests. Apply the
+migration once to the intended database after a verified backup, then use
+clearly identified test accounts and remove test records deliberately.
+
 The additive schema is in
 `migrations/2026-12-14-001-confessional-core.sql`.
 It creates participant, session, verification-token, discussion, reply, TRACE,
