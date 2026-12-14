@@ -1,20 +1,21 @@
 # IFD Unified Node.js Application — Deployment Plan
 
-**Status:** Prepared on the feature branch; not deployed.  
-**Target:** Extend the existing GoDaddy Node.js application that currently serves `identityfielddynamics.com`.  
-**Architecture:** One Node.js application, one Express server, existing IFD website plus THE CONFESSIONAL.
+**Status:** Shared-pool implementation prepared on `feat/confessional-shared-godaddy-db-pool`; awaiting database verification and deployment.  
+**Target:** Extend the existing GoDaddy Node.js application that serves `identityfielddynamics.com`.  
+**Architecture:** One Node.js application, one Express server, one existing GoDaddy-managed database pool, existing IFD website plus THE CONFESSIONAL.
 
 ## 1. Verified application fit
 
 - The existing application entry point is `server.js`.
 - The package start command is `node server.js`.
 - The participant layer is integrated into that same Express application; it does not require a second Node.js app or a separate domain.
-- Existing public-site files and routes remain in the application. The feature branch adds the participant pages, API routes, database access layer, migration, tests, and operational documentation.
-- The branch retains the existing database environment-variable names: `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, and `DB_PASSWORD`. The connection pool defaults to 10 connections and can be changed with `DB_CONNECTION_LIMIT`.
+- Existing public-site files and routes remain in the application. The Confessional adds participant pages, API routes, repository/authentication logic, migration, tests, and operational documentation.
+- All application features use the existing `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, and `DB_PASSWORD` configuration and the same connection pool. The pool defaults to 10 connections and can be changed with `DB_CONNECTION_LIMIT`.
+- The application no longer opens a separate `CONFESSIONAL_DB_*` pool or connects to the cPanel database host. Existing `CONFESSIONAL_DB_*` secrets are not read by this implementation.
 
 ## 2. Hosted application configuration
 
-Preserve the existing database settings already used by the live website. They continue to serve the existing IFD/research-intake data. THE CONFESSIONAL now uses a separate connection pool and dedicated `CONFESSIONAL_DB_*` settings; do not repoint the existing `DB_*` variables at the new database. Do not copy credentials into source control or chat.
+Preserve the existing database settings already used by the live website. They serve the IFD/research-intake data and THE CONFESSIONAL through one shared pool. Do not repoint or otherwise change the existing `DB_*` variables. Do not copy credentials into source control or chat.
 
 Set or verify:
 
@@ -27,12 +28,10 @@ Set or verify:
 | `CONFESSIONAL_EMAIL_FROM` | Optional in gateway mode; recommended verified, domain-matched sender |
 | `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD` | Retain the current live application's working database values for existing IFD/research-intake storage |
 | `DB_CONNECTION_LIMIT` | Optional; defaults to `10` |
-| `CONFESSIONAL_DB_NAME` | `ifd_test` for isolated testing; use a separately provisioned Confessional database for production |
-| `CONFESSIONAL_DB_USER` | Dedicated database user with privileges only on the Confessional database |
-| `CONFESSIONAL_DB_PASSWORD` | Password for that dedicated user; configure only in the hosting environment |
-| `CONFESSIONAL_DB_HOST` | Required; exact hostname supplied for the separate cPanel database. Never reuse the GoDaddy-managed `DB_HOST`. |
-| `CONFESSIONAL_DB_PORT` | Optional; defaults to MySQL port `3306`. |
-| `CONFESSIONAL_DB_CONNECTION_LIMIT` | Optional; defaults to `5` |
+| `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD` | Existing live GoDaddy-managed application database; shared by IFD/research-intake and THE CONFESSIONAL |
+| `DB_CONNECTION_LIMIT` | Optional; defaults to `10` |
+
+The prior `CONFESSIONAL_DB_*` settings are obsolete for this implementation. They may be removed from hosting secrets after the shared-pool deployment is confirmed healthy; they are not required for runtime.
 
 The GoDaddy gateway mode does not require SMTP host or mailbox credentials. If the gateway is unavailable and SMTP is selected instead, configure the provider's exact host, port, TLS mode, and credentials; do not guess them.
 
@@ -40,7 +39,7 @@ Use a Node.js runtime supported by the hosting plan and the locked dependencies.
 
 ## 3. Database change procedure
 
-The participant schema is an additive migration:
+The participant schema is an additive migration. It must be applied to the exact database identified by the live app's existing `DB_NAME` configuration—not to `ifd_test` unless that is confirmed to be the live app database:
 
 `migrations/2026-12-14-001-confessional-core.sql`
 
@@ -48,12 +47,13 @@ The application does **not** apply this migration automatically.
 
 Before production application:
 
-1. Identify the exact database and MySQL-compatible server version used by the live app.
+1. Identify the exact database name and MySQL-compatible server version used by the live app, without exposing credentials.
 2. Take a database backup and verify that it can be restored.
-3. Review the migration against that server version and the existing schema.
-4. Apply the migration once, deliberately, to the intended database.
-5. Verify all eight new tables and their indexes/foreign keys.
-6. Only then enable public registration.
+3. Confirm that none of the eight Confessional table names already exist in the target database; if any do, inspect them rather than overwriting them.
+4. Review the migration against that server version and the existing schema.
+5. Apply the migration once, deliberately, to the live app database.
+6. Verify all eight tables, indexes, and foreign keys.
+7. Only then enable public registration.
 
 Do not use the GoDaddy preview application as though it had an isolated database. The current operations guidance treats preview and published app variants as sharing the managed database. Do not run the production migration or uncontrolled participant tests from preview.
 
@@ -83,8 +83,9 @@ Actual hosted email delivery, browser acceptance, and production database behavi
 
 ## 6. Current verification evidence
 
-Feature branch: `feat/ifd-backend-encounter-confessional`  
-Verified commit: `99f2faed5b7e442ec516acd3ccb51abcc6c7819d`  
+Original feature branch: `feat/ifd-backend-encounter-confessional`  
+Shared-pool implementation branch: `feat/confessional-shared-godaddy-db-pool`  
+Shared-pool implementation commit: recorded in Git history; runtime deployment and database migration remain pending.  
 GitHub Actions run: [IFD Backend Unit Tests — run 78](https://github.com/FreeBeat222/IdentityFieldDynamics/actions/runs/49323701892)
 
 At that commit:
@@ -100,3 +101,10 @@ This evidence verifies the feature-branch code in CI. It does not establish that
 ## 7. Change-control boundary
 
 This plan does not authorize a merge to `main`, a production database migration, DNS changes, or deployment. Those remain separate actions requiring explicit approval after the live hosting and database configuration have been verified.
+
+
+## 8. Shared-pool restoration change
+
+The shared-pool implementation removes the independent Confessional connection pool and injects the existing `withDb` function into both the Confessional repository and authentication service. This directly removes the cPanel-host connection attempt that produced `ETIMEDOUT`.
+
+This is an application-code correction only. It does not move, copy, or delete database records, and it does not apply the migration. The eight-table schema already installed in cPanel `ifd_test` remains untouched as a reference/test copy. Before publishing this branch, identify and back up the live GoDaddy-managed database, then apply the additive migration there exactly once. The current live `DB_*` destination and its server version have not yet been independently verified in this repository workflow.
