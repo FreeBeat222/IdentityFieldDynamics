@@ -25,14 +25,17 @@ function harness({ insertResult = { affectedRows: 1, insertId: 41 }, rows = [] }
   };
 }
 
-test("lists only published public discussions with bounded cursor pagination", async () => {
-  const h = harness({ rows: [{ thread_id: 8, title: "A discussion" }] });
-  const rows = await h.repository.listThreads({ limit: 10, beforeThreadId: 20 });
+test("ranks public discussions by published reply count with stable tie-breaking", async () => {
+  const h = harness({ rows: [{ thread_id: 8, title: "A discussion", reply_count: 12 }] });
+  const rows = await h.repository.listThreads({ limit: 10, offset: 20 });
   assert.equal(rows.length, 1);
+  assert.equal(rows[0].reply_count, 12);
   assert.match(h.calls[0].sql, /visibility = 'public' AND t\.status = 'published'/);
-  assert.match(h.calls[0].sql, /t\.thread_id < \?/);
-  assert.deepEqual(h.calls[0].params, [20, 10]);
+  assert.match(h.calls[0].sql, /COUNT\(r\.reply_id\) AS reply_count/);
+  assert.match(h.calls[0].sql, /ORDER BY reply_count DESC, t\.thread_id DESC/);
+  assert.deepEqual(h.calls[0].params, [10, 20]);
   await assert.rejects(h.repository.listThreads({ limit: 51 }), /between 1 and 50/);
+  await assert.rejects(h.repository.listThreads({ offset: -1 }), /offset must be/);
 });
 
 test("returns a discussion with its published replies", async () => {
