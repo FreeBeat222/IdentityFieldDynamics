@@ -33,6 +33,7 @@ header{padding:76px 0 36px;border-bottom:1px solid var(--line)}
 .reply{padding:14px 0;border-bottom:1px solid #25221d}
 .reply p{white-space:pre-wrap;color:#d0c9bd;font-size:15px;line-height:1.7;margin:8px 0}
 #more{display:block;margin:30px auto 0;padding:12px 20px;border:1px solid #71603a;background:transparent;color:var(--gold);font:11px system-ui;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+input,textarea{display:block;width:100%;margin:7px 0 14px;padding:11px;background:#090909;border:1px solid #49402e;color:var(--ink);font:15px/1.5 system-ui}textarea{resize:vertical}.reply-action{margin-top:5px}
 #status{padding:24px 0;color:var(--muted);font:13px/1.6 system-ui}
 footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#777;font:10px system-ui;letter-spacing:.12em;text-transform:uppercase}
 @media(max-width:600px){.thread-head{display:block}.count{display:block;margin-top:10px}.replies{margin-left:4px;padding-left:14px}}
@@ -47,6 +48,32 @@ footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#
 <p class="intro">A place to put an idea into circulation. Ask a question. Challenge an answer. Disagree. Follow the conversation wherever it goes.</p>
 <div class="principle"><strong>Speak freely. Think openly. Disagree vigorously.</strong><br>Agreement is not a condition of participation. The conversation is allowed to develop its own character.</div>
 </header>
+<section id="participant-area" aria-labelledby="participant-title">
+<div class="bar"><h2 id="participant-title">Join the Conversation</h2><span class="sort">Verified participant account</span></div>
+<div id="participant-status" role="status" class="principle">Sign in to contribute, or create an account and verify your email address.</div>
+<div id="auth-forms" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px">
+<form id="login-form" class="principle">
+<strong>Sign in</strong>
+<label class="small" for="login-email">Email</label><input id="login-email" name="email" type="email" autocomplete="email" required maxlength="320">
+<label class="small" for="login-password">Password</label><input id="login-password" name="password" type="password" autocomplete="current-password" required>
+<button class="action" type="submit">Sign in</button>
+</form>
+<form id="register-form" class="principle">
+<strong>Create participant account</strong>
+<label class="small" for="register-name">Display name</label><input id="register-name" name="displayName" autocomplete="nickname" required maxlength="80">
+<label class="small" for="register-email">Email</label><input id="register-email" name="email" type="email" autocomplete="email" required maxlength="320">
+<label class="small" for="register-password">Password (12 characters minimum)</label><input id="register-password" name="password" type="password" autocomplete="new-password" required minlength="12" maxlength="256">
+<button class="action" type="submit">Create account</button>
+</form>
+</div>
+<div id="signed-in" hidden class="principle"></div>
+<form id="spark-form" class="principle" hidden>
+<strong>ADD A SPARK</strong>
+<label class="small" for="spark-title">Conversation title</label><input id="spark-title" name="title" required maxlength="180">
+<label class="small" for="spark-body">Your opening thought</label><textarea id="spark-body" name="body" required maxlength="20000" rows="5"></textarea>
+<button class="action" type="submit">Publish SPARK</button>
+</form>
+</section>
 <section aria-labelledby="feed-title">
 <div class="bar"><h2 id="feed-title">The Conversation</h2><span class="sort">Most discussed first · All published history</span></div>
 <div id="feed" aria-live="polite"></div>
@@ -134,7 +161,7 @@ footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#
           children.get(parent).push(reply);
         });
         const render = (parent,depth) => (children.get(parent)||[]).map(reply =>
-          '<div class="reply" style="margin-left:'+Math.min(depth,5)*14+'px"><div class="meta">'+escapeHtml(reply.author_name)+' · '+escapeHtml(dateText(reply.created_at))+'</div><p>'+escapeHtml(reply.body)+'</p>'+render(Number(reply.reply_id),depth+1)+'</div>'
+          '<div class="reply" data-reply-id="'+escapeHtml(reply.reply_id)+'" style="margin-left:'+Math.min(depth,5)*14+'px"><div class="meta">'+escapeHtml(reply.author_name)+' · '+escapeHtml(dateText(reply.created_at))+'</div><p>'+escapeHtml(reply.body)+'</p><button class="action reply-action" type="button" data-reply-to="'+escapeHtml(reply.reply_id)+'">Reply</button>'+render(Number(reply.reply_id),depth+1)+'</div>'
         ).join("");
         panel.innerHTML = render(0,0) || '<p class="meta">Replies are available, but their thread structure could not be displayed.</p>';
       }
@@ -149,6 +176,97 @@ footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#
   });
   more.addEventListener("click",loadThreads);
   loadThreads();
+})();
+</script>
+
+<script>
+(() => {
+  const status = document.getElementById("participant-status");
+  const authForms = document.getElementById("auth-forms");
+  const signedIn = document.getElementById("signed-in");
+  const sparkForm = document.getElementById("spark-form");
+  const message = value => { status.textContent = value; };
+  const request = async (url, data) => {
+    const response = await fetch(url, { method:"POST", credentials:"same-origin", headers:{"Content-Type":"application/json","Accept":"application/json"}, body:JSON.stringify(data) });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(result.error || "The request could not be completed.");
+    return result;
+  };
+  const showParticipant = participant => {
+    authForms.hidden = true;
+    signedIn.hidden = false;
+    signedIn.innerHTML = "Signed in as <strong></strong> <button id=\"logout-button\" class=\"action\" type=\"button\">Sign out</button>";
+    signedIn.querySelector("strong").textContent = participant.display_name || participant.displayName || "participant";
+    sparkForm.hidden = false;
+    message("You are signed in. Add a SPARK or reply within a conversation.");
+  };
+  const checkSession = async () => {
+    try {
+      const response = await fetch("/api/confessional/me", {credentials:"same-origin",headers:{Accept:"application/json"}});
+      if (response.ok) { const data = await response.json(); showParticipant(data.participant); }
+    } catch (_) { /* A public reader does not need a session. */ }
+  };
+  document.getElementById("login-form").addEventListener("submit", async event => {
+    event.preventDefault();
+    const form = new FormData(event.currentTarget);
+    try {
+      const data = await request("/api/confessional/login", {email:form.get("email"),password:form.get("password")});
+      showParticipant(data.participant);
+    } catch (error) { message(error.message); }
+  });
+  document.getElementById("register-form").addEventListener("submit", async event => {
+    event.preventDefault();
+    const form = new FormData(event.currentTarget);
+    try {
+      const data = await request("/api/confessional/register", {displayName:form.get("displayName"),email:form.get("email"),password:form.get("password")});
+      message(data.message || "Check your email to verify your account.");
+      event.currentTarget.reset();
+    } catch (error) { message(error.message); }
+  });
+  sparkForm.addEventListener("submit", async event => {
+    event.preventDefault();
+    const form = new FormData(sparkForm);
+    try {
+      await request("/api/confessional/threads", {title:form.get("title"),body:form.get("body")});
+      window.location.reload();
+    } catch (error) { message(error.message); }
+  });
+  document.getElementById("participant-area").addEventListener("click", async event => {
+    if (event.target.id !== "logout-button") return;
+    try { await request("/api/confessional/logout", {}); window.location.reload(); }
+    catch (error) { message(error.message); }
+  });
+  document.getElementById("feed").addEventListener("click", async event => {
+    const button = event.target.closest("[data-reply-to]");
+    if (!button) return;
+    if (authForms.hidden === false) { message("Sign in with a verified participant account before replying."); return; }
+    const reply = button.closest(".reply");
+    if (reply.querySelector("form")) return;
+    const form = document.createElement("form");
+    form.className = "principle";
+    form.innerHTML = '<label class="small">Your reply</label><textarea name="body" rows="3" maxlength="20000" required></textarea><button class="action" type="submit">Publish reply</button>';
+    reply.appendChild(form);
+    form.addEventListener("submit", async submitEvent => {
+      submitEvent.preventDefault();
+      const body = new FormData(form).get("body");
+      const threadId = button.closest(".thread").dataset.threadId;
+      try {
+        await request("/api/confessional/threads/"+encodeURIComponent(threadId)+"/replies", {body,parentReplyId:Number(button.dataset.replyTo)});
+        window.location.reload();
+      } catch (error) { message(error.message); }
+    });
+  });
+  const params = new URLSearchParams(window.location.search);
+  const verificationToken = params.get("verify");
+  if (verificationToken) {
+    request("/api/confessional/verify", {token:verificationToken}).then(result => {
+      message(result.message);
+      params.delete("verify");
+      const query = params.toString();
+      history.replaceState(null, "", window.location.pathname + (query ? "?"+query : "") + window.location.hash);
+    }).catch(error => message(error.message));
+  }
+  checkSession();
 })();
 </script>
 </body>
