@@ -11,6 +11,9 @@ function harness({ insertResult = { affectedRows: 1, insertId: 41 }, rows = [] }
       if (/INSERT INTO confessional_threads/.test(sql) || /INSERT INTO confessional_replies/.test(sql)) {
         return [insertResult];
       }
+      if (/SELECT r\.report_id/.test(sql)) return [[]];
+      if (/SELECT participant_id FROM ifd_participant_roles/.test(sql)) return [[{ participant_id: 3 }]];
+      if (/SELECT report_id,subject_type,subject_id,review_status FROM confessional_reports/.test(sql)) return [[{ report_id: 19, subject_type: "thread", subject_id: 12, review_status: "pending" }]];
       if (/SELECT t\.thread_id/.test(sql)) return [rows];
       if (/SELECT r\.reply_id/.test(sql)) return [[]];
       return [{ affectedRows: 1 }];
@@ -30,7 +33,7 @@ test("ranks public discussions by published reply count with stable tie-breaking
   const rows = await h.repository.listThreads({ limit: 10, offset: 20 });
   assert.equal(rows.length, 1);
   assert.equal(rows[0].reply_count, 12);
-  assert.match(h.calls[0].sql, /visibility = 'public' AND t\.status = 'published'/);
+  assert.match(h.calls[0].sql, /visibility = 'public' AND t\.status IN \('published','locked'\)/);
   assert.match(h.calls[0].sql, /COUNT\(r\.reply_id\) AS reply_count/);
   assert.match(h.calls[0].sql, /ORDER BY reply_count DESC, t\.thread_id DESC/);
   assert.deepEqual(h.calls[0].params, [10, 20]);
