@@ -26,8 +26,6 @@ Set or verify:
 | `EMAIL_TRANSPORT` | `godaddy-gateway` |
 | `GODADDY_EMAIL_GATEWAY_URL` | Optional; default is `http://127.0.0.1:2525/api/email/send` |
 | `CONFESSIONAL_EMAIL_FROM` | Optional in gateway mode; recommended verified, domain-matched sender |
-| `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD` | Retain the current live application's working database values for existing IFD/research-intake storage |
-| `DB_CONNECTION_LIMIT` | Optional; defaults to `10` |
 | `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD` | Existing live GoDaddy-managed application database; shared by IFD/research-intake and THE CONFESSIONAL |
 | `DB_CONNECTION_LIMIT` | Optional; defaults to `10` |
 
