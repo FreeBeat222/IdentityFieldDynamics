@@ -68,10 +68,44 @@ WHERE review_status = 'pending'
 ORDER BY created_at ASC;
 ```
 
-The current branch provides report intake, not a moderator dashboard or automated
-content-removal workflow. Review decisions must be made against actual conduct and
-the published participation rules; disagreement or unpopular ideas are not, by
-themselves, report grounds.
+The moderator interface is at `/confessional/moderation`. It is protected by
+participant authentication and an explicit `ifd_participant_roles` grant. A
+participant cannot assign this role to themselves.
+
+To grant moderator access after the migration is applied, first identify the
+intended, already-verified participant account:
+
+```sql
+SELECT participant_id, email, display_name, account_status
+FROM ifd_participants
+WHERE email_normalized = LOWER(TRIM('moderator@example.com'));
+```
+
+After verifying the account identity and status, grant the role using its exact ID:
+
+```sql
+INSERT INTO ifd_participant_roles
+  (participant_id, role, granted_by_participant_id, granted_at)
+VALUES
+  (123, 'moderator', NULL, NOW(3));
+```
+
+Replace the example email and ID with the verified account values. Keep moderator
+grants limited to trusted operators. Remove a grant with:
+
+```sql
+DELETE FROM ifd_participant_roles
+WHERE participant_id = 123 AND role = 'moderator';
+```
+
+The queue supports marking a report reviewed, dismissing it, hiding published
+content, restoring hidden content, and locking or unlocking a discussion. Locking
+leaves a discussion visible but prevents new replies. Every moderation decision
+is written to TRACE with the moderator identity and report reference.
+
+Review decisions must be made against actual conduct and the published
+participation rules; disagreement or unpopular ideas are not, by themselves,
+report grounds. A report is an allegation for review, not proof of a violation.
 
 ## Operational limitations to close before public launch
 
