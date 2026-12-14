@@ -170,7 +170,7 @@ function readSessionCookie(req) {
   return "";
 }
 function setSessionCookie(res, token) {
-  const secure = process.env.NODE_ENV === "production" ? "; Secure" : "";
+  const secure = process.env.NODE_ENV === "development" || process.env.NODE_ENV === "test" ? "" : "; Secure";
   res.setHeader("Set-Cookie", SESSION_COOKIE + "=" + encodeURIComponent(token) +
     "; Path=/api/confessional; HttpOnly; SameSite=Strict; Max-Age=" + Math.floor(SESSION_TTL_MS / 1000) + secure);
 }
@@ -182,7 +182,8 @@ function sameOrigin(req, res, next) {
   const origin = req.get("origin");
   if (origin) {
     try {
-      if (new URL(origin).origin !== new URL(req.protocol + "://" + req.get("host")).origin) {
+      const expectedOrigin = new URL(process.env.CONFESSIONAL_PUBLIC_URL || "https://identityfielddynamics.com").origin;
+      if (new URL(origin).origin !== expectedOrigin) {
         return res.status(403).json({ error: "Cross-origin requests are not accepted." });
       }
     } catch (_) {
