@@ -77,9 +77,11 @@ app.get("/api/confessional/threads/:id", async (req, res) => {
     res.status(503).json({ error: "The discussion is temporarily unavailable." });
   }
 });
-app.get("/confessional", (_req, res) =>
-  res.sendFile(require("path").join(__dirname, "public", "confessional.html"))
-);
+app.get("/confessional", (_req, res) => {
+  res.set("Cache-Control", "no-store");
+  res.set("Referrer-Policy", "no-referrer");
+  res.sendFile(require("path").join(__dirname, "public", "confessional.html"));
+});
 app.use(express.static("public", { extensions: ["svg"] }));
 // Add consistent search and social metadata to server-rendered Cathedral pages.
 // Static HTML files keep their page-authored metadata; this middleware covers
