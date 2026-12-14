@@ -504,11 +504,10 @@ app.post("/api/research-intake", async (req,res)=>{
     });
   }
   const textBody = html
-    .replace(/<\\/(p|h[1-6]|hr)>/gi, "\\n")
-    .replace(/<[^>]*>/g, " ")
+    .replace(/<[^>]+>/g, "\n")
     .replace(/&amp;/g, "&").replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">").replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'").replace(/[ \\t]+/g, " ").trim();
+    .replace(/&#39;/g, "'").replace(/[ \t]+/g, " ").trim();
   transporter.sendMail({from:process.env.SMTP_FROM||process.env.SMTP_USER||undefined,to:process.env.RESEARCH_TO||"research@identityfielddynamics.com",replyTo:body.email||undefined,subject:intakeId+" · IFD Research Intake",text:textBody,html}).then(async()=>{
     await withDb(connection => connection.query("UPDATE research_intake SET status='complete', email_status='sent', updated_at=NOW(3) WHERE intake_id=?", [intakeId]));
     res.json({ok:true,intakeId});
