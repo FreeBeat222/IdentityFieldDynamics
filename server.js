@@ -207,6 +207,12 @@ async function requireParticipant(req, res, next) {
     res.status(503).json({ error: "Participant authentication is temporarily unavailable." });
   }
 }
+async function requireModerator(req, res, next) {
+  if (!req.confessionalParticipant || Number(req.confessionalParticipant.is_moderator) !== 1) {
+    return res.status(403).json({ error: "Moderator permission is required." });
+  }
+  next();
+}
 function authInput(req) {
   return req.body && typeof req.body === "object" && !Array.isArray(req.body) ? req.body : {};
 }
@@ -296,6 +302,47 @@ app.post("/api/confessional/logout", sameOrigin, async (req, res) => {
     console.error("Confessional sign-out failed:", error);
     res.status(503).json({ error: "Sign-out is temporarily unavailable." });
   }
+});
+app.get("/api/confessional/moderation/reports", requireParticipant, requireModerator, async (req, res) => {
+  const limit = parseBoundedInteger(req.query.limit, 50, 1, 100);
+  const offset = parseBoundedInteger(req.query.offset, 0, 0, 100000);
+  const status = req.query.status === undefined ? "pending" : String(req.query.status);
+  if (limit === null || offset === null || !["pending", "reviewed", "dismissed", "all"].includes(status)) {
+    return res.status(400).json({ error: "Invalid report queue filter." });
+  }
+  try {
+    const reports = await confessional.listReports({ limit, offset, status });
+    res.set("Cache-Control", "no-store").json({ reports, limit, offset, status });
+  } catch (error) {
+    console.error("Confessional moderation queue failed:", error);
+    res.status(503).json({ error: "The moderation queue is temporarily unavailable." });
+  }
+});
+app.post("/api/confessional/moderation/reports/:id", sameOrigin, requireParticipant, requireModerator, async (req, res) => {
+  if (!/^[1-9]\d*$/.test(req.params.id) || !Number.isSafeInteger(Number(req.params.id))) {
+    return res.status(400).json({ error: "A valid report ID is required." });
+  }
+  const decision = authInput(req).decision;
+  try {
+    const result = await confessional.reviewReport({
+      moderatorId: req.confessionalParticipant.participant_id,
+      reportId: Number(req.params.id),
+      decision
+    });
+    res.set("Cache-Control", "no-store").json({ ok: true, ...result });
+  } catch (error) {
+    if (error instanceof TypeError) return res.status(400).json({ error: error.message });
+    if (error.code === "REPORT_NOT_FOUND") return res.status(404).json({ error: error.message });
+    if (error.code === "REPORT_ALREADY_REVIEWED" || error.code === "CONTENT_STATE_CONFLICT") return res.status(409).json({ error: error.message });
+    if (error.code === "MODERATOR_REQUIRED") return res.status(403).json({ error: error.message });
+    console.error("Confessional report review failed:", error);
+    res.status(503).json({ error: "The moderation decision could not be recorded." });
+  }
+});
+app.get("/confessional/moderation", (_req, res) => {
+  res.set("Cache-Control", "no-store");
+  res.set("Referrer-Policy", "no-referrer");
+  res.sendFile(require("path").join(__dirname, "public", "confessional-moderation.html"));
 });
 app.post("/api/confessional/reports", sameOrigin, requireParticipant, async (req, res) => {
   const participantId = req.confessionalParticipant.participant_id;
