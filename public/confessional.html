@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>THE CONFESSIONAL · Identity Field Dynamics</title>
+<meta name="description" content="A public space for questions, disagreement, and open conversation in Identity Field Dynamics.">
+<link rel="canonical" href="https://identityfielddynamics.com/confessional">
+<link rel="stylesheet" href="/copyright.css">
+<style>
+:root{color-scheme:dark;--bg:#080808;--panel:#111;--ink:#eeeae1;--muted:#aaa49a;--gold:#d6b15a;--line:#34302a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,serif}
+.wrap{width:min(1040px,calc(100% - 40px));margin:auto;padding:28px 0 100px}
+.back,.eyebrow,.meta,.action,.small{font:10px/1.5 system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+a{color:var(--gold);text-decoration:none}.back{color:#c9b98f}
+header{padding:76px 0 36px;border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--gold)}h1{font-size:clamp(54px,10vw,104px);line-height:.88;letter-spacing:-.065em;font-weight:400;margin:22px 0}
+.intro{max-width:720px;color:#c3bdb3;font-size:19px;line-height:1.7}
+.principle{margin:30px 0 0;padding:18px 22px;border-left:2px solid var(--gold);background:#111;font-size:17px;line-height:1.6}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:28px 0 16px}
+.bar h2{font-size:25px;font-weight:400;margin:0}.sort{color:var(--muted);font:11px system-ui;letter-spacing:.08em}
+#feed{border-top:1px solid var(--line)}
+.thread{padding:26px 0 30px;border-bottom:1px solid var(--line)}
+.thread-head{display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+.thread h3{font-size:clamp(23px,4vw,34px);font-weight:400;line-height:1.15;margin:0 0 12px}
+.thread-body{white-space:pre-wrap;color:#d4cec3;font-size:17px;line-height:1.75;margin:12px 0}
+.meta{color:#918b81;letter-spacing:.09em}
+.count{white-space:nowrap;color:var(--gold);font:11px system-ui}
+.actions{display:flex;gap:18px;align-items:center;margin-top:16px}
+.action{background:none;border:0;border-bottom:1px solid #74613a;color:var(--gold);padding:5px 0;cursor:pointer}
+.replies{margin:20px 0 0 18px;padding-left:22px;border-left:1px solid #49402e}
+.reply{padding:14px 0;border-bottom:1px solid #25221d}
+.reply p{white-space:pre-wrap;color:#d0c9bd;font-size:15px;line-height:1.7;margin:8px 0}
+#more{display:block;margin:30px auto 0;padding:12px 20px;border:1px solid #71603a;background:transparent;color:var(--gold);font:11px system-ui;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+#status{padding:24px 0;color:var(--muted);font:13px/1.6 system-ui}
+footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#777;font:10px system-ui;letter-spacing:.12em;text-transform:uppercase}
+@media(max-width:600px){.thread-head{display:block}.count{display:block;margin-top:10px}.replies{margin-left:4px;padding-left:14px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<a class="back" href="/participate">← PARTICIPATE</a>
+<header>
+<div class="eyebrow">Discussion &amp; Question · IFD</div>
+<h1>THE<br>CONFESSIONAL</h1>
+<p class="intro">A place to put an idea into circulation. Ask a question. Challenge an answer. Disagree. Follow the conversation wherever it goes.</p>
+<div class="principle"><strong>Speak freely. Think openly. Disagree vigorously.</strong><br>Agreement is not a condition of participation. The conversation is allowed to develop its own character.</div>
+</header>
+<section aria-labelledby="feed-title">
+<div class="bar"><h2 id="feed-title">The Conversation</h2><span class="sort">Most discussed first · All published history</span></div>
+<div id="feed" aria-live="polite"></div>
+<div id="status">Loading the conversation…</div>
+<button id="more" type="button" hidden>Load more history</button>
+</section>
+<footer>Identity Field Dynamics · THE CONFESSIONAL</footer>
+</main>
+<script>
+(() => {
+  const feed = document.getElementById("feed");
+  const status = document.getElementById("status");
+  const more = document.getElementById("more");
+  const limit = 20;
+  let offset = 0;
+  let loading = false;
+  let exhausted = false;
+  const escapeHtml = value => String(value ?? "").replace(/[&<>"']/g, char => ({
+    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+  })[char]);
+  const dateText = value => {
+    if (!value) return "";
+    const date = new Date(value);
+    return Number.isNaN(date.getTime()) ? "" : date.toLocaleString(undefined,{dateStyle:"medium",timeStyle:"short"});
+  };
+  async function loadThreads() {
+    if (loading || exhausted) return;
+    loading = true;
+    more.disabled = true;
+    status.textContent = "Loading…";
+    try {
+      const response = await fetch("/api/confessional/threads?limit="+limit+"&offset="+offset,{headers:{Accept:"application/json"}});
+      if (!response.ok) throw new Error("HTTP "+response.status);
+      const data = await response.json();
+      const threads = data.threads || [];
+      threads.forEach(thread => {
+        const article = document.createElement("article");
+        article.className = "thread";
+        article.dataset.threadId = thread.thread_id;
+        article.innerHTML =
+          '<div class="thread-head"><div><h3>'+escapeHtml(thread.title)+'</h3><div class="meta">SPARK #'+escapeHtml(thread.thread_id)+' · '+escapeHtml(thread.author_name)+' · '+escapeHtml(dateText(thread.created_at))+'</div></div><div class="count">'+Number(thread.reply_count || 0)+' replies</div></div>'+
+          '<p class="thread-body">'+escapeHtml(thread.body)+'</p>'+
+          '<div class="actions"><button class="action" type="button" data-open="'+escapeHtml(thread.thread_id)+'">Open conversation</button></div>'+
+          '<div class="replies" hidden></div>';
+        feed.appendChild(article);
+      });
+      offset += threads.length;
+      exhausted = threads.length < limit;
+      more.hidden = exhausted;
+      status.textContent = offset ? "Showing "+offset+" discussions. Ranked by published reply count; ties favor the newer SPARK." : "No SPARKS have been published yet. The first conversation is waiting.";
+    } catch (error) {
+      status.textContent = "The conversation could not be loaded. Please try again.";
+      console.error("Confessional feed error:",error);
+    } finally {
+      loading = false;
+      more.disabled = false;
+    }
+  }
+  feed.addEventListener("click", async event => {
+    const button = event.target.closest("[data-open]");
+    if (!button) return;
+    const article = button.closest(".thread");
+    const panel = article.querySelector(".replies");
+    if (!panel.hidden) {
+      panel.hidden = true;
+      button.textContent = "Open conversation";
+      return;
+    }
+    button.disabled = true;
+    button.textContent = "Loading…";
+    try {
+      const response = await fetch("/api/confessional/threads/"+encodeURIComponent(button.dataset.open),{headers:{Accept:"application/json"}});
+      if (!response.ok) throw new Error("HTTP "+response.status);
+      const data = await response.json();
+      const replies = data.thread.replies || [];
+      if (!replies.length) {
+        panel.innerHTML = '<p class="meta">No replies yet.</p>';
+      } else {
+        const byId = new Map();
+        replies.forEach(reply => byId.set(Number(reply.reply_id),reply));
+        const children = new Map();
+        replies.forEach(reply => {
+          const parent = Number(reply.parent_reply_id || 0);
+          if (!children.has(parent)) children.set(parent,[]);
+          children.get(parent).push(reply);
+        });
+        const render = (parent,depth) => (children.get(parent)||[]).map(reply =>
+          '<div class="reply" style="margin-left:'+Math.min(depth,5)*14+'px"><div class="meta">'+escapeHtml(reply.author_name)+' · '+escapeHtml(dateText(reply.created_at))+'</div><p>'+escapeHtml(reply.body)+'</p>'+render(Number(reply.reply_id),depth+1)+'</div>'
+        ).join("");
+        panel.innerHTML = render(0,0) || '<p class="meta">Replies are available, but their thread structure could not be displayed.</p>';
+      }
+      panel.hidden = false;
+      button.textContent = "Close conversation";
+    } catch (error) {
+      button.textContent = "Could not load · retry";
+      console.error("Confessional thread error:",error);
+    } finally {
+      button.disabled = false;
+    }
+  });
+  more.addEventListener("click",loadThreads);
+  loadThreads();
+})();
+</script>
+</body>
+</html>
