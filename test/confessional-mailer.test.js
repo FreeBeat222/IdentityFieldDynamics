@@ -12,10 +12,12 @@ function capture(env = {}) {
   return { options, result, transport };
 }
 
-test("defaults to GoDaddy cPanel local relay settings", () => {
-  const h = capture();
+test("requires an explicit SMTP host and defaults to standard submission port 587", () => {
+  assert.throws(() => capture(), /SMTP_HOST must be configured/);
+  const h = capture({ SMTP_HOST: "smtp.example.com" });
   assert.deepEqual(h.options, {
-    host: "localhost", port: 25, secure: false, requireTLS: false, ignoreTLS: true
+    host: "smtp.example.com", port: 587, secure: false,
+    requireTLS: false, ignoreTLS: false
   });
   assert.equal(h.result, h.transport);
 });
@@ -61,83 +63,6 @@ test("accepts the existing SMTP_PASS environment variable", () => {
   assert.deepEqual(h.options.auth, {
     user: "sender@example.com", pass: "secret"
   });
-});
-
-test("falls back from denied loopback:465 to the documented cPanel localhost:25 relay", async () => {
-  const created = [];
-  const attempts = [];
-  const message = { to: "participant@example.com", subject: "Verify", text: "Link" };
-  const denied = Object.assign(new Error("connect EACCES 127.0.0.1:465"), {
-    code: "ESOCKET", originalCode: "EACCES", syscall: "connect",
-    address: "127.0.0.1", port: 465
-  });
-  const nodemailer = {
-    createTransport(options) {
-      created.push(options);
-      const index = created.length - 1;
-      return {
-        async sendMail(value) {
-          attempts.push({ index, value });
-          if (index === 0) throw denied;
-          return { messageId: "cpanel-relay-message" };
-        }
-      };
-    }
-  };
-  const transport = createMailTransport({
-    nodemailer,
-    env: { SMTP_HOST: "127.0.0.1", SMTP_PORT: "465" }
-  });
-  const result = await transport.sendMail(message);
-  assert.equal(created.length, 2);
-  assert.deepEqual(created[1], {
-    host: "localhost", port: 25, secure: false,
-    requireTLS: false, ignoreTLS: true
-  });
-  assert.deepEqual(attempts.map(item => item.index), [0, 1]);
-  assert.equal(attempts[1].value, message);
-  assert.equal(result.messageId, "cpanel-relay-message");
-});
-
-test("does not downgrade authenticated SMTP after a denied loopback:465 connection", async () => {
-  let created = 0;
-  const denied = Object.assign(new Error("connect EACCES ::1:465"), {
-    code: "ESOCKET", originalCode: "EACCES", syscall: "connect",
-    address: "::1", port: 465
-  });
-  const transport = createMailTransport({
-    env: {
-      SMTP_HOST: "::1", SMTP_PORT: "465",
-      SMTP_USER: "sender@example.com", SMTP_PASSWORD: "secret"
-    },
-    nodemailer: {
-      createTransport() {
-        created += 1;
-        return { sendMail: async () => { throw denied; } };
-      }
-    }
-  });
-  await assert.rejects(transport.sendMail({ to: "participant@example.com" }), error => error === denied);
-  assert.equal(created, 1);
-});
-
-test("does not downgrade non-loopback SMTP after a denied connection", async () => {
-  let created = 0;
-  const denied = Object.assign(new Error("connect EACCES mail.example.com:465"), {
-    code: "ESOCKET", originalCode: "EACCES", syscall: "connect",
-    address: "mail.example.com", port: 465
-  });
-  const transport = createMailTransport({
-    env: { SMTP_HOST: "mail.example.com", SMTP_PORT: "465" },
-    nodemailer: {
-      createTransport() {
-        created += 1;
-        return { sendMail: async () => { throw denied; } };
-      }
-    }
-  });
-  await assert.rejects(transport.sendMail({ to: "participant@example.com" }), error => error === denied);
-  assert.equal(created, 1);
 });
 
 test("uses the GoDaddy Node.js Hosting email gateway without SMTP credentials", async () => {
