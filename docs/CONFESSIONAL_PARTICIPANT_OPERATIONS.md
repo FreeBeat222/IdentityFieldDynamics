@@ -11,14 +11,32 @@ Set these variables in the hosted application environment:
   `https://identityfielddynamics.com`. The Origin check uses this value.
 - `CONFESSIONAL_EMAIL_FROM`: verified sender address for participant
   verification mail. `SMTP_FROM` is accepted as a fallback.
-- `SMTP_HOST`: optional; defaults to the cPanel local relay `localhost`.
+- `SMTP_HOST`: optional; defaults to the GoDaddy cPanel local relay
+  `localhost`.
 - `SMTP_PORT`: optional; defaults to `25`.
+- `SMTP_USER` and `SMTP_PASSWORD`: optional SMTP credentials; set both or
+  neither.
+- `SMTP_SECURE`: set to `true` for implicit TLS (normally port `465`).
+  It defaults to true when the port is 465.
+- `SMTP_REQUIRE_TLS`: set to `true` to require STARTTLS (normally port `587`).
+- `SMTP_IGNORE_TLS`: set to `true` only when the selected relay explicitly
+  requires TLS to be disabled.
 
-The mail transport currently assumes a local relay and disables SMTP TLS. Do not
-point it at an external SMTP provider without changing the transport to match that
-provider's authentication and TLS requirements. Registration is disabled when no
-sender address is configured. If delivery fails after account creation, the
-participant can request another verification email.
+The default configuration matches GoDaddy Web Hosting (cPanel)'s documented
+form-mail relay: `localhost:25`, no SMTP authentication, and no implicit SSL/TLS.
+For a mailbox-authenticated cPanel connection, configure the exact outgoing host,
+port, username, and password supplied by cPanel; use port 465 with
+`SMTP_SECURE=true`, or port 587 with `SMTP_REQUIRE_TLS=true`. Credentials belong
+only in the hosted environment, never in source control.
+
+GoDaddy requires the sender address to be an address on a domain whose DNS you
+manage, and its cPanel relay documentation specifies the SPF include
+`include:secureserver.net`. Merge that value into the domain's existing SPF
+record rather than creating a second SPF record. The sender mailbox and SPF/DNS
+configuration must be verified before public registration is enabled.
+
+Registration is disabled when no sender address is configured. If delivery fails
+after account creation, the participant can request another verification email.
 
 Use `NODE_ENV=development` only for local development where HTTPS is
 not available. The session cookie is Secure by default outside development/test.
@@ -112,8 +130,8 @@ report grounds. A report is an allegation for review, not proof of a violation.
 - Rate limits are in-memory and reset when the process restarts. They are suitable
   only as a basic single-process guard; a multi-instance deployment needs shared
   rate-limit storage.
-- Email delivery depends on the hosting provider's local relay and must be tested
-  from the deployed environment.
+- Email transport supports the cPanel local relay or configured authenticated
+  SMTP, but actual hosted delivery and inbox placement remain untested.
 - The migration has not been applied to production.
 - No live database, browser acceptance, or end-to-end email test has been run.
 - No moderator dashboard, password-reset workflow, or administrative moderation
