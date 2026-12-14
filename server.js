@@ -295,6 +295,29 @@ app.post("/api/confessional/logout", sameOrigin, async (req, res) => {
     res.status(503).json({ error: "Sign-out is temporarily unavailable." });
   }
 });
+app.post("/api/confessional/reports", sameOrigin, requireParticipant, async (req, res) => {
+  const participantId = req.confessionalParticipant.participant_id;
+  if (!rateLimit("report:" + participantId, 5, 24 * 60 * 60 * 1000)) return res.status(429).json({ error: "The daily report limit has been reached." });
+  const body = authInput(req);
+  if (!["thread", "reply"].includes(body.subjectType) ||
+      !/^[1-9]\d*$/.test(String(body.subjectId)) ||
+      !Number.isSafeInteger(Number(body.subjectId))) {
+    return res.status(400).json({ error: "A valid content type and ID are required." });
+  }
+  try {
+    const result = await confessional.createReport({
+      participantId, subjectType: body.subjectType, subjectId: Number(body.subjectId),
+      reason: body.reason, details: body.details === undefined ? "" : body.details
+    });
+    res.set("Cache-Control", "no-store").status(201).json({ ok: true, ...result, message: "Your report has been recorded for review. It does not automatically remove the content." });
+  } catch (error) {
+    if (error instanceof TypeError) return res.status(400).json({ error: error.message });
+    if (error.code === "ER_DUP_ENTRY") return res.status(409).json({ error: "You have already reported this item." });
+    if (error.code === "REPORT_NOT_ALLOWED") return res.status(404).json({ error: error.message });
+    console.error("Confessional report failed:", error);
+    res.status(503).json({ error: "The report could not be recorded. Please try again." });
+  }
+});
 app.post("/api/confessional/threads", sameOrigin, requireParticipant, async (req, res) => {
   const id = req.confessionalParticipant.participant_id;
   if (!rateLimit("post:" + id, 5, 10 * 60 * 1000)) return res.status(429).json({ error: "Please wait before starting another SPARK." });
