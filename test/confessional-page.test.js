@@ -10,6 +10,8 @@ test("Confessional page is a single continuous discussion feed", () => {
   assert.match(page, /id="feed"/);
   assert.match(page, /Load more history/);
   assert.match(page, /Most discussed first/);
+  assert.match(page, /Discussion locked · read only/);
+  assert.match(page, /const locked = data\.thread\.status === "locked"/);
   assert.match(page, /Speak freely\. Think openly\. Disagree vigorously\./);
 });
 
