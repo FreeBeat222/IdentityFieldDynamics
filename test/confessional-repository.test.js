@@ -133,7 +133,7 @@ test("moderator review records audited hide action and updates report state tran
   assert.equal(result.contentStatus, "hidden");
   assert.ok(h.calls.some(call => /UPDATE confessional_threads SET status=/.test(call.sql)));
   assert.ok(h.calls.some(call => /UPDATE confessional_reports SET review_status=/.test(call.sql)));
-  assert.ok(h.calls.some(call => call.sql.includes("moderation.hide").test(call.sql)));
+  assert.ok(h.calls.some(call => call.sql.includes("moderation.hide")));
   assert.equal(h.tx.committed, 1);
   assert.equal(h.tx.rolledBack, 0);
 });
