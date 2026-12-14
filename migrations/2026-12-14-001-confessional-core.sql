@@ -18,6 +18,21 @@ CREATE TABLE IF NOT EXISTS ifd_participants (
   KEY ix_ifd_participants_status_created (account_status, created_at)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- Moderator privileges are explicit database grants, never self-assigned.
+CREATE TABLE IF NOT EXISTS ifd_participant_roles (
+  participant_id BIGINT UNSIGNED NOT NULL,
+  role ENUM('moderator') NOT NULL,
+  granted_by_participant_id BIGINT UNSIGNED NULL,
+  granted_at DATETIME(3) NOT NULL,
+  PRIMARY KEY (participant_id, role),
+  CONSTRAINT fk_ifd_roles_participant
+    FOREIGN KEY (participant_id) REFERENCES ifd_participants (participant_id)
+    ON DELETE RESTRICT,
+  CONSTRAINT fk_ifd_roles_granted_by
+    FOREIGN KEY (granted_by_participant_id) REFERENCES ifd_participants (participant_id)
+    ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 CREATE TABLE IF NOT EXISTS ifd_auth_sessions (
   session_token_hash CHAR(64) CHARACTER SET ascii COLLATE ascii_bin NOT NULL,
   participant_id BIGINT UNSIGNED NOT NULL,
