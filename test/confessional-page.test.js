@@ -41,3 +41,12 @@ test("all Confessional browser scripts parse as JavaScript", () => {
   assert.ok(scripts.length >= 2, "feed and participant scripts must exist");
   for (const match of scripts) assert.doesNotThrow(() => new vm.Script(match[1]));
 });
+
+const server = fs.readFileSync("server.js", "utf8");
+
+test("canonical /confessional route serves the participant interface", () => {
+  assert.match(
+    server,
+    /app\.get\("\/confessional",\s*\(_req,\s*res\)\s*=>\s*res\.sendFile\(require\("path"\)\.join\(__dirname,\s*"public",\s*"confessional\.html"\)\)\)/
+  );
+});
