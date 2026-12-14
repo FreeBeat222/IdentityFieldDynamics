@@ -1,6 +1,15 @@
 name: IFD Backend Unit Tests
 
 on:
+  push:
+    branches: [feat/ifd-backend-encounter-confessional]
+    paths:
+      - "server.js"
+      - "lib/**"
+      - "test/**"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/ifd-backend-tests.yml"
   pull_request:
     branches: [main]
     paths:
