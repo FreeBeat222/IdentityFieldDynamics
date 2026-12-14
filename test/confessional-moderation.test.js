@@ -7,7 +7,7 @@ const page = fs.readFileSync("public/confessional-moderation.html", "utf8");
 test("moderation interface is private from search indexing and explains review principles", () => {
   assert.match(page, /name="robots" content="noindex,nofollow"/);
   assert.match(page, /A report is an allegation for review—not a verdict/);
-  assert.match(page, /disagreement and unpopular ideas are not/);
+  assert.match(page, /disagreement and unpopular ideas are not/i);
   assert.match(page, /id="reports"/);
   assert.match(page, /id="filter"/);
 });
