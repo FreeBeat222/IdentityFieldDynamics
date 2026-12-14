@@ -108,7 +108,6 @@ test("includes sender and reply-to fields when provided to the gateway", async (
     to: ["one@example.com", "two@example.com"],
     subject: "Subject",
     text: "Text",
-    html: undefined,
     from: "noreply@example.com",
     replyTo: "reply@example.com"
   });
