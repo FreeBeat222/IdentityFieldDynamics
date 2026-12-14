@@ -1,7 +1,7 @@
 -- THE ENCOUNTER / THE CONFESSIONAL
 -- Core participant, session, discussion, reply, and TRACE schema.
--- Apply only after inspecting the target database and taking a verified backup.
--- This migration is additive and is not run automatically by the application.
+-- Additive, idempotent schema migration. The application applies this file at startup
+-- through its configured DB_* connection; CREATE TABLE IF NOT EXISTS preserves existing data.
 
 CREATE TABLE IF NOT EXISTS ifd_participants (
   participant_id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,

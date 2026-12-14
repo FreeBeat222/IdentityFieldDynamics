@@ -468,35 +468,54 @@ app.post("/api/confessional/threads/:id/replies", sameOrigin, requireParticipant
   }
 });
 
+const { applySqlMigration } = require("./lib/sql-migration");
+
 const initDatabase = async () => {
-  await withDb(connection => connection.query(`
-    CREATE TABLE IF NOT EXISTS research_intake (
-      intake_id VARCHAR(64) PRIMARY KEY,
-      created_at DATETIME(3) NOT NULL,
-      updated_at DATETIME(3) NOT NULL,
-      encounter_type VARCHAR(255) NOT NULL,
-      participants JSON,
-      participant_detail TEXT,
-      summary TEXT NOT NULL,
-      observable TEXT NOT NULL,
-      sequence_text TEXT,
-      first_observed VARCHAR(255),
-      persistence VARCHAR(255),
-      repeatable VARCHAR(255),
-      evidence TEXT,
-      independent_trace VARCHAR(255),
-      interpretation TEXT NOT NULL,
-      research_question TEXT NOT NULL,
-      name VARCHAR(255),
-      email VARCHAR(320),
-      consent VARCHAR(255),
-      notes TEXT,
-      status VARCHAR(64) NOT NULL DEFAULT 'persisted',
-      email_status VARCHAR(64) NOT NULL DEFAULT 'pending',
-      email_error TEXT,
-      raw_payload JSON
-    )
-  `));
+  await withDb(async connection => {
+    await connection.query(`
+      CREATE TABLE IF NOT EXISTS research_intake (
+        intake_id VARCHAR(64) PRIMARY KEY,
+        created_at DATETIME(3) NOT NULL,
+        updated_at DATETIME(3) NOT NULL,
+        encounter_type VARCHAR(255) NOT NULL,
+        participants JSON,
+        participant_detail TEXT,
+        summary TEXT NOT NULL,
+        observable TEXT NOT NULL,
+        sequence_text TEXT,
+        first_observed VARCHAR(255),
+        persistence VARCHAR(255),
+        repeatable VARCHAR(255),
+        evidence TEXT,
+        independent_trace VARCHAR(255),
+        interpretation TEXT NOT NULL,
+        research_question TEXT NOT NULL,
+        name VARCHAR(255),
+        email VARCHAR(320),
+        consent VARCHAR(255),
+        notes TEXT,
+        status VARCHAR(64) NOT NULL DEFAULT 'persisted',
+        email_status VARCHAR(64) NOT NULL DEFAULT 'pending',
+        email_error TEXT,
+        raw_payload JSON
+      )
+    `);
+
+    // THE CONFESSIONAL schema is additive and idempotent. Apply it through
+    // the same authenticated application connection used by live requests.
+    // Startup fails visibly if any required table cannot be created.
+    const migrationPath = require("path").join(
+      __dirname,
+      "migrations",
+      "2026-12-14-001-confessional-core.sql"
+    );
+    const migrationSql = fs.readFileSync(migrationPath, "utf8");
+    const statementCount = await applySqlMigration({
+      sql: migrationSql,
+      query: statement => connection.query(statement)
+    });
+    console.log("Confessional schema verified (" + statementCount + " migration statements).");
+  });
 };
 
 const deepPage = (title, kicker, body) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#070707"><title>${title} · Identity Field Dynamics</title><style>body{margin:0;background:#050505;color:#eeeae1;font-family:Inter,system-ui,sans-serif}main{width:min(900px,calc(100% - 40px));margin:auto;padding:100px 0}a{color:#f3da8c;text-decoration:none}.k{color:#d6b15a;font-size:11px;letter-spacing:.25em;text-transform:uppercase}h1{font-size:clamp(44px,8vw,82px);line-height:.95;letter-spacing:-.05em;margin:20px 0 30px}p{color:#aaa9a4;font-size:18px;line-height:1.8}.panel{border-top:1px solid #292929;margin-top:55px;padding-top:35px}.back{font-size:11px;letter-spacing:.16em;text-transform:uppercase}footer{border-top:1px solid rgba(203,208,212,.12);padding:24px 0 36px;color:#777;font-size:10px;letter-spacing:.08em;text-transform:uppercase}.footlinks{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:12px}.footlinks a{font-size:10px;letter-spacing:.1em;text-transform:uppercase}</style><link rel="stylesheet" href="/copyright.css"></head><body><main><a class="back" href="/">← Identity Field Dynamics</a><div class="panel"><div class="k">${kicker}</div><h1>${title}</h1>${body}</div></main><footer class="ifd-footer">
