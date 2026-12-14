@@ -134,5 +134,5 @@ report grounds. A report is an allegation for review, not proof of a violation.
   SMTP, but actual hosted delivery and inbox placement remain untested.
 - The migration has not been applied to production.
 - No live database, browser acceptance, or end-to-end email test has been run.
-- No moderator dashboard, password-reset workflow, or administrative moderation
-  role is included in this implementation.
+- A moderator dashboard and moderator role are included; password-reset
+  workflow and a separate administrative moderation role are not included.
