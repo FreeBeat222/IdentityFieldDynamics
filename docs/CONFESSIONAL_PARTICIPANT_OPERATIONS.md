@@ -19,11 +19,11 @@ Set these variables in the hosted application environment:
 - `SMTP_SECURE`: set to `true` for implicit TLS (normally port `465`).
   It defaults to true when the port is 465.
 - `SMTP_REQUIRE_TLS`: set to `true` to require STARTTLS (normally port `587`).
-- `SMTP_IGNORE_TLS`: set to `true` only when the selected relay explicitly
-  requires TLS to be disabled.
+- `SMTP_IGNORE_TLS`: defaults to `true` for the local cPanel relay on port 25;
+  set explicitly for other relays only when their provider requires TLS disabled.
 
 The default configuration matches GoDaddy Web Hosting (cPanel)'s documented
-form-mail relay: `localhost:25`, no SMTP authentication, and no implicit SSL/TLS.
+form-mail relay: `localhost:25`, no SMTP authentication, and TLS disabled.
 For a mailbox-authenticated cPanel connection, configure the exact outgoing host,
 port, username, and password supplied by cPanel; use port 465 with
 `SMTP_SECURE=true`, or port 587 with `SMTP_REQUIRE_TLS=true`. Credentials belong
