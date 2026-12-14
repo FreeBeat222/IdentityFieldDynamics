@@ -69,6 +69,7 @@ test("resends verification only for pending accounts and hashes the new token", 
   assert.equal(pending.email, "Person@example.com");
   const tokenInsert = h.calls.find(call => /INSERT INTO ifd_email_tokens/.test(call.sql));
   assert.equal(tokenInsert.params[0], sha256(pending.verificationToken));
+  assert.ok(h.calls.some(call => /UPDATE ifd_email_tokens SET consumed_at=NOW/.test(call.sql)));
   assert.equal(await h.auth.resendVerification("missing@example.com"), null);
 });
 
