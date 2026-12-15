@@ -2,7 +2,7 @@ name: IFD Backend Unit Tests
 
 on:
   push:
-    branches: [feat/ifd-backend-encounter-confessional, feat/confessional-shared-godaddy-db-pool]
+    branches: [main, feat/ifd-backend-encounter-confessional, feat/confessional-shared-godaddy-db-pool]
     paths:
       - "server.js"
       - "lib/**"
