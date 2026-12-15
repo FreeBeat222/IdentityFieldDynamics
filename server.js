@@ -345,14 +345,14 @@ app.post("/api/confessional/password-reset/request", sameOrigin, async (req, res
     const email = authInput(req).email;
     const reset = await confessionalAuth.requestPasswordReset(email);
     if (reset) {
-      const baseUrl = (process.env.CONFESSIONAL_PUBLIC_URL || "https://identityfielddynamics.com").replace(/\\/+$/, "");
+      const baseUrl = (process.env.CONFESSIONAL_PUBLIC_URL || "https://identityfielddynamics.com").replace(/\/+$/, "");
       const resetUrl = baseUrl + "/confessional?reset=" + encodeURIComponent(reset.resetToken);
-      const safeUrl = resetUrl.replace(/&/g, "&amp;").replace(/\\/g, "&#92;").replace(/"/g, "&quot;");
+      const safeUrl = resetUrl.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
       await mailTransport().sendMail({
         from: sender,
         to: reset.email,
         subject: "THE CONFESSIONAL · Password reset",
-        text: "Use this one-time link to choose a new password (expires in one hour): " + resetUrl + "\\nIf you did not request this, ignore this message.",
+        text: "Use this one-time link to choose a new password (expires in one hour): " + resetUrl + "\nIf you did not request this, ignore this message.",
         html: "<p>A password reset was requested for your THE CONFESSIONAL account.</p><p><a href=\"" + safeUrl + "\">Choose a new password</a></p><p>This single-use link expires in one hour. If you did not request it, ignore this message.</p>"
       });
     }
