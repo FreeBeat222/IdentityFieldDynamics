@@ -183,6 +183,7 @@ app.get("/api/confessional/health", async (_req, res) => {
       );
       const present = new Set(rows.map(row => row.TABLE_NAME));
       return {
+        selectedDatabase: identity.selected_database,
         missingTables: requiredTables.filter(table => !present.has(table)),
         databaseNameMatchesConfig: Boolean(process.env.DB_NAME) && identity.selected_database === process.env.DB_NAME,
         databaseUserMatchesConfig: Boolean(process.env.DB_USER) && identity.authenticated_user === process.env.DB_USER,
@@ -192,6 +193,7 @@ app.get("/api/confessional/health", async (_req, res) => {
     const healthy = diagnostic.missingTables.length === 0;
     res.set("Cache-Control", "no-store").status(healthy ? 200 : 503).json({
       database_connection: "ok",
+      selected_database: diagnostic.selectedDatabase,
       database_name_matches_config: diagnostic.databaseNameMatchesConfig,
       database_user_matches_config: diagnostic.databaseUserMatchesConfig,
       visible_table_count: diagnostic.visibleTableCount,
