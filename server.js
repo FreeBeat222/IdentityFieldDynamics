@@ -332,6 +332,57 @@ app.post("/api/confessional/resend-verification", sameOrigin, async (req, res) =
     res.status(503).json({ error: "A verification email could not be sent. Please try again later." });
   }
 });
+app.post("/api/confessional/password-reset/request", sameOrigin, async (req, res) => {
+  const ip = req.ip || req.socket.remoteAddress || "unknown";
+  if (!rateLimit("password-reset-request:" + ip, 5, 60 * 60 * 1000)) {
+    return res.status(429).json({ error: "Password-reset requests are temporarily limited. Try again later." });
+  }
+  const sender = process.env.CONFESSIONAL_EMAIL_FROM || process.env.SMTP_FROM;
+  if (!sender && !isGoDaddyGatewayEnabled(process.env)) {
+    return res.status(503).json({ error: "Password recovery email is not configured on the server." });
+  }
+  try {
+    const email = authInput(req).email;
+    const reset = await confessionalAuth.requestPasswordReset(email);
+    if (reset) {
+      const baseUrl = (process.env.CONFESSIONAL_PUBLIC_URL || "https://identityfielddynamics.com").replace(/\\/+$/, "");
+      const resetUrl = baseUrl + "/confessional?reset=" + encodeURIComponent(reset.resetToken);
+      const safeUrl = resetUrl.replace(/&/g, "&amp;").replace(/\\/g, "&#92;").replace(/"/g, "&quot;");
+      await mailTransport().sendMail({
+        from: sender,
+        to: reset.email,
+        subject: "THE CONFESSIONAL · Password reset",
+        text: "Use this one-time link to choose a new password (expires in one hour): " + resetUrl + "\\nIf you did not request this, ignore this message.",
+        html: "<p>A password reset was requested for your THE CONFESSIONAL account.</p><p><a href=\"" + safeUrl + "\">Choose a new password</a></p><p>This single-use link expires in one hour. If you did not request it, ignore this message.</p>"
+      });
+    }
+    res.set("Cache-Control", "no-store").status(202).json({
+      ok: true,
+      message: "If an eligible account exists for that address, a password-reset link has been sent."
+    });
+  } catch (error) {
+    if (error instanceof TypeError) return res.status(400).json({ error: error.message });
+    console.error("Confessional password-reset request failed:", error);
+    res.status(503).json({ error: "A password-reset email could not be sent. Please try again later." });
+  }
+});
+app.post("/api/confessional/password-reset/complete", sameOrigin, async (req, res) => {
+  const ip = req.ip || req.socket.remoteAddress || "unknown";
+  if (!rateLimit("password-reset-complete:" + ip, 10, 60 * 60 * 1000)) {
+    return res.status(429).json({ error: "Password-reset attempts are temporarily limited. Try again later." });
+  }
+  const body = authInput(req);
+  try {
+    const changed = await confessionalAuth.resetPassword({ token: body.token, password: body.password });
+    if (!changed) return res.status(400).json({ error: "This password-reset link is invalid, expired, or already used. Request a new link." });
+    clearSessionCookie(res);
+    res.set("Cache-Control", "no-store").json({ ok: true, message: "Your password has been changed. Sign in with your new password." });
+  } catch (error) {
+    if (error instanceof TypeError) return res.status(400).json({ error: error.message });
+    console.error("Confessional password reset failed:", error);
+    res.status(503).json({ error: "Your password could not be changed. Please try again later." });
+  }
+});
 app.post("/api/confessional/verify", sameOrigin, async (req, res) => {
   const token = authInput(req).token;
   try {
