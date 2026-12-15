@@ -57,6 +57,7 @@ footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#
 <label class="small" for="login-email">Email</label><input id="login-email" name="email" type="email" autocomplete="email" required maxlength="320">
 <label class="small" for="login-password">Password</label><input id="login-password" name="password" type="password" autocomplete="current-password" required>
 <button class="action" type="submit">Sign in</button>
+<p class="small"><a href="#password-reset-request">Forgot your password?</a></p>
 </form>
 <form id="register-form" class="principle">
 <strong>Create participant account</strong>
@@ -70,6 +71,22 @@ footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#
 <label class="small" for="resend-email">Need another verification link? Email address</label>
 <input id="resend-email" name="email" type="email" autocomplete="email" required maxlength="320">
 <button class="action" type="submit">Resend verification</button>
+</form>
+<form id="password-reset-request" class="principle">
+<strong>Reset your password</strong>
+<p class="small">Enter the email address associated with your participant account. If an eligible account exists, we will send a one-time reset link.</p>
+<label class="small" for="reset-email">Email address</label>
+<input id="reset-email" name="email" type="email" autocomplete="email" required maxlength="320">
+<button class="action" type="submit">Send password-reset link</button>
+</form>
+<form id="password-reset-complete" class="principle" hidden>
+<strong>Choose a new password</strong>
+<p class="small">Your new password must contain 12 to 256 characters.</p>
+<label class="small" for="reset-new-password">New password</label>
+<input id="reset-new-password" name="password" type="password" autocomplete="new-password" required minlength="12" maxlength="256">
+<label class="small" for="reset-confirm-password">Confirm new password</label>
+<input id="reset-confirm-password" name="confirmPassword" type="password" autocomplete="new-password" required minlength="12" maxlength="256">
+<button class="action" type="submit">Change password</button>
 </form>
 <div id="signed-in" hidden class="principle"></div>
 <form id="spark-form" class="principle" hidden>
@@ -218,6 +235,43 @@ footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);color:#
     try {
       const data = await request("/api/confessional/login", {email:form.get("email"),password:form.get("password")});
       showParticipant(data.participant);
+    } catch (error) { message(error.message); }
+  });
+  document.getElementById("password-reset-request").addEventListener("submit", async event => {
+    event.preventDefault();
+    const email = new FormData(event.currentTarget).get("email");
+    try {
+      const data = await request("/api/confessional/password-reset/request", {email});
+      message(data.message);
+      event.currentTarget.reset();
+    } catch (error) { message(error.message); }
+  });
+  const resetParams = new URLSearchParams(window.location.search);
+  const resetToken = resetParams.get("reset");
+  const resetCompleteForm = document.getElementById("password-reset-complete");
+  if (resetToken) {
+    resetCompleteForm.hidden = false;
+    document.getElementById("password-reset-request").hidden = true;
+    message("Enter and confirm your new password to complete account recovery.");
+    document.getElementById("reset-new-password").focus();
+  }
+  resetCompleteForm.addEventListener("submit", async event => {
+    event.preventDefault();
+    const values = new FormData(event.currentTarget);
+    const password = values.get("password");
+    if (password !== values.get("confirmPassword")) {
+      message("The two passwords do not match.");
+      return;
+    }
+    try {
+      const data = await request("/api/confessional/password-reset/complete", {token:resetToken,password});
+      message(data.message);
+      event.currentTarget.reset();
+      event.currentTarget.hidden = true;
+      resetParams.delete("reset");
+      const query = resetParams.toString();
+      history.replaceState(null, "", window.location.pathname + (query ? "?" + query : "") + window.location.hash);
+      document.getElementById("login-form").scrollIntoView({behavior:"smooth",block:"center"});
     } catch (error) { message(error.message); }
   });
   document.getElementById("resend-form").addEventListener("submit", async event => {
