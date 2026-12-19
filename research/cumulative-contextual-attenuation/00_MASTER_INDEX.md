@@ -47,3 +47,20 @@ Execute Experimental Protocol v0.1 on a frozen source conversation: create a pro
 A new conversation must retrieve this index and the current checkpoint from GitHub, verify the returned blob SHAs, then retrieve the charter and the specific records needed for the next action. A prior summary or memory is not a substitute for current source retrieval.
 
 **Harvest first. Abstract second. Canonize last.**
+
+
+## Read-back verification — 2026-12-19
+
+All seven CCA records and the updated LUNA recovery index were fetched from GitHub main after creation. The following supporting-record blob SHAs were returned on read-back:
+
+- Research Charter: 8b5346591a3e265e868ae2a57a94f98588d2a037
+- Conceptual Model: 222883412aabe21669a57454cc035112c8fe815b
+- Experimental Protocol v0.1: 9ca2751e013884b590e597797f9fa385b1f1eab8
+- Evidence and Change Register: c42b9eae55a8582c8834f58284fe2c93b0b63cb5
+- Continuity Bridge and Recovery Contract: ab60485182a0b620091852937bfc8def0000aab9
+- Session Checkpoint (pre-verification update): 64c807d5368caaeeaa183bbe5704df4bcee05323
+- LUNA_RECOVERY_INDEX.md: 2a9f05be2fcfc621032e2b956af875ca7e3d52ac
+
+This confirms repository write and read-back. It does not constitute a fresh-context recovery test or empirical validation of CCA.
+
+**Updated next action:** select and freeze a suitable source conversation; construct the proposition-and-relationship baseline before generating any summaries.
