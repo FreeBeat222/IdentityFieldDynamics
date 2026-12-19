@@ -20,7 +20,7 @@ The initial CCA research record set has been prepared for publication:
 - Continuity bridge and recovery contract.
 - This session checkpoint.
 
-Repository write and read-back verification are pending at the time this checkpoint text was prepared.
+All seven CCA records and the updated LUNA recovery index have been fetched back from GitHub main. Blob SHAs are recorded in the master index. Repository write and read-back are verified; fresh-context recovery remains untested.
 
 ## Current conceptual position
 
@@ -41,16 +41,14 @@ This remains provisional. No empirical experiment has been executed.
 
 ## Open items
 
-1. Verify all GitHub records by fetching them back and recording actual blob SHAs.
-2. Update the LUNA recovery index with the CCA workstream pointer.
-3. Select and freeze a suitable source conversation for the first experiment.
-4. Construct and freeze a proposition-and-relationship baseline.
-5. Execute Protocol v0.1 and preserve all intermediate outputs.
-6. Conduct a fresh-context recovery test.
+1. Select and freeze a suitable source conversation for the first experiment.
+2. Construct and freeze a proposition-and-relationship baseline.
+3. Execute Protocol v0.1 and preserve all intermediate outputs.
+4. Conduct a fresh-context recovery test.
 
 ## Exact next executable action
 
-After repository read-back verification, select a source conversation with sufficient explicit propositions, relationships, definitions, corrections, and qualifications. Freeze the source and create the baseline inventory before generating any summary.
+Select a source conversation with sufficient explicit propositions, relationships, definitions, corrections, and qualifications. Freeze the source and create the baseline inventory before generating any summary.
 
 ## Recovery limits
 
