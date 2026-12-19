@@ -705,3 +705,24 @@ The 3.00 mm study remains the clean current comparison baseline, not a final sel
 - **Candidate ontologies:** Substance, organism, process, field, and hybrid/alternative accounts. None selected or canonized.
 - **Relationship to CT:** Ontology investigation asks what the identity-bearing individual is; Coherence Transformation investigates how continuity may be organized through change. Coherence's status as a necessary or sufficient condition of numerical identity remains unresolved.
 - **Exact next action:** Continue Substance Ontology Dossier 001: close-read Aristotle's *Categories* Chapter 5 and *Metaphysics* Zeta 3, 7–9, 10–11, and 17; compare primary-substance and hylomorphic accounts; test individuation and persistence against the shared transformation cases. See Checkpoint 001. Fresh-tab recovery passed on 2026-12-12.
+
+
+## CUMULATIVE CONTEXTUAL ATTENUATION (CCA) — IFD-CCA-001 — 2026-12-19
+
+**Status:** PROVISIONAL RESEARCH SUBJECT — FORMALLY OPENED. Empirical validation pending. No experiment has yet been executed.
+
+- **Canonical master index:** [CCA Master Index](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/cumulative-contextual-attenuation/00_MASTER_INDEX.md)
+- **Research charter:** [IFD-CCA-001 Research Charter](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/cumulative-contextual-attenuation/01_RESEARCH_CHARTER.md)
+- **Conceptual model and terminology:** [CCA Conceptual Model](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/cumulative-contextual-attenuation/02_CONCEPTUAL_MODEL_AND_TERMINOLOGY.md)
+- **Experimental protocol:** [CCA Experimental Protocol v0.1](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/cumulative-contextual-attenuation/03_EXPERIMENTAL_PROTOCOL_v0.1.md)
+- **Evidence and change register:** [CCA Evidence and Change Register](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/cumulative-contextual-attenuation/04_EVIDENCE_AND_CHANGE_REGISTER.md)
+- **Continuity bridge / recovery contract:** [CCA Continuity Bridge and Recovery Contract](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/cumulative-contextual-attenuation/05_CONTINUITY_BRIDGE_AND_RECOVERY_CONTRACT.md)
+- **Current checkpoint:** [CCA Session Checkpoint](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/cumulative-contextual-attenuation/06_SESSION_CHECKPOINT.md)
+
+**Working definition:** Cumulative Contextual Attenuation is the proposed progressive reduction or distortion of informational fidelity resulting from successive stages of summarization, compression, or reconstruction across extended interaction sequences.
+
+**Evidence boundary:** This is a provisional research subject and hypothesis, not an established empirical finding. Compression is not automatically attenuation. Proposition retention and relationship retention must be measured separately. Context truncation, retrieval failure, reconstruction error, and model variability remain competing or interacting explanations.
+
+**Continuity mechanism:** Use the CCA master index and checkpoint as recovery entry points. In every new work session, retrieve the canonical records from GitHub main, report actual blob SHAs, distinguish current-session retrieval from prior context, and resume from the exact next action. A write does not count as a successful cross-chat recovery test; that test remains pending.
+
+**Exact next action:** After read-back verification, select and freeze a suitable source conversation and construct a proposition-and-relationship baseline before generating summaries. Then execute Experimental Protocol v0.1 and preserve all intermediate outputs.
