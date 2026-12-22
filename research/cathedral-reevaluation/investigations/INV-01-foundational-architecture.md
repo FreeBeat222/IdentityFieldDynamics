@@ -317,3 +317,99 @@ This does not rule out a common IFD principle. It suggests that a common abstrac
 
 **Next executable action:** Examine whether the common principle can be stated without collapsing the different entity-specific criteria. Specifically, test whether IFD can distinguish (a) invariant identity, (b) continuity relation, and (c) changing manifestation as three analytically separate elements without turning them into three separate entities or assuming a universal mechanism.
 
+
+
+## 14. Common principle test — analytical roles and one identity bearer (December 22, 2026)
+
+### 14.1 Question
+
+Can invariant identity, continuity relation and changing manifestation be distinguished analytically without treating them as three independent entities or presuming one universal persistence mechanism?
+
+**Provisional answer:** Yes. They can be distinguished as different explanatory roles in an investigation of one candidate identity-bearing entity. This analytical distinction does not require an ontological claim that identity, continuity and manifestation are separate substances or objects.
+
+### 14.2 Four analytical roles
+
+For a candidate entity X observed at different times:
+
+1. **Identity bearer (X):** the particular entity or individual under investigation. This specifies what the claim is about; it does not yet decide whether it persists.
+2. **Manifestation (Mₜ):** a time-indexed state, expression, configuration, activity or appearance of X.
+3. **Continuity relation (C):** the specified relation, appropriate to the entity class, that connects an earlier state and a later state.
+4. **Persistence / invariant-identity claim (P):** the judgment that the entity at the later time is numerically the same individual as the entity at the earlier time, despite differences in manifestation.
+
+Schematic form:
+
+- Earlier state: X at t₁, manifested as M₁.
+- Later state: X? at t₂, manifested as M₂.
+- Observed change: M₁ ≠ M₂.
+- Evidence question: does an appropriate continuity relation C connect the states?
+- Identity question: does that evidence warrant the same-individual claim P(Xₜ₁ = Xₜ₂)?
+
+The question mark is deliberate: the later state is not automatically assumed to be the same entity. That is what the investigation must determine.
+
+### 14.3 Why this is not a three-entity ontology
+
+The analytical roles are not three independent things:
+
+- The manifestation is how the candidate entity is expressed at a given time.
+- The continuity relation describes how the earlier and later states are connected.
+- The invariant-identity claim concerns whether those states belong to one and the same individual.
+
+These descriptions may refer to aspects, states and relations of one entity through time. Separating them in analysis prevents category errors; it does not multiply the entities that must exist.
+
+A useful analogy is the distinction between an object, its successive states and the relation connecting those states. The distinction is conceptually necessary even when no one proposes that the states or relation are additional objects alongside the object.
+
+### 14.4 Circularity control
+
+A circular argument would define identity as whatever persists and then infer persistence from the definition. The protocol must avoid that:
+
+1. Identify the candidate bearer independently of the desired conclusion.
+2. Declare the entity-specific continuity criterion before evaluating the transformation.
+3. Record the earlier and later manifestations.
+4. Assess whether the evidence satisfies the declared criterion.
+5. Decide whether the same-individual claim is supported, disconfirmed or indeterminate.
+
+Thus, “identity” names the subject of the inquiry; “persistence” is a conclusion to be evaluated. Neither is established merely by repeating the governing proposition.
+
+### 14.5 Common principle, variable realization
+
+A candidate abstract principle can be stated without making every entity persist in the same way:
+
+**For a specified identity bearer, persistence through manifestational change is supported when an independently stated, entity-appropriate identity-bearing continuity relation connects its earlier and later states, and when competing explanations such as replacement, copying, succession or relabeling are insufficient.**
+
+This is a proposed operational formulation for evaluation, not a new canonized definition. It does not assert that rivers, artifacts, organisms and software share one physical mechanism. It asserts that the same form of question can be asked of each: what is the bearer, what changes, what continuity is relevant, and what evidence warrants the same-individual claim?
+
+### 14.6 Numerical identity and branching
+
+Branching is a critical constraint. If one original entity gives rise to two distinct, independently existing later entities, both later entities cannot each be numerically identical to the one original while remaining distinct from one another. Numerical identity is transitive: if A = B and A = C, then B = C.
+
+Therefore, a copy may preserve information, structure, function or lineage without being numerically the original. A successor relation, trace relation or shared lineage must not be silently substituted for same-individual persistence.
+
+This is especially important for software and information systems, but the logical constraint is broader. IFD must distinguish:
+- persistence of the same individual identity;
+- persistence or transfer of information;
+- causal descent or successor continuity;
+- membership in a continuing type, family or lineage.
+
+The distinctions need not deny meaningful continuity between original and copy. They prevent different continuity claims from being conflated.
+
+### 14.7 Application back to the three cases
+
+| Case | Identity bearer | Manifestational change | Candidate continuity relation | What the common principle requires |
+|---|---|---|---|---|
+| River | Particular hydrological system | Water, flow, channel and course change | Connected hydrological process and causal history | Establish that the later system is a continuation, not an independently created successor or merely a retained name. |
+| Repaired object | Particular artifact | Components and surfaces are repaired or replaced | Object-level maintenance and organizational history | Distinguish repair of the same artifact from destruction and independent replacement. |
+| Software instance | Particular running instance | Code, state, host or execution environment changes | Causal process/state transition | Distinguish migration or resumption of the instance from a separately initialized copy. |
+
+The common principle survives at the level of investigative structure. The concrete criteria remain entity-specific. No evidence in these conceptual cases establishes a universal mechanism or proves the proposition empirically.
+
+### 14.8 Evaluation result
+
+**FACT about the analysis:** The three analytical roles—identity bearer, continuity relation and manifestation—can be distinguished without treating them as three independent entities. The identity-persistence claim is a judgment about the bearer across time, not a fourth substance.
+
+**INTERPRETATION:** IFD can retain a common abstract principle while allowing entity-specific continuity criteria. This is more defensible than requiring one concrete mechanism to explain rivers, artifacts and software instances alike.
+
+**QUALIFICATION:** The common principle is not yet a universal empirical law. Its adequacy depends on whether entity-specific criteria can be independently justified and applied consistently, and whether the framework can handle hard cases such as branching, fusion, fragmentation and complete interruption.
+
+**OPEN QUESTION:** Does IFD intend “Identity IS continuity” as a strict ontological identity between the two, or as a foundational statement that identity persists by virtue of an identity-bearing continuity relation? The operational analysis can distinguish the roles, but it cannot settle this metaphysical interpretation without further source-grounded clarification.
+
+**Next executable action:** Test the proposed common principle against the branching/copying, fusion and fragmentation stress cases. Determine whether it can distinguish numerical identity from successor, lineage and information continuity without ad hoc exceptions.
