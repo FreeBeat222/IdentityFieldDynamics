@@ -1,7 +1,7 @@
 # Investigation 01 — Current Foundational Architecture of IFD
 
 **Parent initiative:** IFD Cathedral Reevaluation  
-**Status:** Discovery underway; source records retrieved and verified  
+**Status:** In progress — Evaluation; operational matrix recorded  
 **Authorization date:** December 22, 2026  
 **Primary classification focus:** FOUNDATIONAL
 
