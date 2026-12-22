@@ -129,3 +129,101 @@ Authorized as Investigation 01 under the IFD Cathedral Reevaluation kickoff auth
 ## 11. Closure criteria
 
 Close only after the current foundational architecture is documented with source provenance, its propositions are distinguished from hypotheses and historical formulations, and unresolved issues are explicitly recorded. Any proposed changes to the public formulation require separate rationale and explicit authorization.
+
+
+## 12. Evaluation phase — operational matrix (December 22, 2026)
+
+**Phase status:** Evaluation in progress. The following is an operational proposal for testing the proposition; it is not yet canonized terminology or a universal identity test.
+
+### 12.1 Seven required distinctions
+
+| Term | Working operational meaning | Evaluation question | Common category error |
+|---|---|---|---|
+| **Identity** | The particular entity or organized individual whose persistence is being claimed. | What exactly is the candidate identity, and at what scale? | Treating a name, label, description or category as the entity itself. |
+| **Manifestation** | An observable state, expression, activity, configuration or appearance of an identity at a particular time. | Which features changed, and which are merely different expressions? | Treating one manifestation as the entirety of identity. |
+| **Property** | A characteristic attributable to an entity or one of its manifestations; properties may be essential, contingent, relational or state-dependent. | Is this property required for identity continuity, or can it change? | Assuming every changed property means a new identity, or assuming no property matters. |
+| **Continuity** | A traceable relation across time connecting earlier and later states of the candidate entity. The relevant relation must be specified for the entity class. | What connects state A to state B, and what evidence supports that connection? | Equating continuity with unchanged appearance, uninterrupted observation or mere resemblance. |
+| **Invariance** | Persistence of the identity being tracked despite change in some manifestations or properties. It does not mean that every property or state remains constant. | What is claimed to remain invariant, and what changes are permitted? | Using “invariant” as a synonym for static, immutable or unchanging in every respect. |
+| **Sameness** | A judgment that two temporally separated observations refer to one and the same entity, rather than two similar or causally related entities. | What identity criterion licenses the same-entity judgment? | Confusing qualitative similarity with numerical identity. |
+| **Recognition** | Detection, identification or attribution by an observer or system. Recognition is evidence about an identity claim, not automatically the source of identity. | Does recognition track an independently specified continuity relation, or merely a label or resemblance? | Treating successful recognition as proof of persistence, or failed recognition as proof of disappearance. |
+
+### 12.2 Candidate continuity criteria
+
+No single criterion should be imposed across all entity classes. For each case, record which criteria apply and why:
+
+1. **Causal-historical continuity:** a supported chain of production, development, maintenance or transformation connects successive states.
+2. **Organizational continuity:** the entity's organizing relations or integrated structure persist sufficiently to distinguish it from replacement or disintegration.
+3. **Process continuity:** an ongoing process connects earlier and later states, even as its material components change.
+4. **Structural continuity:** an identity-relevant arrangement persists, allowing for changes that do not destroy the defining organization.
+5. **Functional continuity:** characteristic capacities or roles persist; this is supporting evidence only where function is identity-relevant.
+6. **Informational continuity:** records, state, configuration or encoded organization are carried forward; copying information alone does not establish that the original entity itself persists.
+7. **Constitutive continuity:** the entity retains the conditions that make it the kind of individual under investigation. These conditions must be specified rather than assumed.
+
+A case may satisfy several criteria or none conclusively. The investigator must state which criterion is being tested before interpreting the result.
+
+### 12.3 Candidate entity and transformation matrix
+
+| Entity class | Transformation case | Candidate continuity evidence | Principal challenge |
+|---|---|---|---|
+| Natural system | A river changes water, banks, depth and course over time. | Connected hydrological process, watershed relations and causal history. | At what point does diversion, drying or reconstruction constitute a different river? |
+| Organism | An organism grows, ages and replaces cells. | Continuous biological organization, metabolism, development and causal history. | Which disruptions, deaths or reconstructions end the organism's identity? |
+| Manufactured object / material | A tool is repaired and components are replaced; a material is reshaped. | Provenance, retained organization, repair history and continuity of the maintained object. | When does repair become replacement or manufacture of a successor? |
+| Information / software system | A system is migrated, refactored, copied or restored from backup. | Execution history, state migration, configuration, causal lineage and maintained service/process. | Does a copy continue the original, create a successor, or instantiate a distinct identity? |
+| Human-made collective | Membership and leadership change while an institution continues. | Organizational rules, records, practices, legal or social continuity and causal history. | When does dissolution, merger or constitutional replacement create a new collective? |
+
+These are candidate test domains, not findings that every listed entity necessarily possesses one simple invariant essence.
+
+### 12.4 Transformation and counterexample stress tests
+
+| Stress test | Scenario | What must be decided | Potential disconfirming result |
+|---|---|---|---|
+| Gradual change | Properties change incrementally over an extended period. | Whether a defensible continuity chain remains, and which changes are identity-relevant. | A defined identity criterion is crossed, producing a successor or replacement rather than persistence. |
+| Component replacement | Parts are replaced while the larger organization is maintained. | Whether the entity's organization/process or its original material components define identity. | The original entity is demonstrably dismantled and a distinct entity assembled, despite retained label or function. |
+| Interruption and restoration | A process stops and is later restarted from preserved state or records. | Whether the continuity relation survives the interruption. | Evidence shows the original process ended and a new process was initiated from a copy, with no criterion supporting identity persistence. |
+| Branching / copying | One system produces two independently continuing copies. | Whether both can be numerically identical to the one original, or whether identity branches into successor relations. | A one-to-many case defeats an unqualified claim that both branches are numerically the same individual. |
+| Fusion | Two previously distinct entities combine into one organized entity. | Whether the result is a continuation, a new composite identity, or a successor of both. | The claim that both originals persist as one numerically identical entity creates incompatible identity assignments. |
+| Fragmentation | One entity divides into multiple independently organized entities. | Whether identity persists in one fragment, several successors, or none. | No fragment meets the predeclared continuity criterion, although the original identity is still asserted to persist unchanged. |
+| Recognition failure | An entity changes so much that observers no longer identify it correctly. | Whether independent continuity evidence remains despite failed recognition. | Recognition failure alone is not disconfirming; the case matters only if independent continuity evidence also fails. |
+
+### 12.5 Minimum evaluation protocol
+
+For every test case:
+
+1. **Specify the identity bearer:** identify the entity, its scale and the time interval.
+2. **State the identity criterion in advance:** specify which causal, organizational, process, structural, functional, informational or constitutive relations count.
+3. **Record the baseline:** document the initial state and the evidence by which it is identified.
+4. **Describe the transformation:** list changed properties and manifestations without presuming that change entails identity loss.
+5. **Trace the transition:** document the evidence connecting the earlier and later states.
+6. **Test alternatives:** assess resemblance, replacement, copying, succession, fusion, fragmentation and relabeling where relevant.
+7. **Separate observer recognition:** record recognition independently from the continuity evidence.
+8. **Classify the result:** supported persistence, supported discontinuity, successor/branch relation, or indeterminate.
+9. **Record counterevidence:** identify what observation would change the conclusion.
+
+### 12.6 Preliminary logical constraints
+
+- **Invariance is not immutability.** The proposition concerns persistence of identity through changes in manifestation; it cannot mean that all properties remain fixed.
+- **Continuity is not mere resemblance.** Similarity between two states does not by itself establish that they belong to one entity.
+- **Continuity is not necessarily uninterrupted observation.** A gap in observation is not automatically a gap in the entity's existence.
+- **Recognition is not identity.** An observer can misidentify, fail to recognize or relabel an entity without thereby changing the entity's identity.
+- **A trace is not automatically proof.** A record may support a causal or historical account, but a copied record can survive after the original entity has ceased.
+- **A successor is not automatically the original.** Causal descent, functional equivalence or copied information may establish relation without establishing numerical identity.
+- **The criterion must precede the verdict.** If the investigator changes the identity criterion after seeing the outcome, the test becomes circular or unfalsifiable.
+
+### 12.7 Falsifiability boundary
+
+The proposition is too broad to test as a universal empirical claim until “identity,” “continuity” and the relevant entity class are operationally specified. A useful test must state in advance what evidence would count for persistence and what evidence would count against it.
+
+A candidate counterexample is not simply a case in which appearance, properties or recognition change. It is a case in which the predeclared identity-bearing continuity relation is absent or broken, while the claim nevertheless asserts persistence of the same individual identity.
+
+The strongest initial challenge is **branching/copying**: if one original produces two independently continuing branches, an unqualified claim that both branches are numerically the one original conflicts with ordinary transitivity and uniqueness constraints on numerical identity. This does not by itself refute the broader IFD proposition; it requires IFD to distinguish persistence of an identity, persistence of information, and continuity of successor relations.
+
+### 12.8 Evaluation checkpoint
+
+**FACT:** The current IFD source architecture distinguishes identity, manifestation, continuity, recognition and TRACE conceptually, while leaving a universal operational test and formal dynamics unresolved.
+
+**INTERPRETATION:** The proposition can be made more testable by treating identity persistence as a claim about a specified entity and a specified continuity relation, rather than as a claim that some vaguely defined essence remains unchanged.
+
+**OPEN QUESTION:** Does IFD posit one invariant identity-bearing principle common to all entity classes, or does it posit a common continuity question whose operational criteria differ by entity class? The present sources do not settle this.
+
+**Next executable action:** Apply the matrix to three deliberately contrasting cases—river, repaired material/object, and copied software/information system—and document the continuity judgment, competing explanations and possible disconfirming evidence for each. Then assess whether the same identity criterion can legitimately span all three.
+
