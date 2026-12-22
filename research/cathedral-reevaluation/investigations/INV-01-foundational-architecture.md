@@ -227,3 +227,93 @@ The strongest initial challenge is **branching/copying**: if one original produc
 
 **Next executable action:** Apply the matrix to three deliberately contrasting cases—river, repaired material/object, and copied software/information system—and document the continuity judgment, competing explanations and possible disconfirming evidence for each. Then assess whether the same identity criterion can legitimately span all three.
 
+
+
+## 13. Application of the matrix — three contrasting cases (December 22, 2026)
+
+The matrix is now applied to three cases selected to vary the likely identity-bearing continuity relation. These are conceptual stress tests, not empirical field studies.
+
+### 13.1 Case A — River
+
+**Identity bearer:** A particular river as a temporally extended natural hydrological system, not merely the word or map label used for it.
+
+**Transformation:** Water molecules pass through; flow, depth, channel shape, sediment, banks and course change.
+
+**Candidate continuity relation:** Causal-historical and process continuity within a connected hydrological system, assessed with watershed and channel relations.
+
+**Provisional judgment:** Persistence is a defensible interpretation where the later river state is causally connected to the earlier system through ongoing hydrological processes, despite replacement of water and changes in physical configuration.
+
+**Competing explanations:**
+- The river is a process/system whose identity does not depend on retaining the same water.
+- The river is a geographical feature whose identity depends partly on channel and watershed boundaries.
+- The river is a named social/geographical object, so naming conventions may persist even when the physical system is substantially altered.
+
+**Potential disconfirming evidence:** The original hydrological system is permanently severed or eliminated, and a later channel is independently created or supplied with no defensible continuity relation under the criterion declared in advance. A name retained on a map would not rescue the physical persistence claim.
+
+**Open issue:** River identity may be scale-dependent: watercourse, watershed, channel, ecosystem and named geographical feature need not have identical boundaries.
+
+### 13.2 Case B — Repaired material/object
+
+**Identity bearer:** A particular manufactured object through a documented repair history. This must be distinguished from the material substance from which it is made.
+
+**Transformation:** Components are repaired or replaced, surfaces refinished, and material properties may change.
+
+**Candidate continuity relation:** Causal-historical continuity of the maintained object, together with sufficient organizational continuity of its structure and function. Provenance and repair records are supporting evidence, not identity by themselves.
+
+**Provisional judgment:** Ordinary repair can preserve the identity of an object where the repair is a transformation within the object's continuing maintenance history. Replacement of a component does not automatically create a new object.
+
+**Competing explanations:**
+- The object persists through a continuous repair/maintenance process.
+- The object is progressively replaced, with the label and function carried forward.
+- The identity claim is actually about the material, not the object; material continuity and object continuity must not be conflated.
+
+**Potential disconfirming evidence:** The original object is dismantled or destroyed, and an independently assembled replacement is produced from new components, with no defensible object-level continuity other than copied design, function or label.
+
+**Open issue:** Complete disassembly and reassembly is a boundary case. The result may depend on whether the identity bearer is the organized object, its material components, its repair history or a socially maintained artifact identity.
+
+### 13.3 Case C — Copied software / information system
+
+**Identity bearer:** A particular running software-system instance, distinguished from the software design, codebase, data set, service identity and product/version family.
+
+**Transformation:** The system is copied, migrated, refactored or restored. A copy may continue independently while the source remains active or has stopped.
+
+**Candidate continuity relation:** For a running instance, causal process continuity and documented state transition may support persistence. For a codebase or product, version lineage and development history may support continuity of the software project. These are different identity bearers.
+
+**Provisional judgment:** Copying a software system can preserve informational content and create a successor or duplicate instance, but copying alone does not establish that the original running instance has persisted.
+
+**Competing explanations:**
+- A migrated process is a continuation of the original instance if its execution and state transition are traceable.
+- A restored backup may be a resumed process or a newly instantiated process, depending on the declared instance criterion and the evidence.
+- Two independently running copies are two instances, even if they have identical code and initial state.
+- Both may belong to one software lineage or product identity without being numerically one running instance.
+
+**Potential disconfirming evidence:** The original instance terminates, a separate instance is initialized from copied information, and no predeclared process-continuity criterion connects the new instance to the original. A copied log, identifier or database snapshot is not sufficient evidence that the original process continued.
+
+**Open issue:** Software identity is particularly vulnerable to equivocation between type identity (the same software design), token identity (one particular running instance), data identity and service identity.
+
+### 13.4 Cross-case comparison
+
+| Criterion | River | Repaired object | Software instance |
+|---|---|---|---|
+| Causal-historical continuity | Strong candidate | Strong candidate | Strong candidate when migration/process lineage is evidenced |
+| Process continuity | Central candidate | Maintenance process may support it | Central for a running instance |
+| Organizational continuity | System/channel relations | Object structure | Runtime/system organization |
+| Material continuity | Not required for the river as a process | May matter, depending on identity bearer | Not applicable in the same sense |
+| Informational continuity | Records/maps are supporting evidence | Provenance/repair records support history | Central for state and code, but copying is not instance persistence |
+| Recognition | Name and geographical attribution | Provenance and artifact identification | IDs, logs and system attribution |
+| Main ambiguity | Boundaries and scale | Object versus material | Software type versus running instance |
+
+**Cross-case interpretation:** No single concrete continuity criterion appears adequate for all three cases. The river is best approached as a natural process/system; the repaired object requires distinguishing artifact identity from material identity; the software case requires distinguishing a software type, an information state and an individual running instance.
+
+This does not rule out a common IFD principle. It suggests that a common abstract account of identity persistence may require different operational criteria for different identity bearers.
+
+### 13.5 Preliminary evaluation result
+
+**FACT:** The three cases involve materially different candidate continuity relations. A copied informational state, a maintained artifact and an ongoing hydrological system cannot be treated as equivalent evidence.
+
+**INTERPRETATION:** The strongest working formulation is that identity persistence requires a traceable identity-bearing continuity relation across manifestations, while the nature of that relation depends on what entity is being investigated.
+
+**OPEN QUESTION:** Does IFD's invariant identity refer to a common ontological principle underlying these different continuity relations, or to the persistence of each individual identity under its own constitutive conditions? The current source record does not settle the distinction.
+
+**Next executable action:** Examine whether the common principle can be stated without collapsing the different entity-specific criteria. Specifically, test whether IFD can distinguish (a) invariant identity, (b) continuity relation, and (c) changing manifestation as three analytically separate elements without turning them into three separate entities or assuming a universal mechanism.
+
