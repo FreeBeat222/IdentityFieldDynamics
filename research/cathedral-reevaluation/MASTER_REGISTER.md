@@ -17,8 +17,8 @@
 
 ## Project status
 
-**Current phase:** Initiation  
-**Current priority:** Investigation 01 — Current Foundational Architecture of IFD  
+**Current phase:** Investigation 01 — Evaluation  
+**Current priority:** Apply the operational matrix to contrasting transformation cases  
 **Live Cathedral changes authorized:** No  
 **ChimpBot status:** Terminated; not part of this implementation.
 
@@ -26,7 +26,7 @@
 
 | ID | Investigation | Primary classification focus | Status | Record |
 |---|---|---|---|---|
-| 01 | Current Foundational Architecture of IFD | FOUNDATIONAL | Authorized / not started | [INV-01](investigations/INV-01-foundational-architecture.md) |
+| 01 | Current Foundational Architecture of IFD | FOUNDATIONAL | In progress — Evaluation | [INV-01](investigations/INV-01-foundational-architecture.md) |
 | 02 | Cathedral Inventory | All four | Proposed | Not yet created |
 | 03 | Ontological Structure | FOUNDATIONAL / INVESTIGATIVE | Proposed | Not yet created |
 | 04 | Research Organization and Relationships | All four | Proposed | Not yet created |
@@ -49,7 +49,7 @@ The proposed sequence and scope may be revised after Investigation 01 and the in
 
 ## Next executable action
 
-Begin Investigation 01 using the investigation template. Establish the current foundational propositions from verifiable IFD source records, recording exact source locations and distinguishing current declarations from historical or tentative formulations.
+Apply the Investigation 01 operational evaluation matrix to three contrasting cases: river, repaired material/object, and copied software/information system. Record the continuity judgment, competing explanations, and possible disconfirming evidence for each; then assess whether one identity criterion can legitimately span all three.
 
 ## Checkpoint / handoff
 
