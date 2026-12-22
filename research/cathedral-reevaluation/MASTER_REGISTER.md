@@ -49,7 +49,7 @@ The proposed sequence and scope may be revised after Investigation 01 and the in
 
 ## Next executable action
 
-Apply the Investigation 01 operational evaluation matrix to three contrasting cases: river, repaired material/object, and copied software/information system. Record the continuity judgment, competing explanations, and possible disconfirming evidence for each; then assess whether one identity criterion can legitimately span all three.
+Examine whether a common IFD principle can be stated without collapsing entity-specific continuity criteria. Test whether invariant identity, continuity relation, and changing manifestation can be distinguished analytically without treating them as three separate entities or assuming a universal persistence mechanism.
 
 ## Checkpoint / handoff
 
