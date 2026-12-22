@@ -18,7 +18,7 @@
 ## Project status
 
 **Current phase:** Investigation 01 — Evaluation  
-**Current priority:** Apply the operational matrix to contrasting transformation cases  
+**Current priority:** Test the common principle against branching, fusion and fragmentation  
 **Live Cathedral changes authorized:** No  
 **ChimpBot status:** Terminated; not part of this implementation.
 
@@ -49,7 +49,7 @@ The proposed sequence and scope may be revised after Investigation 01 and the in
 
 ## Next executable action
 
-Examine whether a common IFD principle can be stated without collapsing entity-specific continuity criteria. Test whether invariant identity, continuity relation, and changing manifestation can be distinguished analytically without treating them as three separate entities or assuming a universal persistence mechanism.
+Test the proposed common principle against branching/copying, fusion and fragmentation. Determine whether it can distinguish numerical identity from successor, lineage and information continuity without ad hoc exceptions.
 
 ## Checkpoint / handoff
 
