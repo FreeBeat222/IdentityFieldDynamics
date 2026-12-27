@@ -116,3 +116,18 @@ This report is a separate forensic interpretation of the archive. It does not al
 - **Next L4 action:** Retrieve and audit Stage 216 — probability, randomness, uncertainty, determinism, and indeterminate outcomes.
 - **Source coverage:** Stage 215 PDF pp. 11260–11268, entries 6023–6031.
 - **Limitation:** Full page-by-page archive review and SHA-256 verification of the original PDF remain outstanding.
+
+## Related Identity-invariant research record — PCP
+
+A standalone supporting research record has been established for the Particularized Continuity Principle:
+
+- **Record:** IFD-INV-PCP-001 — The Particularized Continuity Principle (PCP)
+- **Status:** Provisional theoretical principle; empirical validation outstanding
+- **Path:** [PARTICULARIZED_CONTINUITY_PRINCIPLE_PCP.md](../identity-invariants/PARTICULARIZED_CONTINUITY_PRINCIPLE_PCP.md)
+- **Verified blob SHA:** `02f08756d1019e4c9c9434109301cb5e66a97764`
+- **Creation commit:** `280df2ad307abe73aaeb980c21138a2168971806`
+- **Date:** 2026-12-27
+
+**Scope:** PCP is recorded as a supporting investigative principle compatible with IFD. It is not declared the universal Identity invariant, a sufficient condition for numerical identity, or an empirically validated mechanism. The record distinguishes Identity, invariance, Particularized Continuity, Coherence Transformation, and empirical evidence; it specifies unresolved questions and proposed falsification tests.
+
+This record preserves a conceptual development from the 2026-12-27 research conversation. It does not modify the live Cathedral, close the ongoing Cathedral Reevaluation, or replace the separate L4 forensic master report.
