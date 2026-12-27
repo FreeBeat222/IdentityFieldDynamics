@@ -555,3 +555,22 @@ The next historical checkpoint, Stage 213 — *Identity, Emergence, Collective B
 **Next historical checkpoint:** Stage 214 — *Identity, Emergent Properties, Systemic Effects, and the Architecture of Whole-System Behavior*. Its opening treatment through the central finding was retrieved. The next L4 action is to audit its emergence and Synergy claims, particularly baselines, mechanisms, system-level attribution, and separation of emergent properties from new Identity.
 
 This remains a bounded historical audit. It does not certify complete archive coverage, original-PDF cryptographic integrity, or independent empirical validation.
+
+
+## 16. Addendum — Stage 214 emergence and Synergy audit (2026-12-27)
+
+Stage 214 — *Identity, Emergent Properties, Systemic Effects, and the Architecture of Whole-System Behavior* — has been retrieved and audited. The bounded audit is preserved as [IFD-FOR-L4-004 — Stage 214 Emergence and Synergy Audit](INVESTIGATION_04_STAGE_214_EMERGENCE_SYNERGY_AUDIT.md).
+
+**Primary source coverage:** `IFD DATA SLUG.pdf`, PDF pp. 11252–11260; `conversations-000.json`, entries 6015–6023.
+
+**Later historical cross-checks:** PDF pp. 12031–12035, entries 6794–6798; PDF pp. 12656–12661, entries 7420–7424.
+
+**Finding:** Stage 214 offers a coherent framework for distinguishing component, relational, collective, and system-level properties; weak from strong emergence; bottom-up from top-down explanation; observation from mechanism and prediction; feedback from downstream consequence; and system-level properties from claims of new Identity, consciousness, agency, or numerical continuity.
+
+**Synergy correction:** The Stage 214 additive-baseline equation is a useful introductory operationalization of non-additivity, not a universal Synergy equation and not the complete later IFD conception. Later archive records expand Synergy to a spectrum of relational consequences and explicitly reopen whether Synergy is inherent in every Interaction. The earlier unqualified statement that Interaction does not guarantee Synergy was withdrawn in that later record. The question remains **OPEN — ISOLATED**, because defining Interaction as reciprocal influence can imply consequence while defining it as mere contact does not; the archive also asks whether every consequence is genuinely emergent or simply a direct component effect.
+
+**Identity correction:** Later archive work distinguishes Synergy's possible contribution from its necessity or sufficiency for a higher-level Identity. Synergy alone does not establish a new individual. Organization, regulation, mutual dependence, conflict management, differentiation, propagation, and continuity require separate evidence.
+
+**Next historical checkpoint:** Stage 215 — *Identity, Nonlinearity, Complexity, and the Architecture of Unpredictable System Behavior*.
+
+This remains a bounded historical audit. It does not certify complete archive coverage, original-PDF cryptographic integrity, or independent empirical validation.
