@@ -574,3 +574,22 @@ Stage 214 — *Identity, Emergent Properties, Systemic Effects, and the Architec
 **Next historical checkpoint:** Stage 215 — *Identity, Nonlinearity, Complexity, and the Architecture of Unpredictable System Behavior*.
 
 This remains a bounded historical audit. It does not certify complete archive coverage, original-PDF cryptographic integrity, or independent empirical validation.
+
+
+## 17. Addendum — Stage 215 nonlinearity and complexity audit (2026-12-27)
+
+Stage 215 — *Identity, Nonlinearity, Complexity, and the Architecture of Unpredictable System Behavior* — has been retrieved and audited. The bounded audit is preserved as [IFD-FOR-L4-005 — Stage 215 Nonlinearity and Complexity Audit](INVESTIGATION_05_STAGE_215_NONLINEARITY_COMPLEXITY_AUDIT.md).
+
+**Primary source coverage:** `IFD DATA SLUG.pdf`, PDF pp. 11260–11268; `conversations-000.json`, entries 6023–6031.
+
+**Finding:** Stage 215 is conceptually careful in distinguishing nonlinearity, complexity, sensitivity, instability, chaos, randomness, uncertainty, unpredictability, thresholds, and critical transitions. It correctly warns that unpredictability does not establish randomness, nonlinearity does not establish instability, and a possible large downstream consequence does not establish the cause of a particular event.
+
+**Technical qualification:** The positive-largest-Lyapunov-exponent discussion is useful but must remain conditional on the specified dynamical system, state space, regime, and estimation method. Complexity is not one scalar property absent a defined measure. Threshold and transition claims require operational variables, criteria, and safeguards against post hoc classification. The nonlinear oscillator is illustrative, not evidence for a physical Euler Machine origin mechanism.
+
+**Identity finding:** Nonlinear transformation or unpredictable behavior does not automatically establish either continuity or discontinuity of Identity. Stage 215 does not supply an independently measured identity-specific invariant, validated token-level criterion, or empirical result distinguishing an individual from a copy, successor, lineage, or preserved pattern. Its continuity proposition remains a methodological hypothesis requiring domain-specific operationalization and identity-free competing models.
+
+**Recommended tests:** Perturbation and recovery; initial-condition divergence; preregistered regime-transition criteria; path dependence; duplication/branching; and comparison against identity-free models built from state, causal history, memory, and organization. These are proposed tests, not completed experiments.
+
+**Next historical checkpoint:** Stage 216 — *Identity, Probability, Randomness, and the Architecture of Indeterminate Outcomes*.
+
+This remains a bounded historical audit. It does not certify complete archive coverage, original-PDF cryptographic integrity, or independent empirical validation.
