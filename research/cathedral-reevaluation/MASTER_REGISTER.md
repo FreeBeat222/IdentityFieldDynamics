@@ -83,3 +83,13 @@ This report is a separate forensic interpretation of the archive. It does not al
 - **Next L4 action:** Retrieve and audit Stage 213 — Identity, Emergence, Collective Behavior, and the Architecture of Group Identity.
 - **Source limitation:** Full page-by-page archive review and SHA-256 verification of the original PDF remain outstanding.
 
+
+
+## L4 forensic investigation checkpoint — Stage 213 completed
+
+- **IFD-FOR-L4-003:** [Investigation 03 — Stage 213 Collective Identity Audit](../forensic/INVESTIGATION_03_STAGE_213_COLLECTIVE_IDENTITY_AUDIT.md) — bounded historical audit completed; empirical validation not performed.
+- **Finding:** Stage 213 distinguishes aggregation, coordination, integration, shared Identity, collective Identity, collective agency, responsibility, continuity, and consciousness. The framework is conceptually developed but lacks validated operational thresholds and reproducible decision rules for assigning distinct collective Identity.
+- **Cross-stage coverage:** Stage 160 integration; Stage 161 autonomy/dependence; Stages 166–169 failure, recovery, reconstruction, succession, lineage, legacy; Stage 198 causal levels; Stage 212 nested identity.
+- **Next L4 action:** Audit Stage 214 — emergent properties, systemic effects, Synergy, baselines, mechanisms, and system-level attribution.
+- **Source coverage:** Stage 213 PDF pp. 11245–11252, entries 6008–6015; Stage 214 opening and central finding pp. 11252–11260, entries 6016–6023.
+- **Limitation:** Full page-by-page archive review and SHA-256 verification of the original PDF remain outstanding.
