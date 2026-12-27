@@ -538,3 +538,20 @@ This correction does not imply that Stage 213 is complete or that the entire arc
 
 **Updated forensic rule:** Before proposing a new investigation, establish whether the archive already contains the same question, its prior treatment, and its recorded next step.
 
+
+
+## 15. Addendum — Stage 213 collective identity audit (2026-12-27)
+
+The next historical checkpoint, Stage 213 — *Identity, Emergence, Collective Behavior, and the Architecture of Group Identity* — has now been retrieved and audited. The bounded audit is preserved as [IFD-FOR-L4-003 — Stage 213 Collective Identity Audit](INVESTIGATION_03_STAGE_213_COLLECTIVE_IDENTITY_AUDIT.md).
+
+**Source coverage:** `IFD DATA SLUG.pdf`, PDF pp. 11245–11252; `conversations-000.json`, entries 6008–6015. The immediate transition into Stage 214 was also retrieved at PDF pp. 11252–11260, entries 6016–6023.
+
+**Finding:** Stage 213 distinguishes collection, aggregate, group, collective, organization, collective behavior, collective agency, collective Identity, and emergence. It explicitly separates aggregation, coordination, and integration; shared Identity from collective Identity; collective agency from individual agency; organizational continuity from numerical identity; and collective behavior from collective consciousness.
+
+**Forensic disposition:** The stage is conceptually developed and appropriately cautious, but does not supply validated operational thresholds or a reproducible decision rule for when an organized collective qualifies as a distinct Identity. Its eight dimensions—differentiation, relationship, interaction, coordination, integration, regulation, persistence, and distinguishability—are analytical dimensions, not a validated scoring system or mandatory developmental sequence. No completed participant dataset or controlled experiment validating the criteria was found in the retrieved Stage 213 record.
+
+**Cross-stage correction:** Stage 213 consolidates earlier work, especially Stage 160 on integration, Stage 161 on autonomy/dependence, Stages 166–169 on failure/recovery/reconstruction/succession/lineage/legacy, Stage 198 on causal levels, and Stage 212 on nested identity. These are not novel discoveries of Stage 213 and should not be presented as such.
+
+**Next historical checkpoint:** Stage 214 — *Identity, Emergent Properties, Systemic Effects, and the Architecture of Whole-System Behavior*. Its opening treatment through the central finding was retrieved. The next L4 action is to audit its emergence and Synergy claims, particularly baselines, mechanisms, system-level attribution, and separation of emergent properties from new Identity.
+
+This remains a bounded historical audit. It does not certify complete archive coverage, original-PDF cryptographic integrity, or independent empirical validation.
