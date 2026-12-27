@@ -104,3 +104,15 @@ This report is a separate forensic interpretation of the archive. It does not al
 - **Next L4 action:** Retrieve and audit Stage 215 — nonlinearity, complexity, chaos, randomness, uncertainty, instability, and unpredictability.
 - **Source coverage:** Stage 214 PDF pp. 11252–11260, entries 6015–6023; later Synergy cross-checks pp. 12031–12035, entries 6794–6798, and pp. 12656–12661, entries 7420–7424.
 - **Limitation:** Full page-by-page archive review and SHA-256 verification of the original PDF remain outstanding.
+
+
+## L4 forensic investigation checkpoint — Stage 215 completed
+
+- **IFD-FOR-L4-005:** [Investigation 05 — Stage 215 Nonlinearity and Complexity Audit](../forensic/INVESTIGATION_05_STAGE_215_NONLINEARITY_COMPLEXITY_AUDIT.md) — bounded historical audit completed; empirical validation not performed.
+- **Finding:** Stage 215 carefully distinguishes nonlinear dynamics, complexity, sensitivity, chaos, randomness, uncertainty, instability, and unpredictability. Its cautions against category errors are sound.
+- **Identity qualification:** Nonlinear or unpredictable transformation does not establish either persistence or discontinuity. No identity-specific invariant or validated token-level continuity criterion is demonstrated in the retrieved stage.
+- **Technical qualification:** Lyapunov-exponent claims, complexity measures, thresholds, and critical transitions require domain-specific operational definitions and methodological controls. The Euler oscillator is illustrative, not physical evidence.
+- **Recommended tests:** Perturbation/recovery, initial-condition divergence, preregistered regime transitions, path dependence, duplication/branching, and comparison with identity-free null models. These remain proposed tests.
+- **Next L4 action:** Retrieve and audit Stage 216 — probability, randomness, uncertainty, determinism, and indeterminate outcomes.
+- **Source coverage:** Stage 215 PDF pp. 11260–11268, entries 6023–6031.
+- **Limitation:** Full page-by-page archive review and SHA-256 verification of the original PDF remain outstanding.
