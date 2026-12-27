@@ -93,3 +93,14 @@ This report is a separate forensic interpretation of the archive. It does not al
 - **Next L4 action:** Audit Stage 214 — emergent properties, systemic effects, Synergy, baselines, mechanisms, and system-level attribution.
 - **Source coverage:** Stage 213 PDF pp. 11245–11252, entries 6008–6015; Stage 214 opening and central finding pp. 11252–11260, entries 6016–6023.
 - **Limitation:** Full page-by-page archive review and SHA-256 verification of the original PDF remain outstanding.
+
+
+## L4 forensic investigation checkpoint — Stage 214 completed
+
+- **IFD-FOR-L4-004:** [Investigation 04 — Stage 214 Emergence and Synergy Audit](../forensic/INVESTIGATION_04_STAGE_214_EMERGENCE_SYNERGY_AUDIT.md) — bounded historical audit completed; empirical validation not performed.
+- **Finding:** Stage 214's emergence, multilevel explanation, feedback, systemic consequence, and Identity safeguards are conceptually coherent. System-level properties do not by themselves establish a new Identity.
+- **Synergy qualification:** Stage 214's additive-baseline model is a useful measure of non-additivity, not a universal equation or complete later IFD Synergy definition. Later archive records expand Synergy to a spectrum and reopen whether it is inherent in every Interaction. This question remains **OPEN — ISOLATED**; do not silently assume an answer.
+- **Identity qualification:** Later archive analysis says Synergy may contribute to collective Identity but is neither established as universally necessary nor sufficient. Organization, regulation, conflict management, mutual dependence, differentiation, propagation, and continuity require separate evidence.
+- **Next L4 action:** Retrieve and audit Stage 215 — nonlinearity, complexity, chaos, randomness, uncertainty, instability, and unpredictability.
+- **Source coverage:** Stage 214 PDF pp. 11252–11260, entries 6015–6023; later Synergy cross-checks pp. 12031–12035, entries 6794–6798, and pp. 12656–12661, entries 7420–7424.
+- **Limitation:** Full page-by-page archive review and SHA-256 verification of the original PDF remain outstanding.
