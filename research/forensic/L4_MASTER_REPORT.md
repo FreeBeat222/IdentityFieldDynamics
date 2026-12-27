@@ -523,3 +523,18 @@ This register is not an exhaustive index of every relevant passage in the PDF. A
 **END OF L4 FORENSIC REPORT — VERSION 1.0**
 
 **RECOVER → VERIFY → RECOGNIZE → CONTINUE**
+
+---
+
+## 14. Addendum — historical coverage correction (2026-12-27)
+
+The initial Section 10 recommendation of a new duplication/branching/individuation test was superseded after targeted historical retrieval. The IFD DATA SLUG already contains substantial analysis of branching and numerical identity (PDF pp. 12054–12056), material replacement and organismal continuity (pp. 12059–12060 and 11979–11980), organization/causality/information (pp. 11981–11987), boundaries and interfaces (pp. 11225–11232), internal organization and coherence (pp. 11233–11238), and multilevel/nested identity (pp. 11238–11245).
+
+The detailed historical reconciliation is preserved in [IFD-FOR-L4-002 — Investigation 02: Historical Coverage Audit](INVESTIGATION_02_HISTORICAL_COVERAGE_AUDIT.md).
+
+**Correction:** Duplication and branching remain important experimental discriminators, but are not an unexamined next topic in the archive. The recovered historical sequence had already progressed through Stages 209–212; Stage 213 opens the investigation of collective identity, emergence, and group organization. The next L4 retrieval/audit target is therefore the archive's Stage 213 material, with explicit distinction among aggregation, coordination, integration, collective behavior, collective agency, and numerical identity.
+
+This correction does not imply that Stage 213 is complete or that the entire archive has been examined. It records the next historical checkpoint recovered in this bounded review.
+
+**Updated forensic rule:** Before proposing a new investigation, establish whether the archive already contains the same question, its prior treatment, and its recorded next step.
+
