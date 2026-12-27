@@ -61,3 +61,17 @@ At the end of each bounded investigation, update:
 - Relevant source and version references.
 
 **Recovery rule:** A new conversation resumes from this register and the linked investigation record. It must verify those records rather than rely on recollection or undocumented conversational summaries.
+
+## Related forensic master record
+
+A separate L4 forensic assessment of the IFD DATA SLUG has been established as a versioned research record:
+
+- **Record:** IFD-FOR-L4-001 — L4 Forensic Report: IFD DATA SLUG / The Ontology of Identity
+- **Version:** 1.0
+- **Status:** Provisional Master Record; selective source review; final forensic closure pending
+- **Path:** [L4_MASTER_REPORT.md](../forensic/L4_MASTER_REPORT.md)
+- **Verified blob SHA:** `1c05a3de47cf192c9d8d28baf33704e675c0cb6b`
+- **Creation commit:** `a0633a14a9a943f52ecfddf3bee6700ebc13d6cc`
+
+This report is a separate forensic interpretation of the archive. It does not alter the original IFD DATA SLUG or replace the ongoing Investigation 01 record. Its source-coverage and chain-of-custody limitations are stated in the report itself.
+
