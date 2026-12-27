@@ -75,3 +75,11 @@ A separate L4 forensic assessment of the IFD DATA SLUG has been established as a
 
 This report is a separate forensic interpretation of the archive. It does not alter the original IFD DATA SLUG or replace the ongoing Investigation 01 record. Its source-coverage and chain-of-custody limitations are stated in the report itself.
 
+## L4 forensic investigation checkpoint
+
+- **IFD-FOR-L4-001:** [L4 Master Report](../forensic/L4_MASTER_REPORT.md) — Version 1.0, with historical coverage correction appended; provisional, source review selective.
+- **IFD-FOR-L4-002:** [Investigation 02 — Historical Coverage Audit](../forensic/INVESTIGATION_02_HISTORICAL_COVERAGE_AUDIT.md) — completed for the retrieved sequence.
+- **Finding:** Duplication/branching, material replacement, continuity carriers, boundaries, internal coherence, and nested identity are already extensively represented in the archive. Do not reintroduce them as novel topics.
+- **Next L4 action:** Retrieve and audit Stage 213 — Identity, Emergence, Collective Behavior, and the Architecture of Group Identity.
+- **Source limitation:** Full page-by-page archive review and SHA-256 verification of the original PDF remain outstanding.
+
