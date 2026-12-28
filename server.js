@@ -783,7 +783,7 @@ app.get("/api/research-console/report.json", requireResearchAdmin, async (_req, 
 });
 app.get("/api/research-console/export.json", requireResearchAdmin, async (_req, res) => {
   try {
-    const records = await researchIntake.exportAll();
+    const records = await researchIntake.exportAll({ search: typeof _req.query.search === "string" ? _req.query.search : "" });
     res.set("Cache-Control", "no-store");
     res.set("Content-Disposition", 'attachment; filename="ifd-research-intake-backup.json"');
     res.json({ format: "IFD Research Intake backup", version: 1, exported_at: new Date().toISOString(), record_count: records.length, records });
