@@ -29,7 +29,7 @@
 </section>
 <div class="notice"><strong>Operating distinction:</strong> An identified condition is not automatically a defect. A proposed correction is not a verified correction. A possible advantage is not demonstrated utility. Disposition depends on evidence, context, intended use, consequences, and constraints.</div>
 <nav class="toc" aria-label="On this page">
-<a href="#lifecycle">Lifecycle</a><a href="#value-assessment">Value &amp; Engineering</a><a href="#classification">Classification</a><a href="#status">Status</a><a href="#record">Record structure</a><a href="#verification">Verification</a><a href="#workflow">Four channels</a><a href="#template">Entry template</a><a href="#governance">Governance</a>
+<a href="#lifecycle">Lifecycle</a><a href="#value-assessment">Value &amp; Engineering</a><a href="#classification">Classification</a><a href="#status">Status</a><a href="#record">Record integrity</a><a href="#verification">Verification</a><a href="#workflow">Four channels</a><a href="#access">Research access</a><a href="#governance">Governance</a>
 </nav>
 <section class="section" id="lifecycle">
 <div class="kicker">01 / Operating lifecycle</div><h2>Seven stages. One traceable record.</h2>
@@ -79,41 +79,14 @@
 </div>
 </section>
 <section class="section" id="status">
-<div class="kicker">03 / Status vocabulary</div><h2>Workflow state is not truth value.</h2>
-<p>Use one controlled status at a time. Status records where the investigation stands, not whether the underlying claim is ultimately true.</p>
-<div>
-<span class="pill">OPEN</span><span class="pill">INVESTIGATING</span><span class="pill">CORRECTION PROPOSED</span><span class="pill">VERIFYING</span><span class="pill">PARTIALLY RESOLVED</span><span class="pill">RESOLVED</span><span class="pill">DEFERRED</span><span class="pill">REJECTED</span><span class="pill">REOPENED</span>
-</div>
-<ul>
-<li><strong>OPEN:</strong> registered; investigation not complete.</li>
-<li><strong>INVESTIGATING:</strong> active examination.</li>
-<li><strong>CORRECTION PROPOSED:</strong> candidate change exists; not yet verified.</li>
-<li><strong>VERIFYING:</strong> candidate correction is being tested.</li>
-<li><strong>PARTIALLY RESOLVED:</strong> some aspects addressed; residual issue remains.</li>
-<li><strong>RESOLVED:</strong> evidence supports that the defined issue has been addressed within stated limits.</li>
-<li><strong>DEFERRED:</strong> paused with reason and review condition.</li>
-<li><strong>REJECTED:</strong> challenge not accepted, with reasons and evidence preserved.</li>
-<li><strong>REOPENED:</strong> a previously dispositioned item is active again due to new information.</li>
-</ul>
+<div class="kicker">03 / Investigation state</div><h2>Workflow state is not truth value.</h2>
+<p>During an investigation, the team distinguishes an initial concern, active examination, a proposed intervention, verification, a bounded resolution, deferral, rejection of an unsupported challenge, and reopening in response to new evidence.</p>
+<p>These are workflow distinctions, not verdicts about the truth of the underlying claim. A conclusion must remain proportionate to its evidence, tested scope, and stated limitations.</p>
 </section>
 <section class="section" id="record">
-<div class="kicker">04 / Canonical record structure</div><h2>Every entry must be recoverable.</h2>
-<div class="tablewrap"><table><thead><tr><th>Field</th><th>Required content</th></tr></thead><tbody>
-<tr><td>FLAW ID</td><td>Stable identifier, e.g. FC-2026-001. Never reuse an ID.</td></tr>
-<tr><td>Title / dates / status</td><td>Specific issue name, opened and updated dates, current workflow state.</td></tr>
-<tr><td>Class / tags</td><td>Primary class plus optional descriptive tags.</td></tr>
-<tr><td>Target / source location</td><td>Document, construct, claim, instrument, code, or process; exact path, URL, section, version, line, or commit where possible.</td></tr>
-<tr><td>Exact passage / behavior</td><td>Verbatim excerpt or reproducible observed behavior.</td></tr>
-<tr><td>Issue statement</td><td>What appears wrong, unclear, unsupported, or incomplete.</td></tr>
-<tr><td>Claim at risk</td><td>The proposition or dependency affected.</td></tr>
-<tr><td>Evidence / provenance</td><td>Sources, observations, calculations, files, and their provenance.</td></tr>
-<tr><td>Counterevidence / alternatives</td><td>Competing explanations and contrary evidence.</td></tr>
-<tr><td>Dependencies / scope</td><td>Other claims or components affected; known limits.</td></tr>
-<tr><td>Investigation log</td><td>Dated actions, tests, results, and decisions.</td></tr>
-<tr><td>Proposed correction</td><td>Candidate remedy, clearly marked unverified.</td></tr>
-<tr><td>Verification / disposition</td><td>Test method, result, evidence, reasoned outcome, and residual limitations.</td></tr>
-<tr><td>Related entries / archive</td><td>Linked FLAW IDs, commits, files, memoranda, and durable records.</td></tr>
-</tbody></table></div>
+<div class="kicker">04 / Record integrity</div><h2>Every official finding must be recoverable.</h2>
+<p>Formal research records preserve the identity and history of the item under examination. Their integrity depends on stable identification, source and version provenance, an exact account of the observed condition, relevant context, evidence and counterevidence, dated investigative history, verification results, reasoned disposition, and links to related work.</p>
+<p>These principles describe what makes a research finding auditable. The official record format, identifiers, filing instructions, and archival procedures are part of restricted research operations and are not published here.</p>
 </section>
 <section class="section" id="verification">
 <div class="kicker">05 / Verification standard</div><h2>What earns the word RESOLVED?</h2>
@@ -131,70 +104,19 @@
 </div>
 <p>Coordination and dependency tracking support the four channels; they are not a fifth channel.</p>
 </section>
-<section class="section" id="template">
-<div class="kicker">07 / Blank record template</div><h2>Start a traceable entry.</h2>
-<p>The template below is a convenience for preparing a record. The page does not submit to or store a database. Durable entries belong in the repository archive using the agreed record path.</p>
-<textarea class="template" id="record-template" readonly># FC-YYYY-NNN — [Short title]
-
-- Opened:
-- Updated:
-- Status: OPEN
-- Primary class:
-- Tags:
-- Target:
-- Source location:
-- Context / intended use:
-- Potential utility / opportunity:
-- Intended job / beneficiary / conditions:
-- Functional contribution (evidence label):
-- Research / discovery contribution (evidence label):
-- Efficiency / resource contribution (evidence label):
-- Alternative-use potential (evidence label):
-- Risks / costs / unintended consequences (evidence label):
-- Dispositions compared and rationale:
-- Selected disposition:
-- Observable verification criterion / result:
-- Related entries:
-
-## Exact passage / observed behavior
-
-## Issue statement
-
-## Context / intended use
-
-## Potential utility / opportunity
-[Distinguish plausible utility from demonstrated utility.]
-
-## Claim or assumption at risk
-
-## Evidence and provenance
-
-## Counterevidence / alternative explanations
-
-## Dependencies and scope
-
-## Investigation log
-- YYYY-MM-DD — Action / observation / result:
-
-## Proposed correction
-[Unverified until tested.]
-
-## Verification protocol
-
-## Verification result
-
-## Disposition and rationale
-
-## Archive references
-</textarea>
-<div class="actions"><button class="btn" id="copy-template" type="button">Copy blank record</button><span class="hint" id="copy-status" aria-live="polite">Copies the template text for a new record.</span></div>
-<p class="hint">Suggested permanent ID: <code>FC-YYYY-NNN</code>. Suggested repository path: <code>docs/flaw-chart/records/FC-YYYY-NNN-short-title.md</code>.</p>
+<section class="section" id="access">
+<div class="kicker">07 / Research access</div><h2>Formal research operations are restricted.</h2>
+<div class="panel">
+<div class="label">Research access restricted</div>
+<p><strong>FLAW CHART™ is an IFD research instrument.</strong> Formal records, investigative submissions, and archival operations are restricted to authorized IFD research personnel.</p>
+<p>This public presentation describes the instrument's purpose, methodology, and governing principles. It does not provide access to the internal research record system, accept submissions, or authorize visitors to create or amend official FLAW CHART™ records.</p>
+</div>
 </section>
 <section class="section" id="governance">
 <div class="kicker">08 / Governance and limits</div><h2>A working instrument, not a claim of validation.</h2>
 <p>This specification defines the intended operation of FLAW CHART™. It does not establish that the instrument is effective, complete, unbiased, or empirically validated. Its categories, workflow, and record format may be revised through documented review. Earlier records must retain provenance and change history.</p>
 <p>A disposition is contextual and revisable. Strategic exploitation must be recorded with its purpose, anticipated benefit, foreseeable risks, constraints, and observed consequences. It must not disguise a defect, suppress contrary evidence, or imply endorsement. When evidence is insufficient, the item may remain open, be monitored, or be deferred.</p>
-<p>The public page explains the protocol; it does not imply a live database, automatic submission, or persistent browser storage.</p>
+<p>This public page is an informational overview only. It is not an authenticated research workspace, submission portal, database, or archival interface.</p>
 <p><strong>Operating maxim:</strong> Identification precedes judgment. Investigation precedes disposition. FLAW CHART™ identifies the condition; it does not dictate the disposition.</p>
 <p>Harvest first. Abstract second. Canonize last.</p>
 <p><a href="/current-ifd-formulation.html#flaw-chart">← Return to FLAW CHART™ in the Current IFD Formulation</a> · <a href="/research-deep.html">Research Program</a></p>
@@ -208,17 +130,6 @@
 <a href="/terms">Terms &amp; Conditions</a>
 </nav>
 </footer>
-<script>
-(function(){
- const button=document.getElementById('copy-template');
- const field=document.getElementById('record-template');
- const status=document.getElementById('copy-status');
- button.addEventListener('click',async function(){
-  try{await navigator.clipboard.writeText(field.value);status.textContent='Template copied.';}
-  catch(e){field.focus();field.select();status.textContent='Select the text and copy it manually.';}
- });
-})();
-</script>
 <script src="/js/ifd-navigation-trail.js" defer></script>
 </body>
 </html>
