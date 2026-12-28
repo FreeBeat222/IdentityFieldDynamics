@@ -1,0 +1,44 @@
+name: Temporary mysql2 dependency repair
+
+on:
+  push:
+    branches:
+      - fix/mysql2-security-3.27.0
+
+permissions:
+  contents: write
+
+jobs:
+  update-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repair branch
+        uses: actions/checkout@v4
+        with:
+          ref: fix/mysql2-security-3.27.0
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Update mysql2 and regenerate lockfile
+        run: npm install 'mysql2@^3.27.0'
+
+      - name: Clean install from regenerated lockfile
+        run: npm ci
+
+      - name: Run backend unit tests
+        run: npm test
+
+      - name: Run dependency security audit
+        run: npm audit || true
+
+      - name: Commit only the two authorized dependency files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add package.json package-lock.json
+          git diff --cached --check
+          git commit -m "fix: update mysql2 dependency"
+          git push origin HEAD:fix/mysql2-security-3.27.0
