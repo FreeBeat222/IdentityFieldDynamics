@@ -791,7 +791,7 @@ app.get("/api/research-console/export.csv", requireResearchAdmin, async (_req, r
     res.set("Cache-Control", "no-store");
     res.set("Content-Type", "text/csv; charset=utf-8");
     res.set("Content-Disposition", 'attachment; filename="ifd-research-intake-export.csv"');
-    res.send("\\uFEFF" + lines.join("\\r\\n"));
+    res.send("\uFEFF" + lines.join("\r\n"));
   } catch (error) {
     if (error.code === "EXPORT_LIMIT") return res.status(413).json({ error: error.message });
     console.error("Research console CSV export failed:", error);
