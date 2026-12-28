@@ -706,7 +706,8 @@ const csvCell = value => {
   const raw = value === null || value === undefined ? "" :
     (typeof value === "object" ? JSON.stringify(value) : String(value));
   // Neutralize spreadsheet formula injection while preserving the underlying text.
-  const safe = raw.length && ["=", "+", "-", "@", "\\t", "\\r"].includes(raw[0]) ? "'" + raw : raw;
+  const firstCode = raw.charCodeAt(0);
+  const safe = raw.length && (["=", "+", "-", "@"].includes(raw[0]) || firstCode === 9 || firstCode === 13) ? "'" + raw : raw;
   return '"' + safe.replace(/"/g, '""') + '"';
 };
 app.get("/research/console", (_req, res) => {
