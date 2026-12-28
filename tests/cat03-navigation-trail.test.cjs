@@ -33,7 +33,7 @@ async function main() {
         res.end('<!doctype html><html><head><title>Scroll Test</title></head><body style="min-height:2600px"><h1>Scroll restoration fixture</h1><a href="/salon.html">Continue</a><script src="/js/ifd-navigation-trail.js"></script></body></html>');
         return;
       }
-      const relative = pathname === "/" ? "homepage-cathedral.html" : pathname.replace(/^\/+/, "");
+      const relative = pathname === "/" ? "homepage-cathedral.html" : pathname === "/research" ? "research-deep.html" : pathname.replace(/^\/+/, "");
       const file = path.resolve(publicRoot, relative);
       if (file !== publicRoot && !file.startsWith(publicRoot + path.sep)) {
         res.writeHead(403).end("Forbidden");
@@ -66,7 +66,7 @@ async function main() {
     "/structure-dynamics-identity.html",
     "/",
     "/research-gateway.html",
-    "/research-deep.html",
+    "/research",
     "/",
     "/library-gateway.html",
     "/tools.html",
