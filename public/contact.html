@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050505">
+<meta name="description" content="Contact Identity Field Dynamics directly.">
+<link rel="canonical" href="https://identityfielddynamics.com/contact">
+<title>Contact Us · Identity Field Dynamics</title>
+<style>
+:root{--bg:#050505;--gold:#d6b15a;--bright:#f3da8c;--text:#eeeae1;--muted:#aaa9a4;--line:rgba(214,177,90,.22)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 0,rgba(214,177,90,.08),transparent 38rem),var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif}
+main{width:min(760px,calc(100% - 40px));margin:auto;padding:76px 0 64px}
+a{color:var(--bright);text-decoration:none}
+.back{font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.panel{border-top:1px solid #292929;margin-top:34px;padding-top:30px}
+.k{color:var(--gold);font-size:11px;letter-spacing:.25em;text-transform:uppercase}
+h1{font-size:clamp(44px,8vw,76px);line-height:.95;letter-spacing:-.05em;margin:18px 0 20px}
+p{color:var(--muted);font-size:16px;line-height:1.8}
+form{margin-top:30px}
+.field{margin:0 0 22px}
+label{display:block;color:var(--bright);font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:9px}
+input,textarea{width:100%;border:1px solid rgba(214,177,90,.25);border-radius:2px;background:#0c0c0c;color:var(--text);font:inherit;padding:14px 15px;outline:none}
+input:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 2px rgba(214,177,90,.1)}
+textarea{min-height:190px;resize:vertical;line-height:1.6}
+button{border:1px solid var(--gold);background:var(--gold);color:#090909;padding:14px 22px;font:inherit;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+button:disabled{opacity:.55;cursor:wait}
+#status{min-height:28px;margin-top:18px;font-size:14px}
+#status.error{color:#e6a0a0}#status.success{color:var(--bright)}
+.note{border-left:2px solid var(--gold);padding:10px 16px;background:rgba(214,177,90,.04);font-size:13px}
+footer{border-top:1px solid rgba(203,208,212,.12);padding:24px 20px 36px;color:#777;font-size:10px;letter-spacing:.08em;text-transform:uppercase}
+.footlinks{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 22px}
+.footlinks a{font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+@media(max-width:600px){main{padding-top:52px}p{font-size:15px}}
+</style>
+<link rel="stylesheet" href="/copyright.css">
+</head>
+<body>
+<main>
+<a class="back" href="/">← Identity Field Dynamics</a>
+<div class="panel">
+<div class="k">A direct line to IFD</div>
+<h1>Contact Us</h1>
+<p>Have a question, comment, or something you'd like to bring to our attention? Send us a message.</p>
+<form id="contactForm">
+<div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" maxlength="100" required></div>
+<div class="field"><label for="email">Reply email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
+<div class="field"><label for="subject">Subject</label><input id="subject" name="subject" maxlength="160" required></div>
+<div class="field"><label for="message">Message</label><textarea id="message" name="message" maxlength="5000" required></textarea></div>
+<button id="send" type="submit">Send Message</button>
+<div id="status" role="status" aria-live="polite"></div>
+</form>
+<p class="note">This form sends a direct email to IFD. It is not a research submission form and does not create a Research Intake or Encounter Archive record.</p>
+</div>
+</main>
+<footer class="ifd-footer"><nav class="ifd-footer-links" aria-label="Footer">
+<a href="/copyright">Copyright © 2026 Rick York</a>
+<a href="/contact">Contact Us</a>
+<a href="/privacy">Privacy Policy</a>
+<a href="/terms">Terms &amp; Conditions</a>
+</nav></footer>
+<script>
+const form=document.getElementById("contactForm");
+const button=document.getElementById("send");
+const status=document.getElementById("status");
+form.addEventListener("submit",async event=>{
+  event.preventDefault();
+  button.disabled=true;
+  status.className="";
+  status.textContent="Sending your message…";
+  const payload=Object.fromEntries(new FormData(form).entries());
+  try{
+    const response=await fetch("/api/contact",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});
+    const result=await response.json();
+    if(!response.ok)throw new Error(result.error||"Your message could not be sent.");
+    form.reset();
+    status.className="success";
+    status.textContent="Thank you. Your message has been sent.";
+  }catch(error){
+    status.className="error";
+    status.textContent=error.message||"Your message could not be sent. Please try again.";
+  }finally{button.disabled=false;}
+});
+</script>
+<script src="/js/ifd-navigation-trail.js" defer></script>
+</body>
+</html>
