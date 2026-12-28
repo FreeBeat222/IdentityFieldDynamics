@@ -3,6 +3,7 @@ const mysql = require("mysql2/promise");
 const { createDatabase } = require("./lib/database");
 const { createConfessionalRepository } = require("./lib/confessional-repository");
 const { createResearchIntakeRepository } = require("./lib/research-intake-repository");
+const { createResearchConsoleAuth, SESSION_TTL_MS: RESEARCH_ADMIN_TTL_MS } = require("./lib/research-console-auth");
 const { createMailTransport, isGoDaddyGatewayEnabled } = require("./lib/confessional-mailer");
 
 const app = express();
@@ -218,6 +219,7 @@ app.get("/api/confessional/health", async (_req, res) => {
 const { createConfessionalAuth, SESSION_TTL_MS } = require("./lib/confessional-auth");
 const crypto = require("node:crypto");
 const confessionalAuth = createConfessionalAuth({ withDb: confessionalWithDb });
+const researchConsoleAuth = createResearchConsoleAuth({ secret: process.env.IFD_RESEARCH_ADMIN_PASSWORD });
 const SESSION_COOKIE = "ifd_confessional_session";
 const authRate = new Map();
 function rateLimit(key, max, windowMs) {
@@ -282,6 +284,35 @@ async function requireParticipant(req, res, next) {
 async function requireModerator(req, res, next) {
   if (!req.confessionalParticipant || Number(req.confessionalParticipant.is_moderator) !== 1) {
     return res.status(403).json({ error: "Moderator permission is required." });
+  }
+  next();
+}
+const RESEARCH_ADMIN_COOKIE = "ifd_research_admin";
+function readNamedCookie(req, name) {
+  const header = req.headers.cookie || "";
+  for (const part of header.split(";")) {
+    const index = part.indexOf("=");
+    if (index > 0 && part.slice(0, index).trim() === name) {
+      try { return decodeURIComponent(part.slice(index + 1).trim()); } catch (_) { return ""; }
+    }
+  }
+  return "";
+}
+function setResearchAdminCookie(res, token) {
+  const secure = process.env.NODE_ENV === "development" || process.env.NODE_ENV === "test" ? "" : "; Secure";
+  res.setHeader("Set-Cookie", RESEARCH_ADMIN_COOKIE + "=" + encodeURIComponent(token) +
+    "; Path=/; HttpOnly; SameSite=Strict; Max-Age=" + Math.floor(RESEARCH_ADMIN_TTL_MS / 1000) + secure);
+}
+function clearResearchAdminCookie(res) {
+  const secure = process.env.NODE_ENV === "development" || process.env.NODE_ENV === "test" ? "" : "; Secure";
+  res.setHeader("Set-Cookie", RESEARCH_ADMIN_COOKIE + "=; Path=/; HttpOnly; SameSite=Strict; Max-Age=0" + secure);
+}
+function requireResearchAdmin(req, res, next) {
+  if (!researchConsoleAuth.isConfigured()) {
+    return res.status(503).json({ error: "Research administrator access has not been configured by the site owner." });
+  }
+  if (!researchConsoleAuth.verifySession(readNamedCookie(req, RESEARCH_ADMIN_COOKIE))) {
+    return res.status(401).json({ error: "Administrator sign-in is required." });
   }
   next();
 }
@@ -425,7 +456,7 @@ app.post("/api/confessional/logout", sameOrigin, async (req, res) => {
     res.status(503).json({ error: "Sign-out is temporarily unavailable." });
   }
 });
-app.get("/api/confessional/moderation/reports", requireParticipant, requireModerator, async (req, res) => {
+app.get("/api/confessional/moderation/reports", requireResearchAdmin, async (req, res) => {
   const limit = parseBoundedInteger(req.query.limit, 50, 1, 100);
   const offset = parseBoundedInteger(req.query.offset, 0, 0, 100000);
   const status = req.query.status === undefined ? "pending" : String(req.query.status);
@@ -440,7 +471,7 @@ app.get("/api/confessional/moderation/reports", requireParticipant, requireModer
     res.status(503).json({ error: "The moderation queue is temporarily unavailable." });
   }
 });
-app.post("/api/confessional/moderation/reports/:id", sameOrigin, requireParticipant, requireModerator, async (req, res) => {
+app.post("/api/confessional/moderation/reports/:id", sameOrigin, requireResearchAdmin, async (req, res) => {
   if (!/^[1-9]\d*$/.test(req.params.id) || !Number.isSafeInteger(Number(req.params.id))) {
     return res.status(400).json({ error: "A valid report ID is required." });
   }
@@ -668,8 +699,9 @@ app.get("/api/research-intake/:id", (_req, res) => {
     error: "Public record lookup is disabled to protect participant privacy. Contact the IFD research team through the published contact channel."
   });
 });
-// The Research Database Console is restricted to authenticated Confessional moderators.
-// It reads from the existing research_intake table through the application's shared DB pool.
+// The Research Database Console uses a site-owner credential stored only in GoDaddy environment settings.
+// Its signed, short-lived HttpOnly session is independent of public participant accounts.
+// All record reads use the existing application DB pool and existing research_intake table.
 const csvCell = value => {
   const raw = value === null || value === undefined ? "" :
     (typeof value === "object" ? JSON.stringify(value) : String(value));
@@ -682,7 +714,30 @@ app.get("/research/console", (_req, res) => {
   res.set("X-Robots-Tag", "noindex, nofollow");
   res.sendFile(require("path").join(__dirname, "public", "research-console.html"));
 });
-app.get("/api/confessional/research-console/records", requireParticipant, requireModerator, async (req, res) => {
+app.post("/api/research-console/login", sameOrigin, async (req, res) => {
+  const ip = req.ip || req.socket.remoteAddress || "unknown";
+  if (!rateLimit("research-admin-login:" + ip, 5, 15 * 60 * 1000)) {
+    return res.status(429).json({ error: "Too many sign-in attempts. Try again later." });
+  }
+  if (!researchConsoleAuth.isConfigured()) {
+    return res.status(503).json({ error: "Administrator access is not configured. The site owner must set IFD_RESEARCH_ADMIN_PASSWORD in GoDaddy." });
+  }
+  const password = authInput(req).password;
+  if (!researchConsoleAuth.authenticate(password)) {
+    return res.status(401).json({ error: "The administrator password is incorrect." });
+  }
+  const session = researchConsoleAuth.createSession();
+  setResearchAdminCookie(res, session.token);
+  res.set("Cache-Control", "no-store").json({ ok: true, expiresAt: new Date(session.expiresAt).toISOString() });
+});
+app.get("/api/research-console/session", requireResearchAdmin, (_req, res) => {
+  res.set("Cache-Control", "no-store").json({ authenticated: true });
+});
+app.post("/api/research-console/logout", sameOrigin, (_req, res) => {
+  clearResearchAdminCookie(res);
+  res.set("Cache-Control", "no-store").json({ ok: true });
+});
+app.get("/api/research-console/records", requireResearchAdmin, async (req, res) => {
   const limit = parseBoundedInteger(req.query.limit, 25, 1, 100);
   const offset = parseBoundedInteger(req.query.offset, 0, 0, 1000000);
   if (limit === null || offset === null) return res.status(400).json({ error: "Invalid pagination values." });
@@ -695,7 +750,7 @@ app.get("/api/confessional/research-console/records", requireParticipant, requir
     res.status(503).json({ error: "Research records are temporarily unavailable." });
   }
 });
-app.get("/api/confessional/research-console/records/:id", requireParticipant, requireModerator, async (req, res) => {
+app.get("/api/research-console/records/:id", requireResearchAdmin, async (req, res) => {
   try {
     const record = await researchIntake.get(req.params.id);
     if (!record) return res.status(404).json({ error: "Research Intake record not found." });
@@ -706,7 +761,7 @@ app.get("/api/confessional/research-console/records/:id", requireParticipant, re
     res.status(503).json({ error: "The research record is temporarily unavailable." });
   }
 });
-app.get("/api/confessional/research-console/summary", requireParticipant, requireModerator, async (_req, res) => {
+app.get("/api/research-console/summary", requireResearchAdmin, async (_req, res) => {
   try {
     const summary = await researchIntake.summary();
     res.set("Cache-Control", "no-store").json({ summary });
@@ -715,7 +770,7 @@ app.get("/api/confessional/research-console/summary", requireParticipant, requir
     res.status(503).json({ error: "Research analysis is temporarily unavailable." });
   }
 });
-app.get("/api/confessional/research-console/export.json", requireParticipant, requireModerator, async (_req, res) => {
+app.get("/api/research-console/export.json", requireResearchAdmin, async (_req, res) => {
   try {
     const records = await researchIntake.exportAll();
     res.set("Cache-Control", "no-store");
@@ -727,7 +782,7 @@ app.get("/api/confessional/research-console/export.json", requireParticipant, re
     res.status(503).json({ error: "The research backup could not be generated." });
   }
 });
-app.get("/api/confessional/research-console/export.csv", requireParticipant, requireModerator, async (_req, res) => {
+app.get("/api/research-console/export.csv", requireResearchAdmin, async (_req, res) => {
   try {
     const records = await researchIntake.exportAll();
     const fields = ["intake_id","created_at","updated_at","encounter_type","participants","participant_detail","summary","observable","sequence_text","first_observed","persistence","repeatable","evidence","independent_trace","interpretation","research_question","name","email","consent","notes","status","email_status","email_error","raw_payload"];
