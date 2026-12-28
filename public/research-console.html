@@ -54,6 +54,7 @@ button:disabled{opacity:.5;cursor:wait}
 <button id="refresh">Refresh</button>
 <button id="json">Backup JSON</button>
 <button id="csv">Export CSV</button>
+<button id="report">Download report</button>
 <button id="logout">Sign out</button>
 </div>
 <div class="stats">
@@ -159,6 +160,7 @@ button:disabled{opacity:.5;cursor:wait}
  document.getElementById("next").onclick=()=>{offset+=limit;loadRecords();};
  document.getElementById("json").onclick=()=>location.href="/api/research-console/export.json";
  document.getElementById("csv").onclick=()=>location.href="/api/research-console/export.csv";
+ document.getElementById("report").onclick=()=>location.href="/api/research-console/report.json";
  document.getElementById("logout").onclick=async()=>{try{await fetch("/api/research-console/logout",{method:"POST",credentials:"same-origin"});}finally{shell.hidden=true;showLogin("You have signed out.");}};
  initialize();
 })();
