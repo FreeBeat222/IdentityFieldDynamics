@@ -46,7 +46,7 @@ button:disabled{opacity:.5;cursor:wait}
 <h1>RESEARCH<br>DATABASE CONSOLE</h1>
 <p>Authenticated access to submitted Research Intake records. Original observations and evidence remain distinct from the submitter's interpretation. This console is read-only; it does not edit or delete source records.</p>
 </header>
-<div id="identity" class="panel" style="margin-top:20px">Verifying administrator access…</div>
+<div id="identity" class="panel" style="margin-top:20px">Checking administrator session…</div>
 <div id="console" hidden>
 <div class="toolbar">
 <input id="search" type="search" maxlength="200" placeholder="Search ID, encounter, observation, interpretation…">
@@ -54,6 +54,7 @@ button:disabled{opacity:.5;cursor:wait}
 <button id="refresh">Refresh</button>
 <button id="json">Backup JSON</button>
 <button id="csv">Export CSV</button>
+<button id="logout">Sign out</button>
 </div>
 <div class="stats">
 <div class="stat"><span>Total records</span><strong id="total">—</strong></div>
@@ -92,16 +93,30 @@ button:disabled{opacity:.5;cursor:wait}
  const api=async(url)=>{const r=await fetch(url,{credentials:"same-origin",headers:{Accept:"application/json"}});const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||"Request failed.");return d;};
  const field=(label,value)=>'<div class="fieldlabel">'+label+'</div><p>'+esc(value||"—")+'</p>';
  const section=(title,body)=>'<section><h3>'+title+'</h3>'+body+'</section>';
+ async function showConsole(){
+  identity.textContent="Authenticated administrator session.";
+  shell.hidden=false;
+  await Promise.all([loadSummary(),loadRecords()]);
+ }
+ function showLogin(message){
+  identity.innerHTML='<h2>Administrator sign-in</h2><p>'+esc(message||"Enter the private IFD Research Console password.")+'</p><form id="adminLogin" autocomplete="on"><label for="adminPassword">Administrator password</label><input id="adminPassword" type="password" autocomplete="current-password" minlength="32" maxlength="512" required style="display:block;width:100%;margin:10px 0 14px"><button class="primary" type="submit">Sign in</button><span id="loginStatus" style="margin-left:12px;color:#aaa"></span></form>';
+  document.getElementById("adminLogin").addEventListener("submit",async event=>{
+   event.preventDefault();const button=event.currentTarget.querySelector("button"),input=document.getElementById("adminPassword"),note=document.getElementById("loginStatus");
+   button.disabled=true;note.textContent="Checking…";
+   try{
+    const response=await fetch("/api/research-console/login",{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({password:input.value})});
+    const data=await response.json().catch(()=>({}));
+    if(!response.ok)throw new Error(data.error||"Sign-in failed.");
+    input.value="";await showConsole();
+   }catch(error){note.textContent=error.message;button.disabled=false;}
+  });
+ }
  async function initialize(){
-  try{
-   const d=await api("/api/confessional/me");
-   if(Number(d.participant.is_moderator)!==1)throw new Error("This account does not have administrator privileges.");
-   identity.textContent="Authenticated administrator: "+(d.participant.display_name||"");
-   shell.hidden=false;await Promise.all([loadSummary(),loadRecords()]);
-  }catch(error){identity.innerHTML=esc(error.message)+'<p><a href="/confessional">Open THE CONFESSIONAL to sign in with an authorized moderator account →</a></p>';status.textContent="Access is restricted.";}
+  try{await api("/api/research-console/session");await showConsole();}
+  catch(_error){showLogin("Administrator sign-in is required. The credential is configured privately in GoDaddy.");}
  }
  async function loadSummary(){
-  const d=await api("/api/confessional/research-console/summary"),s=d.summary;
+  const d=await api("/api/research-console/summary"),s=d.summary;
   ["total","complete","persisted","email_failed"].forEach((key,i)=>document.getElementById(["total","complete","persisted","failed"][i]).textContent=Number(s[key]||0).toLocaleString());
   for(const [id,items] of [["types",s.encounter_types],["persistence",s.persistence],["repeatability",s.repeatability]]){
    document.getElementById(id).innerHTML=items.length?items.map(x=>'<span>'+esc(x.label)+' · '+esc(x.count)+'</span>').join(""):'<span>No data</span>';
@@ -110,7 +125,7 @@ button:disabled{opacity:.5;cursor:wait}
  async function loadRecords(){
   list.innerHTML='<div class="empty">Loading records…</div>';detail.innerHTML='<div class="empty">Select a record to inspect its contents.</div>';
   try{
-   const d=await api("/api/confessional/research-console/records?limit="+limit+"&offset="+offset+"&search="+encodeURIComponent(search.value.trim()));
+   const d=await api("/api/research-console/records?limit="+limit+"&offset="+offset+"&search="+encodeURIComponent(search.value.trim()));
    total=d.total;list.innerHTML="";
    if(!d.records.length)list.innerHTML='<div class="empty">No matching records.</div>';
    d.records.forEach(r=>{
@@ -126,7 +141,7 @@ button:disabled{opacity:.5;cursor:wait}
  async function openRecord(id){
   selected=id;detail.innerHTML='<div class="empty">Loading record…</div>';
   try{
-   const {record:r}=await api("/api/confessional/research-console/records/"+encodeURIComponent(id));
+   const {record:r}=await api("/api/research-console/records/"+encodeURIComponent(id));
    detail.innerHTML=
     '<div class="meta">'+esc(r.intake_id)+' · '+esc(date(r.created_at))+'</div>'+
     section("01 · Encounter identity",field("Encounter type",r.encounter_type)+field("Participants",Array.isArray(r.participants)?r.participants.join(", "):r.participants)+field("Participant detail",r.participant_detail))+
@@ -142,8 +157,9 @@ button:disabled{opacity:.5;cursor:wait}
  document.getElementById("refresh").onclick=()=>Promise.all([loadSummary(),loadRecords()]);
  document.getElementById("previous").onclick=()=>{offset=Math.max(0,offset-limit);loadRecords();};
  document.getElementById("next").onclick=()=>{offset+=limit;loadRecords();};
- document.getElementById("json").onclick=()=>location.href="/api/confessional/research-console/export.json";
- document.getElementById("csv").onclick=()=>location.href="/api/confessional/research-console/export.csv";
+ document.getElementById("json").onclick=()=>location.href="/api/research-console/export.json";
+ document.getElementById("csv").onclick=()=>location.href="/api/research-console/export.csv";
+ document.getElementById("logout").onclick=async()=>{try{await fetch("/api/research-console/logout",{method:"POST",credentials:"same-origin"});}finally{shell.hidden=true;showLogin("You have signed out.");}};
  initialize();
 })();
 </script>
