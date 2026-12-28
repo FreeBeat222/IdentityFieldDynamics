@@ -8,6 +8,7 @@ function harness({ rows = [], total = rows.length } = {}) {
     async execute(sql, params = []) {
       calls.push({ sql, params });
       if (/SELECT COUNT\(\*\) AS total FROM research_intake/.test(sql)) return [[{ total }]];
+      if (/SELECT COUNT\(\*\) AS total, SUM\(status/.test(sql)) return [[{ total: 0, complete: 0, persisted: 0, email_failed: 0, earliest: null, latest: null }]];
       if (/SELECT .* FROM research_intake WHERE intake_id=/.test(sql)) return [rows.slice(0, 1)];
       if (/GROUP BY encounter_type/.test(sql)) return [[{ label: "Observed event", count: 2 }]];
       if (/GROUP BY persistence/.test(sql)) return [[{ label: "Persisted", count: 2 }]];
