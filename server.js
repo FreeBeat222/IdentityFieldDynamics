@@ -456,7 +456,7 @@ app.post("/api/confessional/logout", sameOrigin, async (req, res) => {
     res.status(503).json({ error: "Sign-out is temporarily unavailable." });
   }
 });
-app.get("/api/confessional/moderation/reports", requireResearchAdmin, async (req, res) => {
+app.get("/api/confessional/moderation/reports", requireParticipant, requireModerator, async (req, res) => {
   const limit = parseBoundedInteger(req.query.limit, 50, 1, 100);
   const offset = parseBoundedInteger(req.query.offset, 0, 0, 100000);
   const status = req.query.status === undefined ? "pending" : String(req.query.status);
@@ -471,7 +471,7 @@ app.get("/api/confessional/moderation/reports", requireResearchAdmin, async (req
     res.status(503).json({ error: "The moderation queue is temporarily unavailable." });
   }
 });
-app.post("/api/confessional/moderation/reports/:id", sameOrigin, requireResearchAdmin, async (req, res) => {
+app.post("/api/confessional/moderation/reports/:id", sameOrigin, requireParticipant, requireModerator, async (req, res) => {
   if (!/^[1-9]\d*$/.test(req.params.id) || !Number.isSafeInteger(Number(req.params.id))) {
     return res.status(400).json({ error: "A valid report ID is required." });
   }
@@ -795,7 +795,7 @@ app.get("/api/research-console/export.json", requireResearchAdmin, async (_req, 
 });
 app.get("/api/research-console/export.csv", requireResearchAdmin, async (_req, res) => {
   try {
-    const records = await researchIntake.exportAll();
+    const records = await researchIntake.exportAll({ search: typeof _req.query.search === "string" ? _req.query.search : "" });
     const fields = ["intake_id","created_at","updated_at","encounter_type","participants","participant_detail","summary","observable","sequence_text","first_observed","persistence","repeatable","evidence","independent_trace","interpretation","research_question","name","email","consent","notes","status","email_status","email_error","raw_payload"];
     const lines = [fields.join(",")];
     for (const record of records) lines.push(fields.map(field => csvCell(record[field])).join(","));
