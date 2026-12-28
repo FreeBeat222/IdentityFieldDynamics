@@ -158,8 +158,8 @@ button:disabled{opacity:.5;cursor:wait}
  document.getElementById("refresh").onclick=()=>Promise.all([loadSummary(),loadRecords()]);
  document.getElementById("previous").onclick=()=>{offset=Math.max(0,offset-limit);loadRecords();};
  document.getElementById("next").onclick=()=>{offset+=limit;loadRecords();};
- document.getElementById("json").onclick=()=>location.href="/api/research-console/export.json";
- document.getElementById("csv").onclick=()=>location.href="/api/research-console/export.csv";
+ document.getElementById("json").onclick=()=>location.href="/api/research-console/export.json?search="+encodeURIComponent(search.value.trim());
+ document.getElementById("csv").onclick=()=>location.href="/api/research-console/export.csv?search="+encodeURIComponent(search.value.trim());
  document.getElementById("report").onclick=()=>location.href="/api/research-console/report.json";
  document.getElementById("logout").onclick=async()=>{try{await fetch("/api/research-console/logout",{method:"POST",credentials:"same-origin"});}finally{shell.hidden=true;showLogin("You have signed out.");}};
  initialize();
