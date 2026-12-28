@@ -101,7 +101,7 @@ button:disabled{opacity:.5;cursor:wait}
   }catch(error){identity.innerHTML=esc(error.message)+'<p><a href="/confessional">Open THE CONFESSIONAL to sign in with an authorized moderator account →</a></p>';status.textContent="Access is restricted.";}
  }
  async function loadSummary(){
-  const d=await api("/api/research-console/summary"),s=d.summary;
+  const d=await api("/api/confessional/research-console/summary"),s=d.summary;
   ["total","complete","persisted","email_failed"].forEach((key,i)=>document.getElementById(["total","complete","persisted","failed"][i]).textContent=Number(s[key]||0).toLocaleString());
   for(const [id,items] of [["types",s.encounter_types],["persistence",s.persistence],["repeatability",s.repeatability]]){
    document.getElementById(id).innerHTML=items.length?items.map(x=>'<span>'+esc(x.label)+' · '+esc(x.count)+'</span>').join(""):'<span>No data</span>';
@@ -110,7 +110,7 @@ button:disabled{opacity:.5;cursor:wait}
  async function loadRecords(){
   list.innerHTML='<div class="empty">Loading records…</div>';detail.innerHTML='<div class="empty">Select a record to inspect its contents.</div>';
   try{
-   const d=await api("/api/research-console/records?limit="+limit+"&offset="+offset+"&search="+encodeURIComponent(search.value.trim()));
+   const d=await api("/api/confessional/research-console/records?limit="+limit+"&offset="+offset+"&search="+encodeURIComponent(search.value.trim()));
    total=d.total;list.innerHTML="";
    if(!d.records.length)list.innerHTML='<div class="empty">No matching records.</div>';
    d.records.forEach(r=>{
@@ -126,7 +126,7 @@ button:disabled{opacity:.5;cursor:wait}
  async function openRecord(id){
   selected=id;detail.innerHTML='<div class="empty">Loading record…</div>';
   try{
-   const {record:r}=await api("/api/research-console/records/"+encodeURIComponent(id));
+   const {record:r}=await api("/api/confessional/research-console/records/"+encodeURIComponent(id));
    detail.innerHTML=
     '<div class="meta">'+esc(r.intake_id)+' · '+esc(date(r.created_at))+'</div>'+
     section("01 · Encounter identity",field("Encounter type",r.encounter_type)+field("Participants",Array.isArray(r.participants)?r.participants.join(", "):r.participants)+field("Participant detail",r.participant_detail))+
@@ -142,8 +142,8 @@ button:disabled{opacity:.5;cursor:wait}
  document.getElementById("refresh").onclick=()=>Promise.all([loadSummary(),loadRecords()]);
  document.getElementById("previous").onclick=()=>{offset=Math.max(0,offset-limit);loadRecords();};
  document.getElementById("next").onclick=()=>{offset+=limit;loadRecords();};
- document.getElementById("json").onclick=()=>location.href="/api/research-console/export.json";
- document.getElementById("csv").onclick=()=>location.href="/api/research-console/export.csv";
+ document.getElementById("json").onclick=()=>location.href="/api/confessional/research-console/export.json";
+ document.getElementById("csv").onclick=()=>location.href="/api/confessional/research-console/export.csv";
  initialize();
 })();
 </script>
