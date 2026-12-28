@@ -2,6 +2,7 @@ const express = require("express");
 const mysql = require("mysql2/promise");
 const { createDatabase } = require("./lib/database");
 const { createConfessionalRepository } = require("./lib/confessional-repository");
+const { createResearchIntakeRepository } = require("./lib/research-intake-repository");
 const { createMailTransport, isGoDaddyGatewayEnabled } = require("./lib/confessional-mailer");
 
 const app = express();
@@ -152,6 +153,7 @@ const withDb = database.withDb;
 // Explicit alias documents that Confessional persistence shares this exact pool.
 const confessionalWithDb = withDb;
 const confessional = createConfessionalRepository({ withDb: confessionalWithDb });
+const researchIntake = createResearchIntakeRepository({ withDb });
 
 // Non-sensitive operational probe: verifies the live application's actual DB
 // connection and the complete Confessional schema without exposing credentials,
@@ -666,6 +668,82 @@ app.get("/api/research-intake/:id", (_req, res) => {
     error: "Public record lookup is disabled to protect participant privacy. Contact the IFD research team through the published contact channel."
   });
 });
+// The Research Database Console is restricted to authenticated Confessional moderators.
+// It reads from the existing research_intake table through the application's shared DB pool.
+const csvCell = value => {
+  const raw = value === null || value === undefined ? "" :
+    (typeof value === "object" ? JSON.stringify(value) : String(value));
+  // Neutralize spreadsheet formula injection while preserving the underlying text.
+  const safe = /^[=+\\-@\\t\\r]/.test(raw) ? "'" + raw : raw;
+  return '"' + safe.replace(/"/g, '""') + '"';
+};
+app.get("/research/console", (_req, res) => {
+  res.set("Cache-Control", "no-store");
+  res.set("X-Robots-Tag", "noindex, nofollow");
+  res.sendFile(require("path").join(__dirname, "public", "research-console.html"));
+});
+app.get("/api/research-console/records", requireParticipant, requireModerator, async (req, res) => {
+  const limit = parseBoundedInteger(req.query.limit, 25, 1, 100);
+  const offset = parseBoundedInteger(req.query.offset, 0, 0, 1000000);
+  if (limit === null || offset === null) return res.status(400).json({ error: "Invalid pagination values." });
+  try {
+    const result = await researchIntake.list({ search: typeof req.query.search === "string" ? req.query.search : "", limit, offset });
+    res.set("Cache-Control", "no-store").json(result);
+  } catch (error) {
+    if (error instanceof TypeError) return res.status(400).json({ error: error.message });
+    console.error("Research console listing failed:", error);
+    res.status(503).json({ error: "Research records are temporarily unavailable." });
+  }
+});
+app.get("/api/research-console/records/:id", requireParticipant, requireModerator, async (req, res) => {
+  try {
+    const record = await researchIntake.get(req.params.id);
+    if (!record) return res.status(404).json({ error: "Research Intake record not found." });
+    res.set("Cache-Control", "no-store").json({ record });
+  } catch (error) {
+    if (error instanceof TypeError) return res.status(400).json({ error: error.message });
+    console.error("Research console record retrieval failed:", error);
+    res.status(503).json({ error: "The research record is temporarily unavailable." });
+  }
+});
+app.get("/api/research-console/summary", requireParticipant, requireModerator, async (_req, res) => {
+  try {
+    const summary = await researchIntake.summary();
+    res.set("Cache-Control", "no-store").json({ summary });
+  } catch (error) {
+    console.error("Research console summary failed:", error);
+    res.status(503).json({ error: "Research analysis is temporarily unavailable." });
+  }
+});
+app.get("/api/research-console/export.json", requireParticipant, requireModerator, async (_req, res) => {
+  try {
+    const records = await researchIntake.exportAll();
+    res.set("Cache-Control", "no-store");
+    res.set("Content-Disposition", 'attachment; filename="ifd-research-intake-backup.json"');
+    res.json({ format: "IFD Research Intake backup", version: 1, exported_at: new Date().toISOString(), record_count: records.length, records });
+  } catch (error) {
+    if (error.code === "EXPORT_LIMIT") return res.status(413).json({ error: error.message });
+    console.error("Research console JSON export failed:", error);
+    res.status(503).json({ error: "The research backup could not be generated." });
+  }
+});
+app.get("/api/research-console/export.csv", requireParticipant, requireModerator, async (_req, res) => {
+  try {
+    const records = await researchIntake.exportAll();
+    const fields = ["intake_id","created_at","updated_at","encounter_type","participants","participant_detail","summary","observable","sequence_text","first_observed","persistence","repeatable","evidence","independent_trace","interpretation","research_question","name","email","consent","notes","status","email_status","email_error","raw_payload"];
+    const lines = [fields.join(",")];
+    for (const record of records) lines.push(fields.map(field => csvCell(record[field])).join(","));
+    res.set("Cache-Control", "no-store");
+    res.set("Content-Type", "text/csv; charset=utf-8");
+    res.set("Content-Disposition", 'attachment; filename="ifd-research-intake-export.csv"');
+    res.send("\\uFEFF" + lines.join("\\r\\n"));
+  } catch (error) {
+    if (error.code === "EXPORT_LIMIT") return res.status(413).json({ error: error.message });
+    console.error("Research console CSV export failed:", error);
+    res.status(503).json({ error: "The research export could not be generated." });
+  }
+});
+
 // CONTACT US is a direct-email channel, separate from Research Intake.
 const contactRate = new Map();
 app.get("/contact", (_req, res) => {
