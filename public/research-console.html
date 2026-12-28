@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#080808">
+<title>Research Database Console · Identity Field Dynamics</title>
+<link rel="stylesheet" href="/copyright.css">
+<style>
+:root{color-scheme:dark;--bg:#080808;--ink:#eeeae1;--muted:#aaa49a;--gold:#d6b15a;--bright:#f3da8c;--line:#34302a;--panel:#111}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+main{width:min(1180px,calc(100% - 36px));margin:auto;padding:34px 0 90px}
+a{color:var(--bright);text-decoration:none}.eyebrow,.meta,button,label,.status{font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+h1{font:400 clamp(42px,7vw,76px)/.95 Georgia,serif;letter-spacing:-.045em;margin:18px 0}
+h2{font:400 25px Georgia,serif;margin:0 0 14px}
+p{color:var(--muted);line-height:1.65}.eyebrow{color:var(--gold)}
+.header{border-bottom:1px solid var(--line);padding-bottom:26px}.header p{max-width:720px}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:24px 0}
+input,button{border:1px solid #74613a;background:#111;color:var(--ink);padding:12px 14px;font:inherit}
+input{flex:1;min-width:220px}button{cursor:pointer;color:var(--bright)}button.primary{background:var(--gold);color:#080808;font-weight:700}
+button:disabled{opacity:.5;cursor:wait}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:20px 0}
+.stat,.panel{border:1px solid var(--line);background:var(--panel);padding:18px}
+.stat strong{display:block;font:32px Georgia,serif;color:var(--bright);margin-top:8px}
+.stat span,.meta{color:var(--muted)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,.95fr);gap:22px;margin-top:24px}
+.record{border-bottom:1px solid var(--line);padding:16px 4px;cursor:pointer}
+.record:hover{background:#14120e}.record strong{display:block;color:var(--bright);font:18px Georgia,serif;margin:6px 0}
+.record p{margin:5px 0;font-size:13px}.selected{border-left:2px solid var(--gold);padding-left:12px}
+.detail{min-height:300px}.detail section{border-top:1px solid var(--line);padding:16px 0}
+.detail h3{color:var(--gold);font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 9px}
+.detail p{white-space:pre-wrap;color:var(--ink);margin:6px 0;line-height:1.65;overflow-wrap:anywhere}
+.fieldlabel{color:var(--muted);font-size:10px;letter-spacing:.1em;text-transform:uppercase;margin-top:12px}
+.empty{padding:28px 0;color:var(--muted)}.pagination{display:flex;align-items:center;gap:10px;margin-top:14px}.pagination span{color:var(--muted);font-size:12px}
+#status{min-height:22px;color:var(--muted);font-size:12px;margin-top:12px}
+.analysis-list{display:flex;flex-wrap:wrap;gap:8px}.analysis-list span{border:1px solid var(--line);padding:8px 10px;color:var(--muted);font-size:12px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<main>
+<a href="/">← Identity Field Dynamics</a>
+<header class="header">
+<div class="eyebrow" style="margin-top:36px">IFD · Research Infrastructure</div>
+<h1>RESEARCH<br>DATABASE CONSOLE</h1>
+<p>Authenticated access to submitted Research Intake records. Original observations and evidence remain distinct from the submitter's interpretation. This console is read-only; it does not edit or delete source records.</p>
+</header>
+<div id="identity" class="panel" style="margin-top:20px">Verifying administrator access…</div>
+<div id="console" hidden>
+<div class="toolbar">
+<input id="search" type="search" maxlength="200" placeholder="Search ID, encounter, observation, interpretation…">
+<button id="searchButton" class="primary">Search</button>
+<button id="refresh">Refresh</button>
+<button id="json">Backup JSON</button>
+<button id="csv">Export CSV</button>
+</div>
+<div class="stats">
+<div class="stat"><span>Total records</span><strong id="total">—</strong></div>
+<div class="stat"><span>Email complete</span><strong id="complete">—</strong></div>
+<div class="stat"><span>Persisted</span><strong id="persisted">—</strong></div>
+<div class="stat"><span>Email failures</span><strong id="failed">—</strong></div>
+</div>
+<div class="panel">
+<div class="eyebrow">Aggregate profile · descriptive only</div>
+<h2 style="margin-top:8px">Encounter patterns</h2>
+<div class="fieldlabel">Encounter types</div><div id="types" class="analysis-list"></div>
+<div class="fieldlabel">Reported persistence</div><div id="persistence" class="analysis-list"></div>
+<div class="fieldlabel">Repeatability</div><div id="repeatability" class="analysis-list"></div>
+<p>These counts summarize submitted classifications. They are descriptive summaries, not validated findings or causal conclusions.</p>
+</div>
+<div class="layout">
+<section class="panel">
+<div class="eyebrow">01 / Record index</div><h2 style="margin-top:8px">Research Intake</h2>
+<div id="records"></div>
+<div class="pagination"><button id="previous">← Previous</button><span id="page">Page 1</span><button id="next">Next →</button></div>
+</section>
+<section class="panel detail">
+<div class="eyebrow">02 / Source record</div><h2 style="margin-top:8px">Record inspection</h2>
+<div id="detail" class="empty">Select a record to inspect its contents.</div>
+</section>
+</div>
+<div id="status" role="status" aria-live="polite"></div>
+</div>
+</main>
+<script>
+(() => {
+ const identity=document.getElementById("identity"), shell=document.getElementById("console"), list=document.getElementById("records"), detail=document.getElementById("detail"), status=document.getElementById("status");
+ const search=document.getElementById("search");let offset=0,limit=25,total=0,selected="";
+ const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+ const date=value=>{if(!value)return "—";const d=new Date(value);return Number.isNaN(d.getTime())?String(value):d.toLocaleString();};
+ const api=async(url)=>{const r=await fetch(url,{credentials:"same-origin",headers:{Accept:"application/json"}});const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||"Request failed.");return d;};
+ const field=(label,value)=>'<div class="fieldlabel">'+label+'</div><p>'+esc(value||"—")+'</p>';
+ const section=(title,body)=>'<section><h3>'+title+'</h3>'+body+'</section>';
+ async function initialize(){
+  try{
+   const d=await api("/api/confessional/me");
+   if(Number(d.participant.is_moderator)!==1)throw new Error("This account does not have administrator privileges.");
+   identity.textContent="Authenticated administrator: "+(d.participant.display_name||"");
+   shell.hidden=false;await Promise.all([loadSummary(),loadRecords()]);
+  }catch(error){identity.innerHTML=esc(error.message)+'<p><a href="/confessional">Open THE CONFESSIONAL to sign in with an authorized moderator account →</a></p>';status.textContent="Access is restricted.";}
+ }
+ async function loadSummary(){
+  const d=await api("/api/research-console/summary"),s=d.summary;
+  ["total","complete","persisted","email_failed"].forEach((key,i)=>document.getElementById(["total","complete","persisted","failed"][i]).textContent=Number(s[key]||0).toLocaleString());
+  for(const [id,items] of [["types",s.encounter_types],["persistence",s.persistence],["repeatability",s.repeatability]]){
+   document.getElementById(id).innerHTML=items.length?items.map(x=>'<span>'+esc(x.label)+' · '+esc(x.count)+'</span>').join(""):'<span>No data</span>';
+  }
+ }
+ async function loadRecords(){
+  list.innerHTML='<div class="empty">Loading records…</div>';detail.innerHTML='<div class="empty">Select a record to inspect its contents.</div>';
+  try{
+   const d=await api("/api/research-console/records?limit="+limit+"&offset="+offset+"&search="+encodeURIComponent(search.value.trim()));
+   total=d.total;list.innerHTML="";
+   if(!d.records.length)list.innerHTML='<div class="empty">No matching records.</div>';
+   d.records.forEach(r=>{
+    const el=document.createElement("article");el.className="record"+(r.intake_id===selected?" selected":"");
+    el.innerHTML='<div class="meta">'+esc(date(r.created_at))+' · '+esc(r.status)+' · '+esc(r.email_status)+'</div><strong>'+esc(r.intake_id)+'</strong><p>'+esc(r.encounter_type)+'</p><p>'+esc(r.summary)+'</p>';
+    el.addEventListener("click",()=>openRecord(r.intake_id));list.appendChild(el);
+   });
+   document.getElementById("page").textContent="Showing "+(total?offset+1:0)+"–"+Math.min(offset+d.records.length,total)+" of "+total;
+   document.getElementById("previous").disabled=offset===0;document.getElementById("next").disabled=offset+limit>=total;
+   status.textContent=total+" record(s) match.";
+  }catch(error){list.innerHTML='<div class="empty">'+esc(error.message)+'</div>';status.textContent=error.message;}
+ }
+ async function openRecord(id){
+  selected=id;detail.innerHTML='<div class="empty">Loading record…</div>';
+  try{
+   const {record:r}=await api("/api/research-console/records/"+encodeURIComponent(id));
+   detail.innerHTML=
+    '<div class="meta">'+esc(r.intake_id)+' · '+esc(date(r.created_at))+'</div>'+
+    section("01 · Encounter identity",field("Encounter type",r.encounter_type)+field("Participants",Array.isArray(r.participants)?r.participants.join(", "):r.participants)+field("Participant detail",r.participant_detail))+
+    section("02 · Original observation and evidence",field("Summary",r.summary)+field("Observable phenomenon",r.observable)+field("Sequence",r.sequence_text)+field("First observed",r.first_observed)+field("Persistence",r.persistence)+field("Repeatability",r.repeatable)+field("Evidence",r.evidence)+field("Independent trace / witness",r.independent_trace))+
+    section("03 · Submitter interpretation (not an established finding)",field("Interpretation",r.interpretation)+field("Research question",r.research_question))+
+    section("04 · Follow-up and record status",field("Name",r.name)+field("Email",r.email)+field("Permission",r.consent)+field("Additional notes",r.notes)+field("Persistence status",r.status)+field("Email status",r.email_status))+
+    section("05 · Original submitted payload",'<pre style="white-space:pre-wrap;overflow-wrap:anywhere;color:#aaa">'+esc(JSON.stringify(r.raw_payload,null,2))+'</pre>');
+   document.querySelectorAll(".record").forEach(el=>el.classList.toggle("selected",el.querySelector("strong")?.textContent===id));
+  }catch(error){detail.textContent=error.message;}
+ }
+ document.getElementById("searchButton").onclick=()=>{offset=0;selected="";loadRecords();};
+ search.addEventListener("keydown",e=>{if(e.key==="Enter"){offset=0;selected="";loadRecords();}});
+ document.getElementById("refresh").onclick=()=>Promise.all([loadSummary(),loadRecords()]);
+ document.getElementById("previous").onclick=()=>{offset=Math.max(0,offset-limit);loadRecords();};
+ document.getElementById("next").onclick=()=>{offset+=limit;loadRecords();};
+ document.getElementById("json").onclick=()=>location.href="/api/research-console/export.json";
+ document.getElementById("csv").onclick=()=>location.href="/api/research-console/export.csv";
+ initialize();
+})();
+</script>
+</body>
+</html>
