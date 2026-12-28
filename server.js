@@ -770,6 +770,17 @@ app.get("/api/research-console/summary", requireResearchAdmin, async (_req, res)
     res.status(503).json({ error: "Research analysis is temporarily unavailable." });
   }
 });
+app.get("/api/research-console/report.json", requireResearchAdmin, async (_req, res) => {
+  try {
+    const summary = await researchIntake.summary();
+    res.set("Cache-Control", "no-store");
+    res.set("Content-Disposition", 'attachment; filename="ifd-research-intake-summary.json"');
+    res.json({ format: "IFD Research Intake descriptive report", version: 1, generated_at: new Date().toISOString(), summary });
+  } catch (error) {
+    console.error("Research console report export failed:", error);
+    res.status(503).json({ error: "The research report could not be generated." });
+  }
+});
 app.get("/api/research-console/export.json", requireResearchAdmin, async (_req, res) => {
   try {
     const records = await researchIntake.exportAll();
