@@ -65,3 +65,5 @@ jobs:
         run: mysql --host="$DB_HOST" --port="$DB_PORT" --user="$DB_USER" --password="$DB_PASSWORD" "$DB_NAME" < migrations/2026-12-14-001-confessional-core.sql
       - name: Exercise Confessional against MySQL
         run: node --test test/integration/confessional-mysql.js
+      - name: Exercise Research Intake console against MySQL
+        run: node --test test/integration/research-intake-mysql.js
