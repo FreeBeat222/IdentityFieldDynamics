@@ -11,8 +11,8 @@
   },
   "dependencies": {
     "express": "^5.1.0",
-    "nodemailer": "^10.6.7",
-    "mysql2": "^3.14.4"
+    "mysql2": "^3.27.0",
+    "nodemailer": "^10.6.7"
   },
   "overrides": {
     "body-parser": "^2.4.0"
