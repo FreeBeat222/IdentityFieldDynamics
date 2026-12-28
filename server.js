@@ -682,7 +682,7 @@ app.get("/research/console", (_req, res) => {
   res.set("X-Robots-Tag", "noindex, nofollow");
   res.sendFile(require("path").join(__dirname, "public", "research-console.html"));
 });
-app.get("/api/research-console/records", requireParticipant, requireModerator, async (req, res) => {
+app.get("/api/confessional/research-console/records", requireParticipant, requireModerator, async (req, res) => {
   const limit = parseBoundedInteger(req.query.limit, 25, 1, 100);
   const offset = parseBoundedInteger(req.query.offset, 0, 0, 1000000);
   if (limit === null || offset === null) return res.status(400).json({ error: "Invalid pagination values." });
@@ -695,7 +695,7 @@ app.get("/api/research-console/records", requireParticipant, requireModerator, a
     res.status(503).json({ error: "Research records are temporarily unavailable." });
   }
 });
-app.get("/api/research-console/records/:id", requireParticipant, requireModerator, async (req, res) => {
+app.get("/api/confessional/research-console/records/:id", requireParticipant, requireModerator, async (req, res) => {
   try {
     const record = await researchIntake.get(req.params.id);
     if (!record) return res.status(404).json({ error: "Research Intake record not found." });
@@ -706,7 +706,7 @@ app.get("/api/research-console/records/:id", requireParticipant, requireModerato
     res.status(503).json({ error: "The research record is temporarily unavailable." });
   }
 });
-app.get("/api/research-console/summary", requireParticipant, requireModerator, async (_req, res) => {
+app.get("/api/confessional/research-console/summary", requireParticipant, requireModerator, async (_req, res) => {
   try {
     const summary = await researchIntake.summary();
     res.set("Cache-Control", "no-store").json({ summary });
@@ -715,7 +715,7 @@ app.get("/api/research-console/summary", requireParticipant, requireModerator, a
     res.status(503).json({ error: "Research analysis is temporarily unavailable." });
   }
 });
-app.get("/api/research-console/export.json", requireParticipant, requireModerator, async (_req, res) => {
+app.get("/api/confessional/research-console/export.json", requireParticipant, requireModerator, async (_req, res) => {
   try {
     const records = await researchIntake.exportAll();
     res.set("Cache-Control", "no-store");
@@ -727,7 +727,7 @@ app.get("/api/research-console/export.json", requireParticipant, requireModerato
     res.status(503).json({ error: "The research backup could not be generated." });
   }
 });
-app.get("/api/research-console/export.csv", requireParticipant, requireModerator, async (_req, res) => {
+app.get("/api/confessional/research-console/export.csv", requireParticipant, requireModerator, async (_req, res) => {
   try {
     const records = await researchIntake.exportAll();
     const fields = ["intake_id","created_at","updated_at","encounter_type","participants","participant_detail","summary","observable","sequence_text","first_observed","persistence","repeatable","evidence","independent_trace","interpretation","research_question","name","email","consent","notes","status","email_status","email_error","raw_payload"];
