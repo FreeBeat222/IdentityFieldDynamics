@@ -85,3 +85,12 @@ test("exports complete records and enforces the export safety ceiling", async ()
     error => error.code === "EXPORT_LIMIT"
   );
 });
+
+test("supports filtered backup exports through parameterized search", async () => {
+  const h = harness({ rows: [sample], total: 1 });
+  const records = await h.repository.exportAll({ search: "IFD-RI-2026" });
+  assert.equal(records.length, 1);
+  assert.equal(h.calls[0].params.length, 8);
+  assert.equal(h.calls[1].params.length, 8);
+  assert.match(h.calls[1].sql, /WHERE intake_id LIKE/);
+});
