@@ -78,7 +78,7 @@ app.post("/api/research-intake", async (req,res)=>{
     res.status(502).json({error:"The research record was saved, but email delivery failed. The intake ID is "+intakeId+"."});
   });
 });
-app.get("/research/intake", (_req,res)=>res.sendFile(require("path").join(__dirname,"public","research-intake.html")));
+app.get("/research/intake", (_req,res)=>res.sendFile(path.join(__dirname, "..", "public","research-intake.html")));
 app.get("/api/research-intake/:id", (_req, res) => {
   // Intake IDs are not authorization credentials. Never expose participant details
   // through an unauthenticated public endpoint.
