@@ -33,7 +33,7 @@ async function main() {
         res.end('<!doctype html><html><head><title>Scroll Test</title></head><body style="min-height:2600px"><h1>Scroll restoration fixture</h1><a href="/salon.html">Continue</a><script src="/js/ifd-navigation-trail.js"></script></body></html>');
         return;
       }
-      const relative = pathname === "/" ? "homepage-cathedral.html" : pathname.replace(/^\/+/, "");
+      const relative = pathname === "/" ? "homepage-cathedral.html" : pathname === "/research" ? "research-deep.html" : pathname.replace(/^\/+/, "");
       const file = path.resolve(publicRoot, relative);
       if (file !== publicRoot && !file.startsWith(publicRoot + path.sep)) {
         res.writeHead(403).end("Forbidden");
@@ -66,7 +66,7 @@ async function main() {
     "/structure-dynamics-identity.html",
     "/",
     "/research-gateway.html",
-    "/research-deep.html",
+    "/research",
     "/",
     "/library-gateway.html",
     "/tools.html",
@@ -272,30 +272,12 @@ async function main() {
       auditedPages.push(relative);
     }
 
-    // OBSERVOR is an extensionless standalone tool and is not part of the HTML-file walk.
-    await auditPage.goto(base + "/observor");
-    await auditPage.locator("#ifd-navtrail .toggle").waitFor();
-    const observorPlacement = await auditPage.evaluate(() => {
-      const trail = document.querySelector("#ifd-navtrail");
-      const footer = document.querySelector("footer.ifd-footer");
-      return {
-        hasFooter: !!footer,
-        directBodyChild: !!(trail && trail.parentElement === document.body),
-        immediatelyBeforeFooter: !!(trail && footer && trail.nextElementSibling === footer),
-        footerInsideMain: !!(footer && footer.closest("main")),
-        footerLinks: footer ? Array.from(footer.querySelectorAll(".ifd-footer-links a")).map(a => a.getAttribute("href")) : []
-      };
-    });
-    if (!observorPlacement.hasFooter || !observorPlacement.directBodyChild ||
-        !observorPlacement.immediatelyBeforeFooter || observorPlacement.footerInsideMain ||
-        JSON.stringify(observorPlacement.footerLinks) !== JSON.stringify(expectedFooterLinks)) {
-      placementFailures.push({ page: "observor", ...observorPlacement });
-    }
+    // OBSERVOR was retired from active Cathedral targets; it is not a public-page acceptance target.
 
     // Dynamic informational routes share deepPage(); verify the template emits the canonical structure and Trail.
     const serverSource = await fs.readFile(path.resolve(__dirname, "../server.js"), "utf8");
     const deepPageStart = serverSource.indexOf("const deepPage =");
-    const deepPageEnd = serverSource.indexOf(";\n\napp.post", deepPageStart);
+    const deepPageEnd = serverSource.indexOf(";\n\napp.get(\"/copyright\"", deepPageStart);
     assert.ok(deepPageStart >= 0 && deepPageEnd > deepPageStart, "The shared deepPage template must be inspectable");
     const deepPageTemplate = serverSource.slice(deepPageStart, deepPageEnd);
     assert.ok(deepPageTemplate.includes("</main><footer class=\"ifd-footer\">"), "Generated pages must place the four-part footer outside main");

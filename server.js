@@ -2,7 +2,11 @@ const express = require("express");
 const mysql = require("mysql2/promise");
 const { createDatabase } = require("./lib/database");
 const { createConfessionalRepository } = require("./lib/confessional-repository");
+const { createResearchIntakeRepository } = require("./lib/research-intake-repository");
 const { createMailTransport, isGoDaddyGatewayEnabled } = require("./lib/confessional-mailer");
+const { registerResearchIntakeRoutes } = require("./routes/research-intake");
+const { registerResearchConsoleRoutes } = require("./routes/research-console");
+const { registerContactRoutes } = require("./routes/contact");
 
 const app = express();
 const port = process.env.PORT || 3000;
@@ -152,6 +156,7 @@ const withDb = database.withDb;
 // Explicit alias documents that Confessional persistence shares this exact pool.
 const confessionalWithDb = withDb;
 const confessional = createConfessionalRepository({ withDb: confessionalWithDb });
+const researchIntake = createResearchIntakeRepository({ withDb });
 
 // Non-sensitive operational probe: verifies the live application's actual DB
 // connection and the complete Confessional schema without exposing credentials,
@@ -283,11 +288,43 @@ async function requireModerator(req, res, next) {
   }
   next();
 }
+const RESEARCH_ADMIN_COOKIE = "ifd_research_admin";
+function readNamedCookie(req, name) {
+  const header = req.headers.cookie || "";
+  for (const part of header.split(";")) {
+    const index = part.indexOf("=");
+    if (index > 0 && part.slice(0, index).trim() === name) {
+      try { return decodeURIComponent(part.slice(index + 1).trim()); } catch (_) { return ""; }
+    }
+  }
+  return "";
+}
+function setResearchAdminCookie(res, token) {
+  const secure = process.env.NODE_ENV === "development" || process.env.NODE_ENV === "test" ? "" : "; Secure";
+  res.setHeader("Set-Cookie", RESEARCH_ADMIN_COOKIE + "=" + encodeURIComponent(token) +
+    "; Path=/; HttpOnly; SameSite=Strict; Max-Age=" + Math.floor(RESEARCH_ADMIN_TTL_MS / 1000) + secure);
+}
+function clearResearchAdminCookie(res) {
+  const secure = process.env.NODE_ENV === "development" || process.env.NODE_ENV === "test" ? "" : "; Secure";
+  res.setHeader("Set-Cookie", RESEARCH_ADMIN_COOKIE + "=; Path=/; HttpOnly; SameSite=Strict; Max-Age=0" + secure);
+}
+function requireResearchAdmin(req, res, next) {
+  if (!researchConsoleAuth.isConfigured()) {
+    return res.status(503).json({ error: "Research administrator access has not been configured by the site owner." });
+  }
+  if (!researchConsoleAuth.verifySession(readNamedCookie(req, RESEARCH_ADMIN_COOKIE))) {
+    return res.status(401).json({ error: "Administrator sign-in is required." });
+  }
+  next();
+}
 function authInput(req) {
   return req.body && typeof req.body === "object" && !Array.isArray(req.body) ? req.body : {};
 }
-function mailTransport() {  return createMailTransport({ nodemailer: require("nodemailer") });
-}
+function mailTransport() { return createMailTransport({ nodemailer: require("nodemailer") }); }
+
+registerResearchIntakeRoutes(app, { withDb, mailTransport, isGoDaddyGatewayEnabled });
+registerResearchConsoleRoutes(app, { researchIntake, sameOrigin, rateLimit, parseBoundedInteger });
+registerContactRoutes(app, { mailTransport, isGoDaddyGatewayEnabled });
 app.post("/api/confessional/register", sameOrigin, async (req, res) => {
   const ip = req.ip || req.socket.remoteAddress || "unknown";
   if (!rateLimit("register:" + ip, 5, 60 * 60 * 1000)) return res.status(429).json({ error: "Registration attempts are temporarily limited. Try again later." });
@@ -522,55 +559,7 @@ app.post("/api/confessional/threads/:id/replies", sameOrigin, requireParticipant
   }
 });
 
-const { applySqlMigration } = require("./lib/sql-migration");
-
-const initDatabase = async () => {
-  await withDb(async connection => {
-    await connection.query(`
-      CREATE TABLE IF NOT EXISTS research_intake (
-        intake_id VARCHAR(64) PRIMARY KEY,
-        created_at DATETIME(3) NOT NULL,
-        updated_at DATETIME(3) NOT NULL,
-        encounter_type VARCHAR(255) NOT NULL,
-        participants JSON,
-        participant_detail TEXT,
-        summary TEXT NOT NULL,
-        observable TEXT NOT NULL,
-        sequence_text TEXT,
-        first_observed VARCHAR(255),
-        persistence VARCHAR(255),
-        repeatable VARCHAR(255),
-        evidence TEXT,
-        independent_trace VARCHAR(255),
-        interpretation TEXT NOT NULL,
-        research_question TEXT NOT NULL,
-        name VARCHAR(255),
-        email VARCHAR(320),
-        consent VARCHAR(255),
-        notes TEXT,
-        status VARCHAR(64) NOT NULL DEFAULT 'persisted',
-        email_status VARCHAR(64) NOT NULL DEFAULT 'pending',
-        email_error TEXT,
-        raw_payload JSON
-      )
-    `);
-
-    // THE CONFESSIONAL schema is additive and idempotent. Apply it through
-    // the same authenticated application connection used by live requests.
-    // Startup fails visibly if any required table cannot be created.
-    const migrationPath = require("path").join(
-      __dirname,
-      "migrations",
-      "2026-12-14-001-confessional-core.sql"
-    );
-    const migrationSql = fs.readFileSync(migrationPath, "utf8");
-    const statementCount = await applySqlMigration({
-      sql: migrationSql,
-      query: statement => connection.query(statement)
-    });
-    console.log("Confessional schema verified (" + statementCount + " migration statements).");
-  });
-};
+const { initializeDatabase } = require("./lib/database-initialization");
 
 const deepPage = (title, kicker, body) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#070707"><title>${title} · Identity Field Dynamics</title><style>body{margin:0;background:#050505;color:#eeeae1;font-family:Inter,system-ui,sans-serif}main{width:min(900px,calc(100% - 40px));margin:auto;padding:100px 0}a{color:#f3da8c;text-decoration:none}.k{color:#d6b15a;font-size:11px;letter-spacing:.25em;text-transform:uppercase}h1{font-size:clamp(44px,8vw,82px);line-height:.95;letter-spacing:-.05em;margin:20px 0 30px}p{color:#aaa9a4;font-size:18px;line-height:1.8}.panel{border-top:1px solid #292929;margin-top:55px;padding-top:35px}.back{font-size:11px;letter-spacing:.16em;text-transform:uppercase}footer{border-top:1px solid rgba(203,208,212,.12);padding:24px 0 36px;color:#777;font-size:10px;letter-spacing:.08em;text-transform:uppercase}.footlinks{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:12px}.footlinks a{font-size:10px;letter-spacing:.1em;text-transform:uppercase}</style><link rel="stylesheet" href="/copyright.css"></head><body><main><a class="back" href="/">← Identity Field Dynamics</a><div class="panel"><div class="k">${kicker}</div><h1>${title}</h1>${body}</div></main><footer class="ifd-footer">
 <nav class="ifd-footer-links" aria-label="Footer">
@@ -580,150 +569,6 @@ const deepPage = (title, kicker, body) => `<!doctype html><html lang="en"><head>
 </nav>
 </footer><script src="/js/ifd-navigation-trail.js" defer></script></body></html>`;
 
-app.post("/api/research-intake", async (req,res)=>{
-  const body=req.body||{};
-  const intakeId = "IFD-RI-" + new Date().getUTCFullYear() + "-" + Date.now() + "-" + Math.random().toString(36).slice(2,8);
-  const required = ["encounterType","summary","observable","interpretation","question"];
-  if(required.some(k=>!String(body[k]||"").trim())) return res.status(400).json({error:"Please complete the encounter, phenomenon, observation, interpretation, and research-question fields."});
-  const escapeHtml = v => String(v ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const participants = Array.isArray(body.participants) ? body.participants.join(", ") : String(body.participants||"");
-
-  try {
-    await withDb(connection => connection.query(
-      `INSERT INTO research_intake (
-        intake_id, created_at, updated_at, encounter_type, participants, participant_detail,
-        summary, observable, sequence_text, first_observed, persistence, repeatable,
-        evidence, independent_trace, interpretation, research_question, name, email,
-        consent, notes, status, email_status, raw_payload
-      ) VALUES (?, NOW(3), NOW(3), ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'persisted', 'pending', ?)`,
-      [
-        intakeId,
-        body.encounterType,
-        JSON.stringify(Array.isArray(body.participants) ? body.participants : []),
-        body.participantOther || "",
-        body.summary,
-        body.observable,
-        body.sequence || "",
-        body.firstObserved || "",
-        body.persistence || "",
-        body.repeatable || "",
-        body.evidence || "",
-        body.independent || "",
-        body.interpretation,
-        body.question,
-        body.name || "",
-        body.email || "",
-        body.consent || "",
-        body.notes || "",
-        JSON.stringify(body)
-      ]
-    ));
-  } catch (err) {
-    console.error("Research intake database persistence failed:", err);
-    return res.status(503).json({error:"The research record could not be persisted. No email was sent."});
-  }
-  const html = `<h2>IFD RESEARCH INTAKE</h2><p><strong>${intakeId}</strong></p><p><strong>Encounter:</strong> ${escapeHtml(body.encounterType)}</p><p><strong>Participants:</strong> ${escapeHtml(participants)}</p><p><strong>Participant detail:</strong> ${escapeHtml(body.participantOther)}</p><hr><h3>WHAT WAS OBSERVED</h3><p>${escapeHtml(body.observable)}</p><p><strong>Summary:</strong> ${escapeHtml(body.summary)}</p><p><strong>Sequence:</strong> ${escapeHtml(body.sequence)}</p><p><strong>First observed:</strong> ${escapeHtml(body.firstObserved)}</p><p><strong>Persistence:</strong> ${escapeHtml(body.persistence)} | <strong>Repeatable:</strong> ${escapeHtml(body.repeatable)}</p><h3>EVIDENCE</h3><p>${escapeHtml(body.evidence)}</p><p><strong>Independent trace/witness:</strong> ${escapeHtml(body.independent)}</p><hr><h3>WHAT THE PARTICIPANT THINKS IT MEANS</h3><p>${escapeHtml(body.interpretation)}</p><p><strong>Research question:</strong> ${escapeHtml(body.question)}</p><h3>FOLLOW-UP</h3><p><strong>Name:</strong> ${escapeHtml(body.name)}</p><p><strong>Email:</strong> ${escapeHtml(body.email)}</p><p><strong>Permission:</strong> ${escapeHtml(body.consent)}</p><p><strong>Additional notes:</strong> ${escapeHtml(body.notes)}</p>`;
-  const gatewayMode = isGoDaddyGatewayEnabled(process.env);
-  const sender = process.env.CONFESSIONAL_EMAIL_FROM || process.env.SMTP_FROM || process.env.SMTP_USER;
-  if (!sender && !gatewayMode) {
-    await withDb(connection => connection.query("UPDATE research_intake SET status='persisted', email_status='not_configured', updated_at=NOW(3) WHERE intake_id=?", [intakeId]));
-    return res.status(503).json({
-      error:"The research record was saved, but research email is not yet configured on the server.",
-      intakeId
-    });
-  }
-  // Research intake and participant verification share one transport configuration.
-  // This keeps GoDaddy Node.js Hosting gateway, cPanel relay, and authenticated SMTP
-  // behavior consistent instead of maintaining a second hard-coded SMTP path.
-  const transporter = mailTransport();
-  const textBody = html
-    .replace(/<[^>]+>/g, "\n")
-    .replace(/&amp;/g, "&").replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">").replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'").replace(/[ \t]+/g, " ").trim();
-  transporter.sendMail({from:sender||undefined,to:process.env.RESEARCH_TO||"research@identityfielddynamics.com",replyTo:body.email||undefined,subject:intakeId+" · IFD Research Intake",text:textBody,html}).then(async()=>{
-    await withDb(connection => connection.query("UPDATE research_intake SET status='complete', email_status='sent', updated_at=NOW(3) WHERE intake_id=?", [intakeId]));
-    res.json({ok:true,intakeId});
-  }).catch(async err=>{
-    console.error("Research intake email failed:",err);
-    try {
-      await withDb(connection => connection.query(
-        "UPDATE research_intake SET status='persisted', email_status='failed', email_error=?, updated_at=NOW(3) WHERE intake_id=?",
-        [String(err && (err.message || err)), intakeId]
-      ));
-    } catch (dbErr) {
-      console.error("Research intake email-status update failed:",dbErr);
-    }
-    res.status(502).json({error:"The research record was saved, but email delivery failed. The intake ID is "+intakeId+"."});
-  });
-});
-app.get("/research/intake", (_req,res)=>res.sendFile(require("path").join(__dirname,"public","research-intake.html")));
-app.get("/api/research-intake/:id", (_req, res) => {
-  // Intake IDs are not authorization credentials. Never expose participant details
-  // through an unauthenticated public endpoint.
-  res.set("Cache-Control", "no-store");
-  return res.status(410).json({
-    error: "Public record lookup is disabled to protect participant privacy. Contact the IFD research team through the published contact channel."
-  });
-});
-// CONTACT US is a direct-email channel, separate from Research Intake.
-const contactRate = new Map();
-app.get("/contact", (_req, res) => {
-  res.set("Cache-Control", "no-store");
-  res.sendFile(require("path").join(__dirname, "public", "contact.html"));
-});
-app.post("/api/contact", async (req, res) => {
-  const ip = req.ip || req.socket.remoteAddress || "unknown";
-  const now = Date.now();
-  const previous = contactRate.get(ip);
-  if (!previous || previous.resetAt <= now) {
-    contactRate.set(ip, { count: 1, resetAt: now + 60 * 60 * 1000 });
-  } else {
-    previous.count += 1;
-    if (previous.count > 5) {
-      return res.status(429).json({ error: "Too many messages. Please try again later." });
-    }
-  }
-  if (contactRate.size > 5000) {
-    for (const [key, value] of contactRate) if (value.resetAt <= now) contactRate.delete(key);
-  }
-
-  const body = req.body && typeof req.body === "object" ? req.body : {};
-  const name = String(body.name || "").trim();
-  const email = String(body.email || "").trim();
-  const subject = String(body.subject || "").trim();
-  const message = String(body.message || "").trim();
-  if (!name || name.length > 100 ||
-      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254 ||
-      subject.length < 2 || subject.length > 160 ||
-      message.length < 5 || message.length > 5000) {
-    return res.status(400).json({ error: "Please provide your name, a valid reply email, a subject, and a message (5–5000 characters)." });
-  }
-
-  const sender = process.env.CONTACT_EMAIL_FROM || process.env.CONFESSIONAL_EMAIL_FROM || process.env.SMTP_FROM || process.env.SMTP_USER;
-  const recipient = process.env.CONTACT_TO || process.env.RESEARCH_TO || "research@identityfielddynamics.com";
-  if (!sender && !isGoDaddyGatewayEnabled(process.env)) {
-    return res.status(503).json({ error: "The contact email service is not configured yet. Please try again later." });
-  }
-  const escapeHtml = value => String(value).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  try {
-    await mailTransport().sendMail({
-      from: sender || undefined,
-      to: recipient,
-      replyTo: email,
-      subject: "IFD Contact: " + subject,
-      text: "CONTACT US\n\nName: " + name + "\nReply email: " + email + "\nSubject: " + subject + "\n\nMessage:\n" + message,
-      html: "<h2>CONTACT US</h2><p><strong>Name:</strong> " + escapeHtml(name) +
-        "</p><p><strong>Reply email:</strong> " + escapeHtml(email) +
-        "</p><p><strong>Subject:</strong> " + escapeHtml(subject) +
-        "</p><h3>Message</h3><p>" + escapeHtml(message).replace(/\n/g, "<br>") + "</p>"
-    });
-    return res.status(200).json({ ok: true, message: "Your message has been sent." });
-  } catch (error) {
-    console.error("Contact email delivery failed:", error && error.message ? error.message : "unknown error");
-    return res.status(502).json({ error: "Your message could not be sent right now. Please try again later." });
-  }
-});
 app.get("/copyright", (_req,res)=>res.sendFile(require("path").join(__dirname,"public","copyright.html")));
 app.get("/terms", (_req,res)=>res.sendFile(require("path").join(__dirname,"public","terms.html")));
 app.get("/privacy", (_req,res)=>res.sendFile(require("path").join(__dirname,"public","privacy.html")));
@@ -733,10 +578,10 @@ app.get("/research/memoranda/zeroid-profile", (_req,res)=>res.type("html").send(
 
 app.get("/discipline", (_req,res)=>res.type("html").send(deepPage("The Discipline","01 / Discipline",`<p><strong>Identity Field Dynamics (IFD)</strong> is a developing discipline that investigates identity as a phenomenon of structure, operation, interaction, and consequence.</p><div class="panel"><div class="k">The central question</div><p>What happens when identity is treated not as a fixed label or isolated trait, but as a system whose components can interact, persist, respond to perturbation, and change state?</p></div><div class="panel"><div class="k">The field</div><p>In IFD, “field” is a working model for describing distributed structure and interaction. It is not presented as a claim that identity is a physical force. The model earns its standing through operational definitions, observable consequences, competing explanations, and empirical tests.</p></div><div class="panel"><div class="k">The discipline</div><p>IFD connects candidate constructs to measurement, coupling hypotheses, dynamic models, phase and transition analysis, and systematic revision. Its canonical architecture is intentionally separated from the evidence used to evaluate it.</p></div>`)));
 app.get("/framework", (_req,res)=>res.redirect(301,"/current-ifd-formulation.html"));
-app.get("/research", (_req,res)=>res.type("html").send(deepPage("The Research Program","03 / Research",`<p>IFD moves from proposition to test through a deliberate chain: <strong>Operationalize → Observe → Perturb → Compare → Falsify → Revise.</strong></p><p>The deeper research layer will house H1–H8, preregistration, protocols, model comparisons, results, failures, revisions, and the evidentiary status of individual claims.</p><p>Research artifacts will remain linked to their provenance so that the history of a claim is visible rather than rewritten after the fact.</p>`)));
+// The canonical /research route is registered near the top of this file.
 app.get("/lab", (_req,res)=>res.type("html").send(deepPage("The LAB","03A / Active Experimental Chamber",`<p><strong>Do something before you read what it means.</strong> The first LAB prototype is deliberately small: a sequence appears, you choose what comes next, and the system records the choice. There is no canonical score and no correct answer being assigned to you.</p><div class="panel"><div class="k">LAB 001 · Pattern &amp; Prediction</div><h2>What do you expect next?</h2><p>Observe the sequence. Choose the symbol that you think follows the rule you noticed.</p><div id="lab-seq" style="font-size:clamp(34px,7vw,64px);letter-spacing:.22em;margin:28px 0;color:#f3da8c;font-family:ui-monospace,SFMono-Regular,Menlo,monospace">B B A A</div><div style="display:flex;gap:14px;flex-wrap:wrap"><button class="button" onclick="choose('A')">A</button><button class="button" onclick="choose('B')">B</button></div><p id="lab-msg" style="min-height:32px;margin-top:24px"></p></div><div class="panel"><div class="k">What was just observed?</div><p>You made an action under a simple, ambiguous pattern-recognition task. The prototype records the sequence shown, your response, and the time of the response. It does <em>not</em> turn that action into a validated identity score or infer a fixed set of identity dimensions.</p></div><div class="panel"><div class="k">Why begin here?</div><p>The IFD research program is interested in what can be learned from behavior rather than merely what a person says about themselves. A tiny experiment lets us start with an observable action, then ask what information that action can legitimately support.</p></div><div class="panel"><div class="k">Research status</div><p>This is a public research prototype, not a validated psychological instrument. Its purpose is to develop the measurement architecture and expose the logic of the investigation.</p></div><script>const started=performance.now();function choose(choice){const elapsed=Math.round(performance.now()-started);document.getElementById('lab-msg').textContent='Recorded: '+choice+' · response time '+elapsed+' ms';document.querySelectorAll('.button').forEach(b=>b.disabled=true);}</script>`)));
 app.get("/codex", (_req,res)=>res.type("html").send(deepPage("The Codex","04 / Canonical Knowledge Architecture",`<p>The Codex is the canonical knowledge architecture of IFD: definitions, notation, claims, constructs, variables, equations, experiments, evidence status, and historical provenance.</p><p>It is intended to make the evolving discipline inspectable without pretending that unfinished material is already canonical.</p>`)));
-app.get("/confessional", (_req,res)=>res.sendFile(require("path").join(__dirname,"public","confessional.html")));
+// The canonical /confessional route is registered near the top of this file.
 app.get("/about", (_req,res)=>res.type("html").send(deepPage("About Us","ABOUT US / The research behind the discipline",`<p><strong>Identity Field Dynamics is the discipline. Identity Research is the work.</strong></p><div class="panel"><div class="k">The Identity Researcher</div><h2 style="font-size:38px">What is an Identity Researcher?</h2><p>An Identity Researcher investigates identity as a phenomenon.</p><p>Rather than beginning with an assumption about what identity must be, an Identity Researcher asks what identity is, how it forms, how it persists, how it changes, and what can actually be observed about its dynamics.</p><p><strong>The mission of the researcher is to investigate the nature, structure, dynamics, and observability of identity—and to discover what is actually true about it.</strong></p><div class="cta"><a class="button primary" href="/about/identity-researcher">Read The Identity Researcher</a></div></div><div class="panel"><div class="k">The IFD Mission</div><h2 style="font-size:38px">What does Identity Field Dynamics exist to do?</h2><p>Identity Field Dynamics exists to investigate the nature, structure, dynamics, and observability of identity—and to develop the theoretical and empirical means necessary to determine what is actually true about it.</p><p><strong>IFD must be capable of being wrong.</strong></p><p>The work moves forward either way.</p><div class="cta"><a class="button primary" href="/about/mission">Read The IFD Mission</a></div></div><div class="panel"><div class="k">Orientation</div><p>The researcher serves the research. The research serves the discovery of what is true.</p></div>`)));
 app.get("/about/identity-researcher", (_req, res) =>
   res.sendFile(require("path").join(__dirname, "public", "identity-researcher.html"))
@@ -756,7 +601,7 @@ app.get("/about/mission", (_req,res)=>res.type("html").send(deepPage("The IFD Mi
 
 app.get("/", (_req, res) => res.type("html").send(page));
 async function startServer() {
-  await initDatabase();
+  await initializeDatabase({ withDb });
   const server = app.listen(port, () => {
     console.log(`Identity Field Dynamics listening on port ${port}`);
   });
