@@ -601,7 +601,7 @@ app.get("/about/mission", (_req,res)=>res.type("html").send(deepPage("The IFD Mi
 
 app.get("/", (_req, res) => res.type("html").send(page));
 async function startServer() {
-  await initDatabase();
+  await initializeDatabase({ withDb });
   const server = app.listen(port, () => {
     console.log(`Identity Field Dynamics listening on port ${port}`);
   });
