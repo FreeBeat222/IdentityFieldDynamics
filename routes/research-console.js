@@ -47,7 +47,7 @@ const csvCell = value => {
 app.get("/research/console", (_req, res) => {
   res.set("Cache-Control", "no-store");
   res.set("X-Robots-Tag", "noindex, nofollow");
-  res.sendFile(require("path").join(__dirname, "public", "research-console.html"));
+  res.sendFile(path.join(__dirname, "..", "public", "research-console.html"));
 });
 app.post("/api/research-console/login", sameOrigin, async (req, res) => {
   const ip = req.ip || req.socket.remoteAddress || "unknown";
