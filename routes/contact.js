@@ -5,7 +5,7 @@ function registerContactRoutes(app, { mailTransport, isGoDaddyGatewayEnabled }) 
 const contactRate = new Map();
 app.get("/contact", (_req, res) => {
   res.set("Cache-Control", "no-store");
-  res.sendFile(require("path").join(__dirname, "public", "contact.html"));
+  res.sendFile(path.join(__dirname, "..", "public", "contact.html"));
 });
 app.post("/api/contact", async (req, res) => {
   const ip = req.ip || req.socket.remoteAddress || "unknown";
