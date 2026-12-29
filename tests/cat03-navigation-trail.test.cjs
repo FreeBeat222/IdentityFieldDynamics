@@ -272,25 +272,7 @@ async function main() {
       auditedPages.push(relative);
     }
 
-    // OBSERVOR is an extensionless standalone tool and is not part of the HTML-file walk.
-    await auditPage.goto(base + "/observor");
-    await auditPage.locator("#ifd-navtrail .toggle").waitFor();
-    const observorPlacement = await auditPage.evaluate(() => {
-      const trail = document.querySelector("#ifd-navtrail");
-      const footer = document.querySelector("footer.ifd-footer");
-      return {
-        hasFooter: !!footer,
-        directBodyChild: !!(trail && trail.parentElement === document.body),
-        immediatelyBeforeFooter: !!(trail && footer && trail.nextElementSibling === footer),
-        footerInsideMain: !!(footer && footer.closest("main")),
-        footerLinks: footer ? Array.from(footer.querySelectorAll(".ifd-footer-links a")).map(a => a.getAttribute("href")) : []
-      };
-    });
-    if (!observorPlacement.hasFooter || !observorPlacement.directBodyChild ||
-        !observorPlacement.immediatelyBeforeFooter || observorPlacement.footerInsideMain ||
-        JSON.stringify(observorPlacement.footerLinks) !== JSON.stringify(expectedFooterLinks)) {
-      placementFailures.push({ page: "observor", ...observorPlacement });
-    }
+    // OBSERVOR was retired from active Cathedral targets; it is not a public-page acceptance target.
 
     // Dynamic informational routes share deepPage(); verify the template emits the canonical structure and Trail.
     const serverSource = await fs.readFile(path.resolve(__dirname, "../server.js"), "utf8");
