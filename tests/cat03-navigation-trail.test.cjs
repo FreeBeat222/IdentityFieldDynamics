@@ -277,7 +277,7 @@ async function main() {
     // Dynamic informational routes share deepPage(); verify the template emits the canonical structure and Trail.
     const serverSource = await fs.readFile(path.resolve(__dirname, "../server.js"), "utf8");
     const deepPageStart = serverSource.indexOf("const deepPage =");
-    const deepPageEnd = serverSource.indexOf(";\n\napp.post", deepPageStart);
+    const deepPageEnd = serverSource.indexOf(";\n\napp.get(\"/copyright\"", deepPageStart);
     assert.ok(deepPageStart >= 0 && deepPageEnd > deepPageStart, "The shared deepPage template must be inspectable");
     const deepPageTemplate = serverSource.slice(deepPageStart, deepPageEnd);
     assert.ok(deepPageTemplate.includes("</main><footer class=\"ifd-footer\">"), "Generated pages must place the four-part footer outside main");
