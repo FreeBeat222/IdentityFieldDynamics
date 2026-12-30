@@ -118,6 +118,24 @@ The desired musical and architectural character includes:
 - Grand European and late-Romantic scale, expressive range, and theatrical sweep.
 - An architectural environment that functions as an instrument in its own right: the room, organ, orchestra, voices, and audience experience form one coherent event.
 
+### Signature vocal character — THE ELFIN SOPRANO / THE VOICE OF POSSIBLE TOMORROWS™ — USER-APPROVED CREATIVE DIRECTION
+
+The Grand Opera's developing vocal identity includes a distinctive youthful soprano character: **youthful without being childish; confident without being arrogant; strong without being harsh; hopeful without being sugary.** The voice is to sound like itself—not like a miniature Wagnerian diva.
+
+**Vocal character and presentation**
+- A clear, bright, ringing soprano sound with buoyant upper-register lift.
+- A slight, delicate metallic / bell-like edge in the upper register—the bright, lightly “tinny” quality identified during the vocal experiment. It should add sparkle and presence, never become shrill.
+- Elfin mischief, intelligence, graciousness, and lively theatricality.
+- Natural authority and strength without vocal aggression or forced grandeur.
+- Hopefulness, curiosity, and an unmistakable sense of possibility: tomorrow holds wonderful things.
+- Expressive flexibility: playful and nimble when appropriate; intimate and sincere when needed.
+
+**Identity before decoration:** this is a coherent vocal character, not merely a register, effect, or production preset. Vocal technique, orchestration, and production should serve the character rather than manufacture it from surface effects.
+
+This is a signature character direction for suitable solo and featured material. It does **not** replace the Grand Opera's full vocal resources, including dramatic soloists and the massed SATB / operatic chorus, nor does it require every work or singer to adopt this sound.
+
+**Working designation:** **THE ELFIN SOPRANO — THE VOICE OF POSSIBLE TOMORROWS™.**
+
 **ROMANTIC CURATION — initial reference palette:** Richard Wagner, Gustav Mahler, Anton Bruckner, Richard Strauss, Pyotr Ilyich Tchaikovsky, Sergei Rachmaninoff, and Antonín Dvořák. This is a curatorial point of departure, not an exclusive repertoire list or a claim of formal affiliation.
 
 **Relationship to the Ode to the Joyous Ontology of Identity:** the Grand Opera is intended to provide an appropriate home for large-scale cantata and operatic presentation. The current creative conception treats the orchestra as establishing the field, individual voices as manifesting identity, the chorus as recognizing the whole, and the culminating musical movement as bringing the ensemble into synergy. This is an artistic interpretation, not a finalized score or production specification.
