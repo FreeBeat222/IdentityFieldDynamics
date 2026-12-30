@@ -59,6 +59,23 @@ The Museum backs the facility and functions as a major institutional-memory comp
 
 The overall experience is intended to move from symbolic, imaginative, and simulacral environments toward substantive academic, professional, and research functions. The sequence should feel intentional rather than like a collection of unrelated rooms.
 
+### 3.6 The Library — RECOVERED VISUAL REFERENCE
+
+A previously located IFD Library landing-page image establishes a major Library identity and a corresponding visual reference for the Cathedral. The image depicts a monumental, multi-level library interior with grand spiral staircases, extensive bookshelves, ornate gold-and-dark architectural detailing, and a central illuminated armillary / astronomical sculpture beneath the IFD identity.
+
+The landing-page navigation visibly identifies these destinations:
+- Understand IFD — The Big Picture.
+- Explore Identity — From Zero to the Trace.
+- Investigate — Research & Evidence.
+- Experience IFD — Quizzes & Challenges.
+- Participate — The Salon & Beyond.
+- Explore the Cathedral — Library, Museum & More.
+- The Master Sitemap — Discover What's Here.
+
+The architectural image also visibly labels Research & Evidence, Concepts & Theory, Quizzes & Tools, and The Salon™ around the library interior.
+
+**Record status:** The Library is to be included explicitly in the Cathedral facility inventory. This recovered image is a visual reference, not a verified floor plan or proof of the Library's physical construction, dimensions, or final internal arrangement. Preserve the distinction between the Library as an institutional facility and the landing-page navigation categories shown in the image.
+
 ## 4. Department and facility baseline
 
 The following captures the current conceptual program. Exact floor plans, dimensions, routes, occupancy, and construction details are not yet established by this record.
@@ -68,6 +85,7 @@ The following captures the current conceptual program. Exact floor plans, dimens
 | Main Great Lobby Hall | Principal public arrival and gathering space; includes PEEPOOLPOLIS™ | Established direction |
 | Central Courtyard | Quiet contemplative center | Established direction |
 | Museum | Institutional history, collections, and memory; backs the facility | Established direction |
+| The Library | Major knowledge and research environment; visual reference recovered from the IFD Library landing-page image | Established facility identity; detailed spatial program open |
 | Salon / Commons | Conversation, essays, exchange, and shared intellectual activity | Established direction |
 | Grand Opera Hall | Performance and major presentation venue | Established direction |
 | The Annex Nightclub | Nightclub / entertainment venue within The Annex | Established direction |
@@ -222,3 +240,4 @@ The following remain open and must not be represented as settled:
 ## 12. Revision history
 
 - **v1.0 — 2026-12-29:** Initial Cathedral architectural and operational baseline created from established project context and explicit design directions. Assistant proposals and unresolved engineering matters are separately identified.
+- **v1.1 — 2026-12-29:** Added The Library explicitly to the facility baseline and recorded the recovered IFD Library landing-page image as an architectural / institutional visual reference, including its visible navigation destinations and labels. No unverified floor-plan or construction claims added.
