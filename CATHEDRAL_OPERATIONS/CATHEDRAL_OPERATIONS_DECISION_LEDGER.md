@@ -110,3 +110,13 @@ Do not silently rewrite prior entries. Add a new entry when a decision changes.
 ## Ledger maintenance rule
 
 New entries are appended below this line. Corrections do not erase history: add a correction entry and update the active controlling record with an explicit supersession link. After each material change, read back the affected file and verify the resulting repository state before reporting completion.
+
+
+## CATH-DEC-011 — Grand Opera SS Class / TITANTIC ROMANTIC™ creative direction
+
+**Date:** 2026-12-29.  
+**Event:** The Grand Opera is to be conceived as an SS Class, monumental grand-European operatic destination. The user explicitly adopts **SS CLASS** as the deliberate designation for its scale and opulence. **TITANTIC ROMANTIC™** names the larger Romantic identity and atmosphere. The creative direction includes a monumental organ, symphonic orchestra, soloists, and massed chorus, with an initial Romantic curatorial palette of Wagner, Mahler, Bruckner, Richard Strauss, Tchaikovsky, Rachmaninoff, and Dvořák. The venue is intended to accommodate grand-scale cantata / operatic presentation. Guiding principle: “NO SHRINKING THE DREAM TO FIT THE ROOM. BUILD THE ROOM TO FIT THE DREAM.”  
+**Authority:** User's explicit enthusiastic adoption of the SS Class / TITANTIC ROMANTIC concept and Romantic curations during the 2026-12-29 conversation. The named composer palette originated as Luna's curation and was positively adopted by the user.  
+**Status:** USER-APPROVED CREATIVE DIRECTION; detailed architectural, acoustic, production, repertoire, and operating specifications remain open.  
+**Affected record:** Master Control Record v1.2, §4.1 and §6.  
+**Clarification:** Existing MP4 files are audio-preservation / NLE capture outputs, not the intended visual presentation of the Grand Opera.
