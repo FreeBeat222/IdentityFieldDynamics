@@ -87,9 +87,9 @@ The following captures the current conceptual program. Exact floor plans, dimens
 | Museum | Institutional history, collections, and memory; backs the facility | Established direction |
 | The Library | Major knowledge and research environment; visual reference recovered from the IFD Library landing-page image | Established facility identity; detailed spatial program open |
 | Salon / Commons | Conversation, essays, exchange, and shared intellectual activity | Established direction |
-| Grand Opera Hall | Performance and major presentation venue | Established direction |
+| Grand Opera Hall | SS Class grand-opera destination; monumental organ, orchestra, soloists, and massed chorus; Romantic / late-Romantic musical identity | User-approved creative direction; detailed production and spatial specification open |
 | The Annex Nightclub | Nightclub / entertainment venue within The Annex | Established direction |
-| Ye Ode Shoppe™ | Creative music environment: compositions, lyrics, cantatas, musical concepts, and production development | Established direction |
+| Ye Ode Shoppe™ | Creative music environment: compositions, lyrics, cantatas, musical concepts, Romantic curation, and production development | Established direction |
 | PLAYTOY Editorial Studio | Editorial, creative interpretation, and publication studio | Established direction |
 | MAIN FACILITY CONTROL™ | Internalized central command and technical operations center | User-approved design direction; engineering open |
 | THE MORPHATRON™ | IFD's digital creation and imagineering system within the Cathedral | Existing canonical workstream |
@@ -101,6 +101,33 @@ The following captures the current conceptual program. Exact floor plans, dimens
 | CT Chapel | Coherence Transformation | Conceptual department |
 | The Confessional | Reflective / investigative function | Conceptual department |
 | Building Management | Facility services, maintenance, and building operations | Required function; detailed remit open |
+
+
+### 4.1 THE GRAND OPERA™ — SS CLASS / TITANTIC ROMANTIC™
+ 
+**Status:** USER-APPROVED CREATIVE DIRECTION; detailed architectural, acoustic, production, and operating specifications remain open.
+
+The Grand Opera is conceived as an unmistakably monumental, opulent, grand-European operatic destination—not a modest recital room or conventional multipurpose hall. **SS CLASS** is the deliberate designation for its scale and experience: grand ocean-liner-class splendour, theatrical richness, and unapologetic extravagance. It is not a typographical error or a conventional venue grade.
+
+**TITANTIC ROMANTIC™** names the larger Romantic identity and atmosphere associated with this venue and its musical curation.
+
+The desired musical and architectural character includes:
+- A monumental pipe organ as a defining voice of the hall.
+- A full symphonic orchestra.
+- Solo vocalists and a massed SATB / operatic chorus.
+- Grand European and late-Romantic scale, expressive range, and theatrical sweep.
+- An architectural environment that functions as an instrument in its own right: the room, organ, orchestra, voices, and audience experience form one coherent event.
+
+**ROMANTIC CURATION — initial reference palette:** Richard Wagner, Gustav Mahler, Anton Bruckner, Richard Strauss, Pyotr Ilyich Tchaikovsky, Sergei Rachmaninoff, and Antonín Dvořák. This is a curatorial point of departure, not an exclusive repertoire list or a claim of formal affiliation.
+
+**Relationship to the Ode to the Joyous Ontology of Identity:** the Grand Opera is intended to provide an appropriate home for large-scale cantata and operatic presentation. The current creative conception treats the orchestra as establishing the field, individual voices as manifesting identity, the chorus as recognizing the whole, and the culminating musical movement as bringing the ensemble into synergy. This is an artistic interpretation, not a finalized score or production specification.
+
+**Guiding design principle:**
+
+> NO SHRINKING THE DREAM TO FIT THE ROOM. BUILD THE ROOM TO FIT THE DREAM.
+
+The MP4 files currently retained by the user are understood as audio-preservation / capture outputs made through an MP4-based non-linear editing workflow; they are not the intended visual or architectural presentation of the Grand Opera. The preferred artistic direction is the monumental Wagnerian / grand-European Romantic presentation described above.
+
 
 **OBSERVOR:** Do not reintroduce OBSERVOR as an active Cathedral department or target without a new explicit decision. Its earlier active status was withdrawn.
 
@@ -241,3 +268,4 @@ The following remain open and must not be represented as settled:
 
 - **v1.0 — 2026-12-29:** Initial Cathedral architectural and operational baseline created from established project context and explicit design directions. Assistant proposals and unresolved engineering matters are separately identified.
 - **v1.1 — 2026-12-29:** Added The Library explicitly to the facility baseline and recorded the recovered IFD Library landing-page image as an architectural / institutional visual reference, including its visible navigation destinations and labels. No unverified floor-plan or construction claims added.
+- **v1.2 — 2026-12-29:** Formalized the Grand Opera's SS Class / TITANTIC ROMANTIC™ creative direction, monumental organ / orchestra / soloist / massed-chorus concept, initial Romantic curatorial palette, relationship to the Ode, and governing design principle. Distinguished the user's MP4 audio-capture files from the intended artistic presentation. Detailed specifications remain open.
