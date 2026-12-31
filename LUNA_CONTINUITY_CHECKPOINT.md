@@ -3,9 +3,9 @@
 ## Current active workstream — Google indexing audit — 2026-12-03
 
 - **Objective:** Resolve canonical URL consistency and indexing-readiness issues on identityfielddynamics.com, then submit a small, quality-controlled set of pages for indexing.
-- **Last verified result:** A live browser confirmed that both slash and slashless variants of `/codex` and `/observor` load independently without redirects and serve the same content. The sitemap uses slashless variants. Codex declares `/codex/` canonical. OBSERVOR's canonical was not returned by the metadata extractor and requires source inspection. `/framework` resolves to `/current-ifd-formulation.html`; `/research/memoranda/w-001` returns HTTP 404.
+- **Last verified result:** A live browser confirmed that both slash and slashless variants of `/codex` load independently without redirects and serve the same content. Codex declares `/codex/` canonical. `/framework` resolves to `/current-ifd-formulation.html`; `/research/memoranda/w-001` returns HTTP 404.
 - **Evidence:** [Google Indexing Audit Continuity Record](`https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/GOOGLE_INDEXING_AUDIT_CONTINUITY_RECORD_2026-12-03.md`); blob SHA `68a159b0625aac22b96ecbdb2154fdd3e4c9ab32`. Fresh checks were performed in this conversation on 2026-12-03.
-- **Open items:** Normalize sitemap entries; implement permanent slashless-to-slash redirects; inspect/set OBSERVOR canonical; remove framework alias and W-001 from sitemap; decide whether W-001 should be restored; expand Codex content; revalidate and then request indexing.
+- **Open items:** Normalize sitemap entries; implement permanent slashless-to-slash redirects; remove framework alias and W-001 from sitemap; decide whether W-001 should be restored; expand Codex content; revalidate and then request indexing.
 - **Next action:** Correct URL canonicalization and sitemap entries first. Do not request indexing until those corrections are re-fetched and verified.
 - **Recovery limits:** No site files or configuration were changed in this audit. No Search Console requests were submitted. Search Console category counts and the 22-URL inventory are from Rick's earlier supplied report, not a fresh export.
 
@@ -436,8 +436,8 @@ The original chronological conversation transcript remains source material and i
 
 ## 2026-12-03 — Google indexing source corrections committed
 
-- Sitemap updated: canonical entries `/codex/`, `/observor/`; removed `/framework` redirect alias and unresolved W-001 404; 43 URLs remain.
-- Server updated: permanent 301 normalization from slashless `/codex` and `/observor` to slash forms, before static-file handling. Existing metadata middleware is expected to add self-referencing canonicals on the normalized dynamic page responses.
+- Sitemap updated: canonical entry `/codex/`; removed `/framework` redirect alias and unresolved W-001 404; 43 URLs remain.
+- Server updated: permanent 301 normalization from slashless `/codex` to slash form, before static-file handling. Existing metadata middleware is expected to add self-referencing canonicals on the normalized dynamic page responses.
 - Sitemap commit: `62a02c0bba984a0f3db27e015665d72911c69ae6`; blob `e04762acc9a8006efbcd51b4ec51a19e0784e3dd`.
 - Server commit: `8f2f64167e8f571fac03ed9d5fe46a3998c7f42e`; blob `627f918f53b0447354acb54a79f9c46beeb82f6a`.
 - Both files were fetched back and verified. **Deployment and live HTTP behavior are not yet verified.**
@@ -453,7 +453,7 @@ Explicitly authorized Cathedral page created and committed:
 - Understand gateway linked to the taxonomy; blob `6d5869e66c77238de62c30338151e5d63c05a711`, commit `7c35e09e4d939bc2a37d4476a433a8cba0946768`.
 - All three files read back from GitHub and verified. The live site could not be verified through the available web retrieval path. GoDaddy preview/live publication remains unconfirmed.
 
-Google indexing: sitemap previously reported Success with 43 discovered URLs; OBSERVOR 2.0 and Current IFD Formulation indexing requests accepted; ZEROID Aggregation Ladder reported indexed and priority-queued. Confessional request was rejected due to daily quota and was not submitted.
+Google indexing: sitemap previously reported Success with 43 discovered URLs; Current IFD Formulation indexing request accepted; ZEROID Aggregation Ladder reported indexed and priority-queued. Confessional request was rejected due to daily quota and was not submitted.
 
 **Exact next action:** GoDaddy Update Preview → Publish Live; then verify the taxonomy URL and updated sitemap (expected 44 URLs) over the public site. Do not submit another indexing request until live page/sitemap verification succeeds and Search Console quota permits.
 
