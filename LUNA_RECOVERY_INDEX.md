@@ -673,23 +673,6 @@ The 3.00 mm study remains the clean current comparison baseline, not a final sel
 - Before presenting a recovered project direction or next action, verify that it is supported by a current canonical source or explicitly label it as prior-context information that remains unverified.
 
 
-## OBSERVOR source-boundary and Library sanitation — 2026-12-10
-
-**Status:** PARTIAL SANITATION EXECUTED; permanent Library purge and one repository-branch cleanup remain unverified/unavailable.
-
-- A complete recursive Library listing returned 473 entries across five pages after the cleanup pass.
-- 25 retired standalone instrument/test artifacts were moved to Library Trash, including the obsolete QA report, trial records, QA engine, predecessor game builds, and a separate legacy Witness experiment report.
-- 12 superseded CODEX snapshots (v2.8 through v3.9) were moved to Library Trash because they repeated the obsolete provenance section.
-- The current CODEX v4.0 was sanitized in place: the obsolete provenance section, its open-queue instruction, and its revision-history entry were removed; an independent-method boundary for the current OBSERVOR 2.0 sources was inserted. The replacement was read back and checked for the retired labels. The status line was corrected to record read-back verification on 2026-12-10.
-- The current Library OBSERVOR set retained for active work is the Operating Method document, the OBSERVOR 2.0 implementation audit, and the sanitized CODEX v4.0. The OBSERVOR Library folder itself contains only the implementation audit.
-- GitHub OBSERVOR main was inspected by recursive tree: 16 entries, with current 2.0 method/protocol/implementation/test material and no predecessor-named source files. The Coherence Map branch was separately inspected and left untouched. Its 32-entry tree remains present.
-- One residual legacy-named repository branch remains; its tree contains only three configuration files and no source paths matching the retired instrument, scoring, or Witness labels. The available GitHub connector exposes no branch-delete operation. No branch was rewritten. Git history was not purged.
-- A separate noncanonical Forensic Analysis of Identity document remains in Library and contains one historical composite-model reference. It was not altered because it is a separate research corpus, not an OBSERVOR 2.0 source; its disposition remains open.
-- **Purge boundary:** the Library delete operation moved files to Trash. Permanent deletion from Trash was not available to this operation and must not be claimed. External-copy inventory and Git-history rewrite remain outside the authorized scope.
-
-**Next executable actions:** Rick must permanently empty Library Trash; the residual repository branch requires deletion through GitHub controls; decide whether the separate noncanonical forensic corpus should be sanitized or retained as historical research.
-
-
 ## IFD ONTOLOGY INVESTIGATION™ — active workstream — 2026-12-12
 
 - **Master index:** [IFD Ontology Investigation Master Index](https://github.com/FreeBeat222/IdentityFieldDynamics/blob/main/research/ontology-investigation/00_IFD_ONTOLOGY_INVESTIGATION_MASTER_INDEX.md)
