@@ -1,4 +1,4 @@
-# THE AMAZONS — SESSION CHECKPOINT v1.6
+# THE AMAZONS — SESSION CHECKPOINT v2.8
 
 **Investigation ID:** IFD-FOR-AMZ-001  
 **Checkpoint:** 2027-01-01 / v1.5  
