@@ -448,3 +448,33 @@ Source refs from this conversation: turn429035view0, turn303399view0, turn469612
 2. Retrieve Book II (2001) and Litvinova's appendix for K.71/P.1 and P.2, and reconcile the spear fragment.
 3. Audit K.6/3, K.5/3, K.40/2, K.16/1, K.100/1, K.139/6 and the remaining cases independently for skeletal sex, context integrity, and weapon association.
 4. Keep the separate author-specific totals: Fialko 12; Yatsenko 15; Sinika et al. 9; Leskov et al. Table 10's 62 small-arrow female/child graves.
+
+
+## Update v2.4 — Lytvynova's 341-person demographic series independently confirms Fialko's 110/135
+
+New primary scholarly source retrieved:
+- Liudmyla V. Lytvynova, “Demographic structure of the Scythian population at the Mamai-Hora burial ground based on the analysis of the interred remains,” *Historical Anthropology and Bioarchaeology of Ukraine*, issue II (2020), printed pp.46–51.
+- Full PDF: https://iananu.org.ua/images/Edition/Periodical/Ist_Antrop_Bioarch/Ist-antr_bioarch_02.pdf
+- The article reports a paleoanthropological collection of 341 individuals: 92 children, 4 adolescents of undetermined sex, 110 men, and 135 women.
+- The 110 male and 135 female totals exactly match Fialko 2010's reported cemetery totals. They are now independently confirmed as demographic counts in Lytvynova's published series.
+- The 96 children/adolescents complete the 341-person anthropological total.
+
+Critical unit distinction:
+- Fialko's 317 is described as Scythian tombs; Lytvynova's 341 is individuals.
+- Do not subtract or equate these as if they count the same unit. Multiple individuals can occur in a burial complex; identical coverage and inclusion criteria are not yet established.
+- Fialko's 72 arithmetic remainder (317 − 110 − 135) is not demonstrated to be unsexed people.
+- Lytvynova's demographic series does not establish that 110 men were all warriors.
+- Consequently, Fialko's “one in ten warriors was female” remains unsupported by the sex/age totals. Her 12/135 remains a cemetery ratio of classified female weapon graves to the 135 women in the demographic series, subject to the case-level corrections and coverage caveats.
+
+New memo:
+- THE_AMAZONS_L1_AUDIT_MEMO_016_v1.0.md
+- Commit: 92f0f9150f51093467eb31af4b4ac3a86c65a5b7
+- Fetch-back verified blob SHA: e9c8c604f4d8575790569e7c115277be703e5452.
+
+Source refs: turn158126view0 (article's demographic statement, lines 1840–1855); turn694497search1 and turn694497search37 (Book II bibliography/pagination).
+
+### Next actions
+1. Inspect the 2020 article's provenance and inclusion criteria for the 341-person collection.
+2. Retrieve Book II (2001) and Litvinova Appendix I, pp.246–271; reconcile Kurgan 71 P.1/P.2 and the spear fragment.
+3. Establish whether Fialko's 317 refers to graves, complexes, or another archaeological unit and crosswalk that to the 341 individuals.
+4. Keep the 110/135 demographic counts distinct from counts of male/female weapon graves or combatants.
