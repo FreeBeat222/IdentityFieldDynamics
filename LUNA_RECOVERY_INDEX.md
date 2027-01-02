@@ -709,3 +709,11 @@ The 3.00 mm study remains the clean current comparison baseline, not a final sel
 **Continuity mechanism:** Use the CCA master index and checkpoint as recovery entry points. In every new work session, retrieve the canonical records from GitHub main, report actual blob SHAs, distinguish current-session retrieval from prior context, and resume from the exact next action. A write does not count as a successful cross-chat recovery test; that test remains pending.
 
 **Exact next action:** After read-back verification, select and freeze a suitable source conversation and construct a proposition-and-relationship baseline before generating summaries. Then execute Experimental Protocol v0.1 and preserve all intermediate outputs.
+
+
+## 2027-01-01 — Latest session checkpoint pointer
+
+- **Current session checkpoint:** Fresh L1 forensic investigation of an author's flagship book; explicitly fresh work, not recovery of an earlier investigation.
+- **Current continuity record:** See LUNA_CONTINUITY_CHECKPOINT.md, 2027-01-01 entry.
+- **Current session journal:** See LUNA_SESSION_JOURNAL.md, 2027-01-01 entry.
+- **Exact next action:** Confirm the author's name and exact flagship-book title, then begin primary-text L1 examination. No author/title has been inferred.
