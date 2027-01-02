@@ -205,3 +205,37 @@ Archive continuity correction:
 3. Retrieve and inspect primary Books I–III descriptions and Litvinova appendices for Kurgans 5/3, 6/3, 40/2, and 71/1; preserve question marks in sex determinations.
 4. Expand the case register only after identifier reconciliation; maintain separate author-specific classification fields.
 5. Do not treat any published count as a count of proven combatants.
+
+
+## Update v1.6 — Yatsenko's “12 of 15” statement verified; case-list discrepancy sharpened
+
+New sources retrieved in The Amazons (2):
+- Yatsenko, “Women-Warriors of the Early Steppe Nomads: The Social Status, Equipment and Costume,” in Ufa 2018 conference proceedings. Full searchable proceedings accessed at https://ru.djvu.online/file/pcXww9z3KpisD.
+- Yatsenko, “Women-Warriors of the Early Nomads from the Big and Small Necropolises (on Planigraphy Analysis and the Status Clarification),” *Shodoznavstvo* 82 (2018), pp.47–84. Full searchable text accessed via Academia.edu.
+- Yatsenko, “Planigraphy of Scythian Mamai-Gora Necropolis,” 2017, *Starozhytnosti stepovoho Prychornomoria i Krymu* XX, pp.248–268 (some references specifically cite pp.262–263, Fig.7). Academia bibliographic record and abstract accessed; full figure image not visually inspected.
+- Yatsenko, “On Planigraphy of the Early Nomadic Steppe Necropolises with the Series of Women-Warriors,” *Global Journal of Archaeology & Anthropology* 8(4) (2019), DOI 10.19080/GJAA.2019.08.555742. Full searchable article accessed.
+
+Verified:
+- Yatsenko explicitly writes “Fialko – 12 of 15” in the 2018 proceedings discussion.
+- The 2018 journal article repeats the fifteen-case Mamai-Gora list and identifies Yatsenko 2017, pp.262–263, Fig.7 as the source for it.
+- Yatsenko's fifteen identifiers: 5/3, 10/6, 13/2, 15/2, 16/1, 20/4, 36/3, 45/1, 54/3, 85/6, 100 (burial number unspecified), 118/2, 121/1, 138/1, 139/6.
+- Fialko's twelve: 71/1, 40/2, 10/6, 139/6, 138/1, 54/3, 5/3, 6/3, 45/1, 16/1, 85/6, 100/1.
+- Direct crosswalk: eight exact matching identifiers (5/3, 10/6, 16/1, 45/1, 54/3, 85/6, 138/1, 139/6), plus a probable ninth match at Kurgan 100 because Yatsenko omits the burial number.
+- Fialko cases absent from Yatsenko list: 71/1, 40/2, 6/3.
+- Yatsenko cases absent from Fialko list: 13/2, 15/2, 20/4, 36/3, 118/2, 121/1.
+- The “12 of 15” statement is therefore a real source-level discrepancy; it does not reconcile with the two lists as published/transcribed. Its cause remains open.
+- Correction: Memo 008 stated nine exact matches. Recount shows eight exact matches, plus likely Kurgan 100. Memo 009 records and corrects this arithmetic.
+- Yatsenko's 2019 article explicitly declines to support Fialko's inference that the cemetery proportion of female weapon burials reveals the actual proportion of women participating in conflicts or proves general military obligation. Yatsenko discusses family status, ritual, personal merit, circumstances of death, and possible placement of weapons by buriers as alternative interpretive factors.
+- Yatsenko notes possible battle injuries at Mamai-Gora, but says the anthropologist had not yet published their descriptions. Treat injury claim as reported but not independently verified.
+
+Durable new memo:
+- THE_AMAZONS_L1_AUDIT_MEMO_009_v1.0.md
+- Commit: c2f169dff85ce685723ca290a9e2917c6ca59c68
+- Fetch-back verified blob SHA: 74e13a22eaf07447a0a0dc6afb4bacbfdcd6c0b8.
+
+Next actions:
+1. Visually retrieve Yatsenko 2017 Fig.7 and compare map markers with all identifiers.
+2. Inspect Yatsenko's six additional cases against primary excavation descriptions.
+3. Reassess Fialko Kurgans 40/2, 71/1, 6/3 and Kurgan 100/1 against original field and anthropological records.
+4. Preserve “12 of 15” as unresolved until a source-level explanation is found.
+5. Do not equate weapon-bearing female burial with demonstrated combatant status.
