@@ -1,7 +1,7 @@
-# THE AMAZONS — SESSION CHECKPOINT v1.3
+# THE AMAZONS — SESSION CHECKPOINT v1.4
 
 **Investigation ID:** IFD-FOR-AMZ-001  
-**Checkpoint:** 2027-01-01 / v1.3  
+**Checkpoint:** 2027-01-01 / v1.4  
 **Conversation:** The Amazons  
 **Authorization:** User explicitly authorized a comprehensive forensic audit of the full book.
 
@@ -97,3 +97,30 @@ Durable memo:
 3. Retrieve and audit Fialko 2022 in full, including catalogue inclusion criteria, denominator, and overlap with earlier datasets.
 4. Examine primary excavation reports for selected cases of substantial female weapon assemblages and trauma.
 5. Continue L1 harvesting beyond the current Prologue/Chapter 4 sample.
+
+ 
+## Update v1.4 — Mamaj Gora primary article audit
+
+Primary article inspected in full:
+- Elena E. Fialko, “Amazons' Tombs from Mamay-Gora Cemetery,” *Stratum plus* 2010, no. 3, pp. 187–196.
+- Article PDF: https://ibn.idsi.md/sites/default/files/imag_file/Amazons%20Tombs%20from%20Mamay_Gora%20Cemetery.pdf
+- The analyzed series comprises twelve female weapon-bearing graves; Fialko says only complexes with reliably determined sex are included, citing Litvinova's anthropological reports (1999, 2001, 2004).
+- Cemetery counts stated: 110 male and 135 female burials; total excavated Scythian tombs: 317.
+- The twelve female warrior graves are identified by kurgan numbers 71, 40, 10, 139, 138, 54, 5, 6, 45, 16, 85, and 100.
+- Fialko reports quiver sets in 11 of 12 graves (5–52 arrowheads), spears in 3, sling stones in one, armour fragments in Kurgan 5. Three of the twelve complexes had been robbed.
+- 12/135 = 8.89%, supporting “one in eleven women” only as a ratio within the excavated cemetery female-burial sample.
+- Fialko's “one in ten warriors was female” inference appears to treat all 110 male burials as male warriors. The article does not demonstrate that all 110 male burials were armed/warrior burials. The 317 Scythian tombs exceed the 110+135 sexed burials by 72; the article does not explain this remainder in the abstract or conclusion.
+- “Light armed cavalry” and military service are Fialko's interpretations; the grave goods alone do not prove horseback combat, actual campaigns, or formal military organization.
+
+Durable memo:
+- THE_AMAZONS_L1_AUDIT_MEMO_005_v1.0.md
+- Commit: fa29d9fdcb69f7753d524c17258e16e3b2823828
+- Fetched back and verified; blob SHA: 5231743d9cccd9d238895228352a958901782c9b
+
+## Next executable actions (updated)
+
+1. Retrieve and inspect Andrukh/Toschev Mamai-Gora cemetery monographs (1999, 2001, 2004) and Litvinova anthropological chapters (1999, 2001, 2004) if accessible.
+2. Reconstruct the 110 male graves, 135 female graves, and remaining 72 of the 317 Scythian tombs; determine how sexed/aged/unsexed categories were counted.
+3. Test Fialko's operational definition of female warrior and whether all twelve graves have comparable weapon assemblages.
+4. Continue tracing Melyukova's unidentified fourth-century BC sample separately; Mamaj Gora must not be substituted as its source.
+5. Retrieve and audit Fialko 2022's 303-burial catalogue and continue L1 claim harvesting.
