@@ -306,3 +306,26 @@ Next actions:
 3. Inspect Book I plates for spatial attribution in K.13/2, K.20/4 and K.36/3.
 4. Seek primary descriptions for K.118/2, K.121/1, K.71/1 and K.100/1.
 5. Maintain independent variables: sex certainty, grave integrity, number of individuals, weapon-to-individual association, and interpretation.
+
+
+## Update v1.9 — Book II/III bibliographic audit and scan retrieval status
+
+Verified:
+- Book II (Andrukh 2001) is catalogued as covering 98 kurgans investigated 1990–1992, 94 Scythian; anthropological and palaeo-osteological analyses included.
+- Litvinova's Book II anthropological appendix is cited as pp.246–271 in multiple references, but a later physical-anthropology bibliography cites pp.246–272. Pagination discrepancy remains open until physical volume inspection.
+- Book III (Andrukh and Toschev 2004) general bibliographic description says excavations 1993–2002, 25 kurgans and 91 burials spanning multiple periods.
+- Litvinova's Book III appendix is separately titled “Palaeoanthropological Material from Mamai-Gora Cemetery (Research 1992–1999),” pp.144–181. This may be a subset of the volume's general archaeological scope; do not conflate them.
+- Public scan directory search result lists Book II PDF (22.8 MB), Book III PDF (15.7 MB), and Book IV PDF (31.5 MB), plus DjVu scans. Listing/filenames verified, but direct PDF retrieval failed due malformed Cyrillic URL/open limitations and runtime DNS failure. The PDFs have NOT been downloaded or read.
+- Kurgan 71/1 remains unverified in primary Book II. Earlier adversarial criticism reports Litvinova's determination as qualified (“woman?”); primary appendix must be inspected before adjudication.
+
+New durable memo:
+- THE_AMAZONS_L1_AUDIT_MEMO_012_v1.0.md
+- Commit: c14ac24341fa787ffac4029f429ef3ffb056af87
+- Fetch-back verified blob SHA: 7ddb7b45e1bb2fa04850752bfa45949c511df550.
+
+Next actions:
+1. Retrieve Book II PDF or DjVu through a functioning route; inspect Litvinova's appendix and locate K.71/1.
+2. Inspect K.71/1 excavation description and plates, not only the anthropological table.
+3. Retrieve Book III and reconcile general 1993–2002 coverage with 1992–1999 anthropological subset.
+4. Check K.118/2 and K.121/1 against primary descriptions and anthropology only if they fall within the appendix's actual scope.
+5. Preserve page-range variants and excavation-year boundaries in the source register until resolved.
