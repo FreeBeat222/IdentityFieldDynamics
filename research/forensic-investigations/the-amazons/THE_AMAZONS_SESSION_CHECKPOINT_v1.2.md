@@ -124,3 +124,27 @@ Durable memo:
 3. Test Fialko's operational definition of female warrior and whether all twelve graves have comparable weapon assemblages.
 4. Continue tracing Melyukova's unidentified fourth-century BC sample separately; Mamaj Gora must not be substituted as its source.
 5. Retrieve and audit Fialko 2022's 303-burial catalogue and continue L1 claim harvesting.
+
+
+## Update v1.5 — Book I anthropological appendix retrieved
+
+Primary source newly retrieved:
+- S. I. Andrukh and G. N. Toschev, *Mogilnik Mamai-Gora*, Book I (1999), including Litvinova's Appendix I, “Anthropological Material from Mamai-Gora Cemetery,” pp. 188–209.
+- Full text: https://www.academia.edu/39248658/Андрух_С_И_Тощев_Г_Н_Могильник_Мамай_Гора_Книга_1
+- Litvinova reports 109 skeletons from the 1988–1989 excavation: 36 male, 39 female, 28 children, 6 sex-undetermined. Preservation was poor; 24 skulls partially measured and long bones measured on 42 skeletons. She cautions that palaeodemographic analysis was premature.
+- This series is not the complete 317-tomb cemetery sample and cannot explain the 72 remainder in Fialko's 317 vs 110+135 figures.
+- Book I Russian description/catalogue: 40 investigated objects, 125 complexes, 111 Scythian; English abstract in the same digitalized volume says 42 sites, 146 complexes, 122 Scythian. Treat as a source-internal bibliographic discrepancy; Russian figures independently match the National Library catalogue.
+- Book II (2001) and Book III (2004) are bibliographically confirmed; Litvinova appendices are pp.246–271 and pp.144–181 respectively. Full text not yet retrieved in this session.
+- Book V (2023 manuscript) retrieved from ZNU; it covers 2009–2020, states Books I–IV cover 1988–2008, and names anthropological specialists for the later period. It does not substitute for Books I–III.
+
+Durable memo:
+- THE_AMAZONS_L1_AUDIT_MEMO_006_v1.0.md
+- Created and fetched back for verification after commit.
+
+## Next executable actions (updated)
+
+1. Retrieve Book II and Book III, particularly Litvinova's appendices (pp.246–271 and pp.144–181).
+2. Extract the anthropological tables and reconcile grave/kurgan identifiers with Fialko's twelve female warrior graves.
+3. Reconstruct the 110 male, 135 female, and 72 remaining Scythian tombs from the full excavation series; do not assume the 72 are children or unsexed.
+4. Inspect Book V's cemetery-wide summary table as a later cross-check, not as a replacement for the earlier data.
+5. Keep the Melyukova 37% sample separate from Mamaj Gora.
