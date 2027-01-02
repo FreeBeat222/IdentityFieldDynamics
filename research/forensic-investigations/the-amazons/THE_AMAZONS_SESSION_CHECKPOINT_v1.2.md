@@ -1,0 +1,67 @@
+# THE AMAZONS — SESSION CHECKPOINT v1.2
+
+**Investigation ID:** IFD-FOR-AMZ-001  
+**Checkpoint:** 2027-01-01 / v1.2  
+**Conversation:** The Amazons  
+**Authorization:** User explicitly authorized a comprehensive forensic audit of the full book.
+
+## Objective and methodology
+
+Conduct a comprehensive, source-grounded forensic audit of Adrienne Mayor's *The Amazons: Lives and Legends of Warrior Women Across the Ancient World* (2014).
+
+A new subject-specific L1–L7 framework was designed, committed, fetched, and verified:
+- THE_AMAZONS_L1-L7_FORENSIC_FRAMEWORK_v1.0.md
+- It is a methodology created for this fresh investigation, not a pre-existing universal IFD standard.
+- L1 Textual; L2 Source/Provenance; L3 Historical/Archaeological; L4 Comparative/Interdisciplinary; L5 Inferential; L6 Adversarial; L7 Synthesis/Judgment.
+- Evidence classes S1, S2, S3, R, I, D, U remain distinct from investigative levels.
+
+## Verified work completed
+
+- The 544-page user-uploaded PDF was retrieved and inspected. Printed page 1 is PDF page 18.
+- The Prologue was inspected through printed page 12; Chapter 4 was inspected across printed pp. 63–82 (PDF pp. 80–99).
+- IFD CODEX Master v4.0 and IFD Master Work Map v1.1 were retrieved as governance anchors.
+- Initial investigation master records, claim ledger, and L1 audit memo 001 were created and read-back verified.
+- External sources inspected: Boliaki's 2015 BMCR review and Mayor's response; Fialko 2022 on Scythian female warrior weaponry; Sánchez Sanz 2023 on female burials in the northern Pontus.
+- Melyukova 1990, “The Scythians and Sarmatians,” The Cambridge History of Early Inner Asia, printed p. 106, was retrieved and inspected in full context.
+- Murphy 2003, Iron Age Archaeology and Trauma from Aymyrlyg, South Siberia, was inspected in searchable full text, including pp. 11 and 97.
+
+## Current L1–L3 finding: Prologue p. 11 frequency claim
+
+Mayor writes that about one out of three or four nomad women of the steppes was an active warrior buried with weapons.
+
+The traceable 37% source is Melyukova 1990, p. 106. Melyukova's actual denominator is the total number of female graves in a number of particular fourth-century BC burial grounds. Her sentence does not identify the cemeteries or supply site-specific counts. It is a maximum (“as much as 37%”), not a pooled or representative steppe-wide prevalence.
+
+Murphy 2003, p. 11, repeats Melyukova but uses the shorter wording “37% of the burials”; Murphy p. 97 says “37% of the dead.” Those formulations omit Melyukova's explicit female-grave denominator and do not supply the missing underlying sample.
+
+Melyukova's interpretation is also narrower than the Prologue's: she proposes that women needed weapons and knew how to use them while men were away fighting, because women organized herds and the nomadic home. This does not demonstrate that every weapon-bearing woman buried in these contexts was an active campaign combatant.
+
+Therefore:
+- Fourth-century BC Scythian female graves with weapons: SUPPORTED.
+- Up to 37% of female graves in some burial grounds: SUPPORTED AS A REPORTED SCHOLARLY STATISTIC; underlying sample details not yet independently reconstructed.
+- 25–33% of all living nomad women across the steppes were active warriors: NOT ESTABLISHED.
+- All weapon-bearing female burials represent active combatants: NOT ESTABLISHED by the percentage.
+
+Detailed record:
+THE_AMAZONS_L1_AUDIT_MEMO_003_v1.0.md
+
+## Relevant durable GitHub records
+
+- L1–L7 framework v1.0: commit 56460b235941919458083e78969826c0f2f68bb8.
+- L1 audit memo 003 v1.0: commit e002ac777836a30cbd7914b83135b82bd06576e3; file blob SHA verified by readback: 8d349d15c2b1fb7bbc6d0d1409207e516e7fd973.
+- Earlier memo 002 v1.0 recorded initial source-chain/denominator findings.
+
+## Next executable actions
+
+1. Search Melyukova's underlying Soviet archaeological literature (particularly publications available by approximately the 1980s) for the specific fourth-century BC cemetery samples behind the 37% maximum. Do not assign a site without a documented link.
+2. Determine whether the 37% figure is independently reproducible; if site identities and counts cannot be recovered, record it as a secondary-source statistic with unrecoverable sample provenance.
+3. Keep Murphy's Aymyrlyg cemetery data separate from the Melyukova fourth-century BC Scythian samples; Murphy's repetition is not independent confirmation of the same dataset.
+4. Continue separate audits of Fialko's Mamaj Gora dataset (12/135 female burials in Mayor's note) and the Sargat 20% statistic.
+5. Examine weapon-bearing female burial interpretation, including status, funerary symbolism, and combat/victim alternatives.
+6. Continue full-book claim harvesting and source-chain audit.
+
+## Guardrails
+
+- Do not invent definitions for L1–L7; use the newly committed framework.
+- Do not generalize cemetery percentages to living populations without a defensible sampling model.
+- Keep the source statement, author's restatement, archaeological observation, interpretation, and investigator judgment distinct.
+- Findings remain noncanonical with respect to IFD unless separately adopted through IFD governance.
