@@ -148,3 +148,25 @@ Durable memo:
 3. Reconstruct the 110 male, 135 female, and 72 remaining Scythian tombs from the full excavation series; do not assume the 72 are children or unsexed.
 4. Inspect Book V's cemetery-wide summary table as a later cross-check, not as a replacement for the earlier data.
 5. Keep the Melyukova 37% sample separate from Mamaj Gora.
+
+
+## Update v1.6 — Books II–III full scans located; Book V retrospective table identified
+
+- Public-library directory search result lists full scanned PDFs for Book II (2001, 22.8 MB) and Book III (2004, 15.7 MB), as well as Books I and IV. The direct file URLs could not yet be resolved because the directory's Cyrillic path is malformed in the search-index URL. Availability at directory-listing level is verified; contents of II and III remain uninspected.
+- National Library of Ukraine catalogue confirms Book II: 282 pp., ISBN 966-599-053-5; 98 kurgans investigated in 1990–1992, 94 Scythian; anthropological and palaeo-osteological analyses included.
+- Book III: 202 pp.; Litvinova appendix pp.144–181, “Palaeoanthropological Material from Mamai-Gora Cemetery (Research 1992–1999).”
+- Book V (2023 manuscript) contents identifies Table 3 at printed p.242: cemetery-wide summary table of burial complexes and sacrificial-memorial pits for 1988–2020. This is a high-value cross-check, but its units may not equal Fialko's 317 Scythian tombs.
+- Book V introduction says Books I–IV cover 1988–2008; Book V publishes 236 mixed-period complexes from 2009–2020 and summarizes the full 1988–2020 research. Anthropological specialists for the later period are identified as Artemyev, Litvinova, and Nechaeva.
+- Preserve distinctions among kurgans, complexes, individual burials, skeletal individuals, sexed individuals, and period-specific burials. The 72 difference remains unresolved.
+
+Durable memo:
+- THE_AMAZONS_L1_AUDIT_MEMO_007_v1.0.md
+- Commit 788a5aad0d7e72a1b31f7098d3ca1aa94d33dace; fetch-back verification follows.
+
+## Next executable actions (updated)
+
+1. Resolve and retrieve Book II and III PDFs; inspect Litvinova's appendices.
+2. Extract Book V Table 3 (printed p.242) and preceding conclusion.
+3. Crosswalk units and time periods before comparing totals to Fialko's 317/110/135.
+4. Match Fialko's twelve warrior grave IDs against anthropological records.
+5. Keep the 72 remainder OPEN until the primary record resolves it.
