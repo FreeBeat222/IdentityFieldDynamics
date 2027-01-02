@@ -329,3 +329,32 @@ Next actions:
 3. Retrieve Book III and reconcile general 1993–2002 coverage with 1992–1999 anthropological subset.
 4. Check K.118/2 and K.121/1 against primary descriptions and anthropology only if they fall within the appendix's actual scope.
 5. Preserve page-range variants and excavation-year boundaries in the source register until resolved.
+
+
+## Update v2.0 — Kurgan 71 attribution warning found in 2023 monograph
+
+New source retrieved:
+- Leskov A.M., Polin S.V., Daragan M.N., Belan Yu.A., *Scythian Kurgans of the Left Bank of Kherson Region*, vol. 1 (2023), Academia full searchable text: https://www.academia.edu/144919062/Leskov_A_M_Polin_S_V_Daragan_M_N_Belan_Yu_A_Scythian_kurgans_of_the_left_bank_of_Kherson_region_%D0%A2om_1_Kurgan_mounds_L%C3%BCbimovka_I_II_Vil_na_Ukraina_I_IV_Excavations_by_A_M_Leskov_in_the_years_1968_1972_
+
+New finding:
+- In a catalogue/table of graves with small arrowhead counts, the searchable text lists Mamai-Gora Kurgan 71, burials 1 and 2, and explicitly states: “Литвинова перепутала определения П. 1 и П. 2” (“Litvinova confused the determinations of burial 1 and burial 2”).
+- Fialko 2010 describes K.71/1 as a woman aged 25–35 in a partially robbed main pit burial; in situ remains included lower-leg bones, humerus and part of left ribs. Inventory includes cowrie shell, beads, knife fragments, awl fragments and a 6 cm middle fragment of a spear blade. Her detailed inventory does not enumerate an arrowhead set.
+- The 2023 table's searchable text extraction scrambles columns. It is not yet possible to confidently assign the female vs child (3–5 years) labels to P.1/P.2, or to assign the small arrowhead count(s) to each burial. The table image needs visual inspection.
+- This note verifies a published correction warning, not the corrected sex determination. It does not yet prove that Fialko's K.71/1 female attribution is wrong.
+- The 2023 text also creates an apparent mismatch between small arrowhead finds and Fialko's K.71/1 detailed inventory; possible causes remain open (different burial, numbering correction, table extraction error, or source inventory difference).
+
+Book II remains not retrieved:
+- Public directory listing of Book II PDF (22.8 MB) and DjVu (21.7 MB) is verified; direct download/open failed due URL/host-resolution limitations.
+- Litvinova's Book II appendix (pp.246–271 or 246–272) has NOT been read.
+
+New durable memo:
+- THE_AMAZONS_L1_AUDIT_MEMO_013_v1.0.md
+- Commit: 1950dfd786c18b399222d3783e951539805560c4
+- Fetch-back verified blob SHA: 2c51ca399915a9bd04aa41349c9437b4e5d8f45d.
+
+Next actions:
+1. Visually inspect the 2023 table around printed pp.302–303 and align K.71 P.1/P.2 entries, ages, sexes, arrow counts and citations.
+2. Retrieve Book II or a readable copy of Litvinova's appendix; inspect original anthropological data for both burials.
+3. Retrieve primary excavation description and plan for K.71/1 and K.71/2.
+4. Reconcile Fialko's 2010 description against excavation inventory and the 2023 catalogue.
+5. Keep K.71/1 provisional; do not count as confirmed female-warrior burial until resolved.
