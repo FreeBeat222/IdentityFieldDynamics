@@ -474,3 +474,13 @@ User-reported live symptom after publishing the initial taxonomy page: clicking 
 - When provenance is missing or ambiguous, omit the claim rather than reconstructing it. Ask for clarification only when the missing fact is necessary to proceed.
 - Apply user corrections as constraints on subsequent summaries and recovery reports. Do not reintroduce rejected material through paraphrase or memory-based reconstruction.
 - Before presenting a recovered project direction or next action, verify that it is supported by a current canonical source or explicitly label it as prior-context information that remains unverified.
+
+
+## 2027-01-01 — Current session checkpoint: fresh L1 forensic investigation
+
+- **Objective:** Begin a fresh L1 forensic investigation of an author's flagship book. Rick explicitly states this is fresh new work, not a recovery or continuation of an earlier investigation.
+- **Result:** Research direction identified; no primary text has yet been examined and no L1 findings have been produced.
+- **Evidence:** Rick's explicit statements in the 2027-01-01 conversation. Author name and exact book title are not present in the accessible session record and are intentionally left unspecified.
+- **Open items:** Confirm author and exact flagship-book title; establish source edition and L1 evidence protocol.
+- **Exact next action:** Obtain or confirm the author and title, then begin the investigation from the primary text. Do not substitute unrelated IFD workstreams or reconstructed prior research.
+- **Continuity note:** Rick identified conversational drift in the preceding recovery response. Keep the next session centered on this fresh investigation.
