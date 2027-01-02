@@ -478,3 +478,27 @@ Source refs: turn158126view0 (article's demographic statement, lines 1840–1855
 2. Retrieve Book II (2001) and Litvinova Appendix I, pp.246–271; reconcile Kurgan 71 P.1/P.2 and the spear fragment.
 3. Establish whether Fialko's 317 refers to graves, complexes, or another archaeological unit and crosswalk that to the 341 individuals.
 4. Keep the 110/135 demographic counts distinct from counts of male/female weapon graves or combatants.
+
+
+## Update v2.5 — Lytvynova explicitly reports 341 opened burials
+
+Further inspection of Lytvynova 2020, pp.47–49, materially sharpens Memo 016:
+- The article does not only report a 341-individual paleoanthropological collection. It explicitly states that the number of opened burials is 341, and then describes the 341-person sex/age series.
+- It describes the anthropological material as relatively evenly distributed across the cemetery and likely a random sample of the total buried population.
+- It cites Andrukh & Toshchev 1999 and Andrukh 2000 for cemetery context, and cites Lytvynova 2004, p.49, for the 1.23 female/male ratio.
+- Therefore, Fialko's 317 Scythian tombs and Lytvynova's 341 opened burials are now a genuine source-level count discrepancy. It is no longer adequate to dismiss it merely as “tombs versus individuals.”
+- Possible causes include later excavation additions, differing chronology or Scythian-period inclusion rules, revisions, or other counting conventions. None has yet been demonstrated.
+- Lytvynova's 341 composition is 92 children, 4 adolescents of undetermined sex, 110 men, and 135 women. Fialko's arithmetic remainder 317 − 110 − 135 = 72 is not the unsexed population; Lytvynova reports 96 children/adolescents.
+- The article does not establish which excavation years/books account for all 341 opened burials; this must be reconstructed from Books I–IV and Lytvynova 2004.
+- Fialko's “one in ten warriors was female” remains unsupported: 110 is a demographic count of men, not a demonstrated count of male warrior burials.
+
+Memo 016 updated and fetch-back verification:
+- Commit: a2a5f4d3c65b57ac37fa5c474fb807150d0d6aaf
+- Blob SHA: 75a6e90d3cdaddaa18c7ae8418441dede7284580
+
+Source refs: turn903757view0 lines 1655–1660 (341 opened burials and composition), 1708 (341 mortality table and 110/135 adult series), and turn158126view0 lines 1840–1855.
+
+### Next actions
+1. Reconstruct the 341-burial inventory's excavation chronology and source volumes, especially Lytvynova 2004 and Books I–IV.
+2. Compare Fialko's 317 tomb count to Lytvynova's 341 opened burials and identify the 24-count difference without assuming its cause.
+3. Retrieve Book II and inspect Litvinova's original K.71/P.1/P.2 determinations and spear-fragment inventory.
