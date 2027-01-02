@@ -239,3 +239,32 @@ Next actions:
 3. Reassess Fialko Kurgans 40/2, 71/1, 6/3 and Kurgan 100/1 against original field and anthropological records.
 4. Preserve “12 of 15” as unresolved until a source-level explanation is found.
 5. Do not equate weapon-bearing female burial with demonstrated combatant status.
+
+
+## Update v1.7 — Yatsenko Figure 7 legend and grave-type arithmetic discrepancy
+
+New sources retrieved and reviewed:
+- Yatsenko 2017, “Planigraphy of Scythian Mamai-Gora Necropolis,” Academia record/abstract and Figure 7 legend: https://www.academia.edu/35546028/Planigraphy_of_Scythian_Mamai_Gora_Necropolis_%D0%9F%D0%BB%D0%B0%D0%BD%D0%B8%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F_%D1%81%D0%BA%D0%B8%D1%84%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D0%BE%D0%B3%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%B0_%D0%9C%D0%B0%D0%BC%D0%B0%D1%8F_%D0%93%D0%BE%D1%80%D0%B0_Zaporozhie_2017_
+- Yatsenko 2018, *Shodoznavstvo* 82, pp.47–84, full searchable text: https://www.academia.edu/110436049/Women_warriors_of_the_Early_Nomads_from_the_Big_and_Small_Necropolises_on_Planigraphy_Analysis_and_the_Status_Clarification_
+- Yatsenko 2018 conference proceedings: https://ru.djvu.online/file/pcXww9z3KpisD
+- Yatsenko 2019, *Global Journal of Archaeology & Anthropology* 8(4): https://juniperpublishers.com/gjaa/GJAA.MS.ID.555742.php
+
+Verified:
+- The 2017 Figure 7 legend marks alcove graves, catacombs, pits, graves with more than 40 arrowheads, and graves with spears. Its abstract says the three grave types differ in cemetery location and weapon quality, and alcove-grave women were comparatively under-equipped.
+- The actual 2017 Figure 7 image was NOT retrieved or visually inspected. Do not describe the map's plotted positions or labels as directly observed.
+- The 2018 journal article repeats the fifteen-case list and footnotes it to Yatsenko 2017, pp.262–263, Fig.7.
+- The 2018 article says there are eight alcove graves, five catacombs, and one pit (14 total), although its own parenthetical type assignment maps positions 1, 4–6, 10–11 to catacombs (six), positions 2–3, 8–9, 12–15 to alcove graves (eight), and position 7 to a pit (one). The conference proceedings reproduce the six-position catacomb assignment.
+- This is an internal source-level arithmetic inconsistency. The enumerated type assignment yields 8 + 6 + 1 = 15; the prose count yields 8 + 5 + 1 = 14. Preserve both statements; cause unestablished.
+- The Fialko/Yatsenko identifier crosswalk remains eight exact matches plus probable Kurgan 100; “Fialko – 12 of 15” remains unresolved.
+- A 2019 ResearchGate record for Yatsenko's separate Mamai-Gora figure provides textual context but the image asset was inaccessible. It does not substitute for direct inspection of 2017 Figure 7.
+
+New durable memo:
+- THE_AMAZONS_L1_AUDIT_MEMO_010_v1.0.md
+- Commit: 01449d2fe5239fbcd3ca6ebf7a5572032c0e2293
+- Fetch-back verified blob SHA: 9021bca424079b7c16a61d306412222a48858918.
+
+Next actions:
+1. Obtain the actual 2017 Figure 7 image or complete PDF and visually transcribe plotted grave markers and labels.
+2. Inspect primary Mamai-Gora Books II and III and anthropological appendices for the six Yatsenko-only identifiers and three Fialko-only identifiers.
+3. Confirm whether Yatsenko's Kurgan 100 is specifically burial 100/1.
+4. Keep Fialko's twelve, Yatsenko's fifteen, and Sinika et al.'s nine as author-specific classifications until case-by-case primary evidence resolves them.
