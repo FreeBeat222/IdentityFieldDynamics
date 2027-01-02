@@ -72,3 +72,46 @@ No explanation is established.
 
 ---
 **Method note:** A later author's correction note is evidence that a source-level identification problem was recognized, not proof of the corrected identification. The original anthropological and excavation records remain necessary.
+
+
+## Addendum — table-level resolution of Kurgan 71 P.1/P.2
+
+The full searchable text of the 2023 monograph was opened and the relevant table was inspected directly (web extraction lines 2787–2788; printed table page 302).
+
+The table is headed “Find of 1–5 arrowheads in undisturbed burials…” (printed pp.301–303; section 3.2.9, Table 10). Its Kurgan 71 entry, read with the table's column headings and row continuation, records:
+- Mamai-Gora, Kurgan 71, burial 1: child (Д), age 3–5 years; one arrowhead near the fingers of the right hand.
+- The table's accompanying note states that Litvinova confused the determinations of burial 1 and burial 2.
+- The female designation (Ж) is associated with burial 2, not burial 1.
+
+This is materially stronger than the earlier ambiguous text extraction: the table itself associates P.1 with a child aged 3–5 and P.2 with a female determination. Accordingly, Fialko's classification of K.71/1 as an adult female (25–35 years) appears to reflect the reversed attribution identified by the 2023 authors.
+
+**Adjudication revised:**
+- K.71/1 as an adult woman: CONTRADICTED by the 2023 table's explicit child age/sex entry; original Book II and excavation record still required for final source-critical closure.
+- K.71/2 as female: REPORTED by the 2023 correction/table; primary anthropological record still not inspected.
+- K.71/1 as a female warrior: REMOVE FROM SECURE/PROVISIONAL FEMALE-WARRIOR CASE COUNT pending reconciliation; it is apparently a child burial with one arrowhead, not an adult female warrior burial.
+- The spear fragment in Fialko's K.71/1 description remains an inventory discrepancy to reconcile against the original excavation publication. Do not silently transfer it to P.2.
+
+### Wider methodological finding in the same monograph
+
+The authors' discussion on printed pp.310–313 (web extraction lines 2853–2895) makes several claims relevant to the ongoing adversarial audit:
+1. Their Table 10 compiles undisturbed female and child burials with 1–5 arrowheads. They argue these small arrow counts are often ritual attributes, not functional weapons; they cite 62 burials and distinguish 24 female, 22 child, and 6 paired cases, with additional cases lacking secure sex-age identification.
+2. They report that arrowheads could be placed near hands, feet, bodies, in different parts of chambers, or in entrance pits. They interpret many such small deposits as ritual practice associated with transition to the afterlife.
+3. They argue that these cases should not automatically be classified as warrior burials, especially where a single arrowhead or a small number of arrowheads is the only martial object.
+4. They explicitly reject deriving claims such as “every second/third/fourth woman was a warrior” from cemetery samples because the ratios vary by cemetery and period.
+5. For the 3rd quarter of the 5th to early 4th century BC horizon they report 4 female burials among 20 weapon-containing burials at Mamai-Gora, and 5 among 25 at Lyubimovka. These are female shares of a selected weapon-burial denominator, not percentages of all women and not a direct estimate of living female combat participation.
+6. They report sharp regional/time variation, including no female weapon burials in some cemeteries or horizons.
+7. They explicitly criticize Fialko's classification of several child burials and small-arrowhead deposits as “Amazon” warrior burials.
+
+These are the authors' interpretations and dataset selections, not a substitute for our own case-by-case adjudication. Their narrow chronological horizon and inclusion criteria must be preserved; do not merge these counts with Fialko's twelve or Yatsenko's fifteen.
+
+Primary source:
+Leskov, A.M., Polin, S.V., Daragan, M.N., Belan, Yu.A. 2023. *Scythian Kurgans of the Left Bank of Kherson Region*, vol. 1. Printed pp.301–313, especially Table 10 and section 3.2.21–3.2.23.
+Accessible full searchable text: https://www.academia.edu/144919062/Leskov_A_M_Polin_S_V_Daragan_M_N_Belan_Yu_A_Scythian_kurgans_of_the_left_bank_of_Kherson_region_%D0%A2om_1_Kurgan_mounds_L%C3%BCbimovka_I_II_Vil_na_Ukraina_I_IV_Excavations_by_A_M_Leskov_in_the_years_1968_1972_
+
+Web evidence inspected:
+- Table 10, including K.71 P.1/P.2 correction: web extraction lines 2778–2789.
+- Methodological/statistical critique and regional counts: web extraction lines 2853–2895.
+
+Remaining primary-source check:
+- Andrukh 2001, Book II, Litvinova appendix pp.246–271/272 has still not been retrieved.
+- Original excavation report/plan for K.71 P.1 and P.2 still not inspected.
