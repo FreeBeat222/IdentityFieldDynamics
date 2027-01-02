@@ -1,7 +1,7 @@
-# THE AMAZONS — SESSION CHECKPOINT v1.4
+# THE AMAZONS — SESSION CHECKPOINT v1.5
 
 **Investigation ID:** IFD-FOR-AMZ-001  
-**Checkpoint:** 2027-01-01 / v1.4  
+**Checkpoint:** 2027-01-01 / v1.5  
 **Conversation:** The Amazons  
 **Authorization:** User explicitly authorized a comprehensive forensic audit of the full book.
 
@@ -170,3 +170,38 @@ Durable memo:
 3. Crosswalk units and time periods before comparing totals to Fialko's 317/110/135.
 4. Match Fialko's twelve warrior grave IDs against anthropological records.
 5. Keep the 72 remainder OPEN until the primary record resolves it.
+
+
+## Update v1.5 — Mamai-Gora competing case lists (The Amazons 2)
+
+Newly retrieved and inspected in the current conversation:
+- Fialko 2010 full searchable article PDF, including the twelve figure identifiers and individual case descriptions. Kurgan 40 is explicitly burial 2.
+- Yatsenko 2018 proceedings paper, “Women-Warriors of the Early Steppe Nomads: The Social Status, Equipment and Costume,” including his fifteen Mamai-Gora identifiers and contextual analysis.
+- Sinika et al. 2020 full searchable article PDF, including their explicit exclusion of Kurgans 5/3, 6/3, and 71/1 and their resulting nine-case count.
+
+Critical new finding:
+- Fialko's twelve and Yatsenko's fifteen are not safely treated as nested lists. Yatsenko lists Kurgans 5/3, 10/6, 13/2, 15/2, 16/1, 20/4, 36/3, 45/1, 54/3, 85/6, 100, 118/2, 121/1, 138/1, and 139/6.
+- Fialko's twelve include Kurgans 71/1, 40/2, 10/6, 139/6, 138/1, 54/3, 5/3, 6/3, 45/1, 16/1, 85/6, and 100/1.
+- Sinika et al. explicitly exclude Fialko's Kurgans 5/3, 6/3, and 71/1; their nine is the remainder of Fialko's twelve by their stated method.
+- Thus Yatsenko includes Kurgan 5/3, which Sinika et al. dispute, and omits Kurgan 40/2, which remains in Sinika et al.'s nine by their stated exclusion arithmetic.
+- Yatsenko's proceedings text also says Fialko considered 12 of 15; this statement does not transparently reconcile with the visible identifiers. Keep this as an explicit open source discrepancy.
+- Yatsenko describes a patterned distribution of grave forms, ages, weapon counts, and spatial clusters; these are his interpretations and must be tested against the excavation monographs.
+- Fialko's original text confirms Kurgan 5/3 was robbed and that the female skull and other skeletal elements were spatially separated from the arrows and other grave goods. Sinika et al.'s alternative that arrows could have belonged to a removed male individual is possible but not demonstrated.
+
+Durable new memo:
+- THE_AMAZONS_L1_AUDIT_MEMO_008_v1.0.md
+- Commit: 02b2ea5acc80997f8373df31423c4fed70bb64bd
+- Fetch-back verified blob SHA: 0ac6f23ac391b23ebaef3f2ff55d838086732131.
+
+Archive continuity correction:
+- On opening The Amazons (2), the actual GitHub checkpoint file at this path was fetched from main. It was headed v1.4 and had blob SHA a92bc733dc5d04c3e990a758a5cb5429c273c9e5.
+- This contradicts the previous conversation's claim that the same blob was v1.6. The actual fetched content is controlling. Do not repeat the v1.6 claim unless verified by a subsequent GitHub fetch.
+- This update advances the file to v1.5. The legacy filename remains THE_AMAZONS_SESSION_CHECKPOINT_v1.2.md.
+
+## Next executable actions
+
+1. Reconcile Yatsenko's statement that Fialko considered 12 of 15 against the two explicit case lists and Yatsenko's figure.
+2. Inspect Yatsenko's earlier 2017 *Planigraphy of the Scythian Cemetery Mamai-Gora* and excavation references for the provenance of all fifteen identifiers.
+3. Retrieve and inspect primary Books I–III descriptions and Litvinova appendices for Kurgans 5/3, 6/3, 40/2, and 71/1; preserve question marks in sex determinations.
+4. Expand the case register only after identifier reconciliation; maintain separate author-specific classification fields.
+5. Do not treat any published count as a count of proven combatants.
