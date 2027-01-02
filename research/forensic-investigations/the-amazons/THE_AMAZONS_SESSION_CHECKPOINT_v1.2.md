@@ -268,3 +268,41 @@ Next actions:
 2. Inspect primary Mamai-Gora Books II and III and anthropological appendices for the six Yatsenko-only identifiers and three Fialko-only identifiers.
 3. Confirm whether Yatsenko's Kurgan 100 is specifically burial 100/1.
 4. Keep Fialko's twelve, Yatsenko's fifteen, and Sinika et al.'s nine as author-specific classifications until case-by-case primary evidence resolves them.
+
+
+## Update v1.8 — Primary Mamai-Gora Book I retrieved; four Yatsenko additions reassessed
+
+Primary source retrieved in searchable full text:
+- S. I. Andrukh and G. N. Toschev, *Mogilnik Mamai-Gora*, Book I (1999), Academia full text: https://www.academia.edu/39248658/Андрух_С_И_Тощев_Г_Н_Могильник_Мамай_Гора_Книга_1
+- Appendix I: L.V. Litvinova, “Anthropological Material from Mamai-Gora Cemetery,” printed pp.188–209/210.
+- The appendix covers the 1988–1989 series: 109 skeletons (36 male, 39 female, 28 children, 6 sex undetermined); preservation generally poor; Litvinova cautions against premature paleodemographic conclusions.
+
+Primary-source methodological cautions:
+- Many features were not visible at the surface because of agricultural levelling and disturbance.
+- Excavators shifted from mound-centered trenches to broad-area exposure, including scrapers/bulldozers.
+- Authors state that grouping several graves into one “kurgan” was sometimes conditional; Kurgans 15 and 20 are specifically noted as examples.
+- Book I covers 1988–1989 and does not constitute the complete cemetery record.
+
+Yatsenko-only cases in Book I:
+- K.13/2: Litvinova identifies a woman, approx. 35–45. The grave was substantially destroyed by later burial 3; bones and artifacts were displaced/mixed. Nineteen arrowheads occur in the disturbed complex inventory. Female sex is supported; weapon-to-individual association uncertain.
+- K.15/2: Book I describes linked burials 2–3 in a catacomb complex with two entrance shafts and sixteen bronze arrowheads. Litvinova's table identifies K.15/1 as male but does not provide a female sex determination for K.15/2 or the linked 2–3 complex. Female sex is not confirmed by Book I; Yatsenko's inclusion needs explanation or another source.
+- K.20/4: paired burial. Litvinova identifies side 1 as male (approx.25–30) and side 2 as female (approx.22–25). Arrowheads were recorded near both individuals. Female sex supported; weapons association is shared/paired, not exclusively female.
+- K.36/3: paired burial. Litvinova identifies side 1 as female (approx.22–25) and side 2 as male (approx.40–45). Nine arrowheads (six bronze, three iron) were near the first individual's foot; thirty bronze arrowheads were between the second individual's feet. Female sex supported; smaller group spatially associated with female, larger group with male. The whole assemblage cannot be assigned to the woman.
+
+Cross-check of Fialko cases in Book I:
+- K.5/3: woman, approx.30–35.
+- K.6/3: “woman?” (tentative), adult-mature.
+- K.40/2: woman, approx.40–45.
+This supports the earlier caution on K.6/3 and independently confirms sex for K.5/3 and K.40/2, without proving combatant status.
+
+Durable new memo:
+- THE_AMAZONS_L1_AUDIT_MEMO_011_v1.0.md
+- Commit: 7a9b8c548ea32fa8ca14bc68298ce70143e2de00
+- Fetch-back verified blob SHA: 526c200eb8db74030059a451894ed7dcae0eb7b5.
+
+Next actions:
+1. Obtain Book II (2001), especially Litvinova's appendix pp.246–271, for later-numbered cases including K.71/1.
+2. Obtain Book III (2004), especially Litvinova's appendix pp.144–181, for the 1992–1999 series.
+3. Inspect Book I plates for spatial attribution in K.13/2, K.20/4 and K.36/3.
+4. Seek primary descriptions for K.118/2, K.121/1, K.71/1 and K.100/1.
+5. Maintain independent variables: sex certainty, grave integrity, number of individuals, weapon-to-individual association, and interpretation.
