@@ -528,3 +528,17 @@ Next:
 1. Retrieve Lytvynova 2007 *Vestnik antropologii* article and compare with 2004 and 2020 versions.
 2. Reconstruct chronology and units from Books I–IV, anthropological appendices, and excavation reports.
 3. Extract 2018 Table I and build a formal count crosswalk: site complex, Scythian burial, grave pit, individual, recovered skeleton, sex-age determination, publication date.
+
+
+## Update v2.7 — Lytvynova 2007 bibliographic verification
+
+Targeted retrieval confirmed the bibliographic identity of L.V. Lytvynova's 2007 article, “Demographic Structure of the Scythian Population (Based on Materials from the Mamai-Gora Cemetery),” *Vestnik Antropologii* 15(2), pp.292–299. The Institute of Archaeology NAS of Ukraine profile lists the article, and a contents listing confirms pagination (turn544611search0; turn544611search1; turn468420search37). The full article text was NOT retrieved in this pass; do not claim it was inspected.
+
+Memo 017 updated and fetch-back verified:
+- Commit: ccb9b1f14c6f2d0c5cc378423c7402aac6653839
+- Blob SHA: 36d66554af644b866401e7ef277210289d58e964
+
+Next:
+1. Continue seeking the full 2007 article for methods and dataset chronology.
+2. Retrieve Book II and inspect Litvinova's original appendix, especially Kurgan 71 P.1/P.2.
+3. Crosswalk 317/341/371 against Books I–IV, reports, and the 2018 site-wide count.
