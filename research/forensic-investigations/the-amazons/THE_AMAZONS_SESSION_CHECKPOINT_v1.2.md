@@ -358,3 +358,36 @@ Next actions:
 3. Retrieve primary excavation description and plan for K.71/1 and K.71/2.
 4. Reconcile Fialko's 2010 description against excavation inventory and the 2023 catalogue.
 5. Keep K.71/1 provisional; do not count as confirmed female-warrior burial until resolved.
+
+
+## Update v2.1 — Kurgan 71 table-level correction and broader 2023 critique
+
+**Major new evidence retrieved:** full searchable text of Leskov, Polin, Daragan & Belan 2023, *Scythian Kurgans of the Left Bank of Kherson Region*, vol. 1, opened directly through Academia (web source turn352080view0).
+
+### Kurgan 71 correction now substantially resolved
+- Table 10, printed p.302, section 3.2.9, records Mamai-Gora K.71 P.1 as a child aged 3–5 years (Д), with one arrowhead near the fingers of the right hand.
+- The same table states that Litvinova confused the determinations of P.1 and P.2.
+- The female determination (Ж) is associated with P.2, not P.1.
+- Therefore Fialko's classification of K.71/1 as an adult female (25–35 years) appears to be a reversed P.1/P.2 attribution. This is now a strong contradiction, though the original Book II appendix and excavation record are still required for final closure.
+- K.71/1 should be removed from the female-warrior case count pending primary-source reconciliation.
+- Fialko's reported spear fragment for K.71/1 remains unexplained; do not transfer it to P.2 without primary inventory evidence.
+
+### Wider methodological critique in same 2023 volume
+- Printed pp.310–313, especially lines 2853–2895 of searchable extraction, discuss 1–5 arrowhead finds in undisturbed female/child burials.
+- Authors argue many such deposits are ritual rather than functional weaponry, based on small numbers and placement near bodies/hands/feet or in chambers/entrance pits.
+- They identify 62 relevant burials and distinguish 24 female, 22 child, and 6 paired cases, while noting additional cases without secure sex-age identification.
+- They reject using these selected cemetery samples to claim “every second/third/fourth woman was a warrior.”
+- For the 3rd quarter of the 5th to early 4th c. BC horizon, they report 4 female among 20 weapon-containing burials at Mamai-Gora and 5 among 25 at Lyubimovka. These are female shares among selected weapon graves, not rates among all women or estimates of living combat participation.
+- Regional/time variation is substantial; some cemetery/horizon combinations show no female weapon graves.
+- They explicitly criticize Fialko's inclusion of child graves and small-arrowhead ritual deposits as Amazon warrior burials.
+- Preserve this as the 2023 authors' dataset and interpretation; independently adjudicate cases. Do not merge their denominator or horizon with Fialko's 12 or Yatsenko's 15.
+
+### Durable memo updated
+- THE_AMAZONS_L1_AUDIT_MEMO_013_v1.0.md
+- New commit and fetch-back blob SHA are recorded in the current session tool result.
+
+### Next action
+1. Retrieve Andrukh 2001 Book II and Litvinova's appendix (pp.246–271/272).
+2. Inspect K.71 P.1/P.2 anthropological entries and original excavation plan/inventory.
+3. Reconcile the spear fragment and all grave goods against Fialko 2010.
+4. Recalculate Fialko's twelve-case list after K.71/1 correction, preserving unresolved status for K.6/3 and K.5/3 and all other cases.
