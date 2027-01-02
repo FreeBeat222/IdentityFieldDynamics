@@ -537,3 +537,20 @@ This is a source correction only. It has not yet been deployed through GoDaddy o
 ## 2026-12-09 — Recovery provenance control refined
 
 The recovery records now explicitly separate canonical source evidence from memory and prior-chat summaries. Memory is a navigation aid, not authority for project facts, terminology, decisions, or current status. User statements, assistant interpretations, hypotheses, and source-verified facts must remain distinguishable. Ambiguous claims are omitted rather than reconstructed; user corrections constrain subsequent summaries. This is a process-control update, not a change to IFD theory or project scope.
+
+
+## 2027-01-01 — Session checkpoint: fresh L1 forensic investigation
+
+**Trigger:** Rick requested LUNA CHECKPOINT after the recovery procedure was only partially verified.
+
+**Current objective:** Begin a fresh L1 forensic investigation of the flagship book by an author whose work Rick has read extensively. Rick explicitly corrected the framing: this is FRESH NEW WORK, not recovery or continuation of an earlier investigation.
+
+**Verified session result:** The research direction was identified, but no book analysis, source examination, or L1 findings have yet been produced in this session. The author's name and flagship-book title are not present in the accessible current-session record; they must not be guessed or reconstructed from unrelated context.
+
+**Interaction correction:** Rick identified conversational drift in the preceding recovery response. Do not substitute older IFD workstreams or generic continuity material for the immediate research objective. Keep the work on the flagship-book investigation once the exact title is established.
+
+**Evidence boundary:** The above records Rick's explicit statements in this session. No external book source has been retrieved and no substantive forensic conclusion has been reached.
+
+**Exact next action:** Obtain or confirm the author's name and exact flagship-book title, then open a new L1 forensic investigation from the primary text. Establish the investigation's scope, source edition, and evidence protocol before drawing conclusions.
+
+**Recovery status:** The Recovery Index and Continuity Checkpoint were retrieved in this session; the Session Journal was retrieved. The index and checkpoint were SHA-verified by the GitHub connector. Full recovery was not established because a distinct current Recovery Machine checkpoint and linked Library source records were not accessed.
