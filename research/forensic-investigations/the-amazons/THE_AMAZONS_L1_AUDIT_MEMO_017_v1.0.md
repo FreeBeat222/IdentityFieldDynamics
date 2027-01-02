@@ -83,3 +83,8 @@ The 110 and 135 figures are demographic sex/age totals, not counts of male and f
 ### Relationship to prior records
 
 This memo supplements Memo 016 (Lytvynova 341 demographic series), Memo 005 (Fialko 2010 primary article), Memo 006 (Book I and monograph series), and Memo 012 (Book II/III retrieval status). It does not supersede any grave-level classification.
+
+
+### Retrieval status: Lytvynova 2007 article
+
+A targeted search confirmed the 2007 publication's bibliographic identity and pagination: L.V. Lytvynova, “Demographic Structure of the Scythian Population (Based on Materials from the Mamai-Gora Cemetery),” *Vestnik Antropologii* 15(2) (2007), pp.292–299. The Institute of Archaeology of the National Academy of Sciences of Ukraine lists the publication, and a contents listing confirms its page range (turn544611search0; turn544611search1; turn468420search37). The full article itself was not retrieved in this pass. Treat the 2007 bibliographic confirmation as verified, but do not claim to have inspected the article or established whether it contains additional methods or count definitions.
