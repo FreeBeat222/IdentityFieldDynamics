@@ -502,3 +502,29 @@ Source refs: turn903757view0 lines 1655–1660 (341 opened burials and compositi
 1. Reconstruct the 341-burial inventory's excavation chronology and source volumes, especially Lytvynova 2004 and Books I–IV.
 2. Compare Fialko's 317 tomb count to Lytvynova's 341 opened burials and identify the 24-count difference without assuming its cause.
 3. Retrieve Book II and inspect Litvinova's original K.71/P.1/P.2 determinations and spear-fragment inventory.
+
+
+## Update v2.6 — Three published Mamai-Gora cemetery totals: 317, 341, 371
+
+New memo created and fetch-back verified:
+- `THE_AMAZONS_L1_AUDIT_MEMO_017_v1.0.md`
+- Commit: `60ccad993d7f47c5ef2abd69b8d8818a26d08beb`
+- Verified blob SHA: `eaae9c8e7f11e083ae56c1448673bbac5b190eb1`
+
+Newly reconciled source trail:
+1. Fialko 2010: 317 Scythian tombs; 110 male and 135 female burials (turn397595search0; turn397595search1).
+2. Lytvynova 2004/2007, reiterated in 2020: 341 paleoanthropological determinations, comprising 92 children, 4 adolescents of undetermined sex, 110 men, 135 women. The 2020 text explicitly calls 341 the number of opened burials and describes the anthropological sample as evenly distributed and likely random. The 341 series predates Fialko 2010 (turn903757view0; turn158126view0; turn993945search0; turn468420search1; turn468420search37).
+3. Andrukh & Toschev 2018: 371 Scythian burials in 184 barrows; approximately 700 burial complexes of all periods at the site. Their paper describes excavation history from 1988, broad-area scraping in 1990–1994, later manual work, and about 10 hectares investigated (turn407732view0, lines 178–187 and 221–235).
+
+Adjudication:
+- These are three published totals, not yet a reconciled single count.
+- The 341 figure predates Fialko 2010, so it cannot simply be explained as a post-2010 excavation expansion.
+- The 371 figure is a site-wide archaeological count of Scythian burials reported in 2018. Do not assume it is directly comparable to the 341 anthropological series or the 317 figure.
+- Potential causes include different counting units, chronology/scope, excavation/publication coverage, treatment of disturbed/multiple graves, inventory revisions, or source error. None is yet established.
+- Do not claim 341 is a subset of 371, 317 an earlier stage, or that 24/54 are additional excavations without primary proof.
+- Fialko's 110/135 totals are demographic counts, not counts of male/female warrior burials. Her “one in ten warriors was a woman” remains unsupported by those totals.
+
+Next:
+1. Retrieve Lytvynova 2007 *Vestnik antropologii* article and compare with 2004 and 2020 versions.
+2. Reconstruct chronology and units from Books I–IV, anthropological appendices, and excavation reports.
+3. Extract 2018 Table I and build a formal count crosswalk: site complex, Scythian burial, grave pit, individual, recovered skeleton, sex-age determination, publication date.
