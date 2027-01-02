@@ -542,3 +542,40 @@ Next:
 1. Continue seeking the full 2007 article for methods and dataset chronology.
 2. Retrieve Book II and inspect Litvinova's original appendix, especially Kurgan 71 P.1/P.2.
 3. Crosswalk 317/341/371 against Books I–IV, reports, and the 2018 site-wide count.
+
+
+## Update v2.8 — 2018 site-wide inventory and weapon-bearing complex statistics
+
+New source passages directly inspected:
+- S.I. Andrukh and G.N. Toschev, “Archaeological Cultures of the Northern Black Sea Region in the Focus of Mamai-Gora,” *Proceedings of the Institute for the History of Material Culture RAS* 47 (2018), pp.230–240.
+- L.V. Lytvynova, “Demographic Structure of the Scythian Population at the Mamai-Hora Burial Ground Based on the Analysis of the Interred Remains,” *Historical Anthropology and Bioarchaeology of Ukraine* II (2020), pp.46–51.
+
+New findings:
+- Andrukh & Toschev 2018 state that the Scythian-period component comprises 371 burials in 184 barrows.
+- Their article reports 134 weapon-bearing complexes, described as approximately 38%; 134/371 is 36.1%, so the denominator behind the stated 38% is unresolved.
+- They report more than 37% of the population represented at the cemetery participated in military actions, with 65% of men and 19% of women. These are the authors' inferences; the passage does not supply a case-level table or enough arithmetic to independently reproduce the sex-specific rates.
+- The article also says weapons occur in 10% of child/adolescent burials.
+- Andrukh & Toschev 2012 is cited for an approximate total of 370 Scythian-period burials. The institutional profile's account is consistent with the exact 371 reported in 2018.
+- Lytvynova 2020 explicitly states that 341 burials had been opened, and describes the anthropological material as relatively evenly distributed and probably a random sample. The 341 determinations are 92 children, 4 adolescents of undetermined sex, 110 men, and 135 women.
+- The 317 (Fialko 2010), 341 (Lytvynova 2020), approximately 370 (Andrukh & Toschev 2012), and 371 (Andrukh & Toschev 2018) counts remain unreconciled. No source inspected establishes identical units or inclusion rules.
+- The 110 male / 135 female demographic totals do not establish 110 male warrior burials. Fialko's “one in ten warriors was female” remains unsupported by those sex totals alone.
+
+Durable memo:
+- THE_AMAZONS_L1_AUDIT_MEMO_018_v1.0.md
+- Created and fetched back for verification.
+- Blob SHA: 0774e8daf2ca1182d6e945b6376a0a4856d7967e
+- Commit: b218127a4057c9d06fdbdfaf4c41f19337eb6b6d
+
+Source references inspected in this conversation:
+- 2018 exact count and barrow count: turn765809view1 lines 221–226.
+- 2018 weapons and military participation inferences: turn765809view1 lines 254–261.
+- 2018 table I: turn765809view1 lines 300–325.
+- 2012 approximate 370: turn180068view1 lines 78–80.
+- Lytvynova 2020 opened-burial count, representativeness claim, and composition: turn494149view0 lines 3981–4059 and 4187–4214; English abstract lines 4465–4475.
+
+### Next executable actions
+1. Retrieve the full Lytvynova 2007 *Vestnik Antropologii* article and compare it with 2004 and 2020.
+2. Retrieve Book II and III and inspect Litvinova's appendices, especially Kurgan 71/P.1/P.2 and the spear fragment.
+3. Reconstruct the 371 count from Books I–IV and excavation reports; determine the units and chronological inclusion rules.
+4. Establish the denominator behind 134 weapon-bearing complexes = 38%; reconstruct or challenge the 65% male / 19% female estimates.
+5. Continue the case-by-case audit of Fialko's twelve without equating weapon burial with proven combatant status.
