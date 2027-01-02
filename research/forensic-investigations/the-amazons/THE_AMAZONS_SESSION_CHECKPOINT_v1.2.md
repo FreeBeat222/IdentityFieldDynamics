@@ -1,7 +1,7 @@
-# THE AMAZONS — SESSION CHECKPOINT v1.2
+# THE AMAZONS — SESSION CHECKPOINT v1.3
 
 **Investigation ID:** IFD-FOR-AMZ-001  
-**Checkpoint:** 2027-01-01 / v1.2  
+**Checkpoint:** 2027-01-01 / v1.3  
 **Conversation:** The Amazons  
 **Authorization:** User explicitly authorized a comprehensive forensic audit of the full book.
 
@@ -65,3 +65,35 @@ THE_AMAZONS_L1_AUDIT_MEMO_003_v1.0.md
 - Do not generalize cemetery percentages to living populations without a defensible sampling model.
 - Keep the source statement, author's restatement, archaeological observation, interpretation, and investigator judgment distinct.
 - Findings remain noncanonical with respect to IFD unless separately adopted through IFD governance.
+
+
+## Update v1.3 — Sargat and Southern Urals audit
+
+New sources inspected:
+- Natalia A. Berseneva, “Female Burials with Weapons: Realities of Life or a Reflections of Social Identity?” (2020/online 2021), full searchable article.
+- Natalia A. Berseneva, “Female Burials with Weapons in the Early Nomadic Kurgans in the Southern Urals” (2022), Institute of Archaeology and Ethnography abstract.
+- Sergey Polin and Marina Daragan, “Mirrors in the Burials of the Scythians…” (2019), publisher abstract and bibliography.
+
+New verified analytical distinctions:
+- Berseneva's Sargat controlled sample: 161 undisturbed adult graves with anthropological sex determinations (81 men, 80 women).
+- Among the 80 female graves, 13 (16.3%) include a weapon-classified object; this category includes isolated arrowheads.
+- Adding disturbed/plundered graves, Berseneva reports at least 18% with weapon objects, but disturbance weakens assemblage integrity.
+- Under her stricter criterion of “more or less real weapons” (bow-and-arrow sets and/or daggers), 7 of 124 individual female graves = 5.6%.
+- These are not interchangeable “warrior prevalence” figures. The difference is partly operational definition.
+- Berseneva reports three female skulls with trauma interpreted as battle-related, but explicitly says a connection between female weapon grave goods and battle trauma cannot be established.
+- She considers participation of some women in clashes proven on combined evidence, but the scale insignificant and no regular female military formations archaeologically confirmed.
+- Berseneva 2022 examines 23 graves/24 individuals in Southern Ural cemeteries, using skeletal sex indicators; its abstract says there is no evidence of female military units. It supplies no all-female denominator.
+- Polin and Daragan's 162 Scythian graves are a selected mirror-bearing sample; about 34% have weapons on average within their clusters. This is not a population prevalence and is not the Melyukova 37% dataset.
+
+Durable memo:
+- THE_AMAZONS_L1_AUDIT_MEMO_004_v1.0.md
+- Commit: a940f2d94b7b01b3abf222eb369d391e30535a91
+- Fetched back and verified; blob SHA: 4e591fa8a6da3983fe6734b45b14a8b88225fc1a
+
+## Next executable actions (updated)
+
+1. Continue tracing Melyukova's unidentified fourth-century BC cemetery sample; do not assign candidate sites without a direct citation chain.
+2. Independently audit Mayor's Mamaj-Gora 12/135 statistic and distinguish anthropologically confirmed from archaeologically sexed burials.
+3. Retrieve and audit Fialko 2022 in full, including catalogue inclusion criteria, denominator, and overlap with earlier datasets.
+4. Examine primary excavation reports for selected cases of substantial female weapon assemblages and trauma.
+5. Continue L1 harvesting beyond the current Prologue/Chapter 4 sample.
