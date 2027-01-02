@@ -422,3 +422,29 @@ New memo:
 
 Next:
 - Extract 2023 Table 10 rows for each overlapping Fialko case; inspect Book II/III anthropological appendices and excavation plans; keep sex, age, grave integrity, weapon association, and warrior interpretation separate.
+
+
+## Update v2.3 — 2023 Table 10 small-arrowhead control sample
+
+New memo created, committed, and fetched back for verification:
+- `THE_AMAZONS_L1_AUDIT_MEMO_015_v1.0.md`
+- Commit: `f317991d11d1b58e79d59223658eecb28c9adc55`
+- Verified blob SHA: `0acd5ebc6f3811fd33f1eec905d592d616d9ff04`
+
+Source inspected:
+- Leskov, Polin, Daragan & Belan, *Scythian Kurgans of the Left Bank of Kherson Region*, vol. 1 (2023), section 3.2.9, Table 10, printed pp.301–303, and discussion pp.310–313.
+- Table 10 is a separate catalogue of 62 undisturbed female and child burials in Steppe Scythia with one to five arrowheads, second half of fifth through second–third quarters of fourth century BC.
+- The authors state that within the cross-mark horizon, seven female burials had one to four arrowheads and three child/adolescent burials had one to four.
+- They interpret many small arrow deposits as ritual funerary attributes rather than functional weapons. This is a context-sensitive interpretation, not a universal rule.
+- The table includes Mamai-Gora cases distinct from most of Fialko's twelve: K.109/P.1 (child ~1.6–2, one arrowhead), K.112/P.1 (infant, two arrows), K.113/P.3 (adolescent ~14–15, two arrows), K.114/P.2 (female ~25–30), and K.139/P.4 (column alignment insufficient for confident sex/age transcription here).
+- K.71/P.1 is listed as a child aged 3–5 with one arrowhead near the right-hand fingers; the table explicitly says Litvinova confused P.1/P.2 sex determinations, assigning female to P.2, not P.1. This strengthens the K.71/1 correction already recorded in Memo 013. The spear fragment Fialko attributes to P.1 remains unexplained pending Book II and original excavation records.
+- Table 10's 62 is not a warrior count, not a Mamai-Gora female-burial denominator, and cannot be merged with Fialko's 12/135 or Yatsenko's fifteen cases.
+- The control sample is relevant to isolated/small arrow deposits; it does not automatically rebut substantial quiver sets or multi-weapon assemblages. Those require individual case audits.
+
+Source refs from this conversation: turn429035view0, turn303399view0, turn469612view1.
+
+### Next executable actions
+1. Continue case-by-case crosswalk of Fialko's remaining graves against primary Books I–III and the 2023 catalogue; preserve exact kurgan/burial identifiers.
+2. Retrieve Book II (2001) and Litvinova's appendix for K.71/P.1 and P.2, and reconcile the spear fragment.
+3. Audit K.6/3, K.5/3, K.40/2, K.16/1, K.100/1, K.139/6 and the remaining cases independently for skeletal sex, context integrity, and weapon association.
+4. Keep the separate author-specific totals: Fialko 12; Yatsenko 15; Sinika et al. 9; Leskov et al. Table 10's 62 small-arrow female/child graves.
