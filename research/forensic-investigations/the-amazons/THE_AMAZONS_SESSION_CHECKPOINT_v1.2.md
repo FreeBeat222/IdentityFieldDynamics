@@ -391,3 +391,34 @@ Next actions:
 2. Inspect K.71 P.1/P.2 anthropological entries and original excavation plan/inventory.
 3. Reconcile the spear fragment and all grave goods against Fialko 2010.
 4. Recalculate Fialko's twelve-case list after K.71/1 correction, preserving unresolved status for K.6/3 and K.5/3 and all other cases.
+
+
+## Update v2.2 — Polin-Daragan mirror catalogue cross-check
+
+New source directly retrieved:
+- S.V. Polin and M.N. Daragan, “Mirrors in the Burials of the Scythians of Herodot of the Northern Black Sea Coast of the Second Half of the Vth–IVth Centuries BC,” *Ancient World and Archaeology* 19 (2019), pp.201–241, DOI 10.18500/0320-961X-2019-19-201-241.
+- Publisher page and full searchable text inspected.
+
+Catalogue scope:
+- 162 Scythian female graves with mirrors; 37 with anthropological sex determinations.
+- Authors report weapon objects in some mirror-bearing graves (22–51% by mirror-location cluster; average about 34%), but interpret mirrors as the primary female-associated element and weapons as secondary.
+- This is a selected mirror-bearing sample, not a population prevalence estimate.
+
+Mamai-Gora rows cross-checked:
+- K.10/P.6: female, anthropological female, 20–25; mirror near right shoulder. Supports sex, not warrior status.
+- K.16/P.1: female/adolescent in catalogue; anthropological sex entry qualified (“female?”) in extracted table. Preserve uncertainty; verify against Book I and the full table image.
+- K.20/P.4: paired female 20–25 and male 25–30; Book I places arrows near both. Do not attribute all arrows to the woman.
+- K.100/P.1: female, anthropological female, 30–35; mirror under right shoulder. Supports sex, not warrior status.
+- Other Mamai-Gora mirror cases exist (K.4/P.8, K.5/P.5, K.6/P.4, K.4/P.9, K.16/P.5, K.143/P.2); do not confuse with Fialko's twelve.
+
+Interpretive limit:
+- Mirror/weapon co-occurrence does not establish combatant identity.
+- Polin-Daragan's selected mirror dataset and its denominators must not be merged with Fialko's twelve.
+- K.20/P.4 is particularly important as a paired burial with both female and male individuals and weapons near both.
+
+New memo:
+- THE_AMAZONS_L1_AUDIT_MEMO_014_v1.0.md
+- Commit and fetch-back blob SHA are recorded in the current tool result.
+
+Next:
+- Extract 2023 Table 10 rows for each overlapping Fialko case; inspect Book II/III anthropological appendices and excavation plans; keep sex, age, grave integrity, weapon association, and warrior interpretation separate.
